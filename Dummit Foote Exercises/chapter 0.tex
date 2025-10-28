@@ -226,3 +226,70 @@
         Consider now some $b \in B$. Since $f$ is surjective, there exists $a \in A$ such that $f(a) = b$. The equivalence class of $a$ is the set $\set{x \in A \mid x \sim a}$. By definition of $\sim$, this is equal to the set $\set{x \in A \mid f(x) = f(a) = b}$, which is precisely the fiber of $f$ over $b$.
     \end{sol}
 \end{problems}
+
+\subsection{Properties of the Integers}
+
+\begin{enumerate}
+    \item
+    \begin{enumerate}
+        \item
+        \item
+        \item
+        \item
+        \item
+        \item
+    \end{enumerate}
+    \begin{solalph}
+        \item Note: for this exercise, we will only do (e) as that has the most steps in calculating both the g.c.d and the Euclidean Algorithm. The l.c.m is obtained by dividing the product $ab$ by $(a, b)$.
+        
+        $(20, 13) = 1, \lcm(20, 13) = 260, 1 = 2(20) - 3(13)$
+        \item $(69, 372) = 3,\lcm(69, 372) = 8556, 27(69) -5(372)$
+        \item $(792, 275) = 11, \lcm(792, 275) = 19800, 8(792) - 23(275)$
+        \item $(11391, 5673) = 3 ,\lcm(11391, 5673) = 21540381, 3 = 253(5673) - 126(11391)$
+        \item Applying the Euclidean Algorithm to $a = 1761$ and $b = 1567$, we get:
+        \begin{align*}
+            1761 & = (1)1567 + 194 \\
+            1567 & = (8)194 + 15 \\
+            194 & = (12)15 + 14 \\
+            15 & = (1)14 + 1
+        \end{align*}
+        Then $(1761, 1567) = 1$ so that $\lcm(1761, 1567) = 2759487$. Reversing the Euclidean Algorithm steps to solve for 1, we get:
+        \begin{align*}
+            1 & = 15 - 14 \\
+            & = 15 - (194 - 12(15)) = 13(15) - 194 \\
+            & = 13(1567 - 8(194)) - 194 = 13(1567) - 105(194) \\
+            & = 13(1567) - 105(1761 - 1567) = -105(1761) + 118(1567)
+        \end{align*}
+        \item $(507885, 60808) = 691, \lcm(507885, 60808) = 44693880, 691 = 142(60808) - 17(507885)$
+    \end{solalph}
+    \item
+    \begin{sol}
+        Since $k \mid a$ and $k \mid b$, there exists $x, y \in \z$ such that $a = kx$ and $b = ky$. Then for any $s, t \in \z$, we have $as + bt = kxs + kyt = k(xs + yt)$ which is divisible by $k$.
+    \end{sol}
+    \item
+    \begin{sol}
+        By the Fundamental Theorem of Arithmetic, $n$ has at least two prime factors $a, b$ such that $1 < a, b < n$. Putting $n = ab$, then $n \mid ab$ but $n \nmid a$ and $n \nmid b$.
+    \end{sol}
+    \item
+    \begin{sol}
+        We have
+        \begin{align*}
+            ax + by & = a\left(x_0 + \frac bdt\right) + b\left(y_0 - \frac adt\right) \\
+            & = ax_0 + \frac{ab}{d}t + by_0 - \frac{ab}{d}t \\
+            & = ax_0 + by_0 = N
+        \end{align*}
+    \end{sol}
+    \item
+    \begin{sol}
+        $$\begin{array}{c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c}
+            n & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 & 12 & 13 & 14 & 15 \\
+            \hline
+            \phi(n) & 1 & 1 & 2 & 2 & 4 & 2 & 6 & 4 & 6 & 4 & 10 & 4 & 12 & 6 & 8 \\
+        \end{array}$$
+        $$\begin{array}{c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c}
+            n & 16 & 17 & 18 & 19 & 20 & 21 & 22 & 23 & 24 & 25 & 26 & 27 & 28 & 29 & 30 \\
+            \hline
+            \phi(n) & 8 & 16 & 6 & 18 & 8 & 12 & 10 & 22 & 8 & 20 & 12 & 18 & 12 & 28 & 8 \\
+        \end{array}$$
+    \end{sol}
+\end{enumerate}
