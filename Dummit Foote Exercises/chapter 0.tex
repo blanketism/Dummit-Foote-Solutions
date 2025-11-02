@@ -429,4 +429,46 @@
     \begin{sol}
         As hinted, consider the equation in $\bmod 4$. The left side must be $0$ or $1$, while the right side must be $0$ or $3$, hence both sides must be equivalent to $0 \bmod 4$. Then $3c^2 \equiv 0 \bmod 4$ implies $c$ is even. If $a$ is even, then $b$ is even. If $a$ is odd, then $b$ must be odd. However, putting $a = 2x + 1$ and $b = 2y + 1$ for $x, y \in \z$ results in $a^2 + b^2 = (2x + 1)^2 + (2y + 1)^2 \equiv 2 \bmod 4$, contradicting that $a^2 + b^2 \equiv 0 \bmod 4$. It must be that $a$ and $b$ are even. We may then divide the original equation by $4$ to get a new equation $r^2 + s^2 = 3t^2$, where $r < a, s < b, t < c$. But then we may use the same reasoning to conclude that the new $r, s, t$ must also be even, resulting in a new equation with smaller integer solutions. This process cannot be iterated indefinitely as we cannot halve any integer indefinitely and remain an integer. Hence, the original equation does not have integer solutions.
     \end{sol}
+    \item
+    \begin{sol}
+        Take $a = 2k + 1, k \in \z$. Then $a^2 = 4k^2 + 4k + 1 = 4k(k + 1) + 1$. Note that $k(k + 1)$ is even, so that $4k(k + 1)$ is divisible by $8$. Then $a^2 \equiv 1 \bmod 8$.
+    \end{sol}
+    \item
+    \begin{sol}
+        Recall that $\phi(n)$ produces the number of integers that are relatively prime to $n$. It suffices to prove that the elements of $\units$ are the equivalence classes of $\intmod$ whose representatives are relatively prime to $n$.
+        
+        Let $\widebar a \in \units$. Then there exists $\widebar b \in \units$ such that $\widebar a \cdot \widebar b = \widebar 1$. In particular, $\widebar a \cdot \widebar b - \widebar 1 = \widebar 0$, or $n \mid (ab - 1)$. Then $nx + ab = 1$ for $x \in \z$, which shows that $(a, n) = 1$. Conversely, if $\widebar a \in \units$ such that $(a, n) = 1$, then there exists $b, x \in \z$ such that $ab + xn = 1$, or $ab = 1 \bmod n$. It follows that $\widebar b$ is the inverse of $\widebar a \in \units$.
+    \end{sol}
+    \item
+    \begin{sol}
+        It follows that there exist $\widebar x, \widebar y \in \units$ such that $\widebar a \cdot \widebar x = \widebar b \cdot \widebar y = \widebar 1$. In particular:
+        $$\widebar 1 = \widebar 1 \cdot \widebar 1 = (\widebar a \cdot \widebar x)\cdot(\widebar b \cdot \widebar y) = (\widebar a \cdot \widebar b) \cdot (\widebar x \cdot \widebar y)$$
+        So that the multiplicative inverse of $\widebar a \cdot \widebar b$ is $\widebar x \cdot \widebar y$.
+    \end{sol}
+    \item
+    \begin{sol}
+        Since $a$ and $n$ are not relatively prime, then $(a, n) = d$ where $1 < d \leq a$. Then $n/d, a/d \in \z$, and $a(n/d) = n(a/d) \equiv 0 \bmod n$ so that $b = n/d$. Moreover, if there was such a $c$ such that $ac \equiv 1 \bmod n$, then $abc \equiv b \bmod n$, which is false since $ab \equiv 0 \bmod n$. Hence, no such $b$ may exist.
+    \end{sol}
+    \item
+    \begin{sol}
+        Since $(a, n) = 1$, there exists $c, x \in \z$ such that $ac + nx = 1$. Then $ac \equiv 1 \bmod n$.
+    \end{sol}
+    \item
+    \begin{sol}
+        The previous two exercises show that $a$ and $n$ are relatively prime if and only if there exists $b$ such that $ab \equiv 1 \bmod n$, which is exactly the proposition. For $n = 12$, the elements $1, 5, 7, 11$ are relatively prime to $12$, so that $\units[11] = \{\widebar 1, \widebar 5, \widebar 7, \widebar{11}\} $ whose inverses are $\widebar 1, \widebar 7, \widebar 5, \widebar{11}$ respectively. 
+    \end{sol}
+    \item
+    \begin{enumerate}
+        \item
+        \item
+        \item
+        \item
+    \end{enumerate}
+    \begin{solalph}
+        \item Refer to the previous set of exercises on how to do the Euclidean Algorithm and how to calculate such an $x$ such that $ax + by = 1$, or $ax \equiv 1 \bmod n$. For this exercise, we obtain $-3 \equiv 17 \bmod 20$, so the inverse is $\widebar{17}$.
+        \item $40(69) - 31(89) = 1 \implies 40\cdot 89 \equiv 1 \bmod 89$, so the inverse is $\widebar{40}$.
+        \item $253(1891) - 126(3797) = 1 \implies 253 \cdot 1891 \equiv 1 \bmod 3797$, so the inverse is $\widebar{253}$.
+        \item $17n - 220a = 1 \implies -220a \equiv 1 \bmod n \implies 77695237193a \equiv 1 \bmod n$, so the inverse is $\widebar{77695237193}$.
+    \end{solalph}
+    \item
 \end{enumerate}
