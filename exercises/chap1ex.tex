@@ -236,4 +236,58 @@
     \begin{sol}
         Let $|x^s| = r$. Since $1 = x^n = x^{st} = (x^s)^t$, then $|x^s| \leq t$. Moreover, we have $(x^s)^r = x^{sr} = 1$ so that $|x| = st \leq sr$. Then $t \leq |x^s|$.
     \end{sol}
+    \item
+    \begin{sol}
+        The case for $n = 1$ is clear. Supposing the result holds for $n = k$, then for $n = k + 1$, we have $(ab)^{k + 1} = (ab)^k(ab) = a^kb^kab = a^{k + 1}b^{k + 1}$. The result for $n = 0$ is trivial, and for $n < 0$, we have $(ab)^n = (ba)^n = ((ba)^{-n})\inv = (b^{-n}a^{-n})\inv = a^nb^n$.
+    \end{sol}
+    \item
+    \begin{sol}
+        Note that $x^2 = 1$ implies $x = x\inv$ for any $x \in G$. Then for $a, b \in G$, we have that $ab = (ab)\inv = b\inv a \inv = ba$.
+    \end{sol}
+    \item
+    \begin{sol}
+        Since $hk, h\inv \in H$, then $H$ has existence of inverse and closure. Moreover, $\star$ is associative in $H$ due to associativity in $G$. Lastly, there exists $h \in H$ since it is nonempty. Then $h\inv \in H$ so that $hh\inv = 1 \in H$. Hence, $(H, \star)$ is a group.
+    \end{sol}
+    \item
+    \begin{sol}
+        Let $x^m, x^n \in G$. Then $x^mx^n = x^{m + n} \in G$ since $m + n \in \z$. Moreover, $x^{-n} \in G$ since $-n \in \z$ so that the set has an inverse. Additionally, $x^0 = 1$ is in the set. Then the set is a subgroup of $G$.
+    \end{sol}
+    \item
+    \begin{problems}
+        \item
+        \item
+        \item
+    \end{problems}
+    \begin{solalph}
+        \item Let $(a_1, b_1), (a_2, b_2), (a_3, b_3) \in A \times B$. Then
+        \begin{align*}
+            [(a_1, b_1)(a_2, b_2)](a_3, b_3) & = (a_1a_2, b_1b_2)(a_3, b_3) \\
+            & = ((a_1a_2)a_3, (b_1b_2)b_3) \\
+            & = (a_1(a_2a_3), b_1(b_2b_3)) \\
+            & = (a_1,b_1)(a_2a_3, b_2b_3) \\
+            & = (a_1, b_1)[(a_2, b_2)(a_3, b_3)]
+        \end{align*}
+        \item For $a \in A, b \in B$, we have $(a, b)(1, 1) = (a \star 1, b \diamond 1) = a, b)$.
+        \item We have $(a, b)(a\inv, b\inv) = (a \star a\inv, b \diamond b\inv) = (1, 1)$.
+    \end{solalph}
+    \item
+    \begin{sol}
+        Let $a, a' \in A$ and $b, b' \in B$. Suppose $A \times B$ is abelian. Then
+        \[(aa', bb') = (a, b)(a', b') = (a', b')(a, b) = (a'a, b'b)\]
+        so that $A$ and $B$ are abelian. If $A$ and $B$ are both abelian, then
+        \[(a, b)(a', b) = (aa', bb') = (a'a, b'b) = (a', b')(a, b)\]
+        hence $A \times B$ is abelian.
+    \end{sol}
+    \item
+    \begin{sol}
+        We have $(a, 1)(1, b) = (a1, 1b) = (1a, b1) = (1, b)(a, 1)$. Let $\ell = \lcm(|a|, |b|)$ so that $\ell = m|a| = n|b|$ for $m, n \in \z$. Put $|(a, b)| = k$. Since $(a, b)^k = (a^k, b^k) = (1, 1)$, then $|a|$ and $|b|$ must divide $k$ so that $\ell \leq k$. Moreover, we have $(a, b)^\ell = (a^\ell, b^\ell) = (a^{m|a|}, b^{n|b|}) = (1^m, 1^n) = (1, 1)$ so that $k \leq \ell$. The result follows.
+    \end{sol}
+    \item
+    \begin{sol}
+        Note that if $g \in G$, then $g\inv \in G$ so that the elements of $t(G)$ come in pairs. Then $|t(G)|$ is even, and $|G-t(G)|$ is also even. Moreover, $1 \not\in t(G)$ since $1\inv = 1$. Then $1 \in G - t(G)$ so that it is nonempty, and there must exist $h \in G - t(G)$ such that $h = h\inv$ and $h \neq 1$ (because $|G - t(G)| \leq 2$). Then $h^2 = 1$.
+    \end{sol}
+    \item
+    \begin{sol}
+        Suppose $x^a, x^b$ are not distinct for $1 \leq a < b < n$. Then $x^{b - a} = 1$. But then $b - a < n$, contradicting that $|x| = n$. It follows that $|x| \leq |G|$.
+    \end{sol}
 \end{problems}
