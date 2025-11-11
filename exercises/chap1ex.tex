@@ -290,4 +290,60 @@
     \begin{sol}
         Suppose $x^a, x^b$ are not distinct for $1 \leq a < b < n$. Then $x^{b - a} = 1$. But then $b - a < n$, contradicting that $|x| = n$. It follows that $|x| \leq |G|$.
     \end{sol}
+    \item
+    \label{ex1.1.33}
+    \begin{problems}
+        \item
+        \item
+    \end{problems}
+    \begin{solalph}
+        \item Let $i \leq n$. Then $x^ix^{n - i} = 1$ and $x^{-i} = x^{n - 1}$. By Exercise (32), then $x^{i} \neq x^{n - i}$ when $i \neq n - i$. Then $x^i \neq x^{-i}$. For odd $n$, certainly $i \neq i$ so the result follows.
+        \item For $1 \leq i < n$ where $i \neq k$, then $i \neq n - i$ so that $x^i \neq x^{n - i}$ by the previous part. Moreover, if $i = k$, then $x^ix^i = 1$ and $x^i = x^{-i}$. 
+    \end{solalph}
+    \item
+    \begin{sol}
+        Suppose $x^m = x^n$ for $m \neq n$. Then $x^{m - n} = 1$, which is a contradiction.
+    \end{sol}
+    \item
+    \begin{sol}
+        Let $x^k \in G$ and $|x| = n$. Then $k = nq + r$ for $0 \leq r < n$ and $q \in \z$. Then $x^k = x^{nq + r} = x^{nq}x^r = 1x^r = x^r$.
+    \end{sol}
+    \item \label{ex1.1.36}
+    \begin{sol}
+        Since no element has order 4, then each of the elements must have order 2. Now consider $ab$ (without loss of generality; we may use $bc$ or $ac$). If $ab = 1$, then $a = b\inv$, which cannot be true since $b = b\inv$ because $b^2 = 1$. Moreover, $ab \neq a$ since $b \neq  1$. Similarly, $ab \neq b$. It must be that $ab = c$. Moreover, $a^2b = ac$ so that $ba\inv = aca\inv = a(ab)a = ba$. Using similar reasoning, we deduce that $bc = cb = a$ and $ac = ca = b$. Then we have the group table:
+        $$\begin{array}{c|c|c|c|c}
+            \cdot & 1 & a & b & c \\
+            \hline
+            1 & 1 & a & b & c \\
+            \hline
+            a & a & 1 & c & b \\
+            \hline
+            b & b & c & 1 & a \\
+            \hline
+            c & c & b & a & 1 \\
+        \end{array}$$
+    \end{sol}
+\end{problems}
+
+\subsection{Dihedral Groups}
+
+\begin{problems}
+    \item
+    \begin{problems}
+        \item
+        \item
+        \item
+    \end{problems}
+    \begin{sol}
+        Note that for any $sr^k$ for $1 \leq k \leq n - 1$, we have $(sr^k)(sr^k) = s(r^ks)r^k = s(sr^{-k})r^k = s^2 = 1$ so that $|sr^k| = 2$. All that's left for the rest of the exercises is to calculate the order of the rotations:
+        \begin{problems}
+            \item $D_6 = \{1, r, r^2, s, sr, sr^2\}$. Then $|1| = 1$ and $|r| = |r^2| = 2$.
+            \item $D_8 = \{1, r, r^2, r^3, s, sr, sr^2, sr^3\}$. Then $|1| = 1, |r^2| = 2$ and $|r| = |r^3| = 4$.
+            \item $D_{10} = \{1, r, r^2, r^3, r^4, s, sr, sr^2, sr^3, sr^4\}$. Then $|1| = 1$ and $|r| = |r^2| = |r^3| = |r^4| = 5$. \qh
+        \end{problems}
+    \end{sol}
+    \item
+    \begin{sol}
+        If $x \neq r^k$, then $x = sr^k$. Then $r(sr^k) = (sr\inv)r^k = sr^kr\inv$.
+    \end{sol}
 \end{problems}
