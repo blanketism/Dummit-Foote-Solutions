@@ -389,4 +389,55 @@
     \begin{sol}
         8 choices for vertex 1 and 3 adjacent vertices for vertex 2; $8(3) = 24$ symmetries.
     \end{sol}
+    \item
+    \label{ex1.2.11}
+    \begin{sol}
+        6 choices for vertex 1 and 4 adjacent vertices for vertex 2; $6(4) = 24$ symmetries.
+    \end{sol}
+    \item
+    \begin{sol}
+        20 choices for vertex 1 and 3 adjacent vertices for vertex 2; $20(3) = 60$ symmetries.
+    \end{sol}
+    \item
+    \begin{sol}
+        12 choices for vertex 1 and 5 adjacent vertices for vertex 2; $12(5) = 60$ symmetries.
+    \end{sol}
+    \item
+    \begin{sol}
+        Any integer is of the form $n1$, so $\z = \gen 1$.
+    \end{sol}
+    \item
+    \begin{sol}
+        Each element of $\intmod$ is of the form $k\widebar 1$ for $0 \leq k < n$. Then $\intmod = \gen{\widebar 1 \mid n\widebar 1 = \widebar 0}$.
+    \end{sol}
+    \item
+    \begin{sol}
+        Note that $D_4 = \gen{r, s \mid r^2 = s^2 = 1, rs = sr\inv}$. Note that $r = r\inv$ so that $rs = sr$. Put $x_1 = r$ and $y_1 = s$. If $rs = sr$, then $(x_1y_1)^2 = rsrs = r^2s^2 = 1$. Moreover, if $(x_1y)^2 = 1$, then $rsrs = 1$ so that $rs = sr$. 
+    \end{sol}
+    \item
+    \begin{problems}
+        \item
+        \item
+    \end{problems}
+    \begin{solalph}
+        \item Applying $n = 3k$, we have $X_{2n} = X_{6k} = \gen{x, y \mid x^{3k} = y^2 = 1, xy = yx^2}$. Now suppose the given relations, and recall the text showing $x^3 = 1$. Set $x = r$ and $y = s$. Then $r^3 = 1$ and $s^2 = 1$. From $xy = yx^2$, we have $rs = sr^2 = sr\inv$.
+        
+        Suppose now that $r^3 = s^2 = 1$ and $rs = sr\inv$. Then $x^{3k} = (x^3)^k = 1$. Moreover, $s^2 = y^2 = 1$, and $xy = rs = sr\inv = sr^2 = yx^2$. Then the two representations are equal.
+        \item Note that $(3, n) = 1$ implies that $3a + nb = 1$ for some $a, b \in \z$. Then $x = x^{3a + nb} = x^{3a}x^{nb} = (x^3)^a(x^n)^b = 1$. Then $X_{2n} = \{1, y\}$, and $|X_{2n}| = 2$.
+    \end{solalph}
+    \item
+    \begin{problems}
+        \item
+        \item
+        \item
+        \item
+        \item
+    \end{problems}
+    \begin{solalph}
+        \item $v^3 = 1 \implies v^2 = v\inv$.
+        \item From $uv = v^2u^2$, we have $vuv = u^2$ so that $vu = u^2v\inv = u^2v^2$. It follows that $v^2u^3v = (v^2u^2)(uv) = (uv)(uv) = u(vu)v = u(u^2v^2)v = u^3$.
+        \item It follows that $u^9 = (u^4)^2u = u$. Then $uv = (u^3)^3v = v(u^3)^3 = vu$.
+        \item $uv = v^2u^2 = u^2v^2$. Then $1 = uv$.
+        \item $u^4v^3 = u(uv)^3 = u1^3 = 1$. Then $1v = 1$, and $u = v = 1$, so $Y = 1$.
+    \end{solalph}
 \end{problems}
