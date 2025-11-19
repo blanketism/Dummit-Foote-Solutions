@@ -648,3 +648,117 @@
         Recall that $S_3 = \{1, (1\ 2), (1\ 3), (2\ 3), (1\ 2\ 3), (1\ 3\ 2)\}$. Moreover, no element in $S_3$ has order 6 so that no element generates $S_3$. It must be that there are at least 2 generators. Put $\alpha = (1\ 2)$ and $\beta = (1\ 3)$. Then $\alpha^2 = \beta^2 = 1$. Then $|\alpha| = |\beta| = 2$, and $\alpha\beta = (1\ 3\ 2), \beta\alpha = (1\ 2\ 3)$, and $\alpha\beta\alpha = (2\ 3)$. Since $\alpha^2 = \beta^2 = 1$ is not enough to determine the order of $\alpha\beta$ (because $\alpha\beta \neq \beta\alpha$), then we must add $(\alpha\beta)^2 = 1$. Then we have the presentation $S_3 = \gen{\alpha, \beta \mid \alpha^2 = \beta^2 = (\alpha\beta)^3 = 1}$.
     \end{sol}
 \end{problems}
+
+\subsection{Matrix Groups}
+
+\begin{problems}
+    \item
+    \begin{sol}
+        Note that $\f_2 = \{0, 1\}$. Moreover, consider
+        $$\begin{pmatrix}
+            a & b \\
+            c & d
+        \end{pmatrix} \in \gl_2(\f_2)$$
+        The determinant is $ad - bc$, which is never 0 whenever $a, d$ are nonzero or when $b, c$ are nonzero, but not both. Then
+        $$\gl_2(\f_2) = 
+        \begin{pmatrix}
+            1 & 0 \\
+            0 & 1
+        \end{pmatrix}, 
+        \begin{pmatrix}
+            1 & 1 \\
+            0 & 1
+        \end{pmatrix},
+        \begin{pmatrix}
+            1 & 0 \\
+            1 & 1
+        \end{pmatrix},
+        \begin{pmatrix}
+            0 & 1 \\
+            1 & 0
+        \end{pmatrix},
+        \begin{pmatrix}
+            1 & 1 \\
+            1 & 0
+        \end{pmatrix},
+        \begin{pmatrix}
+            0 & 1 \\
+            1 & 1
+        \end{pmatrix}$$
+    \end{sol}
+    \item
+    \begin{sol}
+        By direct calcuation, we obtain the following:
+        $$\begin{array}{c|c|c|c|c|c|c}
+            A & 
+            \begin{pmatrix}
+                1 & 0 \\
+                0 & 1
+            \end{pmatrix} & 
+            \begin{pmatrix}
+                1 & 1 \\
+                0 & 1
+            \end{pmatrix} &
+            \begin{pmatrix}
+                1 & 0 \\
+                1 & 1
+            \end{pmatrix} &
+            \begin{pmatrix}
+                0 & 1 \\
+                1 & 0
+            \end{pmatrix} &
+            \begin{pmatrix}
+                1 & 1 \\
+                1 & 0
+            \end{pmatrix} &
+            \begin{pmatrix}
+                0 & 1 \\
+                1 & 1
+            \end{pmatrix} \\
+            \hline
+            |A| & 1 & 2 & 2 & 2 & 3 & 3
+        \end{array}$$
+    \end{sol}
+    \item
+    \begin{sol}
+        $$
+        \begin{pmatrix}
+            1 & 1 \\
+            0 & 1
+        \end{pmatrix}
+        \begin{pmatrix}
+            1 & 1 \\
+            1 & 0
+        \end{pmatrix} = 
+        \begin{pmatrix}
+            0 & 1 \\
+            1 & 0
+        \end{pmatrix}, \quad
+        \begin{pmatrix}
+            1 & 1 \\
+            1 & 0
+        \end{pmatrix}
+        \begin{pmatrix}
+            1 & 1 \\
+            0 & 1
+        \end{pmatrix} = 
+        \begin{pmatrix}
+            1 & 0 \\
+            1 & 1
+        \end{pmatrix}$$
+    \end{sol}
+    \item
+    \begin{sol}
+        Since $n$ is not prime, there exists $a, b \in \zp$ such that $n = ab$. Since $(a, n) \neq 1$, then \hyperref[prop0.4]{Section 0, Proposition 4} says that $a$ has no multiplicative inverse.
+    \end{sol}
+    \item
+    \begin{sol}
+        Suppose $F$ is infinite. Note that the set $\{\alpha I \mid \alpha \in F\unt\} \subseteq \gl_n(F)$. Then $\gl_n(F)$ is infinite.
+        
+        Suppose $|F| = m < \infty$. Then there are $m^{n^2}$ potential $n \times n$ matrices, and less whose determinants are nonzero. Then $|\gl_n(F)|$ is finite. 
+    \end{sol}
+    \item
+    \begin{sol}
+        See previous solution.
+    \end{sol}
+\end{problems}
