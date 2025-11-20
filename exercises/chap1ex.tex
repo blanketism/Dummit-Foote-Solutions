@@ -761,4 +761,383 @@
     \begin{sol}
         See previous solution.
     \end{sol}
+\item
+    \begin{sol}
+        Note that the number of $2 \times 2$ matrices with entries from $\f_p$ is $p^4$. Using the given fact, let $r_1$ denote the first row and $r_2$ the second row of the matrices. Then if $r_1 = kr_2$ for some $k \in \f_p$, then the matrix is linearly independent. We then cover the cases:
+        \begin{enumerate}
+            \item Suppose $r_1 = 0$. Then $r_2$ is automatically a multiple of $r_1$, and there are $p^2$ choices for $r_2$ since there are 2 entries.
+            \item Suppose $r_1 \neq 0$. Then we have $p^2 - 1$ choices for $r_1$. Since there are $p$ scalars, then we have $p$ choices for $r_2$ (take $kr_1$ for $k \in \{0, 1, \ldots, p - 1$). Then there are $(p^2 - 1)p = p^3 - p$ matrices that are not invertible. 
+        \end{enumerate}
+        The total of matrices that are not invertible is then $p^3 + p^2 - p$. The result follows.
+    \end{sol}
+    \item
+    \begin{sol}
+        Note that every $F$ has elements 0 and 1 as additive and mutliplicative identities respectively, so we may safely assume $\f_2$ to be our field.
+        
+        Proceeding by induction, the case of $n = 2$ was proven in Exercise 3. Now suppose $\gl_{n - 1}(\f_2)$ is non-abelian for $n \geq 3$. Let $A, B \in \gl_{n - 1}(\f_2)$ be noncommuting matrices. Using a block matrix, then
+        $$
+        \begin{pmatrix}
+            A & 0 \\
+            0 & 1
+        \end{pmatrix}
+        \begin{pmatrix}
+            B & 0 \\
+            0 & 1
+        \end{pmatrix} =
+        \begin{pmatrix}
+            AB & 0 \\
+            0 & 1
+        \end{pmatrix} \neq 
+        \begin{pmatrix}
+            BA & 0 \\
+            0 & 1
+        \end{pmatrix} = 
+        \begin{pmatrix}
+            B & 0 \\
+            0 & 1
+        \end{pmatrix}
+        \begin{pmatrix}
+            A & 0 \\
+            0 & 1
+        \end{pmatrix}$$
+    \end{sol}
+    \item
+    \begin{sol}
+        \begin{align*}
+            \left[
+            \begin{pmatrix}
+                a & b \\
+                c & d
+            \end{pmatrix}
+            \begin{pmatrix}
+                a' & b' \\
+                c' & d'
+            \end{pmatrix}
+            \right]
+            \begin{pmatrix}
+                a'' & b'' \\
+                c'' & d''
+            \end{pmatrix} & = 
+            \begin{pmatrix}
+                aa' + bc' & ab' +bd' \\
+                ca' + dc' & cb' + dd'
+            \end{pmatrix}
+            \begin{pmatrix}
+                a'' & b'' \\
+                c'' & d''
+            \end{pmatrix} \\
+            & = 
+            \begin{pmatrix}
+                (aa'+ bc')a'' + (ab'+bd')c'' & (aa' + bc')b'' + (ab' + bd')d'' \\
+                (ca' + dc')a'' + (cb' + dd')c' & (ca' + dc')b'' + (cb' + dd')d''
+            \end{pmatrix} \\
+            & = 
+            \begin{pmatrix}
+                aa'a'' + bca'' + ab'c'' + bd'c'' & aa'b'' + bc'b'' + ab'd'' + bd'd'' \\
+                ca'a'' + dc'a'' + cb'c' + dd'c' & ca'b'' + dc'b'' + cb'd'' + dd'd''
+            \end{pmatrix} \\
+            & = 
+            \begin{pmatrix}
+                a(a'a'' + b'c'') + b(c'a'' + d'c'') & a(a'b'' + b'd'') + b(c'b'' + d'd'') \\
+                c(a'a'' + b'c'') + d(c'a'' + d'c'') & c(a'b'' + b'd'') + d(c'b'' + d'd'')
+            \end{pmatrix} \\
+            & = 
+            \begin{pmatrix}
+                a & b \\
+                c & d
+            \end{pmatrix}
+            \begin{pmatrix}
+                a'a''  + b'c'' & a'b'' + b'd'' \\
+                c'a'' + d'c'' & c'b'' + d'd''
+            \end{pmatrix} \\
+            & = 
+            \begin{pmatrix}
+                a & b \\
+                c & d
+            \end{pmatrix}
+            \left[
+            \begin{pmatrix}
+                a' & b' \\
+                c' & d'
+            \end{pmatrix}
+            \begin{pmatrix}
+                a'' & b'' \\
+                c'' & d''
+            \end{pmatrix}
+            \right]
+        \end{align*}
+    \end{sol}
+    \item
+    \begin{problems}
+        \item
+        \item
+        \item
+        \item
+    \end{problems}
+    \begin{solalph}
+        \item 
+        $$\begin{pmatrix}
+            a_1 & b_1 \\
+            0 & c_1
+        \end{pmatrix}
+        \begin{pmatrix}
+            a_2 & b_2 \\
+            0 & c_2
+        \end{pmatrix} = 
+        \begin{pmatrix}
+            a_1a_2 & a_1b_2 + b_1c_2 \\
+            0 & c_1c_2
+        \end{pmatrix}$$
+        Since $a_i \neq 0$ and $c_i \neq 0$, then $a_1a_2 \neq 0$ and $c_1c_2 \neq 0$ so that $G$ is closed under matrix multiplication.
+        \item The determinant is $ac$. We then have the inverse
+        $$
+        \begin{pmatrix}
+            a & b \\
+            0 & c
+        \end{pmatrix}\inv = 
+        \frac{1}{ac}
+        \begin{pmatrix}
+            c & -b \\
+            0 & a
+        \end{pmatrix} = 
+        \begin{pmatrix}
+            1/a & -b/ac \\
+            0 & 1/c
+        \end{pmatrix}$$
+        \item Since $G$ is closed under inverses and matrix multiplication, the result follows.
+        \item Let $H = \{A \in G \mid a = c\}$. Then
+        $$
+        \begin{pmatrix}
+            a_1 & b_1 \\
+            0 & a_1
+        \end{pmatrix}
+        \begin{pmatrix}
+            a_2 & b_2 \\
+            0 & a_2
+        \end{pmatrix} = 
+        \begin{pmatrix}
+            a_1a_2 & a_1b_2 + b_1a_2 \\
+            0 & a_1a_2
+        \end{pmatrix} \in H$$
+        and
+        $$
+        \begin{pmatrix}
+            a & b \\
+            0 & a
+        \end{pmatrix}\inv = 
+        \frac{1}{a^2}
+        \begin{pmatrix}
+            a & -b \\
+            0 & a 
+        \end{pmatrix} = 
+        \begin{pmatrix}
+            1/a & -b/a^2 \\
+            0 & 1/a
+        \end{pmatrix} \in H$$
+        Then $H$ is closed under inverses and matrix multiplication, hence it is a subgroup of $\gl_2(\r)$.
+    \end{solalph}
+    \item 
+    \label{ex1.4.11}
+    \begin{problems}
+        \item
+        \item
+        \item
+        \item
+        \item
+    \end{problems}
+    \begin{solalph}
+        \item The product is calculated:
+        $$XY = 
+        \begin{pmatrix}
+            1 & d + a & e + af + b \\
+            0 & 1 & f + c \\
+            0 & 0 & 1
+        \end{pmatrix} \in H(F)$$
+        Moreover, we have that
+        $$
+        \begin{pmatrix}
+            1 & 1 & 0 \\
+            0 & 1 & 0 \\
+            0 & 0 & 1
+        \end{pmatrix}
+        \begin{pmatrix}
+            1 & 0 & 0 \\
+            0 & 1 & 1 \\
+            0 & 0 & 1
+        \end{pmatrix} = 
+        \begin{pmatrix}
+            1 & 1 & 1 \\ 
+            0 & 1 & 1 \\
+            0 & 0 & 1
+        \end{pmatrix} \neq
+        \begin{pmatrix}
+            1 & 1 & 0 \\
+            0 & 1 & 1 \\
+            0 & 0 & 1
+        \end{pmatrix} = 
+        \begin{pmatrix}
+            1 & 0 & 0 \\
+            0 & 1 & 1 \\
+            0 & 0 & 1
+        \end{pmatrix}
+        \begin{pmatrix}
+            1 & 1 & 0 \\
+            0 & 1 & 0 \\
+            0 & 0 & 1
+        \end{pmatrix}$$
+        \item To calculate the inverse, one can use Gaussian elimination:
+        $$\left(\begin{array}{ccc|ccc}
+            1 & a & b & 1 & 0 & 0 \\
+            0 & 1 & c & 0 & 1 & 0 \\
+            0 & 0 & 1 & 0 & 0 & 1
+        \end{array}\right) \implies
+        \left(\begin{array}{ccc|ccc}
+            1 & 0 & 0 & 1 & -a & ac - b \\
+            0 & 1 & 0 & 0 & 1 & -c \\
+            0 & 0 & 1 & 0 & 0 & 1
+        \end{array}\right)$$
+        The right $3 \times 3$ matrix, call it $Z$, is the inverse of $X$ and can be shown as such through direct calculation, i.e., $XZ = ZX = I$ so that $X\inv = Z$.
+        \item 
+        \begin{align*}
+            \left[\begin{pmatrix}
+                1 & a & b \\
+                0 & 1 & c \\
+                0 & 0 & 1
+            \end{pmatrix}
+            \begin{pmatrix}
+                1 & d & e \\
+                0 & 1 & f \\
+                0 & 0 & 1
+            \end{pmatrix}\right]
+            \begin{pmatrix}
+                1 & g & h \\
+                0 & 1 & i \\
+                0 & 0 & 1
+            \end{pmatrix} & = 
+            \begin{pmatrix}
+                1 & a + d & af + b + e \\
+                0 & 1 & c + f \\
+                0 & 0 & 1
+            \end{pmatrix}
+            \begin{pmatrix}
+                1 & g & h \\
+                0 & 1 & i \\
+                0 & 0 & 1
+            \end{pmatrix} \\
+            & = 
+            \begin{pmatrix}
+                1 & a + d + g & h + i(a + d) + af + b + e\\
+                0 & 1 & c + f + i\\
+                0 & 0 & 1
+            \end{pmatrix} \\
+            & = 
+            \begin{pmatrix}
+                1 & a + d + g & ai + ad + af + b + e + h \\
+                0 & 1 & c + f + i \\
+                0 & 0 & 1
+            \end{pmatrix} \\
+            & = 
+            \begin{pmatrix}
+                1 & a & b \\
+                0 & 1 & c \\
+                0 & 0 & 1
+            \end{pmatrix}
+            \begin{pmatrix}
+                1 & d + g & di + e + h \\
+                0 & 1 & f + i \\
+                0 & 0 & 1
+            \end{pmatrix} \\
+            & = 
+            \begin{pmatrix}
+                1 & a & b \\
+                0 & 1 & c \\
+                0 & 0 & 1
+            \end{pmatrix}
+            \left[\begin{pmatrix}
+                1 & d & e \\
+                0 & 1 & f \\
+                0 & 0 & 1
+            \end{pmatrix}
+            \begin{pmatrix}
+                1 & g & h \\
+                0 & 1 & i \\
+                0 & 0 & 1
+            \end{pmatrix}\right]
+        \end{align*}
+        Moreover, there are 3 choices to vary in each matrix in $H(F)$, such as $a, b, c$ in $X$. Then there are $|F|^3$ elements in $H(F)$.
+        \item To save time, denote a matrix in $H(\intmod[2])$ as the 3-tuple $(a, b, c)$, where regular matrix multiplication is $(a, b, c)(d, e, f) = (a + d, af + b + e,  c + f)$. Note that $(a, b, c)^2 = (2a, ac + 2b, 2c)$. Since $a, b, c \in \intmod[2]$, this degrades to $(0, ac, 0)$. We then have two cases to consider: 
+        \begin{enumerate}
+            \item Suppose $ac = 0$. Then at least one of $a$ and $c$ is 0, while $b$ can be $0$ or 1. Then the matrices are $(0, 0, 0), (1, 0, 0), (0, 0, 1), (0, 1, 0), (1, 1, 0), (0, 1, 1)$. Except for $(0, 0, 0)$ which is the identity matrix and thus has order 2, squaring the other matrices results in $(0, 0, 0)$ so that each have order 2.
+            \item Suppose $ac = 1$. Then this occurs when both $a = c = 1$ and $b$ is either 0 or 1. These are the matrices $(1, 1, 0)$ and $(1, 1, 1)$. Since squaring these matrices results in $(0, 0, 1)$ which has order 2. then the aforementioned matrices have order 4.
+        \end{enumerate}
+        \item Utilizing the same formulation as in part (d), let $A = (a, b, c) \in H(\r)$. We prove that
+        $$(a, b, c)^n = (na, n(n - 1)ac/2 + nb, nc)$$
+        To that end, it is clear that $n = 1$ holds true. Suppose it holds for some $n$. Then for $n + 1$, we have
+        \begin{align*}
+            (a, b, c)^{n + 1} & = (a, b, c)^n(a, b, c) \\
+            & = (na, n(n - 1)ac/2 + nb, nc)(a, b, c) \\
+            & = (na + a, (na)c + n(n - 1)ac/2 + nb + b, nc + c) \\
+            & = ((n + 1)a, n(n + 1)ac/2 + (n + 1)b, (n + 1)c)
+        \end{align*}
+        so that the relationship is true by induction. Since $A \neq I$, then at least one of $a, b, c$ must be nonzero. Then for any $n \in \zp$, none of the integers $na, n(n - 1)ac/2 + nb,$ or $nc$ are 0. Then no power of $(a, b, c)$ results in $(0, 0, 0)$, hence no nonidentity element of $H(\r)$ has any finite order. Therefore, every nonidentity element of $H(\r)$ has infinite order.
+    \end{solalph}
+\end{problems}
+
+\subsection{The Quaternion Group}
+
+\begin{problems}
+    \item
+    \begin{sol}
+        \[\begin{array}{c|c|c|c|c|c|c|c|c}
+            a & 1 & -1 & i & -i & j & -j & k & -k \\
+            \hline
+            |a| & 1 & 2 & 4 & 4 & 4 & 4 & 4 & 4
+        \end{array}\]
+    \end{sol}
+    \item
+    \begin{sol}
+        $S_3$:
+        \[\begin{array}{c|c|c|c|c|c|c}
+            \circ & 1 & (1\ 2) & (1\ 3) & (2\ 3) & (1\ 2\ 3) & (1\ 3\ 2) \\
+            \hline
+            1 & 1 & (1\ 2) & (1\ 3) & (2\ 3) & (1\ 2\ 3) & (1\ 3\ 2) \\
+            (1\ 2) & (1\ 2) & 1 & (1\ 2\ 3) & (1\ 3\ 2) & (1\ 3) & (2\ 3) \\
+            (1\ 3) & (1\ 3) & (1\ 3\ 2) & 1 & (1\ 2\ 3) & (2\ 3) & (1\ 2) \\
+            (2\ 3) & (2\ 3) & (1\ 2\ 3) & (1\ 3\ 2) & 1 & (1\ 2) & (1\ 3) \\ 
+            (1\ 2\ 3) & (1\ 2\ 3) & (2\ 3) & (1\ 2) & (1\ 3) & (1\ 3\ 2) & 1 \\
+            (1\ 3\ 2) & (1\ 3\ 2) & (1\ 3) & (2\ 3) & (1\ 2) & 1 & (1\ 2\ 3)
+        \end{array}\]
+        $D_8$:
+        \[\begin{array}{c|c|c|c|c|c|c|c|c}
+            \circ & 1 & r & r^2 & r^3 & s & sr & sr^2 & sr^3 \\
+            \hline
+            1 & 1 & r & r^2 & r^3 & s & sr & sr^2 & sr^3 \\
+            r & r & r^2 & r^3 & 1 & sr^3 & s & sr & sr^2 \\
+            r^2 & r^2 & r^3 & 1 & r & sr^2 & sr^3 & s & sr \\
+            r^3 & r^3 & 1 & r & r^2 & sr & sr^2 & sr^3 & s \\
+            s & s & sr & sr^2 & sr^3 & 1 & r & r^2 & r^3 \\
+            sr & sr & sr^2 & sr^3 & s & r^3 & 1 & r & r^2 \\
+            sr^2 & sr^2 & sr^3 & s & sr & r^2 & r^3 & 1 & r \\
+            sr^3 & sr^3 & s & sr & sr^2 & r & r^2 & r^3 & 1
+        \end{array}\]
+        $Q_8$:
+        \[\begin{array}{c|c|c|c|c|c|c|c|c}
+            \cdot & 1 & -1 & i & -i & j & -j & k & -k \\
+            \hline
+            1 & 1 & -1 & i & -i & j & -j & k & -k \\
+            -1 & -1 & 1 & -i & i & -j & j & -k & k \\
+            i & i & -i & -1 & 1 & k & -k & j & -j \\
+            -i & -i & i & 1 & -1 & -k & k & -j & j \\
+            j & j & -j & -k & k & -1 & 1 & i & -i \\
+            -j & -j & j & k & -k & 1 & -1 & -i & i \\
+            k & k & -k & j & -j & -i & i & -1 & 1 \\
+            -k & -k & k & -j & j & i & -i & 1 & -1
+        \end{array}\]
+    \end{sol}
+    \item
+    \label{ex1.5.3}
+    \begin{sol}
+        An extra relation is necessary to intertwine $i, j, k$ together, so a presentation for $Q_8$ is:
+        \[Q_8 = \gen{-1, i, j, k \mid i^2 = j^2 = k^2 = ijk = -1}\]
+    \end{sol}
 \end{problems}
