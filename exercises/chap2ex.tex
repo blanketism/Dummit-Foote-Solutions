@@ -755,4 +755,98 @@
         \[\phi(s^ir^j) = \alpha^i(\alpha\beta)^j, \quad \text{where $i \in \set{0, 1}, j \in \set{0, 1, 2, 3}$}\]
         Since $\gamma, \gamma^2$, and $\gamma^3$ are distinct elements, then $\phi$ is injective. Moreover, since $\gamma\alpha = \alpha\gamma\inv \in \gen{\alpha, \beta}$, then any product of $\alpha$ and $\beta$ can be reduced to $\alpha^i(\alpha\beta)^j$ so that $\phi$ is surective. Since its bijective, then $\phi$ is an isomorphism, hence $D_8 = \gen{\alpha, \beta}$.
     \end{sol}
+    \item
+    \begin{sol}
+        Let $A = \gen{(1\ 2\ 3\ 4), (1\ 2\ 4\ 3)}$ where $\alpha = (1\ 2\ 3\ 4)$ and $\beta = (1\ 2\ 4\ 3)$. Then $\alpha\beta = (1\ 3\ 2)$, which has order 3. Then $\abs{\gen{\alpha\beta}} = 3$ and is a subgroup of $A$ so that 3 and 4 divide $\abs A$. Since $A \leq S_4$, then $\abs A$ divides 24 as well. Then $\abs A = 12$ or 24. Note that $\alpha^2 = (1\ 3)(2\ 4)$, and we obtain $(1\ 2)$ as follows: First, note that $\alpha^2$ is two disjoint 2-cycles, while $\beta$ is a 4-cycle that ``disrupts'' the symmetry/order of powers of $\alpha$. In particular, by disrupting $\alpha^2$ with $\beta$, we will result in a smaller cycle, where our goal is to obtain a 2-cycle. We compute $\beta\alpha^2 = (2\ 3)$. Secondly, recall the process of conjugation. Conujugating a 2-cycle by a permutation sends the elements of the 2-cycle to the corresponding integer in the permutation, i.e., $\alpha(i\ j)\alpha\inv = (\alpha(i)\ \alpha(j))$, where this is verified because $(\alpha(i, j)\alpha\inv)(x)$ for some $x \neq i$ nor $j$ is just the identity map. Our goal is to get $(1\ 2)$, so we need to conjugate $(2\ 3)$ by some permutation such that 2 is sent to 1, and 3 is sent to 2. Observe that the permutation that does this is $\alpha\inv = \alpha^3$, so that $\alpha^3(2\ 3)\alpha = (1\ 2)$, i.e., $\alpha^3\beta\alpha^2\alpha = \alpha^3\beta\alpha^3 = (1\ 2)$. Then $(1\ 2) \in \gen{\alpha, \beta}$ so that by the previous exercise, $A$ has a subgroup of order 8, hence $\abs A = 24$. Then $A = S_4$.
+    \end{sol}
+    \item
+    \begin{sol}
+        Let
+        \[A = \begin{pmatrix}1 & 1 \\ 0 & 1\end{pmatrix}, \quad B = \begin{pmatrix} 1 & 0 \\ 1 & 1 \end{pmatrix}\]
+        Since we know that $\speciallinear_2(\f_3)$ has order 24, we need to exhibit at least 13 distinct matrices using $A$ and $B$, since $\gen{A, B}$ divides 24. Since $I, A,$ and $B$ are 3 distinct matrices, we compute 10 more:
+        \begin{align*}
+        A^2 &= \begin{pmatrix}1 & 2 \\ 0 & 1\end{pmatrix} & B^2 &= \begin{pmatrix}1 & 0 \\ 2 & 1\end{pmatrix} \\
+        AB &= \begin{pmatrix}2 & 1 \\ 1 & 1\end{pmatrix} & BA &= \begin{pmatrix}1 & 1 \\ 1 & 2\end{pmatrix} \\
+        (AB)^2 &= \begin{pmatrix}2 & 0 \\ 0 & 2\end{pmatrix} & ABA^2 &= \begin{pmatrix}2 & 2 \\ 1 & 0\end{pmatrix} \\
+        A^2 B &= \begin{pmatrix}0 & 2 \\ 1 & 1\end{pmatrix} & B^2 A &= \begin{pmatrix}1 & 1 \\ 2 & 0\end{pmatrix} \\
+        ABA &= \begin{pmatrix}0 & 1 \\ 1 & 1\end{pmatrix} & BAB &= \begin{pmatrix}1 & 1 \\ 1 & 0\end{pmatrix} 
+        \end{align*}
+        Hence $\gen{A, B} = 24$ so that $\gen{A, B} = \speciallinear_2(\f_3)$.
+    \end{sol}
+    \item
+    \begin{sol}
+        Let
+        \[A = 
+        \begin{pmatrix}
+            0 & -1 \\
+            1 & 0
+        \end{pmatrix}, \quad B = 
+        \begin{pmatrix}
+            1 & 1 \\
+            1 & -1
+        \end{pmatrix}\]
+        Doing some calculations, we see that $A^2 = B^2 = -I$. Moreover, letting $C = AB$, we also see that $C^2 = ABC = -I$. Moreover, $I$ and $-I$ commute with $A, B$, and $C$. Since this satisfies the presentation given in \hyperref[ex1.5.3]{Section 1.5, Exercise 3}, then there is a surjective homomorphism $\phi : Q_8 \to \gen{A, B}$ given by
+        \[\phi(i) = A, \quad \phi(j) = B, \quad \phi(k) = AB\]
+        Moreover, $\abs{\gen{A, B}} \leq 8$ since $\abs{Q_8} = 8$, and $\abs{Q_8} = \abs{\gen{A, B}}$ because $I, -I, A, B, C \in \gen{A, B}$ are all distinct so that $\phi$ is injective. Then $Q_8 \cong \gen{A, B}$.
+    \end{sol}
+    \item
+    \begin{sol}
+        Recall that $Q_8$ and $S_4$ both have 6 elements of order 4. However, no two elements in $Q_8$ can generate the entirety of $\speciallinear_2(\f_3)$ since $\abs{Q_8} = 8$, while $S_4 = \gen{(1\ 2\ 3\ 4), (1\ 2\ 4\ 3)}$, hence they cannot be isomorphic.
+    \end{sol}
+    \item
+    \begin{sol}
+        Let $\ut_3(\f_2)$ denote the given subgroup. Moreover, refer to each matrix in $\ut_3(\f_2)$ as $(a, b, c)$, where these are the entries above the diagonals of 1 in the matrix (each entry on the diagonal must be 1, for otherwise we would have 0 which would mean determinant of 0, hence uninvertible). Since each of $a, b, c$ can be 0 or 1, then there are $2^3 = 8$ elements in $\ut_3(\f_2)$.
+        
+        For a matrix $A = (a, b, c) \in \ut_3(\f_2)$ to be mapped to $r \in D_8$, it must be that $A^4 = I$. Note that $A^2 = (2a, ac + 2b, 2c) = (0, ac, 0)$ so that $A^4 = (0, 2ac, 0) = I$. We must then choose $a, c$ such that they are not $0 \bmod 2$ after being multiplied once; the choice is $a = c = 1$, while $b$ can be anything, so set $A = (1, 0, 1)$. Moreover, for $B = (d, e, f) \in \ut_3(\f_2)$ to map to $s$, it must be that $AB = BA\inv = BA^3$, or $(1, 0, 1)(d, e, f) = (d, e, f)(1, 1, 1)$. We find that
+        \[(1, 0, 1)(d, e, f) = (1 + d, e + f, 1 + f) = (1 + d, 1 + d + e, 1 + f)= (d, e, f)(1, 1, 1)\]
+        The only relevant equality is $e + f = 1 + d + e$, which implies $f = 1 + d$. Then $d$ and $f$ must be different, while $e$ can be any element, so put $B = (1, 0, 0)$. Since $A^4 = B^2 = I$, then we have a homomorphism $\phi : D_8 \to \ut_3(\f_2)$ given by
+        \[\phi(r) = A, \quad \phi(s) = B\]
+        It is easy to see that none of $A, A^2, A^3$ are distinct nor is equal to $B$, so $B \not\in \gen A$ and $\abs{\gen A} = 4$. Then $\gen{A, B} = \ut_3(\f_2)$ so that $\phi$ is surjective. Moreover, $\abs{\gen{A, B}} = \abs{D_8}$, hence $\phi$ is injective. Then $D_8 \cong \ut_3(\f_2)$.
+    \end{sol}
+    \item
+    \begin{sol}
+        Let $P$ denote the set in question. Note that for any $1/p \in P$, then $(1/p)\inv = p \in P$, and any powers are also in $P$. Take any $m, n \in \q$ such that $(m, n) = 1$. Using the Fundamental Theorem of Arithmetic, $m$ and $n$ have prime factorizations so they can be written as a product of primes. Then $m/n \in \gen P$, so $\gen P = \q^+$.
+    \end{sol}
+    \item
+    \begin{problems}
+        \item
+        \item
+        \item
+        \item
+    \end{problems}
+    \begin{solalph}
+        \item Any finite group $G$ is generated by $\gen G$.
+        \item $\z = \gen 1$.
+        \item Let $H = \gen A$, where
+        \[A = \set*{\frac{p_1}{q_1}, \frac{p_2}{q_2}, \ldots, \frac{p_n}{q_n}}\]
+        where $(p_i, q_i) = 1$ for all $1 \leq i \leq n$. Then every element $h \in H$ is of the form
+        \[h = \sum_{i = 1}^n a_i\frac{p_i}{q_i}, \quad a_i \in \z\]
+        since $\q$ is abelian. Define the quantities
+        \[k = \prod_{i = 1}^n q_i, \quad k_j = k/q_j\]
+        so that $k$ is the product of all denominators in $A$, and $k_j$ is the product of all denominators except the denominator in the $j$-th fraction of $A$. We may then rewrite $h$ as
+        \[h = \frac 1k \sum_{i = 1}^n a_ip_ik_i\]
+        so that $h \in \gen{1/k}$, which is a cyclic subgroup of $\q$. Then $H \leq \gen{1/k}$, hence it is cyclic.
+        \item Suppose $\q$ was finitely generated. Then $\q = \gen{p/q}$ where $(p, q) = 1$, by the previous part. Let $r \in \z$ such that $r$ does not divide $q$. Then there is some $n \in \z$ such that
+        \[n \frac pq = \frac 1r\]
+        Then $q = npr$, contradicting that $r$ doesn't divide $q$.
+    \end{solalph}
+    \item
+    \begin{sol}
+        By the previous exercise, such a subgroup cannot be finitely generated. Consider the set
+        \[A = \set*{\left. \frac 1{2^k} \right| k \in \zp \cup \set 0}\]
+        where $\gen A \leq \q$. Note that $\gen A < \q$ since $1/3 \not\in \gen A$. Moreover, if $\gen A = \gen{p/q}$, then $q = 2^m$ since every element of $A$ has a power of 2. Then $2^{m + 1} \not\in \gen{p/q}$, but $2^{m + 1} \in \gen A$, hence $\gen A$ cannot be cyclic.
+    \end{sol}
+    \item
+    \begin{problems}
+        \item
+        \item
+        \item
+    \end{problems}
+    \begin{solalph}
+        \item If $H$ is maximal, then we are done. If not, there exists a subgroup $H_1 < G$ such that $H < H_1$. If $H_1$ is maximal, we are done, but if not, then there must be another subgroup such that $H_1 < H_2$. Continuing on, we can create a chain of subgroups $H_i$ such that $H_i < H_{i + 1}$. Since $G$ is finite, the process of creating subgroups must terminate at some $k$. Then $H_k < G$ is a maximal subgroup that contains $H$.
+        \item Note that $s \not\in \gen r$ so that $\gen r$ is a proper subgroup of $D_{2n}$. If $\gen r$ was not maximal, there must exist some $H$ such that $\gen r < H$ so that some reflection $sr^k \in H$ for some $1 \leq k < n$. Note that $r^{n - k} \in H$ so that $sr^kr^{n - k} = s \in H$. But then $H = D_{2n}$, contradicting that $H < D_{2n}$. It must be that $\gen r$ is maximal.
+        \item Suppose $H$ is maximal, and put $H = \gen{x^k}$ and $d = (n, k)$. Note that $d > 1$ for the subgroup to be proper. Let $p$ be a prime that divides $n$. If $k = p$, then we are done. If $k \neq p$, consider $\gen{x^p}$. Then $H < \gen{x^p}$ since $p \mid d$. Since $H$ is maximal, then $\gen{x^p} = G$. Then $(p, n) = 1$, but this contradicts that $p \mid n$. Then $k = p$.
+        
+        Suppose that $H = \gen{x^p}$ for prime $p \mid n$. If $H$ is not maximal, there exists $\gen{x^d}$ such that $d \mid p$. Since $p$ is prime, then either $d = 1$ or $p$. If $d = 1$, then $\gen{x^d} = G$ which shows that $\gen{x^d}$ is not a proper subgroup of $G$. If $d = p$, then $\gen{x^d} = \gen{x^p}$ so that $H$ is not a proper subgroup of $\gen{x^d}$. It follows that $H$ is maximal.
+    \end{solalph}
 \end{problems}
