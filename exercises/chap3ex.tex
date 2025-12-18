@@ -294,4 +294,166 @@
         \end{align*}
         One can see that each nonidentity element of $\widehat G$ has order 2 so that $\widehat G \cong V_4$.
     \end{solalph}
+    \item
+    \begin{problems}
+        \item
+        \item
+        \item
+        \item
+        \item
+    \end{problems}
+    \begin{solalph}
+        \item $\gen{\sigma^4}$ has 2 elements, so each coset has 2 elements which subsequently split $G$ into 8 cosets. Hence, $\abs{\bar G} = 8$.
+        \item The elements are
+        \begin{align*}
+            \bar 1 & = \{1, \sigma^4\} & \bar\tau & = \{\tau, \tau\sigma^4\} \\
+            \bar\sigma & = \{\sigma, \sigma^5\} & \bar{\tau\sigma} & = \{\tau\sigma, \tau\sigma^5\} \\
+            \bar\sigma^2 & = \{\sigma^2, \sigma^6\} & \bar{\tau\sigma^2} & = \{\tau\sigma^2, \tau\sigma^6\} \\
+            \bar\sigma^3 & = \{\sigma^3, \sigma^7\} & \bar{\tau\sigma^3} & = \{\tau\sigma^3, \tau\sigma^7\}
+        \end{align*}
+        \item The orders are
+        \[
+        \begin{array}{c|c|c|c|c|c|c|c|c}
+            \bar x & \bar 1 & \bar\sigma & \bar\sigma^2 & \bar\sigma^3 & \bar\tau & \bar{\tau\sigma} & \bar{\tau\sigma^2} & \bar{\tau\sigma^3} \\
+            \hline
+            \abs{\bar x} & 1 & 4 & 2 & 4 & 2 & 2 & 2 & 2
+        \end{array}
+        \]
+        \item $\bar{\sigma\tau} = \bar{\tau\sigma^3}, \bar{\tau\sigma^{-2}\tau} = \bar\sigma^2, \bar{\tau\inv\sigma\inv\tau\sigma} = \bar\sigma^2$.
+        \item Note that $\bar\sigma^4 = \bar\tau^2 = \bar 1$, and $\bar{\sigma\tau} = \bar{\tau\sigma^3} = \bar{\tau\sigma^7} = \bar{\tau\sigma}$ so that $\bar G$ satisfies the same relations in $D_8$. Then the mapping $\phi : \bar G \to D_8$ given by $\phi(\bar\sigma) = r$ and $\phi(\bar\tau) = s$ extends to a surjective homomorphism, hence $\bar G \cong D_8$.
+    \end{solalph}
+    \item
+    \begin{problems}
+        \item
+        \item
+        \item
+        \item
+        \item
+    \end{problems}
+    \begin{solalph}
+        \item $\gen{v^4}$ has 2 elements, so each coset has 2 elements. Then $G$ is split into 8 cosets, hence $\abs{\bar G} = 8$.
+        \item The elements are
+        \begin{align*}
+            \bar 1 & = \{1, v^4\} & \bar u & = \{u, uv^4\} \\
+            \bar v & = \set{v, v^5} & \bar{uv} & = \set{uv, uv^5} \\
+            \bar v^2 & = \set{v^2, v^6} & \bar{uv^2} & = \set{uv^2, uv^6} \\
+            \bar v^3 & = \set{v^3, v^7} & \bar{uv^3} & = \set{uv^3, uv^7}
+        \end{align*}
+        \item The orders are
+        \[
+        \begin{array}{c|c|c|c|c|c|c|c|c}
+            \bar x & \bar 1 & \bar v & \bar v^2 & \bar v^3 & \bar u & \bar{uv} & \bar{uv^2} & \bar{uv^3} \\
+            \hline
+            \abs{\bar x} & 1 & 4 & 2 & 4 & 2 & 2 & 2 & 2
+        \end{array}
+        \]
+        \item $\bar{vu} = \bar{uv^5}, \bar{uv^{-2}u} = \bar u^2, \bar{u\inv v\inv uv} = \bar 1$.
+        \item Since $\bar{vu} = \bar{uv^5} = \bar{uv}$, $\bar G$ is abelian. Moreover, using the presentation of $Z_2 \times Z_4$ in \hyperref[ex2.5.12]{Section 2.5, Exercise 12}, we see that $\bar u^2 = \bar v^4 = 1$ so that $\bar G$ satisfies the same relations. Then $\phi : \bar G \to Z_2 \times Z_4$ given by $\phi(\bar u) = a$ and $\phi(\bar v) = b$ is a surjective homomorphism, hence $\bar G \cong Z_2 \times Z_4$.
+    \end{solalph}
+    \item
+    \begin{problems}
+        \item
+        \item
+        \item
+    \end{problems}
+    \begin{solalph}
+        \item Note that for some $\wt x \in \wt G$, we have $\wt x = \bar x\gen{12} = \{\bar x, \bar{x + 12}\}$. It follows that $x = 0, 1, 2, \dots, 11$ produces distinct cosets.
+        \item The orders are
+        \[
+        \begin{array}{c|c|c|c|c|c|c|c|c|c|c|c|c}
+            \wt x & \wt 0 & \wt 1 & \wt 2 & \wt 3 & \wt 4 & \wt 5 & \wt 6 & \wt 7 & \wt 8 & \wt 9 & \wt{10} & \wt{11} \\
+            \hline
+            \abs{\wt x} & 1 & 12 & 6 & 4 & 3 & 12 & 2 & 12 & 3 & 4 & 6 & 12
+        \end{array}
+        \]
+        \item Define the mapping $\phi : \wt G \to \intmod[12]$ given by $\phi(\wt x) = \bar x$. This map is trivially a bijection, and for any $\wt x, \wt y \in \wt G$, then
+        \[\phi(\wt x + \wt y) = \phi(\wt{x + y}) = \bar{x + y} = \bar x + \bar y = \phi(\wt x) + \phi(\wt y)\]
+        so that $\phi$ is a homomorphism. Then $\wt G \cong \intmod[12]$.
+    \end{solalph}
+    \item
+    \begin{problems}
+        \item
+        \item
+        \item
+        \item
+    \end{problems}
+    \begin{solalph}
+        \item Note that $(x^2y^2)^2 = x^4y^4 = 1$ so that $\gen{x^2y^2} = \{1, x^2y^2\}$. Then each coset of $\bar G$ has 2 elements, hence its order is 8.
+        \item Noting that $\bar x^2 \bar y^2 = \bar 1$ in $\bar G$, we have $\bar x^2 = \bar y^2$. Then we have the elements
+        \begin{align*}
+            \bar 1 & = \{1, x^2y^2\} & \bar y & = \{y, x^2y^3\} \\
+            \bar x & = \{x, x^3y^2\} & \bar{xy} & = \{xy, x^3y^3\} \\
+            \bar x^2 & = \{x^2, y^2\} & \bar{x^2y} & = \{x^2y, y^3\} \\
+            \bar x^3 & = \{x^3, xy^2\} & \bar{x^3y} & = \{x^3y, xy^3\}
+        \end{align*}
+        \item The orders are
+        \[
+        \begin{array}{c|c|c|c|c|c|c|c|c}
+            \bar g & \bar 1 & \bar x & \bar x^2 & \bar x^3 & \bar y & \bar{xy} & \bar{x^2y} & \bar{x^3y} \\
+            \hline
+            \abs{\bar g} & 1 & 4 & 2 & 4 & 4 & 2 & 4 & 2
+        \end{array}
+        \]
+        \item Using the presentation of $Z_2 \times Z_4$ in \hyperref[ex2.5.12]{Section 2.5, Exercise 12}, and noting that $\bar{xy}^2 = \bar x^4 = 1$ then the mapping $\phi : Z_2 \times Z_4 \to \bar G$ given by
+        \[\phi(a) = \bar{xy}, \quad \phi(b) = \bar x\]
+        extends to a unique homomorphism. Now suppose $\phi(a^sb^t) = \phi(a^ub^v)$. Then $\bar{xy}^s\bar x^t = \bar{xy}^u\bar x^v$. Since $\gen{\bar{xy}} \cap \gen{\bar x}$ is trivial, then $\bar{xy}^{s - u} = \bar x^{v - t}$ imply that both quantities must be one. Then $\bar{xy}^s = \bar{xy}^u$ and $\bar x^v = \bar x^t$. Then $s \equiv u \bmod 2$ and $v \equiv t \bmod 4$, so that $a^sb^t = a^ub^t$ since $\abs a = 2$ and $\abs b = 4$. Then $\phi$ is injective. Because $\abs{Z_2 \times Z_4} = \abs{\bar G} = 8$, then $\phi$ is an isomorphism, hence $\bar G \cong Z_2 \times Z_4 \cong Z_4 \times Z_2$.
+    \end{solalph}
+    \item
+    \begin{problems}
+        \item
+        \item
+    \end{problems}
+    \begin{solalph}
+        \item Observe that $H \cap K \leq G$ since $H \leq G$ and $K \leq G$. Let $g \in G$ and $x \in H \cap K$. Since $H \nsub G$ and $K \nsub G$, then $gxg\inv \in H$ and $gxg\inv \in K$, hence $gxg\inv \in H \cap K$. Then $g(H \cap K)g\inv \subseteq H \cap K$. By \autoref{theo3.6}, then $H \cap K \nsub G$.
+        \item Let $G$ be a group and $I$ be a nonempty set of indices, possibly not countable. Consider the collection of subgroups $\{N_i \mid i \in I\}$ of $G$, where $N_i \nsub G$ for every $i \in I$. Consider their intersection
+        \[N = \bigcap_{i \in I} N_i\]
+        Since $N \leq G$, what remains to be shown is that $gNg\inv \subseteq N$ for some $g \in G$. To that end, let $n \in N$. Then $gng\inv \in N_i$ for each $i \in I$ because $N_i \nsub G$. It follows that $gng\inv \in N$ so that $gNg\inv \subseteq N$.
+    \end{solalph}
+    \item
+    \begin{sol}
+        Let $G$ be a group and $I$ be a nonempty set of indices. Let $\{N_i \mid i \in I\}$ be a collection of normal subgroups of $G$, and let $N = \gen{N_i \mid i \in I}$ be the join of the collection. Let $g \in G$ and $n \in N$. Then
+        \[n = n_1n_2 \dots n_k \quad \text{where $n_i \in N_i$ for some $i \in I$}\]
+        Since $N_i \nsub G$, then $gn_ig\inv \in N_i$ for each $1 \leq i \leq k$. Then
+        \[gng\inv = g(n_1n_2 \ldots n_k)g\inv = (gn_1g\inv)(gn_2g\inv) \cdots (gn_kg\inv)\]
+        Because $gng\inv$ is written as a product of elements where each one belongs to some $N_i$, it follows that it is in the join $N$, hence $gNg\inv \subseteq N$. Then $N \nsub G$.
+    \end{sol}
+    \item
+    \begin{sol}
+        We know $N \cap H \leq G$, so pick $h \in H$ and $x \in N \cap H$. Since $N \nsub G$, then $hxh\inv \in N$. Since $H \leq G$, then $hxh\inv \in H$ so that $hxh\inv \in N \cap H$. Then $N \cap H \nsub H$.
+    \end{sol}
+    \item 
+    \begin{problems}
+        \item
+        \item
+    \end{problems}
+    \begin{solalph}
+        \item \rightimp If $N \nsub G$, then $gNg\inv \subseteq N$ holds true for all $g \in G$.
+        \down\noindent
+        \leftimp Suppose $gNg\inv \subseteq N$ for every $g \in G$, and let $n \in N$. To show that $N \subseteq gNg\inv$, note for some $g \in G$, then $g\inv Ng \subseteq N$ so that $g\inv ng \in N$. It follows that $n = g(g\inv ng)g\inv \in gNg\inv$ so that $N = gNg\inv$, hence $N \nsub G$.
+        \item Let
+        \[n = 
+        \begin{pmatrix}
+            1 & x \\
+            0 & 1
+        \end{pmatrix} \in N\]
+        where $x \in \z$. Then
+        \[gng\inv = 
+        \begin{pmatrix}
+            2 & 0 \\
+            0 & 1
+        \end{pmatrix}
+        \begin{pmatrix}
+            1 & x \\
+            0 & 1
+        \end{pmatrix}
+        \begin{pmatrix}
+            1/2 & 0 \\
+            0 & 1
+        \end{pmatrix} = 
+        \begin{pmatrix}
+            1 & 2x \\
+            0 & 1
+        \end{pmatrix} \in N\]
+        since $2x \in \z$. Notice that the upper right entry of $gng\inv$ for any $n \in N$ will be even, so any matrix with an odd integer in the upper right entry will have no such $n \in N$ such that $gng\inv$ is that matrix.
+    \end{solalph}
 \end{problems}
