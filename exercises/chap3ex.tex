@@ -456,4 +456,65 @@
         \end{pmatrix} \in N\]
         since $2x \in \z$. Notice that the upper right entry of $gng\inv$ for any $n \in N$ will be even, so any matrix with an odd integer in the upper right entry will have no such $n \in N$ such that $gng\inv$ is that matrix.
     \end{solalph}
+    \item
+    \begin{problems}
+        \item
+        \item
+        \item
+        \item
+        \item
+    \end{problems}
+    \begin{solalph}
+        \item Note that $g(ab)g\inv = (gag\inv)(gbg\inv)$. The second result follows by \hyperref[ex1.1.22]{Exercise 1.1.22}.
+        \item For any $g \in G$, then
+        \[(ga\inv g\inv)(gag\inv) = ga\inv (g\inv g) ag\inv = g(a\inv a)g\inv = gg\inv = 1\]
+        so that $(gag\inv)\inv = ga\inv g\inv$.
+        \item If $S$ is empty, then $N$ is trivial, so the result follows. Suppose $S$ is not empty, and pick $n \in N$. Because $N = \gen S$, then we have $n = s_1s_2 \ldots s_k$, where $s_i \in S$ for each $i = 1, 2, \ldots, k$. Since 
+        \[gng\inv = (gs_1g\inv)(gs_2g\inv) \cdots (gs_kg\inv)\]
+        for every $g \in G$, and $gSg\inv \subseteq N$, then the right hand side is also in $N$, hence $gNg\inv \subseteq N$ so that $N \nsub G$.
+        \item \rightimp Immediate from the definition of a normal subgroup.
+        
+        \noindent \leftimp Put $S = \set x$ and use the previous part.
+        \item Let $S = \set{g \in G \mid \abs g = n}$, and put $N = \gen S$. If $S$ is empty, then $N$ is trivial, hence is normal. If $S$ is nonempty, note that part (a) shows that for any $g \in G$ and $s \in S$, then $\abs{gsg\inv} = \abs s = n$ so that $gsg\inv \in S \subseteq N$. Then $gSg\inv \subseteq N$, hence $N \nsub G$ by part (c).
+    \end{solalph}
+    \item
+    \begin{sol}
+        \rightimp Suppose $gNg\inv \subseteq N$. For any $g \in G$, define a mapping $\phi : N \to gNg\inv$ given by $\phi(n) = gng\inv$. If $\phi(m) = \phi(n)$, then $gmg\inv = gng\inv$ so that $\phi$ is injective by cancellation. Moreover, if $m \in gNg\inv$, there exists $n \in N$ such that $m = gng\inv = \phi(n)$ so that $\phi$ is surjective. It follows that $\phi$ is a bijection, and $\abs N = \abs{gNg\inv}$. Since $gNg\inv \subseteq N$, and $N$ is finite, it follows that $gNg\inv = N$.
+
+        \noindent \leftimp Immediate.
+
+        Note that $N_G(N) = \set{g \in G \mid gNg\inv = N}$. We may replace the condition that $gNg\inv = N$ with $gNg\inv \subseteq N$ by the implication showed above.
+    \end{sol}
+    \item
+    \begin{sol}
+        \rightimp Immediate, since $gSg\inv \subseteq gNg\inv = N$ because $g \in N_G(N)$.
+
+        \noindent \leftimp If $S$ is empty, then $N$ is trivial hence the conclusion follows. Suppose $S$ is not empty, and pick $n \in N$. Then $n = s_1s_2 \dots s_k$, where $s_i \in S$ for every $i = 1, 2, \ldots, k$. Then $gng\inv = gs_1g\inv gs_2g\inv \ldots gs_kg\inv \in N$ because $gs_ig\inv \in gSg\inv \subseteq N$. Then $gNg\inv \subseteq N$, and by the previous exercise, $g \in N_G(N)$. 
+    \end{sol}
+    \item
+    \begin{sol}
+        \rightimp Immediate, since $gNg\inv = N$ for every $g \in G$, so $tSt\inv \subseteq N$.
+
+        \noindent \leftimp Suppose $S$ and $T$ are nonempty subsets of $G$, and let $g \in G$. Since $g \in \gen T$, then $g = t_1t_2 \dots t_k$, where $t_i \in T$ for each $i = 1, 2, \ldots, k$. Since we need to show this for every $g \in G$, we must proceed by inducting on the word length of $g \in \gen T$. To that end, $t_1St_1\inv \subseteq N$, so the base case is satisfied. Assume now that $gSg\inv \subseteq N$ when $g$ is some $k$-length word made up of elements from $T$. Consider the $k+1$-length word $g = t_1t_2 \ldots t_kt_{k + 1}$, where $t_i \in T$ for each $i = 1, 2, \ldots, k + 1$. For notation, set $\hat t = t_1t_2 \ldots t_k$ so that $g = \hat tt_{k + 1}$. The induction assumption shows that $\hat tS\hat t\inv \subseteq N$. For any $s \in S$, then 
+        \[gsg\inv = \hat tt_{k + 1}st_{k + 1}\inv h\inv = \hat t(t_{k + 1}st_{k + 1}\inv)\hat t\inv\]
+        where $t_{k + 1}st_{k + 1}\inv \in N$ because $tSt\inv \subseteq N$ for every $t \in T$. Since $N = \gen S$, then we may set $t_{k + 1}st_{k + 1}\inv = s_1s_2 \ldots s_m$, where $s_i \in S$ for every $i = 1, 2, \ldots, m$. Then
+        \[\hat t(t_{k + 1}st_{k + 1}\inv)\hat t\inv = (\hat ts_1\hat t\inv)(\hat ts_2 \hat t\inv) \cdots (\hat ts_m \hat t\inv) \in N\]
+        Hence, $gsg\inv \in N$ so that $gSg\inv \subseteq N$. Induction shows that this is true for every $g \in G$, and by finiteness of $N$, we use the result from the previous exercise to conclude that $N \nsub G$.
+    \end{sol}
+    \item
+    \begin{sol}
+        \rightimp Suppose $gN = Ng$. For some $n \in N$, there exists $n' \in N$ such that $ng = gn'$, or $n = gn'g\inv$. Then $n \in gNg\inv$ so that $N \subseteq gNg\inv$. Moreover, if $n \in N$, then for some $n' \in N$ we have $gn = n'g$ so that $gng\inv = n'$, hence $gNg\inv \subseteq N$, hence $g \in N_G(N)$.
+        
+        \noindent \leftimp Suppose $g \in N_G(N)$ and $n \in N$. Since $n \in gNg\inv$, there exists $n' \in N$ such that $n = gn'g\inv$ so that $ng = gn'$, hence $n \in gN$, and $Ng \subseteq gN$. By symmetry, we have $gN \subseteq Ng$, hence $gN = Ng$.
+    \end{sol}
+    \item
+    \begin{sol}
+        If $h \in H$, then $hNh\inv = N$ because $N \nsub H$, hence $h \in N_G(N)$. Because $N_G(N) \leq G$, then $H \subseteq N_G(N)$ implies $H \leq N_G(N)$. Moreover, since every subgroup such that $N$ is normal in is a subgroup of $N_G(N)$, then $N_G(N)$ is the largest subgroup in which $N$ is normal.
+    \end{sol}
+    \item
+    \begin{sol}
+        By the lattice, the subgroups of $Q_8$ are 1, $\gen{-1}, \gen i, \gen j, \gen k$, and $Q_8$. It is clear that $Q_8/1 \cong Q_8$, and $Q_8/Q_8 \cong 1$. Now, the lattice shows that $\gen i, \gen j$, and $\gen k$ are all maximal subgroups, so their normalizers must either be themselves, or $Q_8$. Since $j\gen i (-j) = \gen i$, then $j \in N_{Q_8}(\gen i)$ so that $N_{Q_8}(\gen i) = Q_8$. We may similarly argue that $N_{Q_8}(\gen j) = N_{Q_8}(\gen k) = Q_8$. Moreover, $Z(Q_8) = \gen{-1}$, and every center of a group is normal. It follows that every subgroup of $Q_8$ is normal.
+        
+        Let us first examine $Q_8/\gen{-1} = \{\bar 1, \bar i, \bar j, \bar k\}$. Since $\bar i^2 = \bar{-1} = \bar 1$, then $\abs{\bar i} = 2$. We can argue that $\abs{\bar j} = \abs{\bar k} = 2$ so that $Q_8/\gen{-1} \cong V_4$. The quotient group $Q_8/\gen i = \{\bar 1, \bar j\}$ has order 2 so $Q_8/\gen i \cong Z_2$. By symmetry, $Q_8/\gen j \cong Q_8/\gen k \cong Z_2$.
+    \end{sol}
 \end{problems}
