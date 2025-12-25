@@ -959,12 +959,31 @@
         \[1 = G_0 \nsub G_1 \nsub \cdots \nsub G_n = G\]
         such that $G_{i + 1}/G_i$ is abelian for each $0 \leq i \leq n - 1$. Consider the set of subgroups $H_i = H \cap G_i$ for each $0 \leq i \leq n$. Note that $H_0 = H \cap G_0 = 1$ and $H_n = H \cap G_n = H$ since $H \leq G$. It is clear that $H_i \leq H_{i + 1}$ for each $0 \leq i \leq n - 1$. Moreover, let $g \in H_{i + 1}$ and $x \in H_i$. Then $g \in G_{i + 1}$ and $x \in G_i$. Since $G_i \nsub G_{i + 1}$, then $gxg\inv \in G_i$. Moreover, $g, x \in H$ so that $gxg\inv \in H$, hence $gxg\inv \in H_i$. It follows that $H_i \nsub H_{i + 1}$ for each $0 \leq i \leq n - 1$. Note that $H_i = G_i \cap H = (G_i \cap G_{i + 1}) \cap H = G_i \cap H_{i + 1}$ so that by the Second Isomorphism Theorem, we have $H_{i + 1}/H_i = H_{i + 1}/(H_{i + 1} \cap G_i) \cong H_{i + 1}G_i/G_i \leq G_{i + 1}/G_i$. Since $G_{i + 1}/G_i$ is abelian, then so is $H_{i + 1}/H_i$. Therefore, $H$ is solvable with the chain
         \[1 = H_0 \nsub H_1 \nsub \cdots \nsub H_n = H\]
-        Now let $N \nsub G$. Consider the subgroups $N_i = G_iN$. 
+        Now let $N \nsub G$. Consider the subgroups $N_i = G_iN$. Since it is clear that $N_i \leq N_{i + 1}$, we need to show that $N_i \nsub N_{i + 1}$. To that end, let $gn \in N_{i + 1}$ and $hn' \in N_i$ for some $g \in G_{i + 1}$, $h \in G_i$, and $n, n' \in N$. We now consider the element $gnhn'n\inv g\inv \in gnN_i(gn)\inv$. Since $h \in G_i \leq G$, then $nh = hn''$ for some $n'' \in N$, hence $gnhn'n\inv g\inv = ghn''n'n\inv g\inv$. Moreover, $(n''n'n\inv)g\inv = g\inv n'''$ for $n''' \in N$ so we obtain $ghg\inv n''' \in N_i$ since $ghg\inv \in G_i$ because $G_i \nsub G_{i + 1}$. It follows that $N_i \nsub N_{i + 1}$. By the Lattice Isomorphism Theorem, then $N_i/N \nsub N_{i + 1}/N$, and the Third Isomorphism Theorem concludes that $(N_{i + 1}/N)/(N_i/N) \cong N_{i + 1}/N_i$. 
+
+        We now show $N_{i + 1}/N_i$ is abelian. Let $g_1n_1N_i, g_2n_2N_i \in N_{i + 1}/N_i$ for some $g_1, g_2 \in G_{i + 1}$ and $n_1, n_2 \in N$, and consider the product $(g_1n_1N_i)(g_2n_2N_i) = g_1g_2N_i$, where $g_1n_1g_2n_2 = g_1g_2n_3$ for some $n_3 \in N$ since $N \nsub G$. Since $G_{i + 1}/G_i$ is abelian, then $(g_1G_i)(g_2G_i) = (g_2G_i)(g_1G_i)$, which implies $g_1g_2g_1 = g_2g_1h$ for some $h \in G_i \leq N_i$. Hence, $g_1g_2N_i = g_2g_1hN_i = g_2g_1N_i$ so that $N_{i + 1}/N_i$ is abelian. Therefore, $G/N$ is solvable with the chain
+        \[1 = N_0/N \nsub N_1/N \nsub \cdots \nsub N_n/N = G/N \qh\]
     \end{sol}
     \item
-
+    \begin{sol}
+        Let $G$ be a finite group. If $G = 1$, then the result is trivial. Suppose now $G$ is nontrivial and that the result holds for all groups of order less than $\abs G$. If $G$ is simple, then the composition series is $1 \nsub G$. Suppose now $G$ is not simple, and let $N$ be a maximal, normal subgroup of $G$. Since $\abs N < \abs G$, we may conclude by the inductive hypothesis that there exists a composition series
+        \[1 = N_0 \nsub N_1 \nsub \cdots \nsub N_k = N\]
+        for some $k \in \zp$. Since $N \nsub G$ and $G/N$ is simple, then the chain
+        \[1 = N_0 \nsub N_1 \nsub \cdots \nsub N_k = N \nsub G\]
+        is a composition series for $G$. By induction, the result holds for all finite groups.
+    \end{sol}
     \item
+    \begin{sol}
+        If $H = G$, then the result follows trivially, since the last term in the composition series must be $H$. Now suppose $H$ is a proper, normal subgroup of $G$. If $\abs G = 1$, the result is trivial. Suppose $\abs G > 1$, and assume the result is true for all groups with order less than $\abs G$.
 
+        Since $H$ is proper, then $\abs H < \abs G$, hence we have a composition series
+        \[1 = H_0 \nsub H_1 \nsub \cdots \nsub H_m = H\]
+        by the inductive hypothesis. Now consider the quotient group $G/H$. Since $\abs{G/H} < \abs G$, then by the inductive hypothesis, there exists a composition series
+        \[1 = K_0/H \nsub K_1/H \nsub \cdots \nsub K_n/H = G/H\]
+        for some $n \in \zp$. By the Lattice Isomorphism Theorem, we have $H = K_0 \nsub K_1 \nsub \cdots \nsub K_n = G$. Since each $K_{i + 1}/K_i \cong (K_{i + 1}/H)/(K_i/H)$ is simple, then the chain
+        \[1 = H_0 \nsub H_1 \nsub \cdots \nsub H_m = H = K_0 \nsub K_1 \nsub \cdots \nsub K_n = G\]
+        is a composition series for $G$ with one of its terms equal to $H$. By induction, the result holds for all finite groups.
+    \end{sol}
     \item
     \begin{enumerate}
     \item
@@ -972,9 +991,9 @@
     \item
     \item
     \end{enumerate}
-
-    \noindent
-
+    \begin{sol}
+        (i) \rightimp (ii): Suppose $G$ is solvable. 
+    \end{sol}
     \item
 
     \item
