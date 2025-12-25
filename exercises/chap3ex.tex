@@ -604,4 +604,95 @@
 
         \noindent \leftimp Suppose $x\inv y\inv xy\in N$. Then there is $n \in N$ such that $x\inv y\inv xy = n$, or $xy = yxn$. Then $a \in xyN$ if and only if $a = xyn'$ for some $n' \in N$ if and only if $a = yxnn'$ if and only if $a \in yxN$. Hence, $\bar{xy} = \bar{yx}$.
     \end{sol}
+    \item
+    \begin{sol}
+        Let $g \in G$ and $x\inv y\inv xy \in N$. Then 
+        \[g(x\inv y\inv xy)g\inv = (gx\inv g\inv)(g y\inv g\inv)(gxg\inv)(gyg\inv) = (gxg\inv)\inv(gyg\inv)\inv(gxg\inv)(gyg\inv) \in N\]
+        so that $g[x, y]g\inv = [gxg\inv, gyg\inv] \in N$. Then $gNg\inv \subseteq N$, hence $N \nsub G$.
+        
+        $G/N$ is abelian, since the previous exercise shows that $\bar x$ and $\bar y$ in $G/N$ commute when $[x, y] \in N$.
+    \end{sol}
+    \item
+    \begin{sol}
+        Let $x \in H$ and $y \in K$. Since $H \nsub G$, then $y\inv xy \in H$, hence $[x, y] \in H$. Since $K \nsub G$, then $x\inv y\inv x\in K$, hence $[x, y] \in K$. Then $[x, y] \in H \cap K = 1$ so that $[x, y] = 1$. It follows that $x\inv y\inv xy = 1$, or $xy = yx$.
+    \end{sol}
+    \item
+    \begin{sol}Rebasing
+        For any $g \in G$, let $\bar g \in \pp$ be the element such that $g \in \bar g$. Now, $\bar 1 \in \pp$ is the set such that $1 \in \bar 1$ so that $\bar 1$ is nonempty. Moreover, for any $g, h \in \bar 1$, we have $\bar{gh} = \bar g \cdot \bar h = \bar 1 \cdot \bar 1 = \bar 1$ so that $\bar 1$ is closed under the operation. Lastly, we have that $\bar{g\inv} = \bar{g\inv} \cdot \bar 1 = \bar{g\inv} \cdot \bar g = \bar{g\inv g} = \bar 1$ so that $\bar 1$ is closed under inverses, hence $\bar 1 \leq G$.
+        
+        To show that $\bar 1 \nsub G$, let $g \in G$ and $x \in \bar 1$. Then $\bar{gxg\inv} = \bar g \cdot \bar x \cdot \bar{g\inv} = \bar g \cdot \bar 1 \cdot \bar{g\inv} = \bar{gg\inv} = \bar 1$, hence $gxg\inv \in \bar 1$ so that $\bar 1 \nsub G$.
+
+        Consider some $g\bar 1 \in G/\bar 1$, and let $\bar g \in \pp$. For some $gy \in g\bar 1$ where $y \in \bar 1$, then $\bar{gy} = \bar g \cdot \bar y = \bar g \cdot \bar 1 = \bar g$ so that $gy \in \bar g$, hence $g \bar 1 \subseteq \bar g$. If $x \in \bar g$, then $\bar x = \bar g$ so that $\bar{g\inv x} = \bar{g\inv g} = \bar 1$, hence $g\inv x \in \bar 1$. Then $x = gg\inv x = g(g\inv x) \in g\bar 1$, hence $\bar g \subseteq g\bar 1$. It follows that $\bar g = g\bar 1$.
+    \end{sol}
+\end{problems}
+
+\subsection{More on Cosets and Lagrange's Theorem}
+
+\begin{problems}
+    \item
+    
+    \item
+    
+    \item
+    
+    \item
+    
+    \item
+    \begin{problems}
+        \item
+        
+        \item
+        
+    \end{problems}
+    \item
+    
+    \item
+    
+    \item
+    
+    \item
+    \begin{problems}
+        \item
+        
+    \end{problems}
+    \begin{problems}
+        \item
+        
+        \item
+        
+        \item
+        
+        \item
+        
+        \item
+        
+    \end{problems}
+    \item
+    
+    \item
+    
+    \item
+    
+    \item
+    
+    \item
+    
+    \item
+    
+    \item
+    
+    \item
+    
+    \item
+    
+    \item
+    
+    \item
+    
+    \item
+    
+    \item
+    
+    \item
+    
 \end{problems}
