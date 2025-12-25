@@ -289,9 +289,8 @@
     \item
     \begin{sol}
         Suppose $x^a, x^b$ are not distinct for $1 \leq a < b < n$. Then $x^{b - a} = 1$. But then $b - a < n$, contradicting that $|x| = n$. It follows that $|x| \leq |G|$.
-    \end{sol}
-    \item
-    \label{ex1.1.33}
+    \end{sol}    
+    \item \label{ex1.1.33}
     \begin{problems}
         \item
         \item
@@ -325,6 +324,8 @@
     \end{sol}
 \end{problems}
 
+\newpage
+
 \subsection{Dihedral Groups}
 
 \begin{problems}
@@ -356,14 +357,14 @@
         
         Suppose now that there existed a nonidentity element $w \in D_{2n}$ that commutes with every element of $D_{2n}$. In particular, $w$ must commute with $s$, i.e., $sw = ws$. There are two cases to discuss:
         \begin{itemize}
-            \item If $w = r^t$ for some $t \in \z$, then $sw = sr^t$ and $ws = r^ts$. Then $sr^t = r^ts$, or $sr^t = sr^{-t}$, implying that $t = k$ by \hyperref[ex1.1.33]{Section 1, Exercise (33)}.
+            \item If $w = r^t$ for some $t \in \z$, then $sw = sr^t$ and $ws = r^ts$. Then $sr^t = r^ts$, or $sr^t = sr^{-t}$, implying that $t = k$ by \hyperref[ex1.1.33]{Exercise 1.1.33}.
             \item If $w = sr^t$, then $sw = r^t$ and $ws = r^{-t}$, implying that $t = 0$ or $t = k$. Then $w = s$ or $w = sr^k$. Since $s$ does not commute with $r$, then that cannot be. If $w = sr^k$, then $sr^{k + 1} = rsr^k = sr^{k - 1}$, or that $k = 2$, contradicting that $n \geq 4$. Hence, it follows that $w$ cannot be a reflection.
         \end{itemize}
         Then $w = r^k = z$, making it unique.
     \end{sol}
     \item
     \begin{sol}
-        Use the odd case in \hyperref[ex1.1.33]{Section 1, Exercise (33)}.
+        Use the odd case in \hyperref[ex1.1.33]{Exercise 1.1.33}.
     \end{sol}
     \item
     \begin{sol}
@@ -441,6 +442,8 @@
         \item $u^4v^3 = u(uv)^3 = u1^3 = 1$. Then $1v = 1$, and $u = v = 1$, so $Y = 1$.
     \end{solalph}
 \end{problems}
+
+\newpage
 
 \subsection{Symmetric Groups}
 
@@ -648,6 +651,8 @@
         Recall that $S_3 = \{1, (1\ 2), (1\ 3), (2\ 3), (1\ 2\ 3), (1\ 3\ 2)\}$. Moreover, no element in $S_3$ has order 6 so that no element generates $S_3$. It must be that there are at least 2 generators. Put $\alpha = (1\ 2)$ and $\beta = (1\ 3)$. Then $\alpha^2 = \beta^2 = 1$. Then $|\alpha| = |\beta| = 2$, and $\alpha\beta = (1\ 3\ 2), \beta\alpha = (1\ 2\ 3)$, and $\alpha\beta\alpha = (2\ 3)$. Since $\alpha^2 = \beta^2 = 1$ is not enough to determine the order of $\alpha\beta$ (because $\alpha\beta \neq \beta\alpha$), then we must add $(\alpha\beta)^2 = 1$. Then we have the presentation $S_3 = \gen{\alpha, \beta \mid \alpha^2 = \beta^2 = (\alpha\beta)^3 = 1}$.
     \end{sol}
 \end{problems}
+
+\newpage
 
 \subsection{Matrix Groups}
 
@@ -1083,6 +1088,8 @@
     \end{solalph}
 \end{problems}
 
+\newpage
+
 \subsection{The Quaternion Group}
 
 \begin{problems}
@@ -1141,6 +1148,8 @@
         \[Q_8 = \gen{-1, i, j, k \mid i^2 = j^2 = k^2 = ijk = -1}\]
     \end{sol}
 \end{problems}
+
+\newpage
 
 \subsection{Homomorphisms and Isomorphisms}
 
@@ -1492,6 +1501,8 @@
     \end{sol}
 \end{problems}
 
+\newpage
+
 \subsection{Group Actions}
 
 \begin{problems}
@@ -1652,8 +1663,7 @@
     \begin{sol}
         Since $a = 1a$, then $a \sim a$. If $a \sim b$, then there exists some $h \in H$ where $a = hb$. Then $h\inv a = b$ so that $b \sim a$. Finally, if $a \sim b$ and $b \sim c$, there exists $h, h' \in H$ where $a = hb$ and $b = h'c$. Then $a = (hh')c$ so that $a \sim c$. Then $\sim$ is an equivalence relation.
     \end{sol}
-    \item
-    \label{ex1.7.19}
+    \item \label{ex1.7.19}
     \begin{sol}
         Let $\phi : H \to \oo$ be the mapping $h \mapsto hx$ for fixed $x \in G$. Suppose $\phi(h) = \phi(k)$ for $h, k \in H$. Then $hx = kx$, implying $h = k$. Surjectivity is a given, so $\phi$ is a bijection. Then $|H| = |\oo|$. The previous exercise shows that $G$ is partitioned into the orbits under the action of $H$ so that $|G| = n|H|$, where $n$ represents the number of orbits. This is exactly Lagrange's Theorem. 
     \end{sol}
