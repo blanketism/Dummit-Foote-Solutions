@@ -734,3 +734,100 @@
 		If $g$ and $h$ lie in the center of $G$, then for any $x \in G$, we have $\sigma_g(x) = gx = xg = xh\inv = \tau_h(x)$. Therefore, $\sigma_g = \tau_h$. Moreover, if $\sigma_g \in \pi(G) \cap \lambda(G)$, then there exists $h \in G$ such that $\sigma_g = \tau_h$. By the above result, both $g$ and $h$ lie in the center of $G$, so that $\sigma_g \in \pi(Z(G))$ and $\tau_h \in \lambda(Z(G))$. Conversely, if $g \in Z(G)$, then by part (b), we have $\sigma_g = \tau_g$, so that $\sigma_g \in \pi(G) \cap \lambda(G)$. Therefore, $\pi(G) \cap \lambda(G) = \pi(Z(G)) = \lambda(Z(G))$.
 	\end{solalph}
 \end{problems}
+
+\newpage
+
+\subsection{Automorphisms}
+
+\begin{problems}
+	\item
+	\begin{sol}
+		For any $x \in G$, then
+		\[(\sigma\phi_g\sigma\inv)(x) = \sigma(\phi_g(\sigma\inv(x))) = \sigma(g\sigma\inv(x)g\inv) = \sigma(g)\sigma(\sigma\inv(x))\sigma(g)\inv = \sigma(g)x\sigma(g)\inv = \phi_{\sigma(g)}(x).\]
+		Then $\sigma\phi_g\sigma\inv = \phi_{\sigma(g)}$. Therefore, for any $\phi_g \in \inn(G)$ and any $\sigma \in \aut(G)$, we have $\sigma\phi_g\sigma\inv \in \inn(G)$, so that $\inn(G) \trianglelefteq \aut(G)$.
+	\end{sol}
+	\item
+	\begin{sol}
+		By Cauchy's Theorem, there are elements $g, h \in G$ such that $\abs g = p$ and $\abs h = q$. Since $G$ is abelian, we have $\abs{gh} = \lcm(\abs g, \abs h) = \lcm(p, q) = pq$. Therefore, $G = \gen{gh}$ is cyclic.
+	\end{sol}
+	\item \label{ex4.4.3}
+	\begin{sol}
+		Since $\abs r = 4$, any automorphism $\sigma$ of $D_8$ must send $r$ to an element of order 4. The only elements of order 4 in $D_8$ are $r$ and $r^3$, so $r$ has at most 2 possible images under $\sigma$. Moreover, $\abs s = 2$, so $\sigma(s)$ must be an element of order 2. The elements of order 2 in $D_8$ are $s, sr, sr^2,$ and $sr^3$, so $s$ has at most 4 possible images under $\sigma$. Therefore, there are at most $2 \cdot 4 = 8$ possible automorphisms of $D_8$, so that $|\aut(D_8)| \leq 8$.
+	\end{sol}
+	\item
+	\begin{sol}
+		Note that $\abs i = \abs j = \abs k = 4$, so any automorphism $\sigma$ of $Q_8$ must send $i$ to an element of order 4. The only elements of order 4 in $Q_8$ are $i, j, k, i^{-1}, j^{-1}, k^{-1}$, so $i$ has at most 6 possible images under $\sigma$. Moreover, since $ij = k$, we have $\sigma(i)\sigma(j) = \sigma(k)$. Therefore, once we choose the image of $i$, there are 4 possible choices for the image of $j$ (since it cannot be the inverse of the image of $i$). Hence, there are at most $6 \cdot 4 = 24$ possible automorphisms of $Q_8$, so that $|\aut(Q_8)| \leq 24$.
+	\end{sol}
+	\item
+	\begin{sol}
+		Consider the subgroup $H = \gen{r^2, s}$ of $D_{16}$. Note that $(r^2)^4 = s^2 = 1$, so this satisfies the same relations as $D_8$, hence $H \cong D_8$. Moreover, $H$ is normal in $D_{16}$ as it has index 2. Then $N_{D_{16}}(H) = D_{16}$. Moreover, $C_{D_{16}}(H)$ can be computed by considering the centralizers of the generators of $H$. Note that $C_{D_{16}}(r^2) = \gen r$ since only rotations commute with each other. Consider now the centralizer of $s$. For any rotation $r^k$, we have $sr^k = r^ks$ if and only if $r^{-k} = r^k$, which holds if and only if $k = 0$ or $k = 4$. For any reflection $sr^k$, we obtain the same conclusion so that $C_{D_{16}}(s) = \set{1, r^4, s, sr^4}$. Intersecting these, it is easy to see that $C_{D_{16}}(H) = Z(D_{16})$.
+
+		We now have that $N_{D_{16}}(H)/C_{D_{16}}(H) \cong D_{16}/Z(D_{16}) \cong D_8$. Now recall that $D_{16}/Z(D_{16})$ is still isomorphic to a subgroup of $\aut(H)$ when acted on by conjugation. By \hyperref[ex4.4.3]{Exercise 4.4.3}, we know that $|\aut(D_8)| \leq 8$, so that $\aut(H) \cong D_8$. Therefore, $\aut(D_8) \cong D_8$.
+	\end{sol}
+	\item
+	\begin{sol}
+		If $H \cha G$, then $\phi(H) = H$ for every $\phi \in \aut(G)$. In particular, this holds for every $\phi_g \in \inn(G)$ so that $\phi_g(H) = gHg\inv = H$ for every $g \in G$. Therefore, $H \nsub G$.
+
+		Consider the abelian group $G = Z_2 \times Z_2$. Then every subgroup of $G$ is normal since $G$ is abelian. However, the subgroup $H = \set{(0,0), (1,0)}$ is not characteristic in $G$ since the automorphism $\sigma : G \to G$ defined by $\sigma((a,b)) = (b,a)$ sends $H$ to the distinct subgroup $\set{(0,0), (0,1)}$. Therefore, $H$ is a normal subgroup of $G$ that is not characteristic.
+	\end{sol}
+	\item \label{ex4.4.7}
+	\begin{sol}
+		For any $\sigma \in \aut(G)$, the subgroup $\sigma(H)$ has the same order as $H$. Since $H$ is the unique subgroup of that order in $G$, we must have $\sigma(H) = H$. Therefore, $H$ is characteristic in $G$.
+	\end{sol}
+	\item \label{ex4.4.8}
+	\begin{problems}
+	\item
+	\item
+	\item
+	\end{problems}
+	\begin{solalph}
+		\item For any $g \in G$, consider the inner automorphism $\phi_g \in \inn(G)$. Since $K \nsub G$, we have $\phi_g(K) = K$. Moreover, since $H \cha K$, we have $\phi_g(H) = H$. Therefore, $gHg\inv = H$ for all $g \in G$, so that $H \nsub G$.
+		\item For any $\sigma \in \aut(G)$, since $K \cha G$, we have $\sigma(K) = K$. Moreover, since $H \cha K$, we have $\sigma(H) = H$. Therefore, $H \cha G$. 
+		
+		Consider $V_4$. By \hyperref[ex3.5.8]{Exercise 3.5.8}, $V_4$ is the unique subgroup of order 4 in $A_4$ so that $V_4 \cha A_4$ by \hyperref[ex4.4.7]{Exercise 4.4.7}. Moreover, $A_4$ is the unique subgroup of order 12 in $S_4$, for otherwise if $H \leq S_4$ such that $\abs H = 12$, then it would contain only odd permutations, which is impossible since the product of two odd permutations is an even permutation. Therefore, $A_4 \cha S_4$ by \hyperref[ex4.4.7]{Exercise 4.4.7}. By the above result, $V_4 \cha S_4$.
+		\item Consider $A_4$. Then $V_4 \cha A_4$ as shown previously. Consider $H = \gen{(1\ 2)(3\ 4)} \leq V_4$. Since $V_4$ is abelian, then $H \nsub V_4$. However, taking $(1\ 2\ 3) \in A_4$, we have
+		\[(1\ 2\ 3)(1\ 2)(3\ 4)(3\ 2\ 1) = (1\ 4)(2\ 3) \not\in H\]
+		so that $H$ is not normal in $A_4$.
+	\end{solalph}
+	\item
+	\begin{sol}
+		By \hyperref[ex3.1.34]{Exercise 3.1.34}, we know $\gen r$ is normal in $D_{2n}$. Moreover, every subgroup of a cyclic group is characteristic, so every subgroup of $\gen r$ is characteristic in $\gen r$. Since $\gen r \nsub D_{2n}$, then by \hyperref[ex4.4.8]{Exercise 4.4.8}, every subgroup of $\gen r$ is normal in $D_{2n}$.
+	\end{sol}
+	\item
+
+	\item
+
+	\item
+
+	\item
+
+	\item
+
+	\item
+
+	\item
+
+	\item
+	
+	\item
+	\begin{problems}
+		\item
+		\item
+		\item
+		\item
+	\end{problems}
+
+	\item
+	\begin{problems}
+		\item
+		\item
+	\end{problems}
+
+	\item
+	\begin{problems}
+		\item
+		\item
+		\item
+		\item
+	\end{problems}
+\end{problems}
