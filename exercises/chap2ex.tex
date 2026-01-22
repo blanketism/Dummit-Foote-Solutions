@@ -84,7 +84,7 @@
     Assume, by way of contradiction, that $G$ has a subgroup $H$ where $\abs H = n - 1$. By Lagrange's Theorem, $\abs H$ divides $\abs G$, so there exists some $k \in \zp$ such that $k(n - 1) = kn - k = n$, Equivalently, $n = k/(k - 1)$. Since $n > 2$, then $k > 2$. Then $k/(k - 1)$ is not an integer, a contradiction. Hence, no such subgroup $H$ exists.
 \end{sol}
 
-\begin{specialexercise}\end{specialexercise}
+\begin{specialexercise} \label{ex2.1.6}\end{specialexercise}
 
 \begin{sol}
     Denote the set as $\tor(G)$. Since $\abs 1 = 1$, then $1 \in \tor(G)$ so that $\tor(G)$ is nonempty. Suppose $g, h \in \tor(G)$ where $\abs g = m$ and $\abs h = n$ for $m, n \in \zp$. Then
@@ -109,10 +109,10 @@
 \begin{exercise}\end{exercise}
 
 \begin{solitem}
-    \item \rightimp Suppose $H \cup K$ is a subgroup. If $H \subseteq K$, then we are done. Suppose that $H \nsubseteq K$. Then there exists some $h \in H$ such that $h \not\in K$. Since $H \cup K$ is a subgroup, then for any $k \in K$, we have $hk \in H \cup K$.
+    \item[\rightimp] Suppose $H \cup K$ is a subgroup. If $H \subseteq K$, then we are done. Suppose that $H \nsubseteq K$. Then there exists some $h \in H$ such that $h \not\in K$. Since $H \cup K$ is a subgroup, then for any $k \in K$, we have $hk \in H \cup K$.
     
     Observe that $k\inv \in K$ since $K \leq G$. If $hk \in K$, then $h = (hk)k\inv \in K$, contradicting our assumption. It must be that $hk \in H$. Since $h \in H$, then $h\inv H$ as $H \leq G$. Then $h\inv(hk) = k \in H$, hence $K \subseteq H$.
-    \item \leftimp If $H \subseteq K$, then $H \cup K = K \leq G$. Similarly, if $K \subseteq H$, then $H \cup K = H \leq G$.
+    \item[\leftimp] If $H \subseteq K$, then $H \cup K = K \leq G$. Similarly, if $K \subseteq H$, then $H \cup K = H \leq G$.
 \end{solitem}
 
 \begin{specialexercise} \label{ex2.1.9}\end{specialexercise}
@@ -838,7 +838,7 @@
     Suppose $H$ is non-trivial, and let $h \in H$. If $h = 1$, then $h \in \gen{H - \set 1} \leq G$. If $h \neq 1$, then $h \in H - \set 1$ so that $h \in \gen{H - \set 1}$. Hence, $H \subseteq \gen{H - \set 1}$. Moreover, $\gen{H - \set 1}$ is the smallest subgroup containing $H - \set 1$ which is a subset of $H$ so that $\gen{H - \set 1} \subseteq H$. Therefore, $\gen{H - \set 1} = H$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise} \label{ex2.4.5}\end{exercise}
 
 \begin{sol}
     Consider the 2-cycles $(1\ 2)$ and $(1\ 3)$. Then
