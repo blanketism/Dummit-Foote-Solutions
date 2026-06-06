@@ -2,7 +2,7 @@
 
 \subsection{Definitions and Examples}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex2.1.1}\end{exercise}
 
 \begin{sol}
     Let $G$ be the group and $H$ be the subset in equestion.
@@ -27,7 +27,7 @@
 
 \newpage
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex2.1.2}\end{exercise}
 
 \begin{sol}
     Let $G$ be the group and $H$ be the subset in question.
@@ -42,7 +42,7 @@
     \end{subproblems}
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex2.1.3}\end{exercise}
 
 \begin{solalph}
     \item 
@@ -70,7 +70,7 @@
     Both tables show closure, since no product is an element outside of the subset.
 \end{solalph}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex2.1.4}\end{exercise}
 
 \begin{sol}
     Let $G = \z$ and $H = \zp$. Then for any $m, n \in \zp$, we have $m + n \in \zp$ but $m - n \not\in \zp$ when $m < n$. Hence, $H$ is not a subgroup of $G$.
@@ -78,7 +78,7 @@
 
 \newpage
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex2.1.5}\end{exercise}
 
 \begin{sol}
     Assume, by way of contradiction, that $G$ has a subgroup $H$ where $\abs H = n - 1$. By Lagrange's Theorem, $\abs H$ divides $\abs G$, so there exists some $k \in \zp$ such that $k(n - 1) = kn - k = n$, Equivalently, $n = k/(k - 1)$. Since $n > 2$, then $k > 2$. Then $k/(k - 1)$ is not an integer, a contradiction. Hence, no such subgroup $H$ exists.
@@ -96,7 +96,7 @@
     It is easy to show by induction that $(fg)^n(x) = x - n$ for all $n \in \zp$, so that $\abs{fg} = \infty$. Then $fg \not\in \tor(G)$, hence $\tor(G)$ is not a subgroup of $G$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise} \label{ex2.1.7}\end{exercise}
 
 \begin{sol}
     Observe that the only element of finite order in $\z$ is 0. Moreover, every element of $\intmod$ is of finite order. Then
@@ -106,7 +106,7 @@
     since $\abs{(0, 1)} = n < \infty$. Hence, $H$ is not a subgroup of $\z \times \intmod$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise} \label{ex2.1.8}\end{exercise}
 
 \begin{solitem}
     \item[\rightimp] Suppose $H \cup K$ is a subgroup. If $H \subseteq K$, then we are done. Suppose that $H \nsubseteq K$. Then there exists some $h \in H$ such that $h \not\in K$. Since $H \cup K$ is a subgroup, then for any $k \in K$, we have $hk \in H \cup K$.
@@ -132,7 +132,7 @@
     Since $1 \in H_i$ for all $i \in I$, then $1 \in H$. Suppose $a, b \in H$. Then $a, b \in H_i$ for all $i \in I$. Since each $H_i$ is a subgroup of $G$, then $ab\inv \in H_i$ for all $i \in I$. Hence, $ab\inv \in H$, and $H \leq G$.
 \end{solalph}
 
-\begin{exercise}\end{exercise}
+\begin{exercise} \label{ex2.1.11}\end{exercise}
 
 \begin{sol}
     Let $C$ be the set in each part.
@@ -149,7 +149,7 @@
     \end{subproblems}
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise} \label{ex2.1.12}\end{exercise}
 
 \begin{sol}
     Let $B$ be the sets in question.
@@ -163,7 +163,7 @@
     \end{subproblems}
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise} \label{ex2.1.13}\end{exercise}
 
 \begin{sol}
     Let $H \leq \q$. Then $0 \in H$. If no other elements are in $H$, then $H = 0$, and we are done. Suppose there exists some nonzero $a/b \in H$ where $a, b \in \z$ and $b \neq 0$. Moreover, we may assume without loss of generality that $a/b > 0$, for otherwise we may take $-a/b$ since $H$ contains additive inverses. We now use $a/b$ to generate $\q$.
@@ -171,7 +171,7 @@
     Since $a/b \in H$, then $b(a/b) = a \in H$ so that $1/a \in H$. Then $a(1/a) = 1 \in H$. From this, we can see that $\z \subseteq H$. Now let $c/d \in \q$ for some $c, d \in \z$ with $d \neq 0$. Since $1 \in H$, then $d(1) = d \in H$ so that $1/d \in H$. Then $c(1/d) = c/d \in H$. Since $c/d$ was arbitrary, then $\q \subseteq H$. Hence, $H = \q$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise} \label{ex2.1.14}\end{exercise}
 
 \begin{sol}
     Let $H$ be the set in question. Clearly, $s \in H$. Moreover,
@@ -179,7 +179,7 @@
     so that $|sr| = 2$ and $sr \in H$. However, $s(sr) = r \not\in H$ since $\abs r = n > 2$. Hence, $H$ is not a subgroup of $D_{2n}$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise} \label{ex2.1.15}\end{exercise}
 
 \begin{sol}
     Let
@@ -189,7 +189,7 @@
 
 \newpage
 
-\begin{specialexercise}\end{specialexercise}
+\begin{specialexercise} \label{ex2.1.16}\end{specialexercise}
 
 \begin{sol}
     Let $\ut_n(F)$ denote the set of $n \times n$ upper triangular matrices with entries from $F$. Observe that $I_n$ contains $0$'s everywhere except the diagonal, hence $I_n \in \ut_n(F)$ so that $\ut_n(F)$ is nonempty. Suppose $A, B \in \ut_n(F)$, and consider $C = AB$. Then the $(i, j)$-th entry of $C$ is given by
@@ -238,7 +238,7 @@
     where $\b a_{12}, \b d_{12}, \b d_{21}^T$ are $n \times 1$ column vectors, and $a_{22}, d_{22} \in F$. We can see that $A_0 D_0 = I_n$ so that $D_0 \in \ut_n(F)$ by assumption. Moreover, $a_{22} \b d_{21}^T = \b 0_{n \times 1}^T$. Since $a_{22} \neq 0$ because $A \in \ut_{n + 1}(F)$, then $\b d_{21}^T = \b 0_{n \times 1}^T$. By induction, then $D \in \ut_{n + 1}(F)$, hence the inverse of any upper triangular matrix is also upper triangular.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise} \label{ex2.1.17}\end{exercise}
 
 \begin{sol}
     Let $H$ be the set in question. Since the diagonal of $I_n$ is only 1's, then $I_n \in H$. Suppose $A, B \in H$. By the previous exercise, $A, B \in \ut_n(F)$, so it remains to show that $a_{ii} = b_{ii} = 1$ for all $1 \leq i \leq n$. Then
@@ -250,25 +250,25 @@
 
 \subsection{Centralizers and Normalizers, Stabilizers and Kernels}
 
-\begin{exercise}\end{exercise}
+\begin{exercise} \label{ex2.2.1}\end{exercise}
 
 \begin{sol}
     For any $a \in A \subseteq G$, then $g \in C_G(A)$ if and only if $gag\inv = a$ if and only if $ga = ag$ if and only if $g\inv ag = a$. Hence, $C_G(A) = \{g \in G \mid g\inv ag = a \text{ for all } a \in A\}$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise} \label{ex2.2.2}\end{exercise}
 
 \begin{sol}
     By definition, $C_G(Z(G)) \subseteq G$. Now let $g \in G$ and $z \in Z(G)$. Then $gz = zg$, or $gzg\inv = z$. Then $g \in C_G(Z(G))$, hence $G \subseteq C_G(Z(G))$. It follows that $C_G(Z(G)) = G$. Since $C_G(Z(G)) \leq N_G(Z(G)) \leq G$, then $N_G(Z(G)) = G$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise} \label{ex2.2.3}\end{exercise}
 
 \begin{sol}
     Pick $g \in C_G(B)$. Then $gbg\inv = b$ for all $b \in B$. In particular, $gag\inv = a$ for all $a \in A$ because $A \subseteq B$. Then $C_G(B) \subseteq C_G(A)$. Since $C_G(B)$ and $C_G(A)$ are subgroups of $G$, then $C_G(B) \leq C_G(A)$.
 \end{sol}
 
-\begin{specialexercise}\end{specialexercise}
+\begin{specialexercise} \label{ex2.2.4}\end{specialexercise}
 
 \begin{sol}
     To compute the center of a group $G$, we need to compute the centralizer of each element in $G$ and then take the intersection of all these centralizers. The proof of this is trivial.
@@ -294,7 +294,7 @@
     and $Z(Q_8) = \set{1, -1}$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise} \label{ex2.2.5}\end{exercise}
 
 \begin{solalph}
     \item Observe that $A$ is generated by $(1\ 2\ 3)$. From the previous exercise, we know that $C_{S_3}((1\ 2\ 3)) = A$, hence $C_{S_3}(A) = A$. Since $C_G(A) \leq N_G(A)$, we know that 3 divides $|N_G(A)|$ and $|N_G(A)|$ divides 6 by Lagrange's Theorem. Consider $(1\ 2) \in S_3$. Then
@@ -308,7 +308,7 @@
     so that $s \in N_G(A)$. Then $|N_G(A)| \neq 5$, hence $|N_G(A)| = 10$ and $N_G(A) = G$.
 \end{solalph}
 
-\begin{exercise}\end{exercise}
+\begin{exercise} \label{ex2.2.6}\end{exercise}
 
 \begin{solalph}
     \item Our goal is to any element $h \in H$ normalizes $H$. To that end, fix $h \in H$, and consider $x \in hHh\inv$. Then there exists $k \in H$ such that $x = hkh\inv$. Since $H \leq G$, then $hkh\inv \in H$, hence $x \in H$. It follows that $hHh\inv \subseteq H$.
@@ -341,7 +341,7 @@
     \end{subproblems}
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise} \label{ex2.2.8}\end{exercise}
 
 \begin{sol}
     Since $\id(1) = 1$, then $\id \in G_i$ so that $G_i$ is nonempty. Suppose $\sigma \in G_i$. Then $\sigma(i) = i$. Then
@@ -353,7 +353,7 @@
     To find $|G_i|$, observe that any $\sigma \in G_i$ is completely determined by its action on the set $\{1, 2, \ldots, n\} \setminus \{i\}$, which has $n - 1$ elements. Since $\sigma$ is a permutation, then there are $(n - 1)!$ ways to permute these $n - 1$ elements. It follows that $|G_i| = (n - 1)!$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise} \label{ex2.2.9}\end{exercise}
 
 \begin{sol}
     Suppose $h \in N_H(A)$. By definition, $hAh\inv = A$ and $h \in H$. Then $h \in N_G(A)$ and $h \in H$, so that $h \in N_G(A) \cap H$. It follows that $N_H(A) \subseteq N_G(A) \cap H$.
@@ -363,7 +363,7 @@
 
 \newpage
 
-\begin{exercise}\end{exercise}
+\begin{exercise} \label{ex2.2.10}\end{exercise}
 
 \begin{sol}
     By assumption, $H = \set{1, h}$ for some $h \in G$ with $h \neq 1$. Since $C_G(H) \leq N_G(H)$, it suffices to show that $N_G(H) \subseteq C_G(H)$. To that end, pick $g \in N_G(H)$. Then $gHg\inv = H$, so that
@@ -373,7 +373,7 @@
     Now suppose $N_G(H) = G$. Then $C_G(H) = G$, so that for any $g \in G$, we have $g h g\inv = h$. It follows that $h g = g h$ for all $g \in G$, hence $H \leq Z(G)$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise} \label{ex2.2.11}\end{exercise}
 
 \begin{sol}
     Let $z \in Z(G)$. We wish to show that $z$ normalizes $A$. To that end, consider $x \in z A z\inv$. Then there exists $a \in A$ such that $x = z a z\inv$. Since $z \in Z(G)$, then $z a z\inv = a$, hence $x \in A$. It follows that $z A z\inv \subseteq A$.
@@ -411,7 +411,7 @@
     \item The permutations that stabilize $(x_1 + x_2)(x_3 + x_4)$ must either swap 1 and 2 or fix them, and either swap 3 and 4 or fix them. Additionally, it may swap the pairs $(1\ 2)$ and $(3\ 4)$. These are exactly the same permutations found in part (e). \qh
 \end{solalph}
 
-\begin{exercise}\end{exercise}
+\begin{exercise} \label{ex2.2.13}\end{exercise}
 
 \begin{sol}
     Since $\id(i) = i$ for all $1 \leq i \leq n$, then $\id \cdot p = p$ for any $p \in R$. Let $\sigma, \tau \in S_n$, then
@@ -423,7 +423,7 @@
     Hence, this defines a (left) group action of $S_n$ on $R$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise} \label{ex2.2.14}\end{exercise}
 
 \begin{sol}
     Let $X, Y \in H(F)$ be written as
@@ -494,7 +494,7 @@
 
 \subsection{Cyclic Groups and Cyclic Subgroups}
 
-\begin{exercise}\end{exercise}
+\begin{exercise} \label{ex2.3.1}\end{exercise}
 
 \begin{sol}
     Recall that the containment relation is the following:
@@ -510,7 +510,7 @@
     \end{align*}
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise} \label{ex2.3.2}\end{exercise}
 
 \begin{sol}
     For some $x \in G$ where $\abs x = \abs G = n$, then Proposition 2.2 says that $1, x, x^2, \ldots, x^{n - 1}$ are all distinct elements of $G$. Since $G$ has $n$ elements only, it follows that these are the elements of $G$, hence $G = \gen x$. Moreover, this is not true if $G$ is infinite, since $\abs{\z} = \abs 2 = \infty$, but $\gen 2$ generates only the even integers.
@@ -1024,10 +1024,10 @@
 
 \begin{solalph}
     \item Suppose $p/q \in \q$. Then $(p/qn)n = p/q$, where $p/qn \in \q$.
-    \item Suppose we have a finite abelian group $G$ with $\abs G = n$. Pick some nonidentity $g \in G$. Then there is no such $h \in $ where $h^n = g$, since $h^n = 1$.
+    \item Let $G$ be finite abelian with $|G| = n$. For some nontrivial $g \in G$, we have $g^n = 1$. If $G$ was divisible, then there would be some $x \in G$ such that $x^n = g$. But then $g = x^n = 1$, contradicting that $g$ is nontrivial.
 \end{solalph}
 
-\begin{exercise}\end{exercise}
+\begin{exercise} \label{ex2.4.20}\end{exercise}
 
 \begin{sol}
     Suppose $A \times B$ is divisible, and let $a \in A, b \in B$, and $k \in \zp$. Then there exists $(c, d) \in A \times B$ such that $(c, d)^k = (c^k, d^k) = (a, b)$. But then $c^k = a$ and $d^k = b$ so that $A$ and $B$ are divisible.
