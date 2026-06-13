@@ -2,7 +2,7 @@
 
 \subsection{Definitions and Examples}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.1.1}\end{exercise}
 
 \begin{sol}
     Observe that $1_H \in E$. Since $\phi(1_G) = 1_H$, then $1_G \in \phi\inv(E)$ so that $\phi\inv(E)$ is nonempty. Let $x, y \in \phi\inv(E)$. Then $\phi(x), \phi(y) \in E$, so that $\phi(xy\inv) = \phi(x)\phi(y)\inv \in E$ since $E$ is a subgroup. Hence, $xy\inv \in \phi\inv(E)$ and $\phi\inv(E) \leq G$.
@@ -12,7 +12,7 @@
     and $gxg\inv \in \phi\inv(E)$. Hence, $\phi\inv(E) \nsub G$. Since $\ker\phi = \phi\inv(1_G)$, then $\ker\phi \nsub G$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.1.2}\end{exercise}
 
 \begin{sol}
     Let $w \in Z$, and define $v = u\inv w$. Then
@@ -20,7 +20,7 @@
     so that $v \in Y$ and $uv = w$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.1.3}\end{exercise}
 
 \begin{sol}
     Let $aB, a'B \in A/B$. Then
@@ -30,7 +30,7 @@
     To produce an abelian quotient group from a non-abelian group, a good thought is to consider the centers of non-abelian groups. In this case, we may choose $G = D_8$ with $Z(D_8) = \gen{r^2} \nsub D_8$. Since $D_8/\gen{r^2} \cong V_4$, then the quotient group is abelian.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.1.4}\end{exercise}
 
 \begin{sol}
     We proceed by induction on $\alpha$. For the $\alpha = 0$ and $\alpha = -1$, observe that $(gN)^0 = 1N = g^0N$ by definition, and $(gN)\inv = g\inv N$ by Proposition 3.5. The base case of $\alpha = 1$ is trivial. Suppose that the relationship holds for some $\alpha \geq 1$. Then
@@ -38,7 +38,7 @@
     so that the result is true by induction for all positive integers. For negative integers, use the result for positive integers along with the $\alpha = -1$ case.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.1.5}\end{exercise}
 
 \begin{sol}
     Let $gN \in G/N$. If there exists some positive integer $n$ such that $g^n \in N$, then by the previous exercise, $(gN)^n = g^n N = N$ so that $|gN| \leq n$. If $|gN| = m$, then $g^mN = (gN)^m = N$, and $g^m \in N$. By the minimality of $n$, then $n \leq m$ so that $|gN| = n$.
@@ -48,14 +48,14 @@
     For an example, let $Z_4 = \gen x$. Then $|x| = 4$. Let $N = \gen{x^2}$. Then $N \nsub Z_4$ since $Z_4$ is abelian. However, $|xN| = 2$ since $(xN)^2 = x^2N = N$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.1.6}\end{exercise}
 
 \begin{sol}
     The fibers of $\phi$ are as follows: the positive reals map to 1, and the negative reals map to $-1$. Moreover, for any $x, y \in \r\unt$, then
     \[\phi(xy) = \frac{xy}{\abs{xy}} = \frac{x}{\abs x} \cdot \frac{y}{\abs y} = \phi(x)\phi(y) \qh\]
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.1.7}\end{exercise}
 
 \begin{sol}
     Let $(x_1, y_1), (x_2, y_2) \in \r^2$. Then
@@ -68,7 +68,7 @@
     so that $\pi$ is a homomorphism. Moreover, $\pi((a, 0)) = a$ for any $a \in \r$, so $\pi$ is surjective. $\ker\pi$ is the line $y = -x$ in the plane, and the fiber $\pi\inv(a)$ for any $a \in \r$ is the line $y = a - x$, or the vertical translation of $\ker\pi$ by $a$ units.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.1.8}\end{exercise}
 
 \begin{sol}
     Let $x, y \in \r\unt$. Then
@@ -78,7 +78,7 @@
 
 \newpage
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.1.9}\end{exercise}
 
 \begin{sol}
     Let $a + bi, c + di \in \c\unt$. Then
@@ -93,7 +93,7 @@
     so that $\phi$ is a homomorphism. Observe that $a^2 + b^2 > 0$ for any $a + bi \in \c\unt$, so that $\im(\phi) = \r^+$. $\ker\phi$ is the unit circle in the complex plane, and the fiber of $\phi$ over some $r \in \r^+$ is the circle of radius $\sqrt r$ centered at the origin.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.1.10}\end{exercise}
 
 \begin{sol}
     To show that $\phi$ is well-defined, suppose $\bar a = \bar b$ in $\intmod[8]$. Then $8 \mid (a - b)$, so that $a - b = 8k$ for some $k \in \z$. Then $a - b = 4(2k)$, so that $4 \mid (a - b)$ and $\bar a = \bar b$ in $\intmod[4]$. Hence, $\phi$ is well-defined. Moreover, for any $\bar a, \bar b \in \intmod[8]$, then
@@ -108,7 +108,7 @@
     with $\ker\phi = \phi\inv(\bar 0) = \{\bar 0, \bar 4\}$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.1.11}\end{exercise}
 
 \begin{solalph}
     \item Observe that
@@ -198,7 +198,7 @@
     so that $\pi_1$ is a homomorphism. Then $\pi_1$ is an isomorphism, and $H \cong F$.
 \end{solalph}
 
-\begin{exercise} \label{ex3.1.12}\end{exercise}
+\begin{exercise}\label{ex3.1.12}\end{exercise}
 
 \begin{sol}
     Since $e^{2\pi ir} = 1$ if and only if $r$ is an integer, then $\ker(\phi) = \z$. On a number line, this is shown as
@@ -221,7 +221,7 @@
     \end{align*}
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.1.13}\end{exercise}
 
 \begin{sol}
     The kernel of $\phi$ is $\frac12\z$, or
@@ -246,7 +246,7 @@
 
 \newpage
 
-\begin{specialexercise}\end{specialexercise}
+\begin{specialexercise}\label{ex3.1.14}\end{specialexercise}
 
 \begin{solalph}
     \item Suppose $a/b \in \q$ with $(a, b) = 1$. By the Division Algorithm, there exist unique integers $q, r$ such that $a = bq + r$ for $0 \leq r < b$, or equivalently, $a/b = q + r/b$. Then $a/b + \z = r/b + \z$. If there exists some other representative $s/t$ in $0 \leq s/t < 1$ such that $a/b + \z = s/t + \z$, then $r/b + \z = s/t + \z$, or that $r/b - s/t \in \z$. Then there exists some integer $k$ such that $rt - sb = kbt$. Since $0 \leq r < b$ and $0 \leq s < t$, then $0 \leq rt < bt$ and $0 \leq sb < bt$. Combining these two inequalities, we get $-bt < rt - sb < bt$, so that $-1 < k < 1$. Since $k$ is an integer, then $k = 0$, and $rt - sb = 0$, or $r/b = s/t$. Hence, the representative in $0 \leq q < 1$ is unique.
@@ -263,7 +263,7 @@
     so that $A/B$ is divisible. Observe that $\q$ is divisible, since for any $q \in \q$ and $n \in \zp$, there exists $p \in \q$ such that $np = q$, namely $p = q/n$. Moreover, $\z$ is a proper subgroup of $\q$, so by the first part, $\q/\z$ is divisible.
 \end{sol}
 
-\begin{specialexercise}\end{specialexercise}
+\begin{specialexercise}\label{ex3.1.16}\end{specialexercise}
 
 \begin{sol}
     We prove the general case. Since $G = \gen S$, then for any $g \in G$, we have
@@ -275,7 +275,7 @@
     The case of $G = \gen{x, y}$ is a special case where $S = \{x, y\}$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.1.17}\end{exercise}
 
 \begin{solalph}
     \item Since $\gen{r^4} = \set{1, r^4}$, each coset in $\bar G$ has 2 elements and partitions $G$ into 8 sets. Hence, $\abs{\bar G} = 8$.
@@ -318,7 +318,7 @@
     One can see that each nonidentity element of $\widehat G$ has order 2 so that $\widehat G \cong V_4$.
 \end{solalph}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.1.18}\end{exercise}
 
 \begin{solalph}
     \item $\gen{\sigma^4}$ has 2 elements, so each coset has 2 elements which subsequently split $G$ into 8 cosets. Hence, $\abs{\bar G} = 8$.
@@ -343,7 +343,7 @@
 
 \newpage
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.1.19}\end{exercise}
 
 \begin{solalph}
     \item $\gen{v^4}$ has 2 elements, so each coset has 2 elements. Then $G$ is split into 8 cosets, hence $\abs{\bar G} = 8$.
@@ -366,7 +366,7 @@
     \item Since $\bar{vu} = \bar{uv^5} = \bar{uv}$, $\bar G$ is abelian. Moreover, using the presentation of $Z_2 \times Z_4$ in \hyperref[ex2.5.12]{Exercise 2.5.12}, we see that $\bar u^2 = \bar v^4 = 1$ so that $\bar G$ satisfies the same relations. Then $\phi : \bar G \to Z_2 \times Z_4$ given by $\phi(\bar u) = a$ and $\phi(\bar v) = b$ is a surjective homomorphism, hence $\bar G \cong Z_2 \times Z_4$.
 \end{solalph}
 
-\begin{specialexercise}\end{specialexercise}
+\begin{specialexercise}\label{ex3.1.20}\end{specialexercise}
 
 \begin{solalph}
     \item Note that for some $\wt x \in \wt G$, we have $\wt x = \bar x\gen{12} = \{\bar x, \bar{x + 12}\}$. It follows that $x = 0, 1, 2, \dots, 11$ produces distinct cosets.
@@ -383,7 +383,7 @@
     so that $\phi$ is a homomorphism. Then $\wt G \cong \intmod[12]$.
 \end{solalph}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.1.21}\end{exercise}
 
 \begin{solalph}
     \item Note that $(x^2y^2)^2 = x^4y^4 = 1$ so that $\gen{x^2y^2} = \{1, x^2y^2\}$. Then each coset of $\bar G$ has 2 elements, hence its order is 8.
@@ -407,7 +407,7 @@
     extends to a unique homomorphism. Now suppose $\phi(a^sb^t) = \phi(a^ub^v)$. Then $\bar{xy}^s\bar x^t = \bar{xy}^u\bar x^v$. Since $\gen{\bar{xy}} \cap \gen{\bar x}$ is trivial, then $\bar{xy}^{s - u} = \bar x^{v - t}$ imply that both quantities must be one. Then $\bar{xy}^s = \bar{xy}^u$ and $\bar x^v = \bar x^t$. Then $s \equiv u \bmod 2$ and $v \equiv t \bmod 4$, so that $a^sb^t = a^ub^t$ since $\abs a = 2$ and $\abs b = 4$. Then $\phi$ is injective. Because $\abs{Z_2 \times Z_4} = \abs{\bar G} = 8$, then $\phi$ is an isomorphism, hence $\bar G \cong Z_2 \times Z_4 \cong Z_4 \times Z_2$.
 \end{solalph}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.1.22}\end{exercise}
 
 \begin{solalph}
     \item Observe that $H \cap K \leq G$ since $H \leq G$ and $K \leq G$. Let $g \in G$ and $x \in H \cap K$. Since $H \nsub G$ and $K \nsub G$, then $gxg\inv \in H$ and $gxg\inv \in K$, hence $gxg\inv \in H \cap K$. Then $g(H \cap K)g\inv \subseteq H \cap K$. By Theorem 3.6, then $H \cap K \nsub G$.
@@ -416,7 +416,7 @@
     Since $N \leq G$, what remains to be shown is that $gNg\inv \subseteq N$ for some $g \in G$. To that end, let $n \in N$. Then $gng\inv \in N_i$ for each $i \in I$ because $N_i \nsub G$. It follows that $gng\inv \in N$ so that $gNg\inv \subseteq N$.
 \end{solalph}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.1.23}\end{exercise}
 
 \begin{sol}
     Let $G$ be a group and $I$ be a nonempty set of indices. Let $\{N_i \mid i \in I\}$ be a collection of normal subgroups of $G$, and let $N = \gen{N_i \mid i \in I}$ be the join of the collection. Let $g \in G$ and $n \in N$. Then
@@ -426,13 +426,13 @@
     Because $gng\inv$ is written as a product of elements where each one belongs to some $N_i$, it follows that it is in the join $N$, hence $gNg\inv \subseteq N$. Then $N \nsub G$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.1.24}\end{exercise}
 
 \begin{sol}
     We know $N \cap H \leq G$, so pick $h \in H$ and $x \in N \cap H$. Since $N \nsub G$, then $hxh\inv \in N$. Since $H \leq G$, then $hxh\inv \in H$ so that $hxh\inv \in N \cap H$. Then $N \cap H \nsub H$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.1.25}\end{exercise}
 
 \begin{solalph}
     \item
@@ -469,7 +469,7 @@
 
 \newpage
 
-\begin{exercise} \label{ex3.1.26}\end{exercise}
+\begin{exercise}\label{ex3.1.26}\end{exercise}
 
 \begin{solalph}
     \item Observe that $g(ab)g\inv = (gag\inv)(gbg\inv)$. To see that the orders are the same, refer to \hyperref[ex1.1.22]{Exercise 1.1.22}.
@@ -489,7 +489,7 @@
     \item Let $S = \set{g \in G \mid |g| = n}$. Let $N = \gen S$. If $S$ is empty, then $N$ is again trivial, hence is normal. Suppose $S$ is nonempty. By part (a), then $\abs{gsg\inv} = \abs s = n$ for any $g \in G$ and $s \in S$, so that $gsg\inv \in S \subseteq N$. Then $gSg\inv \subseteq N$, hence $N \nsub G$ by part (c).
 \end{solalph}
 
-\begin{exercise} \label{ex3.1.27}\end{exercise}
+\begin{exercise}\label{ex3.1.27}\end{exercise}
 
 \begin{sol}
     \leavevmode
@@ -503,7 +503,7 @@
 
 \newpage
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.1.28}\end{exercise}
 
 \begin{solitem}
     \item [\rightimp] Immediate, since $gSg\inv \subseteq gNg\inv = N$ because $g \in N_G(N)$.
@@ -515,7 +515,7 @@
     for every $g \in G$, and $gSg\inv \subseteq N$, then the right hand side is also in $N$, hence $gNg\inv \subseteq N$. Since $N$ is finite, we may use the previous exercise to conclude that $g \in N_G(N)$.
 \end{solitem}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.1.29}\end{exercise}
 
 \begin{solitem}
     \item [\rightimp] Immediate, since $gNg\inv = N$ for every $g \in G$, so $tSt\inv \subseteq N$.
@@ -532,20 +532,20 @@
     Hence, $gsg\inv \in N$ so that $gSg\inv \subseteq N$. Induction shows that this is true for every $g \in G$, and by finiteness of $N$, we use the result from the previous exercise to conclude that $N \nsub G$.
 \end{solitem}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.1.30}\end{exercise}
 
 \begin{solitem}
     \item [\rightimp] Suppose $gN = Ng$. Let $n \in N$. For some $n' \in N$, we have $ng = gn'$, or $n'g = gn$. Then $gng\inv = n'$, so that $gNg\inv \subseteq N$. By \hyperref[ex3.1.27]{Exercise 3.1.27}, this implies that $gNg\inv = N$, hence $g \in N_G(N)$.
     \item [\leftimp] Suppose $g \in N_G(N)$. Let $n \in N$. Since $n \in gNg\inv$, there exists $n' \in N$ such that $n = gn'g\inv$. Then $ng = gn'$, hence $n \in gN$, and $Ng \subseteq gN$. By symmetry, we have $gN \subseteq Ng$, hence $gN = Ng$.
 \end{solitem}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.1.31}\end{exercise}
 
 \begin{sol}
     If $h \in H$, then $hNh\inv = N$ because $N \nsub H$, hence $h \in N_G(N)$. Because $N_G(N) \leq G$, then $H \subseteq N_G(N)$ implies $H \leq N_G(N)$. Moreover, since every subgroup such that $N$ is normal in is a subgroup of $N_G(N)$, then $N_G(N)$ is the largest subgroup in which $N$ is normal.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.1.32}\end{exercise}
 
 \begin{sol}
     By the lattice, the subgroups of $Q_8$ are 1, $\gen{-1}, \gen i, \gen j, \gen k$, and $Q_8$. It is clear that $Q_8/1 \cong Q_8$, and $Q_8/Q_8 \cong 1$. Now, the lattice shows that $\gen i, \gen j$, and $\gen k$ are all maximal subgroups, so their normalizers must either be themselves, or $Q_8$. Since $j\gen i (-j) = \gen i$, then $j \in N_{Q_8}(\gen i)$ so that $N_{Q_8}(\gen i) = Q_8$. We may similarly argue that $N_{Q_8}(\gen j) = N_{Q_8}(\gen k) = Q_8$. Moreover, $Z(Q_8) = \gen{-1}$, and every center of a group is normal. It follows that every subgroup of $Q_8$ is normal.
@@ -553,7 +553,7 @@
     Observe that $Q_8/Z(Q_8) = \set{\bar 1, \bar i, \bar j, \bar k}$. It is clear that $\bar i^2 = \bar j^2 = \bar k^2 = \bar 1$, so that $Q_8/Z(Q_8) \cong V_4$. Moreover, each of the maximal subgroups $\gen i, \gen j$, and $\gen k$ are of order 4, which means their corresponding quotient groups will have order 2, hence $Q_8/\gen i \cong Q_8/\gen j \cong Q_8/\gen k \cong Z_2$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.1.33}\end{exercise}
 
 \begin{sol}
     Again, $D_8/1 \cong D_8$ and $D_8/D_8 \cong 1$. Examining the three maximal subgroups $\gen{s, r^2}, \gen r$, and $\gen{rs, r^2}$. observe the following:
@@ -578,7 +578,7 @@
 
 \newpage
 
-\begin{exercise} \label{ex3.1.34}\end{exercise}
+\begin{exercise}\label{ex3.1.34}\end{exercise}
 
 \begin{solalph}
     \item Observe that $\gen{r^k} = \{1, r^k, r^{2k}, \ldots, r^{n - k}\}$. It is clear that $r\gen{r^k}r\inv = \gen{r^k}$, and observe that $sr^ks\inv = r^{-k} = r^{n - k}$ so that $s\gen{r^k}s\inv = \gen{r^k}$. Since $r, s \in N_{D_{2n}}(\gen{r^k})$, then $\gen{r^k} \nsub D_{2n}$.
@@ -587,7 +587,7 @@
     It is clear that $\bar s \neq \bar 1$, and $\bar s^2 = \bar 1$ so that $\abs{\bar s} = 2$. Moreover, $\bar r^k = \bar 1$, hence $\abs{\bar r} \leq k$. However, note that $\bar r^i = \bar 1$ when $i \mid k$ so that $\abs{\bar r} = k$. This clearly satisfies the relations for $D_{2k}$, hence $D_{2n}/\gen{r^k} \cong D_{2k}$. 
 \end{solalph}
 
-\begin{specialexercise} \label{ex3.1.35}\end{specialexercise}
+\begin{specialexercise}\label{ex3.1.35}\end{specialexercise}
 
 \begin{sol}
     Since $\speclin_n(F) \leq \gl_n(F)$ by \hyperref[ex2.1.9]{Exercise 2.1.9}, it remains to be shown that $\speclin_n(F)$ is normal in $\gl_n(F)$. Let $S \in \speclin_n(F)$ and $X \in \gl_n(F)$. Then
@@ -609,7 +609,7 @@
 
 \newpage
 
-\begin{exercise} \label{ex3.1.36}\end{exercise}
+\begin{exercise}\label{ex3.1.36}\end{exercise}
 
 \begin{sol}
     Suppose $G/Z(G)$ is cyclic with generator $xZ(G)$. Let $g, h \in G$. Then there exist integers $a, b \in \z$ and elements $z_1, z_2 \in Z(G)$ such that
@@ -619,7 +619,7 @@
     since $z_1, z_2 \in Z(G)$. Hence, $G$ is abelian.
 \end{sol}
 
-\begin{exercise} \label{ex3.1.37}\end{exercise}
+\begin{exercise}\label{ex3.1.37}\end{exercise}
 
 \begin{sol}
     Let $C$ be the given set. It is clear that $C \leq A \times B$. To show that $C \nsub A \times B$, let $(a, b) \in A \times B$. Then for any $(a', 1) \in C$, we have
@@ -633,7 +633,7 @@
     so that $\phi$ is a bijective homomorphism. Hence, $A \times B/C \cong B$.
 \end{sol}
 
-\begin{exercise} \label{ex3.1.38}\end{exercise}
+\begin{exercise}\label{ex3.1.38}\end{exercise}
 
 \begin{sol}
     By \hyperref[ex1.1.29]{Exercise 1.1.29}, $A \times A$ is abelian since $A$ is abelian, hence every subgroup of $A \times A$ is normal, including $D$.
@@ -643,7 +643,7 @@
     so that $\phi$ is a bijective homomorphism. Hence, $(A \times A)/D \cong A$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.1.39}\end{exercise}
 
 \begin{sol}
     Let $\alpha, \beta \in S_3$, where $\alpha = 1$ and $\beta = (1\ 2\ 3)$ so that $\alpha\inv = \alpha$ and $\beta\inv \neq \beta$. For $\gamma = (1\ 2) \in S_3$, consider $\alpha\gamma\alpha\inv$ and $\beta\gamma\beta\inv$. Observe that $\alpha\gamma\alpha\inv = \gamma$, while $\beta\gamma\beta\inv = (1\ 2\ 3)(1\ 2)(3\ 2\ 1) = (2\ 3) \neq (1\ 2) = \gamma$. Then $(\alpha, \beta)(\gamma, \gamma)(\alpha\inv, \beta\inv) = (\gamma, (2\ 3))$, hence $D$ is not a normal subgroup of $S_3 \times S_3$.
@@ -657,7 +657,7 @@
     \noindent \leftimp Suppose $x\inv y\inv xy\in N$. Then there is $n \in N$ such that $x\inv y\inv xy = n$, or $xy = yxn$. Then $a \in xyN$ if and only if $a = xyn'$ for some $n' \in N$ if and only if $a = yxnn'$ if and only if $a \in yxN$. Hence, $\bar{xy} = \bar{yx}$.
 \end{sol}
 
-\begin{specialexercise}\end{specialexercise}
+\begin{specialexercise}\label{ex3.1.41}\end{specialexercise}
 
 \begin{sol}
     Let $g \in G$ and $x\inv y\inv xy \in N$. Then 
@@ -667,7 +667,7 @@
     $G/N$ is abelian, since the previous exercise shows that $\bar x$ and $\bar y$ in $G/N$ commute when $[x, y] \in N$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.1.42}\end{exercise}
 
 \begin{sol}
     Let $x \in H$ and $y \in K$. Since $H \nsub G$, then $y\inv xy \in H$, hence $[x, y] \in H$. Since $K \nsub G$, then $x\inv y\inv x\in K$, hence $[x, y] \in K$. Then $[x, y] \in H \cap K = 1$ so that $[x, y] = 1$. It follows that $x\inv y\inv xy = 1$, or $xy = yx$.
@@ -675,7 +675,7 @@
 
 \newpage
 
-\begin{specialexercise}\end{specialexercise}
+\begin{specialexercise}\label{ex3.1.43}\end{specialexercise}
 
 \begin{sol}
     For any $g \in G$, let $\wt g \in \pp$ denote the element such that $g \in \wt g$. We now show that $\wt 1 \leq G$. Since $1 \in \wt 1$, then $\wt 1$ is nonempty. Suppose $g, h \in \wt 1$. Then
@@ -699,13 +699,13 @@
 
 \subsection{More on Cosets and Lagrange's Theorem}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.2.1}\end{exercise}
 
 \begin{sol}
     Only 1, 2, 5, 9, 15, and 60 are permissible orders for subgroups of a group of order 120. The corresponding indices are 120, 60, 24, 12, 8, and 2, respectively.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.2.2}\end{exercise}
 \begin{sol}
     Recall that $|S_3| = 6$. By Lagrange's Theorem, the possible orders of nontrivial subgroups are 2 and 3. Any subgroup of order 2 must be cyclic, and these are the subgroups $\gen{(1\ 2)}, \gen{(1\ 3)}$, and $\gen{(2\ 3)}$. Similarly, any subgroup of order 3 must be cyclic. Since $\gen{(1\ 2\ 3)}$ contains both elements of order 3 in $S_3$, it is the only subgroup of order 3. Since no subgroup of order 2 can be contained in the subgroup of order 3, and the subgroup of order 3 is maximal as there are no other divisors to consider except 6 (which is $S_3$ itself), then the lattice contains all subgroups of $S_3$.
 
@@ -714,7 +714,7 @@
     Lastly, observe that any two distinct subgroups of order 2 intersect trivially, and the intersection of any subgroup of order 2 with the subgroup of order 3 is also trivial since none of the elements of order 2 are contained in the subgroup of order 3. Hence, the lattice is correct.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.2.3}\end{exercise}
 
 \begin{sol}
     Recall that $|Q_8| = 8$. By Lagrange's Theorem, the possible orders of nontrivial subgroups are 2 and 4. Any subgroup of order 2 must be cyclic, and the only element of order 2 in $Q_8$ is $-1$, hence $\gen{-1}$ is the only subgroup of order 2. There are 6 elements of order 4 in $Q_8$, and each of them is contained in one of the three subgroups of order 4: $\gen i, \gen j$, and $\gen k$. Moreover, the subgroups of order 4 are maximal since no other divisor exists between 4 and 8.
@@ -724,13 +724,13 @@
     The intersection of any two distinct subgroups of order 4 is $\gen{-1}$. The intersection of the subgroup of order 2 with any subgroup of order 4 is also $\gen{-1}$. Hence, the lattice is correct.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.2.4}\end{exercise}
 
 \begin{sol}
     If $G$ is abelian, then we are done. Suppose $G$ is not abelian, so that $Z(G)$ is a proper subgroup of $G$. Assume, by way of contradicition, that $Z(G) \neq 1$. By Lagrange's Theorem, the possible orders of $Z(G)$ are $p$ or $q$. Without loss of generality, assume $|Z(G)| = p$. Then $|G/Z(G)| = |G|/|Z(G)| = pq/p = q$, which is prime. By Corollary 3.10, $G/Z(G) \cong Z_q$, which is cyclic. By \hyperref[ex3.1.36]{Exercise 3.1.36}, then $G$ is abelian, a contradiction. Hence, $Z(G) = 1$.
 \end{sol}
 
-\begin{specialexercise}\end{specialexercise}
+\begin{specialexercise}\label{ex3.2.5}\end{specialexercise}
 
 \begin{solalph}
     \item We first show that $gHg\inv \leq G$. Note that $1 \in H$, hence $g1g\inv = 1 \in gHg\inv$ so that $gHg\inv$ is nonempty. Suppose $gh_1g\inv, gh_2g\inv \in gHg\inv$ for some $h_1, h_2 \in H$. Then
@@ -741,13 +741,13 @@
     \item Let $H$ be the unique subgroup of $G$ of order $n$. For any $g \in G$, consider the subgroup $gHg\inv$. By part (a), $gHg\inv$ is a subgroup of $G$ of order $n$. Since $H$ is the unique subgroup of order $n$, then $gHg\inv = H$ for every $g \in G$, hence $H \nsub G$.
 \end{solalph}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.2.6}\end{exercise}
 
 \begin{sol}
     Suppose $Hg = g'H$ for some $g' \in G$. Note that $g \in Hg$ so that $g \in g'H$. Then $Hg = g'H = gH$, hence $Hg = gH$, and $g \in N_G(H)$.
 \end{sol}
 
-\begin{specialexercise}\end{specialexercise}
+\begin{specialexercise}\label{ex3.2.7}\end{specialexercise}
 
 \begin{sol}
     Let $a, b, c \in G$. To show that $\sim$ is an equivalence relation, we check the three properties:
@@ -760,13 +760,13 @@
     The equivalence class of some $a \in G$ is given by $\set{b \in G \mid b\inv a \in H}$. Note that $b$ is in the equivalence class of $a$ when $b\inv a = h$ for some $h \in H$, hence $b = ah\inv$. The set becomes $\set{ah\inv \mid h \in H}$, which is the left coset of $H$ containing $a$. By Proposition 0.2, the equivalence classes partition $G$. Since the equivalence classes are precisely the left cosets of $H$ in $G$, then the left cosets of $H$ partition $G$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.2.8}\end{exercise}
 
 \begin{sol}
     Let $\abs H = m$ and $\abs K = n$ such that $(m, n) = 1$. Let $\ell = \abs{H \cap K}$. Since $H \cap K \leq H$ and $H \cap K \leq K$, then by Lagrange's Theorem, $\ell \mid m$ and $\ell \mid n$. It follows that $\ell \mid (m, n) = 1$, hence $\ell = 1$.
 \end{sol}
 
-\begin{specialexercise}\end{specialexercise}
+\begin{specialexercise}\label{ex3.2.9}\end{specialexercise}
 
 \begin{solalph}
     \item Let $\ss'$ denote the set of $(p - 1)$-tuples of elements of $G$. Observe that $|\ss'| = |G|^{p-1}$. Define the mapping
@@ -811,13 +811,13 @@
     Note that cosets of $H$ are contained in cosets of $K$. If $H$ has infinite index in $K$ or if $K$ has infinite index in $G$, then $H$ has infinite index in $G$. The finite case follows in the proof of \hyperref[ex3.2.10]{Exercise 3.2.10}, where we showed that each coset of $K$ contains $\abs{K : H}$ distinct cosets of $H$. Since there are $\abs{G : K}$ distinct cosets of $K$ in $G$, then there are $\abs{G : K} \cdot \abs{K : H}$ distinct cosets of $H$ in $G$, hence $\abs{G : H} = \abs{G : K} \cdot \abs{K : H}$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.2.12}\end{exercise}
 
 \begin{sol}
     Let $L$ be the set of left cosets of $H$ in $G$ and $R$ be the set of right cosets of $H$ in $G$. Define the map $\phi : L \to R$ be given by $\phi(xH) = Hx\inv$. Firstly, this map is well-defined: suppose $xH = yH$. Then $yx\inv \in H$, hence $(yx\inv)\inv = xy\inv \in H$, so that $Hx\inv = Hy\inv$. Note that the map $\psi : R \to L$ given by $\psi(Hx) = x\inv H$ is well-defined by a similar argument. It is clear that $\phi \circ \psi = 1$ and $\psi \circ \phi = 1$, hence $\psi = \phi\inv$ so that $\phi$ is a bijection. It follows that $\abs L = \abs R$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.2.13}\end{exercise}
 
 \begin{sol}
     Let 
@@ -825,7 +825,7 @@
     be the subgroup of $S_4$, where a square is labelled clockwise from 1 to 4. Note that $D_8$ is generated by $r = (1\ 2\ 3\ 4)$ and $s = (2\ 4)$. Then $(1\ 2\ 3)(1\ 2\ 3\ 4) = (1\ 3\ 4\ 2) \neq (1\ 4\ 3\ 2) = (1\ 2\ 3\ 4)(1\ 2\ 3)$, and $(1\ 2\ 3)(2\ 4) = (1\ 4\ 3) \neq (1\ 3\ 4) = (2\ 4)(1\ 2\ 3)$, so that the generators of $D_8$ do not commute with the generator of $\gen{(1\ 2\ 3)}$. It follows that the elements of $D_8$ and $\gen{(1\ 2\ 3)}$ do not commute in $S_4$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.2.14}\end{exercise}
 
 \begin{sol}
     Suppose $S_4$ has a normal subgroup $N$ of order 8. By Lagrange's then $N$ cannot contain any 3-cycle. Then elements of $N$ are comprised of at least the identity, 2-cycles, a product of 2 disjoint 2-cycles, or 4-cycles. Observe that $N$ cannot contain all 6 2-cycles of $S_4$ for otherwise $(1\ 2)(1\ 3) = (1\ 3\ 2) \in N$, a contradiction. It must be that there is some 2-cycle $\sigma \in S_4$ that is not in $N$. Since $N \nsub S_4$, then $N \gen\sigma \leq S_4$. Since $\sigma \not\in S_4$, then $N \cap \gen\sigma = 1$, hence $|N \gen\sigma| = 16$. This contradicts Lagrange's Theorem, hence $N$ cannot exist.
@@ -833,19 +833,19 @@
     If $S_4$ has a normal subgroup $M$ of order 3, then $M \cong Z_3$ which is cyclic. Since $S_4$ contains 4 distinct 3-cycles, we may pick another $\tau \in S_4$ such that $\tau \not\in M$, hence $M \cap \gen\tau = 1$. Because $M \nsub S_4$, we have $|M \gen\tau| = 9$, contradicting Lagrange's Theorem, hence $M$ cannot exist.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.2.15}\end{exercise}
 
 \begin{sol}
     Observe that the elements of $G_i$ consists of permutations on the $\{1, 2, \ldots, n\} - \set i$ which has $n - 1$ elements. Then $G_i \cong S_{n - 1}$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.2.16}\end{exercise}
 
 \begin{sol}
     Let $p$ be a prime. Note that $\units[p] = \{\bar 1, \bar 2, \ldots, \bar{p - 1}\}$. For any $a \in \z$, then we either have $a \mid p$ or $a \nmid p$. If $a \mid p$, then $a \equiv 0 \bmod p$, hence $a^p \equiv 0 \equiv a \bmod p$. If $a \nmid p$, then $\bar a \in \units[p]$. By Lagrange's Theorem and Corollary 3.9, $\abs{\bar a}$ divides $\abs{\units[p]} = p - 1$, hence $\bar a^{p - 1} = \bar 1$. Then $a^{p - 1} \equiv 1 \bmod p$, or $a^p \equiv a \bmod p$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.2.17}\end{exercise}
 
 \begin{sol}
     Since $p^n \equiv 1 \bmod (p^n - 1)$, then $\abs{\bar p} \leq n$. Suppose $d < n$ such that $p^d \equiv 1 \bmod (p^n - 1)$. Then $p^n - 1 \mid p^d - 1$ so that $p^n - 1 \leq p^d - 1$, a contradiction. It follows that $\abs{\bar p} = n$. By Lagrange's Theorem, $\abs{\bar p} = n$ divides $\abs{\units[(p^n - 1)]} = \phi(p^n - 1)$.
@@ -853,7 +853,7 @@
 
 \newpage
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.2.18}\end{exercise}
 
 \begin{sol}
     Since $N \nsub G$, then $HN \leq G$. Moreover, $H \cap N \leq H$ so that $|H \cap N|$ divides $\abs H$. Then we have that $|G| = m|HN|$ and $|H| = n|H \cap N|$ for some $m, n \in \z$. By Corollary 13, we have that
@@ -861,13 +861,13 @@
     Since $(\abs H, |G : N|) = 1$, then $n = 1$ so that $\abs H = |H \cap N|$. It follows that $H = H \cap N$, hence $H \leq N$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.2.19}\end{exercise}
 
 \begin{sol}
     Let $M$ be a subgroup of $G$ with order $\abs N$. By the previous exercise, we have $M \leq N$, and since they have the same order, then $M = N$.
 \end{sol}
 
-\begin{specialexercise}\end{specialexercise}
+\begin{specialexercise}\label{ex3.2.20}\end{specialexercise}
 
 \begin{sol}
     Let $x \in A \cap B$ and $ab \in AB$ where $a \in A$ and $b \in B$. Note that
@@ -875,19 +875,19 @@
     Since $A \nsub G$, then $bxb\inv \in A$. Moreover, since $A$ is abelian, then $a(bxb\inv)a\inv = bxb\inv \in A$. Also, since $x, b \in B$ and $B \leq G$, then $bxb\inv \in B$. It follows that $(ab)x(ab)\inv \in A \cap B$, hence $A \cap B \nsub AB$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.2.21}\end{exercise}
 
 \begin{sol}
     Suppose $\q$ has a proper subgroup $H$ such that $|\q : H|$ is some finite $n$. Recalling that $\q$ is divisible by \hyperref[ex2.4.19]{Exercise 2.4.19}, then $\q/H$ is also divisible by \hyperref[ex3.1.15]{Exercise 3.1.15}. However, $\q/H$ is a finite group of order $n$, hence it cannot be divisible unless it is trivial. It follows that $H = \q$, a contradiction. Therefore, $\q$ has no proper subgroups of finite index. Moreover, $\q/\z$ has no proper subgroup of finite index for the same reasoning.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.2.22}\end{exercise}
 
 \begin{sol}
     Recall $\abs{\units} = \phi(n)$. Since $\bar a \in \units$, then $\abs{\bar a}$ divides $\phi(n)$, hence $a^{\phi(n)} \equiv 1 \bmod n$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.2.23}\end{exercise}
 
 \begin{sol}
     Note that $100 = 2^2 \cdot 5^2$, then $\phi(100) = 2^1(2 - 1)5^1(5 - 1) = 40$. Since $3^4 \bmod 40 = 81 \bmod 40 \equiv 1 \bmod 40$, then $3^{100} \bmod 40 \equiv 1 \bmod 40$. It follows that $3^{100} = 1 + 40k = 1 + \phi(100)k$ for some $k \in \z$, hence
@@ -899,13 +899,13 @@
 
 \subsection{The Isomorphism Theorems}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.3.1}\end{exercise}
 
 \begin{sol}
     In \hyperref[ex3.1.35]{Exercise 3.1.35}, we showed that $\speclin_n(F) \nsub \gl_n(F)$ and that $\gl_n(F)/\speclin_n(F) \cong F\unt$. Since $F$ is a finite field of order $q$, then $\abs{F\unt} = q - 1$. We then have that $|\gl_n(F) : \speclin_n(F)| = \abs{F\unt} = q - 1$.
 \end{sol}
 
-\begin{specialexercise}\end{specialexercise}
+\begin{specialexercise}\label{ex3.3.2}\end{specialexercise}
 
 \begin{sol}
     Let $\ac = \set{A \leq G \mid N \subseteq A}$ be the set of subgroups of $G$ containing $N$. Let $\bar{\ac} = \set{\bar A \leq \bar G}$ be the set of subgroups of $\bar G = G/N$. Define the map
@@ -962,7 +962,7 @@
     \end{enumerate}
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.3.4}\end{exercise}
 
 \begin{sol}
     Define the map
@@ -973,7 +973,7 @@
     \[(A \times B)/(C \times D) \cong (A/C) \times (B/D). \qh\]
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.3.5}\end{exercise}
 
 \begin{sol}
     Note that $\tau\sigma^4\tau = \tau\tau\sigma^{12} = \sigma^4$, hence $\gen{\sigma^4} \nsub QD_{16}$. By the Lattice Isomorphism Theorem, we may draw the following diagram:
@@ -1006,7 +1006,7 @@
     Moreover, $\bar{\sigma^4} = \bar{\tau^2} = \bar 1$ and $\bar{\tau\sigma} = \bar{\sigma^3\tau} = \bar{\sigma\inv\tau}$, then the generators $\bar\sigma$ and $\bar\tau$ satisfy the relations as $r$ and $s$ do in $D_8$, hence $QD_{16}/\gen{\sigma^4} \cong D_8$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.3.6}\end{exercise}
 
 \begin{sol}
     Note that $uv^4u = uuv^{20} = v^4$, hence $\gen{v^4} \nsub M$. By the Lattice Isomorphism Theorem, we may draw the following diagram:
@@ -1036,7 +1036,7 @@
 
 \newpage
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.3.7}\end{exercise}
 
 \begin{sol}
     The lattice is given as the following, where double lines represent the quotient group $G/(M \cap N)$:
@@ -1063,13 +1063,13 @@
     \[G/(M \cap N) \cong (G/M) \times (G/N). \qh\]
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.3.8}\end{exercise}
 
 \begin{sol}
     Let $\phi(z) = z^p$ be the map. For any $z, w \in G$, then $\phi(zw) = (zw)^p = z^p w^p = \phi(z)\phi(w)$, hence $\phi$ is a homomorphism. Moreover, for any $y \in G$, there is some $n \in \zp$ such that $y^{p^n} = 1$. Then let $z = y^{p^{n - 1}}$, so that $z^p = y^{p^n} = 1$, hence $z \in G$ and $\phi(z) = y$. It follows that $\phi$ is surjective. By the First Isomorphism Theorem, we have $G/\ker\phi \cong G$. Since $\ker\phi$ contains all $p$-power roots of unity of order dividing $p$, then $\ker\phi$ is nontrivial, hence $G$ is isomorphic to a proper quotient of itself.
 \end{sol}
 
-\begin{specialexercise}\end{specialexercise}
+\begin{specialexercise}\label{ex3.3.9}\end{specialexercise}
 
 \begin{sol}
     Since $P \cap N \leq P$, then $|P \cap N|$ divides $|P| = p^a$. Similarly, since $P \cap N \leq N$, then $|P \cap N|$ divides $|N| = p^b n$. It follows that $|P \cap N|$ divides $\gcd(p^a, p^b n) = p^b$, hence $|P \cap N| = p^c$ for some $c \leq b$. By the Second Isomorphism Theorem, we have
@@ -1077,7 +1077,7 @@
     so that $|PN/N| = |P|/|P \cap N| = p^{a - c}$. Since $PN/N \leq G/N$, then $|PN/N|$ divides $|G/N|$. It follows that $p^{a - c}$ divides $|G|/|N| = (p^a m)/(p^b n) = p^{a - b}(m/n)$. Since $p$ does not divide $m/n$, then $p^{a - c}$ divides $p^{a - b}$, hence $c \geq b$. Therefore, $c = b$ so that $|P \cap N| = p^b$ and $|PN/N| = p^{a - b}$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.3.10}\end{exercise}
 
 \begin{sol}
     It follows by the Second Isomorphism Theorem that $HN \leq G$ and $HN/N \cong H/(H \cap N)$. Note that
@@ -1091,7 +1091,7 @@
 
 \subsection{Composition Series and the H\"older Program}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.4.1}\end{exercise}
 
 \begin{sol}
     Since $G$ is abelian, every subgroup of $G$ is normal. Moreover, simplicity of $G$ implies that its only subgroups are 1 and $G$. If $G$ is the trivial group, then $G \cong Z_1$. Suppose $G$ is nontrivial, and let $g \in G$ be nonidentity. Then $\gen g \leq G$. Since $g \neq 1$ and $G$ is simple, then $\gen g = G$, hence $G$ is cyclic.
@@ -1104,7 +1104,7 @@
     Therefore, $\abs G$ is prime, and $G \cong Z_p$ for some prime $p$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.4.2}\end{exercise}
 
 \begin{sol}
     The composition series for $Q_8$ are as follows:
@@ -1128,7 +1128,7 @@
     with each composition factor isomorphic to $Z_2$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.4.3}\end{exercise}
 
 \begin{sol}
     A clear composition series is $1 \nsub \gen{\sigma^4} \nsub \gen{\sigma^2} \nsub \gen{\sigma} \nsub QD_{16}$, with each composition factor isomorphic to $Z_2$. Since all composition factors are abelian, then $QD_{16}$ is solvable.
@@ -1136,7 +1136,7 @@
 
 \newpage
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.4.4}\end{exercise}
 
 \begin{sol}
     Let $\abs G = m$. If $m = 1$, the result is trivial. We now proceed by induction on $m$.
@@ -1146,7 +1146,7 @@
     If $n$ is not prime, then $n = kp$ for some prime divisor $p$ of $n$. Since $p \mid m$, there exists an element $h \in G$ where $\abs h = p$ by Cauchy's Theorem. Then $\gen h$ has order $p$, and $G/\gen h$ is a finite abelian group of order $m/p < m$. Since $n$ divides $m$, then $k$ divides $m/p$. By the inductive hypothesis, there exists a subgroup $\bar H$ of $G/\gen h$ such that $\abs{\bar H} = k$. By the Lattice Isomorphism Theorem, there exists a subgroup $H$ of $G$ containing $\gen h$ such that $H/\gen h = \bar H$. Then $\abs H = \abs{\bar H} \abs{\gen h} = kp = n$, hence $H$ is a subgroup of $G$ of order $n$. By induction, the result holds for all finite abelian groups.
 \end{sol}
 
-\begin{specialexercise}\end{specialexercise}
+\begin{specialexercise}\label{ex3.4.5}\end{specialexercise}
 
 \begin{sol}
     Let $G$ be a solveable group, and let $H \leq G$. Then there exists a chain of subgroups
@@ -1171,7 +1171,7 @@
 
 \newpage
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.4.6}\end{exercise}
 
 \begin{sol}
     Let $G$ be a finite group. If $G = 1$, then the result is trivial. Suppose now $G$ is nontrivial and that the result holds for all groups of order less than $\abs G$. If $G$ is simple, then the composition series is $1 \nsub G$. Suppose now $G$ is not simple, and let $N$ be a maximal, normal subgroup of $G$. Since $\abs N < \abs G$, we may conclude by the inductive hypothesis that there exists a composition series
@@ -1181,7 +1181,7 @@
     is a composition series for $G$. By induction, the result holds for all finite groups.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.4.7}\end{exercise}
 
 \begin{sol}
     If $H = G$, then the result follows trivially, since the last term in the composition series must be $H$. Now suppose $H$ is a proper, normal subgroup of $G$. If $\abs G = 1$, the result is trivial. Suppose $\abs G > 1$, and assume the result is true for all groups with order less than $\abs G$.
@@ -1195,7 +1195,7 @@
     is a composition series for $G$ with one of its terms equal to $H$. By induction, the result holds for all finite groups.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.4.8}\end{exercise}
 
 \begin{sol}
     \textbf{(i) \rightimp (ii)}: Suppose $G$ is solvable, and consider the chain of subgroups
@@ -1225,7 +1225,7 @@
     \textbf{(iv) \rightimp (i)}: This implication is immediate from the definition of solvable groups.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.4.9}\end{exercise}
 
 \begin{sol}
     Consider $H = N_{r - 1} \cap M_1$. Then $H \nsub M_1$. Since $M_1/1 \cong M_1$ is simple, then either $H = 1$ or $H = M_1$. If $H = M_1$, then $N_{r - 1} \nsub M_1$. By simplicity of $M_1$, it must be that $N_{r - 1} = M_1$ so that $r = 2$. Both composition series are then the same, so we now suppose $H = 1$.
@@ -1235,7 +1235,7 @@
     \[G/N_{r - 1} \cong M_1/(N_{r - 1} \cap M_1) \cong M_1 \quad \text{and} \quad N_{r - 1}/1 \cong N_{r - 1} \cong G/M_1 \qh\]
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.4.10}\end{exercise}
 
 \begin{sol}
     Suppose $G$ has two composition series
@@ -1272,7 +1272,7 @@
     It is clear that appending $N_{r - 1}$ to the series \eqref{eqstar} gives a composition series for $N_{r - 1}$. Similarly, we get a composition series for $M_{s - 1}$. Moreover, there are $r - 2$ factors for the series for $N_{r - 1}$ and $s - 2$ factors for the series for $M_{s - 1}$. Since $\min\set{r - 1, s - 1} = k - 1 < k$, then by the inductive hypothesis, both series have the same number of factors and the same composition factors up to isomorphism. Therefore, $r - 2 = s - 2$ so that $r = s$. In \eqref{eqclubsuit} and \eqref{eqspadesuit}, both series have $r - 2$ factors isomorphic to \eqref{eqstar} up to some order, and the last 2 factors in \eqref{eqheartsuit} and \eqref{eqdiamondsuit} are isomorphic to $G/N_{r - 1}$ and $G/M_{s - 1}$ respectively. The result then follows by induction.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.4.11}\end{exercise}
 
 \begin{sol}
     Since $G$ is solvable, we have the sequence
@@ -1282,7 +1282,7 @@
     Since $G_k/G_{k - 1}$ is abelian, then so is $H_k$. Therefore, $A = H_k$ is a nontrivial, abelian normal subgroup of $G$ contained in $H$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.4.12}\end{exercise}
 
 \begin{sol}
     \textbf{(i) \rightimp (ii)} Suppose every group of odd order is solvable. Let $G$ be a simple group of odd order. Since $G$ is solvable, then by the characterization of solvable groups, all composition factors of $G$ are of prime order. Since $G$ is simple, then its only composition series is $1 \nsub G$, hence $G$ is of prime order.
@@ -1296,19 +1296,19 @@
 
 \subsection{Transpositions and the Alternating Group}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.5.1}\end{exercise}
 
 \begin{sol}
     For \hyperref[ex1.3.1]{Exercise 1.3.1}, odd permutations are $\sigma$, $\sigma\tau$, $\tau\sigma$, and $\tau^2\sigma$, while even permutations are $\tau$ and $\sigma^2$. For \hyperref[ex1.3.2]{Exercise 1.3.2}, odd permutations are $\tau$, $\tau\sigma$, and $\tau^2\sigma$, while even permutations are $\sigma, \sigma^2$, and $\sigma\tau$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.5.2}\end{exercise}
 
 \begin{sol}
     Let $\sigma$ be a permutation with a transposition product $\tau_1\tau_2 \cdots \tau_k$. Then $\sigma^2$ has $2k$ transpositions in its product, hence is even.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.5.3}\end{exercise}
 
 \begin{sol}
     Inducting on $n$, note that the base case is trivial. Let $T_n = \gen{(i\ i + 1) \mid 1 \leq i \leq n - 1}$. Suppose that $S_n = T_n$ for some $n \geq 1$, and consider some $\sigma \in S_{n + 1}$. Write $\sigma$ as a product of transpositions, and let $(j\ k)$ be a transposition in $\sigma$.
@@ -1318,25 +1318,25 @@
     where each transposition on the right-hand side is in $T_{n + 1}$ (in particular, $(j\ n) \in S_n = T_n$ by the inductive hypothesis). It follows that $(j\ k) \in T_{n + 1}$ for all transpositions in $\sigma$, hence $\sigma \in T_{n + 1}$. By induction, the result holds for all $n \geq 1$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.5.4}\end{exercise}
 
 \begin{sol}
     Note that $(1\ 2\ 3 \ldots n)(1\ 2)(1\ 2\ 3 \ldots n)^{-1} = (2\ 3)$. We may conjugate $(2\ 3)$ by the $n$-cycle again to get $(3\ 4)$, and so on until an arbitrary $(i\ i + 1) = (1\ 2\ 3 \ldots n)^{i - 1}(1\ 2)(1\ 2\ 3 \ldots n)^{-(i - 1)}$ is obtained for each $1 \leq i < n$. By the previous exercise, then $S_n = \gen{(1\ 2), (1\ 2\ 3 \ldots n)}$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.5.5}\end{exercise}
 
 \begin{sol}
     It is clear that the set of all transpositions is equal to $S_n$, since any permutation in $S_n$ can be written as a product of transpositions. Let $\sigma = (i\ j)$ and $\tau$ be a $p$-cycle. Note that there exists some power $k$ such that $\tau^k(i) = 1$. Then $\sigma' = \tau^k\sigma\tau^{-k} = (1\ \tau^k(j))$ is a transposition in $\gen{\sigma, \tau}$. We claim that every transposition of the form $(1\ k) \in \gen{\sigma, \tau}$ for $2 \leq k \leq p$, and we proceed by induction. The base case of $(1\ \tau^k(j))$ is done. Suppose $(1\ m) \in \gen{\sigma, \tau}$ for some $2 \leq m < p$. Note that there must exist some power $n$ such that $\tau^n(1) = m$. Then $\tau^n(1\ \tau^k(j))\tau^{-n} = (m\ \tau^{n + k}(j))$ lies in $\gen{\sigma, \tau}$. Then $(1\ \tau^{n + k}(j)) = (1\ m)(m\ \tau^{n + k}(j))(1\ m) \in \gen{\sigma, \tau}$. By induction, every transposition of the form $(1\ k)$ is in $\gen{\sigma, \tau}$. Then for any transposition $(a\ b)$, we have $(a\ b) = (1\ a)(1\ b)(1\ a) \in \gen{\sigma, \tau}$. It follows that all transpositions are in $\gen{\sigma, \tau}$, hence $S_p = \gen{\sigma, \tau}$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.5.6}\end{exercise}
 
 \begin{sol}
     Put $\tau = (1\ 3)$ and $\sigma = (1\ 2\ 3\ 4)$. Then $\sigma^4 = \tau^2 = 1$. Moreover, $\sigma\tau = (1\ 2\ 3\ 4)(1\ 3) = (1\ 4)(2\ 3)$, and $\tau\sigma\inv = (1\ 3)(4\ 3\ 2\ 1) = (1\ 4)(2\ 3)$, so that $\sigma\tau = \tau\sigma\inv$. This satisfies the same relations in $S_4$ as $r$ and $s$ do in $D_8$. We then define a surjective homomorphism $\phi : D_8 \to \gen{\sigma, \tau}$ by $\phi(r) = \sigma$ and $\phi(s) = \tau$. Then $\gen{\sigma, \tau}$ has at most 8 elements, showing that it is a proper subgroup of $S_4$. It is easy to see that $\phi$ maps to distinct elements in $\gen{\sigma, \tau}$, hence $\abs{\gen{\sigma, \tau}} = 8$ and $\phi$ is an isomorphism. Therefore, $\gen{\sigma, \tau} \cong D_8$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.5.7}\end{exercise}
 
 \begin{sol}
     By \hyperref[ex1.7.20]{Exercise 1.7.20}, we know that the group of rigid motions is isomorphic to a subgroup of $S_4$. Moreover, \hyperref[ex1.2.9]{Exercise 1.2.9} shows that this group has order 12. We claim that the subgroup of $S_4$ that this group is isomorphic to is $A_4$. 
@@ -1362,7 +1362,7 @@
 
 \newpage
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.5.10}\end{exercise}
 
 \begin{sol}
     Since the subgroup lattice is correct, we know that the subgroup of order 4 is maximal and normal in $A_4$. Moreover, it is abelian. Therefore, we have the composition series
@@ -1370,13 +1370,13 @@
     where each composition factor is of prime order. By the characterization of solvable groups, $A_4$ is solvable.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.5.11}\end{exercise}
 
 \begin{sol}
     If such a subgroup $H$ of $S_4$ existed, then it would contain all elements of order 4 in $S_4$ (of which there are 6) since $Q_8$ has 6 elements of order 4. However, this implies that $(1\ 2\ 3\ 4)^2 = (1\ 3)(2\ 4) \in H$ and $(1\ 4\ 3\ 2)^2 = (1\ 4)(2\ 3) \in H$. Along with the identity, this shows that $H$ contains more than 8 elements, a contradiction. Therefore, no such subgroup exists.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.5.12}\end{exercise}
 
 \begin{sol}
     Recall that $A_n$ contains only even permutations, while $S_{n - 2}$ contain both even and odd permutations. Our homomorphism must then mapp odd permutations of $S_{n - 2}$ to even permutations of $A_n$, while ensuring that the original action of the permutation in $S_{n - 2}$ is preserved. Hence, we ``add'' on a transposition to odd permutations in $S_{n - 2}$ to make them even in $A_n$. We then define the map $\phi: S_{n - 2} \to A_n$ by
@@ -1394,25 +1394,25 @@
     In all cases, $\phi(\sigma\tau) = \phi(\sigma)\phi(\tau)$, so $\phi$ is a homomorphism. It is clear that $\phi$ is injective, since if $\phi(\sigma) = \phi(\tau)$, then either both $\sigma$ and $\tau$ are even or both are odd, so that $\sigma = \tau$. Therefore, $\phi$ is an injective homomorphism from $S_{n - 2}$ to $A_n$, showing that $A_n$ contains a subgroup isomorphic to $S_{n - 2}$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.5.13}\end{exercise}
 
 \begin{sol}
     By the hint, every element of order 2 in $A_n$ contains a pair of cycles of the form $(a\ b)(c\ d)$. Note that $(a\ c\ b\ d)^2 = (a\ b)(c\ d)$, and $(a\ c\ b\ d)$ is of order 4 in $S_n$. Then any element of order 2 in $A_n$ can be written as the square of an element of order 4 in $S_n$ by grouping its transpositions into pairs and applying this construction to each pair.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.5.14}\end{exercise}
 
 \begin{sol}
     Observing the lattice was proven correct in \hyperref[ex3.5.8]{Exercise 3.5.8}, we see that any subgroup generated by an element $\sigma$ of order 2 and an element $\tau$ of order 3. Then $\gen{\sigma}$ is a proper subgroup of $\gen{\sigma, \tau}$, but the lattice shows that $\gen{\sigma}$ is maximal in $A_4$. Therefore, $\gen{\sigma, \tau} = A_4$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.5.15}\end{exercise}
 
 \begin{sol}
     Using the same argument in the previous exercise, we note that $\gen x$ and $\gen y$ are distinct, proper subgroups of $\gen{x, y}$. Since both are maximal in $A_4$, it follows that $\gen{x, y} = A_4$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.5.16}\end{exercise}
 
 \begin{solalph}
     \item Consider $X = \set{1, 2, 3, 4, 5} - \set i$, where $i \in \set{1, 2, 3, 4, 5}$ is the common element being fixed by both $x$ and $y$. Then $x$ and $y$ act only on $X$. Define the map $\phi : \gen{x, y} \to S_4$ given by $\phi(\sigma) = \sigma|_X$. It is clear that $\phi$ is a homomorphism. 
@@ -1421,7 +1421,7 @@
     \item Put $x = (a\ b\ c)$ and $y = (a\ d\ e)$ for distinct $a, b, c, d, e \in \set{1, 2, 3, 4, 5}$. Then $xy = (a\ d\ e\ b\ c)$ is a 5-cycle, hence $\gen{x, y}$ contains a subgroup of order 5. Moreover, $yxy\inv = (b\ c\ d)$ and $xyx\inv = (b\ d\ e)$, both of which are distinct 3-cycles not equal to each other's inverses. Hence, $\gen{x, y}$ contains a subgroup isomorphic to $A_4$, which has order 12. By Langrange's Theorem then $\gen{x, y}$ must have order of at least 60, hence $\gen{x, y} = A_5$.
 \end{solalph}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex3.5.17}\end{exercise}
 
 \begin{sol}
     There are 4 cases to consider:

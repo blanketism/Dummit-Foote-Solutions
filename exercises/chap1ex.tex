@@ -41,7 +41,7 @@
     \item Not commutative: $1/2 \neq 2/1$.
 \end{solalph}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.1.3}\end{exercise}
 
 \begin{sol}
     Let $\bar a, \bar b, \bar c \in \intmod$. Then
@@ -54,13 +54,13 @@
     \end{align*}
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.1.4}\end{exercise}
 
 \begin{sol}
     Since $\cdot$ is associative over $\z$, we may use the same argument as in the previous exercise.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.1.5}\end{exercise}
 
 \begin{sol}
     Note that $\bar 0 \in \intmod$, but there is no $\bar a$ such that $\bar 0 \cdot \bar a = \bar 1$. Hence, $\intmod$ does not have an identity under multiplication, so it is not a group.
@@ -68,7 +68,7 @@
 
 \newpage
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.1.6}\end{exercise}
 
 \begin{sol}
     Let $S$ denote the set in each part.
@@ -90,7 +90,7 @@
 
 \newpage
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.1.7}\end{exercise}
 
 \begin{sol}
     Suppose $x, y \in G$. To show closure, there are two cases:
@@ -116,7 +116,7 @@
     Finally, $\star$ is commutative since $x \star y = x + y - [x + y] = y + x - [y + x] = y \star x$. Hence, $G$ is abelian under $\star$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.1.8}\end{exercise}
 
 \begin{solalph}
     \item Since $1^1 = 1$, then $1 \in G$. Moreover, for any $z \in G$ such that $z^n = 1$, then its inverse $z\inv$ satisfies $(z\inv)^n = (z^n)\inv = 1\inv = 1$ so that $z\inv \in G$. Since multiplication in $\c$ is associative, then so is $G$. Finally, let $z, w \in G$ such that $z^n = 1$ and $w^m = 1$ for some $n, m \in \zp$. Then
@@ -127,7 +127,7 @@
 
 \newpage
 
-\begin{specialexercise}\end{specialexercise}
+\begin{specialexercise}\label{ex1.1.9}\end{specialexercise}
 
 \begin{solalph}
     \item Since $0 + 0 \sqrt 2 \in G$, then $G$ has an identity. Moreover, for any $a + b\sqrt 2 \in G$, its inverse is $-a - b\sqrt 2 \in G$. Since addition in $\r$ is associative, then so is $G$. Finally, let $a + b\sqrt 2, c + d\sqrt 2 \in G$ for some $a, b, c, d \in \q$. Then
@@ -140,7 +140,7 @@
     since $ac + 2bd, ad + bc \in \q$. Hence, the nonzero elements of $G$ are a group under multiplication.
 \end{solalph}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.1.10}\end{exercise}
 
 \begin{sol}
     Let $G$ be a finite group, and let $G = \{g_1, g_2, \ldots, g_n\}$ for some $n \in \zp$ with $g_1 = 1$. Note that $g_ig_j$ is the $(i, j)$-th entry of the group table, and a symmetric matrix implies that the $(i, j)$-th entry is equal to the $(j, i)$-th entry for all $1 \leq i, j \leq n$.
@@ -148,7 +148,7 @@
     We have that $G$ is abelian if and only if $g_ig_j = g_jg_i$ for all $1 \leq i, j \leq n$, which holds if and only if the $(i, j)$-th entry is equal to the $(j, i)$-th entry for all $1 \leq i, j \leq n$. This is true if and only if the group table is a symmetric matrix.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.1.11}\end{exercise}
 
 \begin{sol}
     For each $\bar x \in \intmod[12]$, add it to itself until we arrive at $\bar 0$. $|\bar 0| = 1$, and $\bar 1 = 12$ since $12 \cdot \bar 1 = \bar{12} = \bar 0$. In particular, we have:
@@ -159,7 +159,7 @@
     \end{array}$$
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.1.12}\end{exercise}
 
 \begin{sol}
     $$\begin{array}{c|c|c|c|c|c|c}
@@ -169,7 +169,7 @@
     \end{array}$$
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.1.13}\end{exercise}
 
 \begin{sol}
     $$\begin{array}{c|c|c|c|c|c|c|c|c|c}
@@ -179,7 +179,7 @@
     \end{array}$$
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.1.14}\end{exercise}
 
 \begin{sol}
     $$\begin{array}{c|c|c|c|c|c|c}
@@ -189,7 +189,7 @@
     \end{array}$$
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.1.15}\end{exercise}
 
 \begin{sol}
     We proceed by induction. For $n = 1$, the result is clear. Suppose it is true for some $n \in \zp$. Then for $n + 1$, we have
@@ -202,14 +202,14 @@
     The result follows by induction.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.1.16}\end{exercise}
 
 \begin{solitem}
     \item[\rightimp] Suppose $x^2 = 1$. Then $|x| \leq 2$. Since $|x| \in \zp$, then $|x|$ is either $1$ or $2$.
     \item[\leftimp]Suppose $|x|$ is either $1$ or $2$. If $|x| = 1$, then $x = 1$ so that $x^2 = 1$. If $|x| = 2$, then $x^2 = 1$.
 \end{solitem}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.1.17}\end{exercise}
 
 \begin{sol}
     Note that $x^n = x^{n - 1}x = 1$. Then $x^{n - 1} = x\inv$.
@@ -217,7 +217,7 @@
 
 \newpage
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.1.18}\end{exercise}
 
 \begin{sol}
     We prove $xy = yx$ if and only if $y\inv xy = x$ first.
@@ -252,7 +252,7 @@
     \end{itemize}
 \end{solalph}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.1.20}\end{exercise}
 
 \begin{sol}
     Suppose $|x| = n \in \zp$. Then
@@ -262,7 +262,7 @@
     so that $|x| \leq m$ and has finite order. Hence, $|x| = |x\inv|$. Moreover, the above shows that if either $x$ or $x\inv$ has finite order, then so does the other. Hence, they both have finite or infinite order.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.1.21}\end{exercise}
 
 \begin{sol}
     Since $n$ is odd, then $n = 2m - 1$ for some $m \in \zp$. Since $\abs x = n$, then
@@ -288,7 +288,7 @@
     Hence, the result follows.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.1.23}\end{exercise}
 
 \begin{sol}
     Let $|x^s| = r \in \zp$. Then
@@ -298,7 +298,7 @@
     implies that $|x| = st \leq sr$, hence $t \leq r$. Thus, $|x^s| = r = t$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.1.24}\end{exercise}
 
 \begin{sol}
     We proceed by induction. For $n = 1$, the result is clear. Suppose it holds for some $n \in \zp$. Then for $n + 1$, we have
@@ -308,7 +308,7 @@
     since $a$ and $b$ commute. Hence, the result holds for all $n \in \z$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.1.25}\end{exercise}
 
 \begin{sol}
     Since $x^2 = 1$, then $x = x\inv$ for all $x \in G$. Let $a, b \in G$. Then
@@ -334,7 +334,7 @@
 
 \newpage
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.1.28}\end{exercise}
 
 \begin{solalph}
     \item Let $(a_1, b_1), (a_2, b_2), (a_3, b_3) \in A \times B$. Then
@@ -359,7 +359,7 @@
     hence $A \times B$ is abelian.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.1.30}\end{exercise}
 
 \begin{sol}
     Let $a \in A$ and $b \in B$. Then
@@ -401,7 +401,7 @@
     \end{ifandonlyif}
 \end{solalph}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.1.34}\end{exercise}
 
 \begin{sol}
     Assume, by way of contradiction, that $x^a = x^b$ for some $a, b \in \z$ where $a < b$. Then
@@ -454,14 +454,14 @@
     \end{subproblems}
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.2.2}\end{exercise}
 
 \begin{sol}
     If $x$ is not a power of $r$, then $x$ is a reflection, i.e., $x = sr^k$ for some $0 \leq k < n$. Then
     \[rx = r(sr^k) = (rs)r^k = (sr^{-1})r^k = s(r^{-1}r^k) = s r^{k - 1} = (sr^k) r^{-1} = x r^{-1} \qh\]
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.2.3}\end{exercise}
  
 \begin{sol}
     Every element of $D_{2n}$ which is not a power of $r$ is a reflection. For this solution, see \hyperref[ex1.2.1]{Exercise 1.2.1}.
@@ -471,7 +471,7 @@
     Hence, $D_{2n}$ is generated by $s$ and $sr$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.2.4}\end{exercise}
    
 \begin{sol}
     Since $k < n$, then $r^k \neq 1$. Moreover, $(r^k)^2 = r^{2k} = r^n = 1$ so that $|r^k| = 2$. To see that $r^k$ commutes with all elements of $D_{2n}$, note that every element of $D_{2n}$ is of the form $s^ir^j$ where $i \in \{0, 1\}$ and $0 \leq j < n$. Then
@@ -481,20 +481,20 @@
     Suppose $w$ is a reflection, so that $w = sr^m$ for some $0 \leq m < n$. Since $w$ commutes with $r$, then $rw = wr$. But $rw = w r\inv$ as well, so that $r = r\inv$. Then $r^2 = 1$, contradicting that $|r| = n \geq 4$. Hence, $w$ must be a rotation, and we have shown that $w = r^k$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.2.5}\end{exercise}
 
 \begin{sol}
     We use a similar argument as the previous exercise. If there was such a nonidentity $w \in D_{2n}$, we may use the odd case in \hyperref[ex1.1.33]{Exercise 1.1.33} if we assume $w$ is a rotation. We would get $r^k = r^{-k}$, which is never true since $n$ is odd. If $w$ is a reflection, then we would have the same contradiction as before. Hence, the identity is the only element of $D_{2n}$ which commutes with all elements of $D_{2n}$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.2.6}\end{exercise}
 
 \begin{sol}
     Since $|x| = |y| = 2$, then $x = x\inv$ and $y = y\inv$. Then
     \[tx = (xy)x = x(yx) = x(xy)\inv = x t\inv \qh\]
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.2.7}\end{exercise}
 
 \begin{sol}
     Suppose $a^2 = b^2 = (ab)^n = 1$. The natural choices for $r$ and $s$ are $r = ab$ and $s = a$. Then
@@ -503,7 +503,7 @@
     \[a^2 = s^2 = 1, \quad b^2 = (sr)(sr) = s(r s)r = s(sr\inv)r = (s s) r\inv r = 1, \quad (ab)^n = (s(sr))^n = r^n = 1 \qh\]
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.2.8}\end{exercise}
 
 \begin{sol}
     Let $H = \gen r$ be the cyclic subgroup of $D_{2n}$ generated by $r$. Since $\abs r = n$, then by \hyperref[ex1.1.35]{Exercise 1.1.35}, the distinct elements of $H$ are $1, r, r^2, \dots, r^{n-1}$. It follows that $|H| = n$.
@@ -527,31 +527,31 @@
     6 choices for vertex 1 and 4 adjacent vertices for vertex 2; $6(4) = 24$ symmetries.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.2.12}\end{exercise}
 
 \begin{sol}
     20 choices for vertex 1 and 3 adjacent vertices for vertex 2; $20(3) = 60$ symmetries.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.2.13}\end{exercise}
 
 \begin{sol}
     12 choices for vertex 1 and 5 adjacent vertices for vertex 2; $12(5) = 60$ symmetries.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.2.14}\end{exercise}
 
 \begin{sol}
     Any integer is of the form $n1$, so $\z = \gen 1$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.2.15}\end{exercise}
 
 \begin{sol}
     Each element of $\intmod$ is of the form $k\bar 1$ for $0 \leq k < n$. Then $\intmod = \gen{\bar 1 \mid n\bar 1 = \bar 0}$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.2.16}\end{exercise}
 
 \begin{sol}
     Let $D_4$ have the usual presentation $\gen{r, s \mid r^2 = s^2 = 1, rs = sr\inv}$. Since $r^2 = 1$, then $r = r\inv$, hence $rs = sr\inv$ is equivalent to $rs = sr$. Let $x_1 = r$ and $y_1 = s$. Then $x_1^2 = r^2 = 1$ and $y_1^2 = s^2 = 1$. Suppose $rs = sr$. Then
@@ -563,7 +563,7 @@
 
 \newpage
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.2.17}\end{exercise}
 
 \begin{solalph}
     \item If $n = 3k$, then
@@ -582,7 +582,7 @@
     so that $X_{2n} = {1, y}$ where $y^2 = 1$. It follows that $|X_{2n}| = 2$.
 \end{solalph}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.2.18}\end{exercise}
 
 \begin{solalph}
     \item $v^3 = 1 \implies v^2 = v\inv$.
@@ -616,7 +616,7 @@
     \end{align*}
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.3.3}\end{exercise}
 
 \begin{sol}
     Note that the order of a cycle decomposition is the $\lcm$ of the orders of each of the cycles, and that the order of an $m$-cycle is $m$. Then the orders are the following (the first number will be for Exercise 1, and the second for Exercise 2):
@@ -684,7 +684,7 @@
     \end{array}$$
 \end{solalph}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.3.5}\end{exercise}
 
 \begin{sol}
     There are cycles of lengths 5, 2, 3, and 2. Then the order is $\lcm(5, 2, 3, 2) = 30$.
@@ -702,7 +702,7 @@
     See \hyperref[ex1.3.4]{Exercise 1.3.4}.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.3.8}\end{exercise}
 
 \begin{sol}
     For each $n \in \zp$, consider the permutation $\sigma_n$ defined by
@@ -712,7 +712,7 @@
     is infinite, so $S_\Omega$ is infinite as well.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.3.9}\end{exercise}
 
 \begin{sol}
     We will compute the explicit powers for the first problem, notice a pattern with the integers that produce a 12-cycle, and apply that pattern to the other problems.
@@ -744,7 +744,7 @@
 
 \newpage
 
-\begin{specialexercise}\end{specialexercise}
+\begin{specialexercise}\label{ex1.3.11}\end{specialexercise}
 
 \begin{solitem}
     \item [\rightimp] Suppose $\sigma^i$ is an $m$-cycle, and assume, by way of contradiction, that $(m, i) = d > 1$. Then there exist $a, b \in \zp$ such that $ad = i$ and $bd = m$. Since $|\sigma^i| = m$ because it is an $m$-cycle, then
@@ -768,16 +768,17 @@
 
 \newpage
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.3.13}\end{exercise}
 
 \begin{solitem}
     \item [\rightimp] Let $\sigma \in S_n$ such that $\abs\sigma = 2$. Perform cycle decomposition on $\sigma$ to obtain a product of disjoint cycles. Let $(a_1\ a_2\ \ldots\ a_m)$ be one of the cycles. Since $\sigma \neq 1$, then $\sigma(a_1) = a_2$ and $\sigma^2(a_1) = a_3$. However, $\sigma^2 = 1$, so $\sigma^2(a_1) = a_1$ so that $a_1 = a_3$. Then $m \leq 2$, and the cycle is $(a_1\ a_2)$ so that any cycle in the cycle decomposition of $\sigma$ is of length 2.
     \item [\leftimp] Suppose $\sigma$'s cycle decomposition is a product of commuting 2-cycles $(a_1\ b_1)(a_2\ b_2) \ldots (a_k\ b_k)$. Since each 2-cycle has order 2, and the 2-cycles commute, then $\sigma^2 = \id$. Because $\sigma \neq \id$, then $\abs\sigma = 2$.
 \end{solitem}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.3.14}\end{exercise}
 
-\begin{sol} \leavevmode
+\begin{sol}
+    \leavevmode
     \begin{ifandonlyif}
         \item [\rightimp] Let $\sigma \in S_n$ such that $\abs\sigma = p$. Perform cycle decomposition on $\sigma$ to obtain a product of disjoint cycles. Let $(a_1\ a_2\ \ldots\ a_m)$ be one of the cycles. Recall from \hyperref[ex1.3.12]{Exercise 1.3.12} (a) that for any $i$, $\sigma^i(a_1) = a_{1 + i}$, where $1 + i$ is replaced by its least residue mod $m$ when $1 + i > m$. Since $\sigma^p = 1$, then $\sigma^p(a_1) = a_1$, so that $a_{1 + p} = a_1$. It follows that $m \mid p$. Since $p$ is prime, then $m = 1$ or $m = p$. However, if $m = 1$, then the cycle is trivial and can be removed from the cycle decomposition. Then every cycle in the cycle decomposition of $\sigma$ has length $p$.
         \item [\leftimp] Suppose $\sigma$'s cycle decomposition is a product of commuting $p$-cycles $\pi_1, \pi_2, \ldots, \pi_k$. For any $1 \leq t < p$, then $\pi_i^t \neq 1$ for all $i$. Then $\sigma^t = \pi_1^t \pi_2^t \ldots \pi_k^t \neq 1$. However, $\sigma^p = (\pi_1^p)(\pi_2^p) \ldots (\pi_k^p) = 1$. Then $\abs\sigma = p$.
@@ -785,7 +786,7 @@
     For a counterexample when $p$ is not prime, consider $\sigma = (1\ 2\ 3)(4\ 5)$ in $S_5$. Then $\abs\sigma = 6$, but the cycle decomposition consists of a 3-cycle and a 2-cycle.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.3.15}\end{exercise}
 
 \begin{sol}
     Let $\sigma \in S_n$ have the cycle decomposition
@@ -799,25 +800,25 @@
     so that $m \mid l$. It follows that $m = l$.
 \end{sol}
 
-\begin{specialexercise}\end{specialexercise}
+\begin{specialexercise}\label{ex1.3.16}\end{specialexercise}
 
 \begin{sol}
     Note that in an $m$-cycle, there are $m$ integers to write. The first integer has $n$ choices, the second $n - 1$ choices. Continuing on, then the $m$-th integer has $n - m + 1$ choices. However, each choice of $m$ integers has $m$ equivalent representations (such as $(1\ 2\ 3\ 4)$ being equivalent to $(2\ 3\ 4\ 1)$ by shifting each integer to the left one place). Then take the product $n(n - 1)(n - 2) \ldots (n - m + 1)$ and divide by $m$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.3.17}\end{exercise}
 
 \begin{sol}
     The first 2-cycle has $n(n - 1)/2$ choices, and the second 2-cycle has $(n - 2)(n - 3)/2$ choices. Moreover, there are 2 representations for the same set of 2-cycles, so multiply the above quantities and divide by 2 to obtain $n(n - 1)(n - 2)(n - 3)/8$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.3.18}\end{exercise}
 
 \begin{sol}
     $S_5$ contains elements of order 1 through 5. Moreover, we can have a 2 and 3-cycle together whose lcm is 6. Then $n = 1, 2, 3, 4, 5, 6$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.3.19}\end{exercise}
 
 \begin{sol}
     We have $n$ from 1 to 7. We can have 2 and 5-cycles and 3 and 4-cycles. Then $n = 10$ and 12.
@@ -833,7 +834,7 @@
 
 \subsection{Matrix Groups}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.4.1}\end{exercise}
 
 \begin{sol}
     Recall that $\f_2 = \{0, 1\}$. Moreover, consider
@@ -872,7 +873,7 @@
     \]
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.4.2}\end{exercise}
 
 \begin{sol}
     By direct calcuation, we obtain the following:
@@ -953,7 +954,7 @@
     Since the two products are not equal, then $\gl_2(\f_2)$ is non-abelian.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.4.4}\end{exercise}
 
 \begin{sol}
     Since $n$ is not prime, it must be composite. Then there exist $a, b \in \zp$ such that $1 < a, b < n$ and $n = ab$. Moreover, $(a, n) \neq 1$ since $a \mid n$. Then $a$ has no multiplicative inverse in $\intmod$, so $\intmod$ is not a field.
@@ -961,7 +962,7 @@
 
 \newpage
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.4.5}\end{exercise}
 
 \begin{solitem}
     \item [\rightimp] We proceed by contrapositive. Suppose $F$ has an infinite number of elements. Consider the set of matrices
@@ -970,13 +971,13 @@
     \item [\leftimp] Suppose $F$ has a finite number of elements, say $q$. Then each entry of a matrix in $\gl_n(F)$ has $q$ choices, and there are $n^2$ entries in total. Then the total number of matrices with entries from $F$ is $q^{n^2}$. Since $\gl_n(F)$ is a subset of these matrices, then $\gl_n(F)$ is finite.
 \end{solitem}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.4.6}\end{exercise}
 
 \begin{sol}
     See the right-to-left implication in the previous exercise.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.4.7}\end{exercise}
 
 \begin{sol}
     Observe that the total number of $2 \times 2$ matrices over $\f_p$ is $p^4$ since each of the 4 entries has $p$ choices. Next, we count the number of non-invertible matrices. Using the given fact that a $2 \times 2$ matrix is not invertible if and only if one row is a multiple of the other, we may view a $2 \times 2$ matrix as the matrix $\begin{pmatrix} r_1 \\ r_2 \end{pmatrix}^T$ where $r_1$ and $r_2$ are the first and second rows respectively. Thus, this matrix is not invertible if and only if $r_2 = \alpha r_1$ for some $\alpha \in \f_p$. We have two cases:
@@ -987,7 +988,7 @@
     Then the total number of non-invertible matrices is $p^2 + p^3 - p = p^3 + p^2 - p$. Subtracting this from the total number of matrices, we obtain $|\gl_2(\f_p)| = p^4 - (p^3 + p^2 - p) = p^4 - p^3 - p^2 + p$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.4.8}\end{exercise}
 
 \begin{sol}
     Note that for any field $F$, the field $\f_2 = \set{0, 1}$ is a subset of $F$. We proceed with the proof over $\f_2$, which will imply the result for any field $F$.
@@ -1022,7 +1023,7 @@
     since $A_0B_0 \neq B_0A_0$ by the inductive hypothesis. Thus, $\gl_{n + 1}(\f_2)$ is non-abelian. By induction, $\gl_n(\f_2)$ is non-abelian for all $n \geq 2$, which implies that $\gl_n(F)$ is non-abelian for any field $F$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.4.9}\end{exercise}
 
 \begin{sol}
     \begin{align*}
@@ -1090,7 +1091,7 @@
     \end{align*}
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.4.10}\end{exercise}
 
 \begin{solalph}
     \item 
@@ -1301,7 +1302,7 @@
 
 \subsection{The Quaternion Group}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.5.1}\end{exercise}
 
 \begin{sol}
     \[\begin{array}{c|c|c|c|c|c|c|c|c}
@@ -1311,7 +1312,7 @@
     \end{array}\]
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.5.2}\end{exercise}
 
 \begin{sol}
     $S_3$:
@@ -1364,7 +1365,7 @@
 
 \subsection{Homomorphisms and Isomorphisms}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.6.1}\end{exercise}
 
 \begin{solalph}
     \item We proceed by induction on $n$. For $n = 1$, the result holds. Suppose it holds for some $n \in \zp$. Then for $n + 1$, we have
@@ -1395,7 +1396,7 @@
 
 \newpage
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.6.3}\end{exercise}
 
 \begin{sol}
     Since $\phi$ is bijective, then $\phi\inv$ exists and is also an isomorphism. 
@@ -1410,37 +1411,37 @@
     To see what conditions are sufficient for the homomorphism to imply that its codomain is abelian if its domain is abelian, let $\phi : G \to H$ be a homomorphism. Then for $h_1, h_2 \in H$, then see by the previous proof that if there exists $g_1, g_2 \in G$ such that $h_1 = \phi(g_1)$ and $h_2 = \phi(g_2)$, then $H$ is abelian whenever $G$ is abelian. Thus, it suffices to ensure that such $g_1$ and $g_2$ always exist, which is true if $\phi$ is surjective. Hence, we may deduce that to ensure that if $G$ is abelian, then so is $H$, it suffices to require that $\phi$ is surjective.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.6.4}\end{exercise}
 
 \begin{sol}
     Note that $i \in C \nz$ has order 4, but there is no element in $\r \nz$ that has order 4.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.6.5}\end{exercise}
 
 \begin{sol}
     Since $\r$ is uncountable while $\q$ is countable, there cannot exist a bijection between the two groups, hence they cannot be isomorphic.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.6.6}\end{exercise}
 
 \begin{sol}
     For every $n \in \z$, there exists no $x \in \z$ such that $nx = 0$. However, for every $q \in \q$ of the form $1/k$ for some $k \in \z$ with $k \neq 0$, we have $kq = 0$. Thus, there cannot exist a bijection between the two groups that preserves addition, hence they cannot be isomorphic.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.6.7}\end{exercise}
 
 \begin{sol}
     $D_8$ has only 1 element of order 4, while $Q_8$ has 3 elements of order 4.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.6.8}\end{exercise}
 
 \begin{sol}
     If $n \neq m$, then $n! \neq m!$ so that $|S_n| \neq |S_m|$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.6.9}\end{exercise}
 
 \begin{sol}
     $D_{24}$ has elements of order 12 (e.g. $r$) but $S_4$ has no elements of order 12, since every element of $S_4$ is either a 2-cycle, 3-cycle, 4-cycle, or a combination of 2-cycles.
@@ -1466,7 +1467,7 @@
 
 \newpage
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.6.11}\end{exercise}
 
 \begin{sol}
     Consider the mapping
@@ -1476,7 +1477,7 @@
     so that $\phi$ is a homomorphism. Moreover, suppose $(a_1, b_1), (a_2, b_2) \in A \times B$ are such that $\phi(a_1, b_1) = \phi(a_2, b_2)$. Then $(b_1, a_1) = (b_2, a_2)$ so that $a_1 = a_2$ and $b_1 = b_2$. Hence, $\phi$ is injective. Finally, for any $(b, a) \in B \times A$, then $\phi(a, b) = (b, a)$ so that $\phi$ is surjective. Therefore, $\phi$ is an isomorphism and $A \times B \cong B \times A$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.6.12}\end{exercise}
 
 \begin{sol}
     Consider the mapping
@@ -1518,7 +1519,7 @@
     \end{ifandonlyif}
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.6.15}\end{exercise}
 
 \begin{sol}
     Let $(x_1, y_1), (x_2, y_2) \in \r^2$. Then
@@ -1527,7 +1528,7 @@
     \[\ker(\pi) = \{(0, y) \mid y \in \r\} \qh\]
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.6.16}\end{exercise}
 
 \begin{sol}
     For any $(a_1, b_1), (a_2, b_2) \in G$, we have
@@ -1551,7 +1552,7 @@
     so that $\phi$ is a homomorphism.
 \end{solitem}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.6.18}\end{exercise}
 
 \begin{solitem}
     \item [\rightimp] Suppose $\phi$ is a homomorphism. Then for $g, h \in G$, we have
@@ -1562,7 +1563,7 @@
     so that $\phi$ is a homomorphism.
 \end{solitem}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.6.19}\end{exercise}
 
 \begin{sol}
     Recall that the polar form of a complex number is $z = r(\cos\theta + i\sin\theta) = re^{i\theta}$, where $r$ is the modulus and $\theta = \arg(z)$ is the argument. By definition, every $z \in G$ has modulus $r = 1$ so that every element of $G$ is of the form $e^{i\theta}$. Moreover, $z \in G$ implies that $z^n = 1$ for some $n \in \zp$. Using the polar representation of $1 = e^{2\pi im}$ for some $m \in \z$, then we have $e^{in\theta} = e^{2\pi im}$. This implies that $\theta = 2\pi m/n$, and we can reformulate $G$ as the following:
@@ -1576,7 +1577,7 @@
     Since $k > 1$, then $\ker\phi$ contains more than just the identity element, so that $\phi$ is not injective by \hyperref[ex1.6.14]{Exercise 1.6.14}. Hence, $\phi$ is not an isomorphism.
 \end{sol}
 
-\begin{specialexercise}\end{specialexercise}
+\begin{specialexercise}\label{ex1.6.20}\end{specialexercise}
 
 \begin{sol}
     Since function composition is associative, then it is also associative on $\aut(G)$. By the proof in \hyperref[ex1.6.10]{Exercise 1.6.10}, the composition of two bijections is a bijection. We now show that the composition of two isomorphisms is an isomorphism. Let $\phi, \psi \in \aut(G)$. Then for any $g_1, g_2 \in G$, we have
@@ -1594,7 +1595,7 @@
     so that $\phi$ is a homomorphism. Moreover, suppose $q_1, q_2 \in \q$ are such that $\phi(q_1) = \phi(q_2)$. Then $kq_1 = kq_2$, and since $k \neq 0$, then $q_1 = q_2$. Hence, $\phi$ is injective. Finally, for any $q \in \q$, we have $\phi(q/k) = k(q/k) = q$ so that $\phi$ is surjective. Therefore, $\phi$ is an automorphism of $\q$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.6.22}\end{exercise}
 
 \begin{sol}
     Let $\phi : A \to A$ be defined by $\phi(a) = a^k$ for all $a \in A$. For any $a_1, a_2 \in A$, we have
@@ -1604,7 +1605,7 @@
 
 \newpage
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.6.23}\end{exercise}
 
 \begin{sol}
     To show that every $g \in G$ is of the form $x\inv \sigma(x)$ for some $x \in G$, we must show that the map
@@ -1620,7 +1621,7 @@
     Since $\sigma$ is injective, then $gh = hg$ and $G$ is abelian.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.6.24}\end{exercise}
 
 \begin{sol}
     To show that $G$ is isomorphic to $D_{2n}$, we first need to produce an element $t \in G$ of order $n$ along with an element $x \in G$ of order 2 such that $xt = t\inv x$. The clear choice is to let $t = xy$ and keep $x$ as is. Note that $|t| = |xy| = n$ by assumption, and $|x| = 2$ by assumption. Moreover,
@@ -1632,7 +1633,7 @@
     extends to an isomorphism from $D_{2n}$ onto $G$. Therefore, $G \cong D_{2n}$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.6.25}\end{exercise}
 
 \begin{solalph}
     \item Let $\r^2$ be generated by the standard basis vectors $\b e_1 = (1 \quad 0)^T$ and $\b e_2 = (0 \quad 1)^T$. Let $T$ denote the linear transformation which rotates the $x,y$-plane about the origin in a counterclockwise direction by $\theta$ radians. Then
@@ -1698,7 +1699,7 @@
     Therefore, the only element in $\ker\phi$ is the identity element of $D_{2n}$, so that $\phi$ is injective.
 \end{solalph}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.6.26}\end{exercise}
 
 \begin{sol}
     It is easy to see that
@@ -1746,7 +1747,7 @@
 
 \subsection{Group Actions}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.7.1}\end{exercise}
 
 \begin{sol}
     Let $g, h \in F\unt$ and $f \in F$. Then
@@ -1754,7 +1755,7 @@
     where the associativity of multiplication in $F$ was used to conclude that $g(hf) = (gh)f$. Moreover, $1 \cdot f = 1f = f$ where $1$ is the multiplicative identity in $F$. Therefore, the group action axioms are satisfied and $F\unt$ acts on $F$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.7.2}\end{exercise}
 
 \begin{sol}
     Let $z, w \in \z$ and $a \in \z$. Then
@@ -1762,7 +1763,7 @@
     Moreover, $0 \cdot a = 0 + a = a$ so that the group action axioms are satisfied and $\z$ acts on itself.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.7.3}\end{exercise}
 
 \begin{sol}
     Let $r, s \in \r$ and $(x, y) \in \r^2$. Then
@@ -1770,7 +1771,7 @@
     Moreover, $0 \cdot (x, y) = (x + 0, y) = (x, y)$ so that the group action axioms are satisfied and $\r$ acts on $\r^2$.
 \end{sol}
 
-\begin{specialexercise}\end{specialexercise}
+\begin{specialexercise}\label{ex1.7.4}\end{specialexercise}
 
 \begin{solalph}
     \item Suppose $g, h$ are in the kernel of the action. Then for any $a \in A$, we have
@@ -1785,13 +1786,13 @@
     so that $g\inv \in G_a$. Therefore, $G_a$ is a subgroup of $G$.
 \end{solalph}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.7.5}\end{exercise}
 
 \begin{sol}
     Let $K$ denote the kernel of the action, and let $K'$ denote $\ker\phi$, where $\phi : G \to S_A$ is the permutation representation corresponding to the action. Suppose $g \in K$. Then $g \cdot a = a$ for every $a \in A$, hence $\phi(g)$ is the identity permutation in $S_A$ and $g \in K'$. Conversely, suppose $g \in K'$. Then $\phi(g)$ is the identity permutation in $S_A$, so that for every $a \in A$, we have $\phi(g)(a) = a$. But $\phi(g)(a) = g \cdot a$ by definition of the permutation representation, so that $g \cdot a = a$ for every $a \in A$ and $g \in K$. Therefore, $K = K'$.
 \end{sol}
 
-\begin{specialexercise}\end{specialexercise}
+\begin{specialexercise}\label{ex1.7.6}\end{specialexercise}
 
 \begin{solitem}
     \item [\rightimp] Suppose $G$ acts faithfully on $A$. Let $g$ be in the kernel of the action. Then for every $a \in A$, we have $g \cdot a = a$. Since the action is faithful, then $g$ must be the identity element of $G$. Hence, the kernel of the action is the set consisting only of the identity.
@@ -1800,13 +1801,13 @@
     so that $h\inv g$ is in the kernel of the action. By assumption, then $h\inv g$ is the identity element of $G$, and $g = h$. Therefore, the action is faithful.
 \end{solitem}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.7.7}\end{exercise}
 
 \begin{sol}
     Let $V$ be a vector space over a field $F$. Let $F\unt$ act on $V$ by $r \cdot v = rv$ for all $r \in F\unt$ and $v \in V$. Suppose $r \in F\unt$ is in the kernel of the action. Then for every $v \in V$, we have $r \cdot v = v$, so that $rv = v$. Since $V$ is a vector space, then it contains the nonzero vector $v = 1$. Hence, $r(1) = 1$ so that $r = 1$. Therefore, the kernel of the action is the set consisting only of the identity, and by the previous exercise, the action is faithful.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.7.8}\end{exercise}
 
 \begin{solalph}
     \item Let $\sigma, \tau \in S_A$. Then for any cardinality $k$ subset $\{x_1, \ldots, x_k\}$ of $A$, we have
@@ -1831,13 +1832,13 @@
     \]
 \end{solalph}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.7.9}\end{exercise}
 
 \begin{sol}
     The work is similar as above, except there are 12 2-tuples as $(1, 2) \neq (2, 1)$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.7.10}\end{exercise}
 
 \begin{solalph}
     \item If $k = \abs A$, then any subset $S$ of $A$ with cardinality $k$ is equal to $A$. Then any $\sigma \in S_n$ will fix $S$, so the action is not faithful.
@@ -1846,7 +1847,7 @@
     \item Let $\sigma \in S_n$ be a non-identity permutation. Then there exists some $a \in A$ such that $\sigma(a) \neq a$. Consider the ordered $k$-tuple $T = (a, x_2, x_3, \ldots, x_k)$ where $x_2, x_3, \ldots, x_k$ are distinct elements of $A$ different from $a$ and $\sigma(a)$. Then $\sigma(T) = (\sigma(a), \sigma(x_2), \sigma(x_3), \ldots, \sigma(x_k)) \neq T$ because the first element is different. Hence, no non-identity permutation fixes every ordered $k$-tuple of elements of $A$. Therefore, the action is faithful for all $1 \leq k \leq \abs A$.
 \end{solalph}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.7.11}\end{exercise}
 
 \begin{sol}
     Let $\phi : D_8 \to S_4$ be the permutation representation of the action of $D_8$ on the vertices of a square $\{1, 2, 3, 4\}$, where the vertices are labeled in order around the square starting in the top left corner, then going clockwise. Then the cycle decompositions are as follows:
@@ -1877,13 +1878,13 @@
     Therefore, the kernel of this action is $\set{1, r^{n/2}}$. In particular, the kernel for $n = 2$ is the whole group $D_4$ since there is only one pair of opposite vertices.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.7.13}\end{exercise}
 
 \begin{sol}
     If $g$ is in the kernel of the left regular action of $G$ on itself, then $g \cdot 1 = 1$ in particular. Then $g1 = 1$, implying that $g = 1$. Then the kernel of the left regular action is trivial.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.7.14}\end{exercise}
 
 \begin{sol}
     Since $G$ is non-abelian, there exists $g, h \in G$ such that $gh \neq hg$. Assume, by way of contradiction, that the above maps do satisfy the axioms of a left group action. Then for any $a \in A$, we have
@@ -1891,7 +1892,7 @@
     On the other hand, $(gh) \cdot a = a(gh)$. Since $gh \neq hg$, then $a(hg) \neq a(gh)$ for some $a \in A$. This contradicts the assumption that the above maps satisfy the axioms of a left group action. Therefore, the maps do not satisfy the axioms of a left group action.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.7.15}\end{exercise}
 
 \begin{sol}
     Let $g, h \in G$. Then for any $a \in A$, we ahve
@@ -1899,7 +1900,7 @@
     Moreover, $1 \cdot a = a1\inv = a1 = a$. Then the maps define a left group action.
 \end{sol}
 
-\begin{specialexercise}\end{specialexercise}
+\begin{specialexercise}\label{ex1.7.16}\end{specialexercise}
 
 \begin{sol}
     Let $g, h \in G$. Then for any $a \in A$, we have
@@ -1955,7 +1956,7 @@
     To see that $\phi$ is injective, suppose $\phi(\alpha)$ is the identity permutation in $S_4$ for some $\alpha \in G$. Then for every vertex $i \in A$, we have $\phi(\alpha)(i) = i$, so that $\alpha(i) = i$. Since a rigid motion that fixes all vertices must be the identity rigid motion, then $\alpha$ is the identity element of $G$. Therefore, $\phi$ is injective and $G$ is isomorphic to a subgroup of $S_4$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.7.21}\end{exercise}
 
 \begin{sol}
     Recall that $|G| = 24$ from \hyperref[ex1.2.10]{Exercise 1.2.10}. Let $G$ be the group of rigid motions of a cube, and let $A = \set{a_1, a_2, a_3, a_4}$ be the set of pairs of opposite vertices of the cube. Then each $\alpha \in G$ sends some pair of opposite vertices to another pair of opposite vertices so that $G$ acts on $A$.
@@ -1965,7 +1966,7 @@
     Since $|G| = 24 = |S_4|$, it follows that $\phi$ is surjective as well, hence $G \cong S_4$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.7.22}\end{exercise}
 
 \begin{sol}
     Let $G$ be the group of rigid motions of an octahedron. Let $A = \set{f_1, f_2, f_3, f_4}$ be the set of pairs of opposite faces of the octahedron. Then each $\alpha \in G$ sends some pair of opposite faces to another pair of opposite faces so that $G$ acts on $A$.
@@ -1975,7 +1976,7 @@
     Therefore, $G$ is isomorphic to a subgroup of $S_4$. From \hyperref[ex1.2.11]{Exercise 1.2.11}, we know that $|G| = 24$, hence $G \cong S_4$. From the previous exercise, we know that the group of rigid motions of a cube is also isomorphic to $S_4$, so the groups of rigid motions of a cube and of an octahedron are isomorphic.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex1.7.23}\end{exercise}
 
 \begin{sol}
     The group of rigid motions of a cube has 24 elements, while permutations of the set of three pairs of opposing faces has 6 elements, so the action cannot be faithful as no homomorphism can be injective between finite groups of different sizes (if there was some injective homomorphism, it would imply bijectivity between the two groups of different cardinality, which is impossible).

@@ -4,7 +4,7 @@
 
 \subsection{Basics}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex0.1.1}\end{exercise}
 
 \begin{sol}
     Note that the 1st matrix is $M$ itself so that it belongs to $\bb$, since $MX = XM = M^2$. Further note that the 3rd, 5th, and 6th matrices are the zero, identity, and exchange matrices respectively. Then the 3rd and 5th belong to $\bb$ while the 6th does not. Then only the remaining matrices to check are the 2nd and 4th matrices. For the 2nd matrix:
@@ -83,7 +83,7 @@
     So that $MX \neq XM$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex0.1.2}\end{exercise}
 
 \begin{sol}
     We calculate the following:
@@ -140,13 +140,13 @@
     \end{align*}
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex0.1.3}\end{exercise}
 
 \begin{sol}
     Using $PQ$, proceed as we did above with $M(PQ)$. Rewriting the entries will result in $(MP)Q$. Since $P \in \bb$, then we have $(PM)Q$. We rewrite entries again to result in $P(MQ)$. Because $Q \in \bb$, we have $P(QM)$, and a final rewrite results in $(PQ)M$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex0.1.4}\end{exercise}
 
 \begin{sol}
     Let $X$ be the matrix described above. Note that
@@ -195,14 +195,14 @@
     \end{pmatrix}\,\right|\, p, q \in \r} \qh\]
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex0.1.5}\end{exercise}
 
 \begin{solalph}
     \item No, because $1/2 = 2/4$, but $f(1/2) = 1$ and $f(2/4) = 2$.
     \item Yes; suppose $a/b = c/d$. Then $ad = bc$, or that $a^2d^2 = b^2c^2$. Then $a^2/b^2 = c^2/d^2$, or $f(a/b) = f(c/d)$. 
 \end{solalph}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex0.1.6}\end{exercise}
 
 \begin{sol}
     No. Note that $1=1.000\ldots = 0.999\ldots$, but $f(1.000\ldots) = 1$ and $f(0.999\ldots) = 9$.
@@ -210,7 +210,7 @@
 
 \newpage
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex0.1.7}\end{exercise}
 
 \begin{sol}
     Since $=$ is an equivalence relation on $B$, then $\sim$ is an equivalence relation.
@@ -249,19 +249,19 @@
     \end{subproblems}
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex0.2.2}\end{exercise}
 
 \begin{sol}
     Since $k \mid a$ and $k \mid b$, there exists $x, y \in \z$ such that $a = kx$ and $b = ky$. Then for any $s, t \in \z$, we have $as + bt = kxs + kyt = k(xs + yt)$ which is divisible by $k$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex0.2.3}\end{exercise}
 
 \begin{sol}
     By the Fundamental Theorem of Arithmetic, $n$ has at least two prime factors $a, b$ such that $1 < a, b < n$. Putting $n = ab$, then $n \mid ab$ but $n \nmid a$ and $n \nmid b$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex0.2.4}\end{exercise}
 
 \begin{sol}
     We have
@@ -272,7 +272,7 @@
     \end{align*}
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex0.2.5}\end{exercise}
 
 \begin{sol}
     $$\begin{array}{c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c}
@@ -287,7 +287,7 @@
     \end{array}$$
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex0.2.6}\end{exercise}
 
 \begin{sol}
     Let $S \subseteq \zp$ be nonempty. We proceed by induction that $S$ has a minimal element. Assume, by way of contradiction, that $S$ has no minimal element, and let $S'$ be the set of elements that are not in $S$. Since the minimal element of $\zp$ is 0, then $0 \not\in S$ so that $0 \in S'$. Now for some $k \in \zp$, suppose every integer $j$ such that $0 \leq j \leq k$ is in $S'$. Then $k + 1 \not\in S$, since if it were, then it would be the minimal element of $S$ (as every integer less than or equal to $k$ is in $S'$). Thus, $k + 1 \in S'$. By induction, every integer in $\zp$ is in $S'$, contradicting that $S$ is nonempty. Thus, $S$ has a minimal element.
@@ -295,7 +295,7 @@
     To prove uniqueness of the minimal element, suppose $S$ has two minimal elements $x$ and $y$. Then by definition of minimality, $x \leq y$ and $y \leq x$, so that $x = y$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex0.2.7}\end{exercise}
 
 \begin{sol}
     Assume, by way of contradiction, that there exist nonzero integers $a$ and $b$ such that $a^2 = pb^2$. Without loss of generality, we may assume that $a$ and $b$ have no common factors (otherwise, we could divide them both by their greatest common divisor). Then $p \mid a^2$, so that $p \mid a$. Then there exists some integer $k$ such that $a = pk$. We then have
@@ -337,7 +337,7 @@
 
 \np
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex0.2.10}\end{exercise}
 
 \begin{sol}
     Fix $N \in \zp$. Consider $n \in \zp$ such that $\phi(n) = N$. By the Fundamental Theorem of Arithmetic, we may express $n$ as a product of primes $p_1, p_2, \ldots, p_k$ such that $p_1 < p_2 < \cdots < p_k$. Moreover, we have exponents $\alpha_1, \alpha_2, \ldots, \alpha_k$ for each prime. Using the identity that $\phi(p^\alpha) = p^{\alpha - 1}(p - 1)$ for any prime $p$ and integer $\alpha \geq 1$, then
@@ -347,7 +347,7 @@
     To see that $\phi$ tends to infinity as $n$ tends to infinity, assume, by way of contradiction, that $\phi$ does not tend to infinity as $n$ tends to infinity. Then there exists $M \in \zp$ such that $\phi(n) \leq M$ for infinitely many $n$. However, there are only finitely many $n$ such that $\phi(n) \leq K$ for all $K \leq M$ by the first part of this exercise, contradicting our assumption. Thus, $\phi$ tends to infinity as $n$ tends to infinity.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex0.2.11}\end{exercise}
 
 \begin{sol}
     By the Fundamental Theorem of Arithmetic, we may express $n$ as a product of primes $p_1, p_2, \ldots, p_k$ such that $p_1 < p_2 < \cdots < p_k$. Moreover, we have exponents $\alpha_1, \alpha_2, \ldots, \alpha_k$ for each prime. Since $d$ is a divisor of $n$, we may express $d$ as $p_1^{\beta_1} p_2^{\beta_2} \ldots p_k^{\beta_k}$ where $0 \leq \beta_i \leq \alpha_i$ for all $1 \leq i \leq k$. Using the identity that $\phi(p^\alpha) = p^{\alpha - 1}(p - 1)$ for any prime $p$ and integer $\alpha \geq 1$, then 
@@ -359,7 +359,7 @@
 
 \subsection{\texorpdfstring{$\intmod$: The Integers Modulo $n$}{Z/nZ: The Integers Modulo n}}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex0.3.1}\end{exercise}
 
 \begin{sol}
     \begin{align*}
@@ -385,13 +385,13 @@
     \end{align*}
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex0.3.2}\end{exercise}
 
 \begin{sol}
     Let $a \in \z$. By the Division Algorithm, there exists unique integers $q$ and $r$ such that $a = nq + r$ where $0 \leq r < n$. Then $a \equiv r \bmod n$, so that $a \in \bar r$. Since $0 \leq r < n$, then $\bar r$ is one of $\bar 0, \bar 1, \ldots, \bar{n - 1}$. Thus, every equivalence class in $\intmod$ is one of $\bar 0, \bar 1, \ldots, \bar{n - 1}$. Moreover, these equivalence classes are distinct since if $\bar i = \bar j$ for some $0 \leq i, j < n$, then $i \equiv j \bmod n$, so that $n \mid (i - j)$. However, since $-n < i - j < n$, then $i - j = 0$, or $i = j$. Thus, the distinct equivalence classes in $\intmod$ are precisely $\bar 0, \bar 1, \ldots, \bar{n - 1}$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex0.3.3}\end{exercise}
 
 \begin{sol}
     Using the note, then
@@ -402,7 +402,7 @@
     \end{align*}
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex0.3.4}\end{exercise}
 
 \begin{sol}
     Note the following:
@@ -419,7 +419,7 @@
     Hence the remainder when dividing $37^{100}$ by $29$ is $23$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex0.3.5}\end{exercise}
 
 \begin{sol}
     Recall that we take a number mod 100 to find the last two digits. Note that $9^4 \equiv 61 \bmod 100$, and $9^3 \equiv 29 \bmod 100$. Then 
@@ -455,7 +455,7 @@
     In any of the sums, there is no remainder of $3$ when dividing by $4$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex0.3.8}\end{exercise}
 
 \begin{sol}
     We consider the equation in mod 4. By \hyperref[ex0.3.7]{Exercise 0.3.7}, the left side of the equation can only be $0, 1$, or $2 \bmod 4$. However, the right side is $3c^2$, which is either $0 \bmod 4$ or $3 \bmod 4$ since $c^2$ is either $0 \bmod 4$ or $1 \bmod 4$ by \hyperref[ex0.3.6]{Exercise 0.3.6}. Thus, both sides must be $0 \bmod 4$, so that $4 \mid a^2 + b^2$ and $4 \mid 3c^2$.
@@ -465,7 +465,7 @@
     However, this contradicts our assumption that $a, b,$ and $c$ are nonzero integers, since we have found a smaller set of integers $a_0, b_0,$ and $c_0$ that satisfy the same equation. Iterating this process leads to a contradiction, so there are no nonzero integers $a, b,$ and $c$ such that $a^2 + b^2 = 3c^2$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex0.3.9}\end{exercise}
 
 \begin{sol}
     Let $a$ be an odd integer. Then there exists some integer $k$ such that $a = 2k + 1$. Then
@@ -473,7 +473,7 @@
     Since one of $k$ or $k + 1$ is even, then $2 \mid k(k + 1)$, hence $8 \mid 4k(k + 1)$. Thus, $a^2 \equiv 1 \bmod 8$.
 \end{sol}
 
-\begin{specialexercise}\end{specialexercise}
+\begin{specialexercise}\label{ex0.3.10}\end{specialexercise}
 
 \begin{sol}
     Recall that $\phi(n)$ is defined as the number of integers $a$ such that $1 \leq a \leq n$, and $(a, n) = 1$. Hence, to prove that the number of elements in $\units$ is $\phi(n)$, it suffices to prove that $\bar a \in \units$ if and only if $(a, n) = 1$.
@@ -483,7 +483,7 @@
     \end{ifandonlyif}
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex0.3.11}\end{exercise}
 
 \begin{sol}
     Since $\bar a, \bar b \in \units$, then there exist $\bar c, \bar d \in \units$ such that $\bar a \cdot \bar c = \bar 1$ and $\bar b \cdot \bar d = \bar 1$. Then
@@ -493,7 +493,7 @@
 
 \newpage
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex0.3.12}\end{exercise}
 
 \begin{sol}
     Since $(a, n) = d > 1$, then there exist integers $x$ and $y$ such that $ax + ny = d$. Let $b = n/d$. Then
@@ -501,19 +501,19 @@
     so that such a $b$ exists, since $a/d, n/d \in \z$. Moreover, if there existed some integer $c$ such that $ac \equiv 1 \bmod n$, then we would have $(ac)b = (ab)c \equiv b \bmod n$. This contradicts that $ab \equiv 0 \bmod n$, so such a $c$ cannot exist.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex0.3.13}\end{exercise}
 
 \begin{sol}
     Since $(a, n) = 1$, there exists $c, x \in \z$ such that $ac + nx = 1$. Then $ac \equiv 1 \bmod n$.
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex0.3.14}\end{exercise}
 
 \begin{sol}
     The previous two exercises show that $a$ and $n$ are relatively prime if and only if there exists $b$ such that $ab \equiv 1 \bmod n$, which is exactly the proposition. For $n = 12$, the elements $1, 5, 7, 11$ are relatively prime to $12$, so that $\units[11] = \{\bar 1, \bar 5, \bar 7, \bar{11}\} $ whose inverses are $\bar 1, \bar 7, \bar 5, \bar{11}$ respectively. 
 \end{sol}
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex0.3.15}\end{exercise}
 
 \begin{sol}
     To proceed with these exercises, we will need to use the Euclidean Algorithm to find $(a, n)$, then use the series of quotients and remainders to express $1$ as a $\z$-linear combination of $a$ and $n$ in order to find the inverse. In particular, we will obtain a combination in the form of $ax + ny = 1$. Then $ax \equiv 1 \bmod n$ so that the inverse of $a$ is $x$. Refer to \hyperref[ex0.2.1]{Exercise 0.2.1} to see how we applied the Euclidean Algorithm.
@@ -527,7 +527,7 @@
 
 \newpage
 
-\begin{exercise}\end{exercise}
+\begin{exercise}\label{ex0.3.16}\end{exercise}
 
 \begin{breakablealgorithm}
     \begin{algorithmic}[1]
