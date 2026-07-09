@@ -1596,14 +1596,14 @@
 
 \begin{sol}
 	\leavevmode
-	\begin{ifandonlyif}
+	\begin{itemize}
 		\item[\rightimp] Suppose $U$ is conjugate to $W$ in $G$. Then there exists $g \in G$ such that $gUg\inv = W$, or $g\inv Wg = U$. Taking some $p \in P$ and some $gpg\inv \in gPg\inv$, then
 		\[gpg\inv W gp\inv g\inv = gpUp\inv g\inv = gUg\inv = W\]
 		where $pUp\inv = U$ since $U \nsub P$.
 
 		Since $gPg\inv$ is a $p$-group, and $W \nsub P$, then $P \leq N_G(W)$. Hence, $P \in \syl_p(N_G(W))$. By the conjugacy part of Sylow's Theorem, there exists some $n \in N_G(W)$ such that $nPn\inv = gPg\inv$. Then $n\inv g \in N_G(P)$ since $n\inv gPg\inv gn\inv = P$, so that $n\inv gUg\inv n = n\inv Wn = W$. Therefore, $U$ is conjugate to $W$ in $N_G(P)$.
 		\item[\leftimp] If $U$ is conjugate to $W$ in $N_G(P)$, then there exists some $n \in N_G(P)$ such that $nUn\inv = W$. Since $N_G(P) \leq G$, then $U$ is conjugate to $W$ in $G$ as well because $n \in G$.
-	\end{ifandonlyif}
+	\end{itemize}
 \end{sol}
 
 \newpage

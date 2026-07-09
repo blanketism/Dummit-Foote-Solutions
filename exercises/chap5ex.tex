@@ -275,10 +275,10 @@
 
 \begin{sol}
     \leavevmode
-    \begin{ifandonlyif}
+    \begin{itemize}
         \item[\rightimp] Let $g = (g_1, g_2, \ldots, g_t) \in G$ have order $m$. Then $m = \lcm(|g_1|, |g_2|, \ldots, |g_t|)$, so $|g_i| \mid m$ for all $i$. Since $G$ is of type $(n_1, n_2, \ldots, n_t)$, we have $|g_i| \mid n_i$ for all $i$, so $m$ divides $\lcm(n_1, n_2, \ldots, n_t) = n_1$.
         \item[\leftimp] If $m \mid n_1$, then there exists an element of order $m$ in the cyclic subgroup of order $n_1$.
-    \end{ifandonlyif}
+    \end{itemize}
     Since $G$ contains an element of order $n_1$, the exponent of $G$ is at least $n_1$. On the other hand, if $g \in G$, then $|g| \mid n_1$, so the exponent of $G$ divides $n_1$. Thus, the exponent of $G$ is exactly $n_1$.
 \end{sol}
 
