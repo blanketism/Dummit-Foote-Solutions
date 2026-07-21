@@ -81,11 +81,11 @@
 \end{sol}
 
 \begin{sol}{1.4.4}
-    Since $n$ is not prime, it must be composite. Then there exist $a, b \in \zp$ such that $1 < a, b < n$ and $n = ab$. Moreover, $(a, n) \neq 1$ since $a \mid n$. Then $a$ has no multiplicative inverse in $\intmod$, so $\intmod$ is not a field.
+    If $n = 1$, then $\intmod[1] = \set{\bar 0}$ is not a field, since $\units[1] = \varnothing$, contradicting that $\units[1]$ should be a group. Otherwise, suppose $n \geq 2$ and is composite. Then there exist $a, b \in \zp$ such that $1 < a, b < n$ and $n = ab$. Moreover, $(a, n) \neq 1$ since $a \mid n$. By \exref{0.3.12}, there does not exist $c \in \z$ such that $ac \equiv 1 \bmod n$. Hence, $\intmod$ is not a field.
 \end{sol}
 
 \begin{solitem}{1.4.5}
-    \item [\rightimp] If $\gl_n(F)$ is finite, the subset $\set{\alpha I \mid \alpha\in F}$ must also be finite, which implies that $F$ has a finite number of elements.
+    \item [\rightimp] If $\gl_n(F)$ is finite, the subset $\set{\alpha I \mid \alpha\in F\unt}$ must also be finite, which implies that $F$ has a finite number of elements.
     \item [\leftimp] Suppose $|F| = q$. Then an $n \times n$ matrix over $F$ has $q^{n^2}$ possible entries. Since $\gl_n(F)$ is a subset of the set of all $n \times n$ matrices over $F$, it follows that $\gl_n(F)$ is finite.
 \end{solitem}
 
@@ -152,7 +152,7 @@
         0 & 1/c
     \end{pmatrix}\]
     \item Since $G$ is closed under inverses and matrix multiplication, the result follows.
-    \item Let $H = \{A \in G \mid a = c\}$. Then
+    \item Let $H = \set{A \in G \mid a = c}$. Then
     \[
     \begin{pmatrix}
         a_1 & b_1 \\
@@ -194,10 +194,42 @@
         0 & 1 & f + c \\
         0 & 0 & 1
     \end{pmatrix} \in H(F)\]
-    It is trivial to exhibit non-commutative matrices, hence $H(F)$ is non-Abelian.
+    Consider the matrices
+    \[X =
+    \begin{pmatrix}
+        1 & 1 & 1 \\
+        0 & 1 & 0 \\
+        0 & 0 & 1
+    \end{pmatrix}, \quad
+    Y =
+    \begin{pmatrix}
+        1 & 0 & 0 \\
+        0 & 1 & 1 \\
+        0 & 0 & 1
+    \end{pmatrix} \in H(F).\]
+    Then
+    \[XY =
+    \begin{pmatrix}
+        1 & 1 & 1 \\
+        0 & 1 & 1 \\
+        0 & 0 & 1
+    \end{pmatrix} \neq
+    \begin{pmatrix}
+        1 & 1 & 0 \\
+        0 & 1 & 1 \\
+        0 & 0 & 1
+    \end{pmatrix} = YX,\]
+    so that $H(F)$ is non-Abelian.
     \item From part (a), we know $G$ is closed under matrix multiplication. For ease of notation, represent a matrix as a tuple: $X = (a, b, c)$ and $Y = (d, e, f)$. Then we may represent matrix multiplication in $H(F)$ as
     \[(a, b, c)(d, e, f) = (a + d, af + b + e, c + f)\]
-    Now we want to find $(x, y, z)$ such that $(a, b, c)(x, y, z) = (0, 0, 0)$. Then $(a + x, az + b + y, c + z) = (0, 0, 0)$ implies $x = -a$, $y = -b + ac$, and $z = -c$. It follows that $X\inv = (-a, -b + ac, -c)$.
+    Now we want to find $(x, y, z)$ such that $(a, b, c)(x, y, z) = (0, 0, 0)$. Then $(a + x, az + b + y, c + z) = (0, 0, 0)$ implies $x = -a$, $y = -b + ac$, and $z = -c$. It follows that
+    \[X\inv = 
+    \begin{pmatrix}
+        1 & -a & -b + ac \\
+        0 & 1 & -c \\
+        0 & 0 & 1
+    \end{pmatrix} = (-a, -b + ac, -c)\]
+    so that $H(F)$ is closed under inverses.
     \item For some $(a, b, c) \in H(F)$, we know that there are $|F|$ choices for each of $a, b, c$. Then $|H(F)| = |F|^3$. Now let $(a, b, c), (d, e, f), (g, h, i) \in H(F)$. Then we have
     \begin{align*}
         ((a, b, c)(d, e, f))(g, h, i) & = (a + d, af + b + e, c + f)(g, h, i) \\

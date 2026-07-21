@@ -28,11 +28,23 @@
 \end{sol}
 
 \begin{sol}{0.3.4}
-    Modding $37^{100}$ by 29 results in 23.
+    Consider the following calculations mod 29, where we note that $37 \equiv 8 \bmod 29$:
+    \begin{align*}
+        8^2 \bmod 29 & \equiv 6 & 8^{16} \bmod 29 & \equiv 23 \\
+        8^4 \bmod 29 & \equiv 7 & 8^{32} \bmod 29 & \equiv 7 \\
+        8^8 \bmod 29 & \equiv 20 & 8^{64} \bmod 29 & \equiv 20
+    \end{align*}
+    Then $8^{100} \equiv 8^{64} \cdot 8^{32} \cdot 8^4 \equiv 20 \cdot 7 \cdot 7 \equiv 23 \bmod 29$.
 \end{sol}
 
 \begin{sol}{0.3.5}
-    Modding $9^{1500}$ by 100 results in 1.
+    Doing repeated squaring, we have
+    \begin{align*}
+        9^2 \bmod 100 & \equiv 81 & 9^{16} \bmod 100 & \equiv 61 \\
+        9^4 \bmod 100 & \equiv 61 & 9^{32} \bmod 100 & \equiv 21 \\
+        9^8 \bmod 100 & \equiv 21 & 9^{64} \bmod 100 & \equiv 41
+    \end{align*}
+    Observe that $9^{64} \equiv 9^4 \equiv 61 \bmod 100$. Then $9^{60} \equiv 1 \bmod 100$, so that $9^{1500} \equiv 9^{25 \cdot 60} \equiv 1^{25} \equiv 1 \bmod 100$. Thus, the last two digits of $9^{1500}$ are $01$.
 \end{sol}
 
 \begin{sol}{0.3.6}
@@ -82,7 +94,7 @@
 \end{sol}
 
 \begin{sol}{0.3.12}
-    Let $(a, n) = d > 1$. Then $a/d, n/d \in \z$ and $1 \leq a/d < n/d$. Put $b = n/d$, so that $1 \leq b < n$ and
+    Let $(a, n) = d > 1$. Then $a/d, n/d \in \z$. Put $b = n/d$, so that $1 \leq b < n$ and
     \[ab = a(n/d) = (a/d)n \equiv 0 \bmod n.\]
     If there existed some $c \in \z$ such that $ac \equiv 1 \bmod n$, then $(ac)b \equiv b \bmod n$. However, $ab \equiv 0 \bmod n$, so that $0 \equiv b \bmod n$, which is impossible since $1 \leq b < n$.
 \end{sol}
@@ -92,7 +104,7 @@
 \end{sol}
 
 \begin{sol}{0.3.14}
-    The previous two exercises show that $a$ and $n$ are relatively prime if and only if there exists $b$ such that $ab \equiv 1 \bmod n$, which is exactly the proposition. For $n = 12$, the elements $1, 5, 7, 11$ are relatively prime to $12$, so that $\units[12] = \{\bar 1, \bar 5, \bar 7, \bar{11}\} $ whose inverses are $\bar 1, \bar 7, \bar 5, \bar{11}$ respectively. 
+    The previous two exercises show that $a$ and $n$ are relatively prime if and only if there exists $b$ such that $ab \equiv 1 \bmod n$, which is exactly the proposition. For $n = 12$, the elements $1, 5, 7, 11$ are relatively prime to $12$, so that $\units[12] = \set{\bar 1, \bar 5, \bar 7, \bar{11}} $ whose inverses are $\bar 1, \bar 5, \bar 7, \bar{11}$ respectively. 
 \end{sol}
 
 \begin{sol}{0.3.15}
