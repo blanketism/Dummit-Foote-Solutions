@@ -13,7 +13,7 @@
 \end{sol}
 
 \begin{sol}{2.3.2}
-    For some $x \in G$ where $\abs x = \abs G = n$, then Proposition 2.2 says that $1, x, x^2, \ldots, x^{n - 1}$ are all distinct elements of $G$. Since $G$ has $n$ elements only, it follows that these are the elements of $G$, hence $G = \gen x$. Moreover, this is not true if $G$ is infinite, since $\abs{\z} = \abs 2 = \infty$, but $\gen 2$ generates only the even integers.
+    For some $x \in G$ where $\abs x = \abs G = n$, then Proposition 2.2 says that $1, x, x^2, \ldots, x^{n - 1}$ are all distinct elements of $G$. Since $G$ has $n$ elements only, it follows that these are the elements of $G$, hence $G = \gen x$. Moreover, this is not true if $G$ is infinite, since $\abs{\z} = \abs 2 = \infty$, but $\gen 2$ is a proper subgroup of $\z$.
 \end{sol}
 
 \begin{sol}{2.3.3}
@@ -22,7 +22,7 @@
 \end{sol}
 
 \begin{sol}{2.3.4}
-    Note that $202 = 2 \cdot 101$, which are both prime numbers. Then its generators is every number between 1 and 202, except 101 and even numbers.
+    Note that $202 = 2 \cdot 101$, which are both prime numbers. Then every number between 1 and 202 except 101 and even numbers is a generator of $\intmod[202]$.
 \end{sol}
 
 \begin{sol}{2.3.5}
@@ -37,9 +37,9 @@
 \begin{sol}{2.3.6}
     We know $\gen{\bar 1} = \intmod[48] = \set{\bar 0, \bar 1, \bar 2, \ldots, \bar{46}, \bar{47}}$. The proper subgroups are:
     \begin{align*}
-        \bar 2 & = \set{\bar 0, \bar 2, \ldots, \bar{44}, \bar{46}} & \bar 6 & = \set{\bar 0, \bar 6, \ldots, \bar{36}, \bar{42}} & \bar{16} & = \set{\bar 0, \bar{16}, \bar{32}} \\
-        \bar 3 & = \set{\bar 0, \bar 3, \ldots, \bar{42}, \bar{45}} & \bar 8 & = \set{\bar 0, \bar 8, \bar{16}, \bar{24}, \bar{32}, \bar{40}} & \bar{24} & = \set{\bar 0, \bar{24}} \\
-        \bar 4 & = \set{\bar 0, \bar 4, \ldots, \bar{40}, \bar{44}} & \bar{12} & = \set{\bar 0, \bar{12}, \bar{24}, \bar{36}} & \bar{0} & = \set{\bar 0}
+        \gen{\bar 2} & = \set{\bar 0, \bar 2, \ldots, \bar{44}, \bar{46}} & \gen{\bar 6} & = \set{\bar 0, \bar 6, \ldots, \bar{36}, \bar{42}} & \gen{\bar{16}} & = \set{\bar 0, \bar{16}, \bar{32}} \\
+        \gen{\bar 3} & = \set{\bar 0, \bar 3, \ldots, \bar{42}, \bar{45}} & \gen{\bar 8} & = \set{\bar 0, \bar 8, \bar{16}, \bar{24}, \bar{32}, \bar{40}} & \gen{\bar{24}} & = \set{\bar 0, \bar{24}} \\
+        \gen{\bar 4} & = \set{\bar 0, \bar 4, \ldots, \bar{40}, \bar{44}} & \gen{\bar{12}} & = \set{\bar 0, \bar{12}, \bar{24}, \bar{36}} & \gen{\bar{0}} & = \set{\bar 0}
     \end{align*}
     Moreover, the subgroup inclusions are clear from applying the fact that $\gen{\bar a} \leq \gen{\bar b}$ if and only if $b \mid a$.
 \end{sol}
@@ -55,15 +55,15 @@
 \begin{sol}{2.3.9}
     Suppose $\bar r, \bar s \in \intmod[48]$ such that $\bar r = \bar s$. Then $r \equiv s \bmod 48$. If $\psi_a$ is well-defined, then
     \[\psi_a(\bar r) = \psi_a(r \cdot \bar 1) = x^{a r} = x^{a s} = \psi_a(s \cdot \bar 1) = \psi_a(\bar s)\]
-    so that $x^{a (r - s)} = 1$. By $\abs x = 36, $ we know $36 \mid a(r - s)$. Since $48 \mid (r -s)$, then there exists $k$ such that $36 \mid 48ak$, or $3 \mid 4ak$. Since $k$ is arbitrary, this must hold for all integers $k$. Hence, $3 \mid a$.
+    so that $x^{a (r - s)} = 1$ whenever $48 \mid (r - s)$. This occurs if and only if $36 \mid a(r - s)$ whenever $48 \mid (r - s)$. Since $(36, 48) = 12$, then $36/12 = 3 \mid a$. Hence, $\psi_a$ is well-defined if and only if $3 \mid a$.
 
-    $\psi_a$ can never be surjective, since that would imply $(a, 36) = 1$.
+    Surjectivity requires that $x^a$ generates $Z_{36}$. By Proposition 2.5, this occurs if and only if $(a, 36) = 1$. But if $3 \mid a$, then $(a, 36) \geq 3$, so that $\psi_a$ is never surjective.
 \end{sol}
 
 \begin{sol}{2.3.10}
     By Proposition 2.5, we have $\abs{\bar 1} = 54$. Since $(54, 30) = 6$, then $|\bar{30}| = 9$. Then $\bar{30} = \bar 6$, hence
     \[\gen{\bar{30}} = \set{\bar 0, \bar 6, \bar{12}, \bar{18}, \bar{24}, \bar{30}, \bar{36}, \bar{42}, \bar{48}}.\]
-    Moreover, the orders of each $\bar x \in \bar{30}$ is just $54/(54, x)$.
+    Moreover, the orders of each $\bar x \in \gen{\bar{30}}$ is just $54/(54, x)$.
 \end{sol}
 
 \begin{sol}{2.3.11}
@@ -74,14 +74,14 @@
         \gen{r^2} & = \set{1, r^2} \\
         \gen{sr^k} & = \set{1, sr^k}
     \end{align*}
-    Moreover, a proper subgroup that is not cyclic is $\gen{r^2, s} = \{1, r^2, s, sr^2\}$.
+    Moreover, a proper subgroup that is not cyclic is $\gen{r^2, s} = \set{1, r^2, s, sr^2}$.
 \end{sol}
 
 \begin{solenum}{2.3.12}
     \item Put $Z_2 = \gen x$. Then $Z_2 \times Z_2 = \set{(1, 1), (1, x), (x, 1), (x, x)}$.
     No element generates all four elements, hence $Z_2 \times Z_2$ is not cyclic.
-    \item If $(a, b)$ generates $Z_2 \times \z$, then it must be one of the forms $(1, \pm 1)$ or $(x, \pm 1)$, since $\gen{\pm 1} = \z$. But $(1, \pm 1)$ generates elements whose first component is only 1. If we consider $(x, \pm 1)$, then this also doesn't generate $Z_2 \times \z$ since $(1, 1) \not\in \gen{(x, \pm 1)}$.
-    \item The only candidates for generators of $\z \times \z$ is $(\pm 1, \pm 1)$. But any subgroup generated by $(\pm 1, \pm 1)$ contain elements that differ only in sign as $(x, y) \not\in \gen{(\pm 1, \pm 1)}$ when $\abs x \neq \abs y$.
+    \item If $(a, b)$ generates $Z_2 \times \z$, then it must be one of the forms $(1, \pm 1)$ or $(x, \pm 1)$, since $\gen{\pm 1} = \z$. But $(1, \pm 1)$ generates elements whose first component is only 1. If we consider $(x, \pm 1)$, then this also doesn't generate $Z_2 \times \z$ since $(1, 1) \notin \gen{(x, \pm 1)}$.
+    \item The only candidates for generators of $\z \times \z$ is $(\pm 1, \pm 1)$. But any subgroup generated by $(\pm 1, \pm 1)$ contain elements that differ only in sign as $(x, y) \notin \gen{(\pm 1, \pm 1)}$ when $\abs x \neq \abs y$.
 \end{solenum}
 
 \begin{solenum}{2.3.13}
@@ -106,7 +106,7 @@
 \begin{sol}{2.3.16}
     Let $\ell$ be the least common multiple of $m$ and $n$. Then there exist $a, b \in \z$ such that $\ell = am = bn$. Then
     \[(xy)^\ell = x^\ell y^\ell = x^{bn}y^{am} = 1 \cdot 1 = 1\]
-    so that by Proposition 2.3, then $|xy|$ divides $\ell$. Moreover, this is not true if $x$ and $y$ do not commute. If we consider $r, s \in D_8$, then $\abs r = 4$ and $\abs s = 2$, but $\abs{rs} = 2$ which 4 does not divide. Moreover, consider $rs, s \in D_8$. Then $\abs{rs} = 2$ and $\abs s = 2$, but $\abs{rss} = \abs r = 4 \neq \lcm(2, 2)$.
+    so that by Proposition 2.3, then $|xy|$ divides $\ell$. Moreover, this is not true if $x$ and $y$ do not commute. If we consider $x = rs$ and $y = s$ in $D_8$, then $|xy| = |rss| = 4$, but $\lcm(|x|, |y|) = \lcm(2, 2)$. Moreover, consider $x = y = r^2 \in D_8$. Then $\abs x = \abs y = 2$, but $\abs{xy} = \abs{r^4} = 1 \neq \lcm(2, 2) = 2$.
 \end{sol}
 
 \begin{sol}{2.3.17}
@@ -130,8 +130,8 @@
 \end{sol}
 
 \begin{sol}!{2.3.21}
-    By the Binomial Theorem, then
-    \[(1 + p)^{p^{n - 1}} = \sum_{k = 0}^{p^{n - 1}} \binom{p^{n - 1}}k p^k = 1 + p^n + \sum_{k = 2}^{p^{n - 1} - 2} \binom{p^{n - 1}}k p^k.\]
+    By the binomial theorem,
+    \[(1 + p)^{p^{n - 1}} = \sum_{k = 0}^{p^{n - 1}} \binom{p^{n - 1}}k p^k = 1 + p^n + \sum_{k = 2}^{p^{n - 1}} \binom{p^{n - 1}}k p^k.\]
     Observe that for $k \geq 2$, the binomial coefficient is
     \[\binom{p^{n - 1}}{k} = \frac{p^{n - 1}(p^{n - 1} - 1) \cdots (p^{n - 1} - k + 1)}{k!}\]
     \begin{lemma}{$k!$ contains at most $p^{k - 1}$ as a factor.}
@@ -179,8 +179,8 @@
 \begin{solenum}!{2.3.26}
     \item 
     \begin{itemize}
-        \item [\rightimp] Suppose $\sigma_a \in \aut(Z_n)$, and let $d = (n, a)$. Assume, by way of contradiction, that $d \neq 1$. Then there are $s, t \in \z$ such that $n = ds$ and $a = dt$. Let $Z_n = \gen x$. Then
-        \[\sigma_a(x^s) = x^{as} = x^{dts} = x^{ns} = 1\]
+        \item [\rightimp] Suppose $\sigma_a \in \aut(Z_n)$, and let $d = (n, a)$. Assume, by way of contradiction, that $d \neq 1$. Then there are $s, t \in \z$ such that $n = ds$ and $a = dt$, so that $as = dts = nt$. Let $Z_n = \gen x$. Then
+        \[\sigma_a(x^s) = x^{as} = x^{nt} = (x^n)^t = 1\]
         If $x^s \neq 1$, then $\ker\sigma_a$ would be non-trivial, contradicting that $\sigma_a$ is an automorphism. Hence, $x^s = 1$, and since $\abs x = n$ and $n \mid s$, then $s = n$ so that $d = 1$.
         \item [\leftimp] Suppose that $(a, n) = 1$. By the previous exercise, then $\sigma_a$ is a surjective map. Since $Z_n$ is finite, then $\sigma_a$ is also bijective. Moreover,
         \[\sigma_a(xy) = (xy)^a = x^ay^a = \sigma_a(x)\sigma_a(y)\]
