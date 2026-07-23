@@ -11,8 +11,8 @@
     Since $\gen B$ is the smallest subgroup of $G$ that contains $B$, and $A \subseteq B$, then $A \subseteq \gen B$.
 	Since $\gen A$ is the smallest subgroup of $G$ that contains $A$, then $\gen A \subseteq \gen B$, so that $\gen A \leq \gen B$.
 
-    Take $G = \z$ with $A = \set 1$ and $B = \set{1, 2}$.
-	Then $A \subseteq B$ with $A \ne B$, but $\gen A = \gen B = \z$.
+    Take $G = \zbb$ with $A = \set 1$ and $B = \set{1, 2}$.
+	Then $A \subseteq B$ with $A \ne B$, but $\gen A = \gen B = \zbb$.
 \end{sol}
 
 \begin{sol}{2.4.3}
@@ -71,7 +71,7 @@
 \end{sol}
 
 \begin{sol}{2.4.9}
-    Consider the 12 distinct matrices in $\speclin_2(\f_3)$ along with $I_2$:
+    Consider the 12 distinct matrices in $\splin_2(\fbb_3)$ along with $I_2$:
     \begin{align*}
         A & = 
         \begin{pmatrix}
@@ -145,7 +145,7 @@
         1 & 0
         \end{pmatrix}
     \end{align*}
-    Since $|\gen{A, B}| > 12$ and $\gen{A, B} \leq \speclin_2(\f_3)$ which has order 24, we must have $\gen{A, B} = \speclin_2(\f_3)$.
+    Since $|\gen{A, B}| > 12$ and $\gen{A, B} \leq \splin_2(\fbb_3)$ which has order 24, we must have $\gen{A, B} = \splin_2(\fbb_3)$.
 \end{sol}
 
 \begin{sol}{2.4.10}
@@ -176,14 +176,14 @@
 
 \begin{sol}{2.4.11}
     Recall that $Q_8$ and $S_4$ both have 6 elements of order 4.
-	However, no two elements in $Q_8$ can generate the entirety of $\speclin_2(\f_3)$ since $\abs{Q_8} = 8$, while $S_4 = \gen{(1\ 2\ 3\ 4), (1\ 2\ 4\ 3)}$, hence they cannot be isomorphic.
+	However, no two elements in $Q_8$ can generate the entirety of $\splin_2(\fbb_3)$ since $\abs{Q_8} = 8$, while $S_4 = \gen{(1\ 2\ 3\ 4), (1\ 2\ 4\ 3)}$, hence they cannot be isomorphic.
 \end{sol}
 
 \begin{sol}{2.4.12}
-    Let $\ut_3(\f_2)$ denote the upper triangular matrices in $\gl_3(\f_2)$.
+    Let $\ut_3(\fbb_2)$ denote the upper triangular matrices in $\gl_3(\fbb_2)$.
 	Note each matrix has 1's on the diagonal, and the 3 entries above the diagonal can each be either 0 or 1.
-	Therefore, there are $2^3 = 8$ such matrices, so $\abs{\ut_3(\f_2)} = 8$.
-	Using the notation from \exref{1.4.11}, we must find $X, Y \in \ut_3(\f_2)$ such that $X^4 = Y^2 = I_3$ and $XY = YX^3$.
+	Therefore, there are $2^3 = 8$ such matrices, so $\abs{\ut_3(\fbb_2)} = 8$.
+	Using the notation from \exref{1.4.11}, we must find $X, Y \in \ut_3(\fbb_2)$ such that $X^4 = Y^2 = I_3$ and $XY = YX^3$.
 
     From \exref{1.4.11} (d), pick out elements of order 4 and 2, namely $X = (1, 0, 1)$ and $Y = (1, 0, 0)$.
 	The first set of relations are easily verified, while the relation $XY = YX^3$ can be checked by direct computation:
@@ -191,19 +191,19 @@
     	XY = (1, 0, 1)(1, 0, 0) = (0, 0, 1) = (1, 0, 0)(1, 1, 1) = YX^3.
     \]
     Moreover, $Y \notin \gen X$, so $\gen{X, Y}$ has more than 4 elements.
-	Since $\ut_3(\f_2)$ has 8 elements, it follows that $\gen{X, Y} = \ut_3(\f_2)$, and thus $\ut_3(\f_2) \cong D_8$.
+	Since $\ut_3(\fbb_2)$ has 8 elements, it follows that $\gen{X, Y} = \ut_3(\fbb_2)$, and thus $\ut_3(\fbb_2) \cong D_8$.
 \end{sol}
 
 \begin{sol}{2.4.13}
-    Let $P$ be the set in question and $\q_+\unt$ be the multiplicative group of positive rationals.
-	Since $\gen P \leq \q_+\unt$, then $(1 / p)\inv = p \in \gen P$, so $p^k \in \gen P$ for $k \in \z$.
-	Then for any $q \in \q_+\unt$ with $q = m/n$ for $m, n \in \zp$, we may write $m$ and $n$ as products of primes.
-	Then $m/n = q \in \gen P$, hence $\q_+\unt \leq \gen P$.
+    Let $P$ be the set in question and $\qbb_+\unt$ be the multiplicative group of positive rationals.
+	Since $\gen P \leq \qbb_+\unt$, then $(1 / p)\inv = p \in \gen P$, so $p^k \in \gen P$ for $k \in \zbb$.
+	Then for any $q \in \qbb_+\unt$ with $q = m/n$ for $m, n \in \zp$, we may write $m$ and $n$ as products of primes.
+	Then $m/n = q \in \gen P$, hence $\qbb_+\unt \leq \gen P$.
 \end{sol}
 
 \begin{solenum}!{2.4.14}
     \item Since $G$ is finite and generates itself, then $G = \gen G$. 
-    \item $\z = \gen 1$.
+    \item $\zbb = \gen 1$.
     \item Let $H = \gen A$, where
     \[
     	A = \set*{\frac{p_1}{q_1}, \frac{p_2}{q_2}, \ldots, \frac{p_n}{q_n}}
@@ -211,9 +211,9 @@
     where $(p_i, q_i) = 1$ for all $1 \leq i \leq n$.
 	Then every element $h \in H$ is of the form
     \[
-    	h = \sum_{i = 1}^n a_i\frac{p_i}{q_i}, \quad a_i \in \z
+    	h = \sum_{i = 1}^n a_i\frac{p_i}{q_i}, \quad a_i \in \zbb
     \]
-    since $\q$ is Abelian.
+    since $\qbb$ is Abelian.
 	Define the quantities
     \[
     	k = \prod_{i = 1}^n q_i, \quad k_j = k/q_j
@@ -223,12 +223,12 @@
     \[
     	h = \frac 1k \sum_{i = 1}^n a_ip_ik_i
     \]
-    so that $h \in \gen{1/k}$, which is a cyclic subgroup of $\q$.
+    so that $h \in \gen{1/k}$, which is a cyclic subgroup of $\qbb$.
 	Then $H \leq \gen{1/k}$, hence it is cyclic.
-    \item Suppose $\q$ was finitely generated.
-	Then $\q = \gen{p/q}$ where $(p, q) = 1$, by the previous part.
-	Let $r \in \z$ such that $r$ does not divide $q$.
-	Then there is some $n \in \z$ such that
+    \item Suppose $\qbb$ was finitely generated.
+	Then $\qbb = \gen{p/q}$ where $(p, q) = 1$, by the previous part.
+	Let $r \in \zbb$ such that $r$ does not divide $q$.
+	Then there is some $n \in \zbb$ such that
     \[
     	n \frac pq = \frac 1r
     \]
@@ -241,8 +241,8 @@
     \[
     	A = \set*{\left. \frac 1{2^k} \right| k \in \zp \cup \set 0}
     \]
-    where $\gen A \leq \q$.
-	Note that $\gen A < \q$ since $1/3 \notin \gen A$.
+    where $\gen A \leq \qbb$.
+	Note that $\gen A < \qbb$ since $1/3 \notin \gen A$.
 	Moreover, if $\gen A = \gen{p/q}$, then $q = 2^m$ since every element of $A$ has a power of 2.
 	Then $1/2^{m + 1} \notin \gen{p/q}$, but $1/2^{m + 1} \in \gen A$, hence $\gen A$ cannot be cyclic.
 \end{sol}
@@ -280,24 +280,24 @@
 \end{solenum}
 
 \begin{solenum}!{2.4.17}
-    \item Let $\cc \subseteq \ss$ be a chain.
+    \item Let $\ccal \subseteq \scal$ be a chain.
 	Put
     \[
-    	H = \bigcup_{K \in \cc}K
+    	H = \bigcup_{K \in \ccal}K
     \]
-    Since at least one subgroup is in $\cc$ and subgroups are nonempty, then $\cc$ is nonempty.
+    Since at least one subgroup is in $\ccal$ and subgroups are nonempty, then $\ccal$ is nonempty.
 	Suppose $g, h \in H$.
-	Then $g \in K_1$ and $h \in K_2$ for some $K_1, K_2 \in \cc$ such that $K_1 \leq K_2$ or $K_2 \leq K_1$, or both.
+	Then $g \in K_1$ and $h \in K_2$ for some $K_1, K_2 \in \ccal$ such that $K_1 \leq K_2$ or $K_2 \leq K_1$, or both.
 	Without loss of generality, suppose $K_1 \leq K_2$.
 	Then $g \in K_2$ as well so that $gh\inv \in K_2 \subseteq H$.
 	Then $H \leq G$.
     \item If $H$ was not a proper subgroup, then $H$ must contain all generators $g_i$.
 	Associate each generator with a (not necessarily distinct) subgroup $K_i$ so that $g_i \in K_i$ for every $1 \leq i \leq n$.
-	Since $\cc$ is a chain, then we may order the subgroups such that $K_j \leq K_{j + 1}$ for all $1 \leq j \leq n - 1$.
-	It follows that $K_n$ contains every generator $g_i$ so that $K_n = G$, contradicting that $\cc$ is a chain of proper subgroups of $G$. 
-    \item Because $G$ is non-trivial, then $\set 1 \in \ss$ so that $\ss$ is nonempty.
-	Moreover, $H \in \ss$ by the previous part, and for any $K \in \cc$, we have $K \leq H$ so that $H$ is an upper bound for $\cc$.
-	Then every chain in $\ss$ has an upper bound, so by Zorn's Lemma, $\ss$ must have a maximal element.
+	Since $\ccal$ is a chain, then we may order the subgroups such that $K_j \leq K_{j + 1}$ for all $1 \leq j \leq n - 1$.
+	It follows that $K_n$ contains every generator $g_i$ so that $K_n = G$, contradicting that $\ccal$ is a chain of proper subgroups of $G$. 
+    \item Because $G$ is non-trivial, then $\set 1 \in \scal$ so that $\scal$ is nonempty.
+	Moreover, $H \in \scal$ by the previous part, and for any $K \in \ccal$, we have $K \leq H$ so that $H$ is an upper bound for $\ccal$.
+	Then every chain in $\scal$ has an upper bound, so by Zorn's Lemma, $\scal$ must have a maximal element.
 \end{solenum}
 
 \begin{solenum}{2.4.18}
@@ -349,8 +349,8 @@
 \end{solenum}
 
 \begin{solenum}!{2.4.19}
-    \item Suppose $p/q \in \q$.
-	Then $(p/qn)n = p/q$, where $p/qn \in \q$.
+    \item Suppose $p/q \in \qbb$.
+	Then $(p/qn)n = p/q$, where $p/qn \in \qbb$.
     \item Let $G$ be finite Abelian with $|G| = n$.
 	For some non-trivial $g \in G$, we have $g^n = 1$.
 	If $G$ was divisible, then there would be some $x \in G$ such that $x^n = g$.
