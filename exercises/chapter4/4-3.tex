@@ -44,7 +44,7 @@
 		\item Let $Z_2 = \gen x$.
 		The conjugacy classes $\kcal_1$ and $\kcal_x$ of $Z_2$ have sizes 1 and 1 respectively.
 		For $S_3$, the partitions of 3 are 3 1-cycles, 2-cycle and 1-cycle, and a 3-cycle with representatives $1$, $(1\ 2)$, and $(1\ 2\ 3)$ respectively.
-		Since $C_{S_3}((1\ 2)) = \gen{(1\ 2)}$ and $C_{S_3}((1\ 2\ 3)) = \gen{(1\ 2\ 3)}$, then the conjugacy classes $\kcal_1$, $\kcal_{(1\ 2)}$, and $\kcal_{(1\ 2\ 3)}$ of $S_3$ have sizes 1, 3, and 2 respectively.
+		Since $C_{S_3}((1\ 2)) = \gen{(1\ 2)}$ and $C_{S_3}((1\ 2\ 3)) = \gen{(1\ 2\ 3)}$, the conjugacy classes $\kcal_1$, $\kcal_{(1\ 2)}$, and $\kcal_{(1\ 2\ 3)}$ of $S_3$ have sizes 1, 3, and 2 respectively.
 		Therefore, $Z_2 \times S_3$ has 6 conjugacy classes of size 1, 3, 2, 1, 3, and 2 respectively.
 		\item By the above, $S_3$ has 3 conjugacy classes of sizes 1, 3, and 2 respectively.
 		Then $S_3 \times S_3$ has 9 conjugacy classes with sizes $1, 3, 2, 3, 9, 6, 2, 6,$ and $4$ respectively.
@@ -56,14 +56,14 @@
 
 \begin{sol}{4.3.4}
 	Suppose $x \in gN_G(S)g\inv$, and consider $xgSg\inv x\inv$.
-	Since $x = gng\inv$ for some $n \in N_G(S)$, then we have $gng\inv gSg\inv gn\inv g\inv = g n S n\inv g\inv = g S g\inv$, so that $x \in N_G(gSg\inv)$.
+	Since $x = gng\inv$ for some $n \in N_G(S)$, we have $gng\inv gSg\inv gn\inv g\inv = g n S n\inv g\inv = g S g\inv$, so that $x \in N_G(gSg\inv)$.
 	Conversely, suppose $x \in N_G(gSg\inv)$.
 	Then $xgSg\inv x\inv = gSg\inv$.
 	Letting $n = g\inv x g$, we have $n S n\inv = S$, so $n \in N_G(S)$ and hence $x \in gN_G(S)g\inv$.
 	Therefore, $gN_G(S)g\inv = N_G(gSg\inv)$.
 
 	Suppose $x \in gC_G(S)g\inv$, and consider $xsx\inv$ for some $s \in gSg\inv$.
-	Since $x = gng\inv$ for some $n \in C_G(S)$, then we have $gng\inv s g n\inv g\inv = g n (g\inv s g) n\inv g\inv = g (g\inv s g) g\inv = s$, so that $x \in C_G(gSg\inv)$.
+	Since $x = gng\inv$ for some $n \in C_G(S)$, we have $gng\inv s g n\inv g\inv = g n (g\inv s g) n\inv g\inv = g (g\inv s g) g\inv = s$, so that $x \in C_G(gSg\inv)$.
 	Conversely, suppose $x \in C_G(gSg\inv)$.
 	Then $xsx\inv = s$ for all $s \in gSg\inv$.
 	Letting $n = g\inv x g$, we have $n t n\inv = t$ for all $t \in S$, so $n \in C_G(S)$ and hence $x \in gC_G(S)g\inv$.
@@ -80,7 +80,7 @@
 
 \begin{sol}!{4.3.6}
 	Recall that $Z(G) \leq G$.
-	Since $G$ is non-Abelian, then $Z(G) \neq G$.
+	Since $G$ is non-Abelian, $Z(G) \neq G$.
 	Assume $1 < Z(G) < 15$.
 	By Lagrange's Theorem, $Z(G)$ has order 3 or 5.
 	If $|Z(G)| = 3$, then $|G/Z(G)| = 5$ and $G/Z(G) \cong Z_5$.
@@ -89,7 +89,7 @@
 	Therefore, $Z(G) = 1$.
 
 	Now suppose $g \in G$ is non-identity.
-	Since $\langle g \rangle \leq C_G(g)$, then $|C_G(g)|$ is 3, 5, or 15 by Lagrange's Theorem.
+	Since $\langle g \rangle \leq C_G(g)$, $|C_G(g)|$ is 3, 5, or 15 by Lagrange's Theorem.
 	If $|C_G(g)| = 15$, then $C_G(g) = G$, so $g \in Z(G)$, a contradiction.
 	Therefore, $|C_G(g)|$ is 3 or 5 for all non-identity $g \in G$.
 	By Proposition 4.6, we have $|\kcal_g| = |G : C_G(g)|$, so that $|\kcal_g|$ is 5 or 3 respectively.
@@ -242,9 +242,9 @@
 	One of these classes must be $\set{1}$, the identity element.
 	Let $\kcal$ be the other conjugacy class, and let $g \in \kcal$.
 	By Proposition 4.6, we have $|\kcal| = |G : C_G(g)|$.
-	Since there are only two conjugacy classes, then $|\kcal| = |G| - 1$.
+	Since there are only two conjugacy classes, $|\kcal| = |G| - 1$.
 	Therefore, $|G : C_G(g)| = |G| - 1$, which implies that $|C_G(g)| = |G|/(|G| - 1)$.
-	Since $|C_G(g)|$ is an integer, then $|G| - 1$ divides $|G|$.
+	Since $|C_G(g)|$ is an integer, $|G| - 1$ divides $|G|$.
 	This is only possible if $|G| - 1 = 1$, so that $|G| = 2$.
 	Therefore, the only finite group with exactly two conjugacy classes is the group of order 2, which is isomorphic to $Z_2$.
 \end{sol}
@@ -287,7 +287,7 @@
 	Suppose $a \in F(\tau\sigma\tau\inv)$ so that $\tau\sigma\tau\inv(a) = a$.
 	Then $\sigma(\tau\inv(a)) = \tau\inv(a)$, hence $\tau\inv(a) \in F(\sigma)$.
 	By contrapositive, if $a \in M(\tau\sigma\tau\inv)$, then $\tau\inv(a) \in M(\sigma)$.
-	Since $M(\sigma)$ is finite, then $M(\tau\sigma\tau\inv)$ is finite.
+	Since $M(\sigma)$ is finite, $M(\tau\sigma\tau\inv)$ is finite.
 	Therefore, $\tau\sigma\tau\inv \in D$.
 \end{sol}
 
@@ -332,7 +332,7 @@
 	Now suppose $\kcal \subseteq A_n$ is a conjugacy class of $S_n$ consisting of even permutations.
 	Let $x \in \kcal$.
 	Applying the preceding result with $H = A_n$, we have that $\kcal$ is a union of $k$ conjugacy classes of equal size in $A_n$, where $k = |S_n : A_nC_{S_n}(x)|$.
-	Since $|S_n : A_n| = 2$, then $k$ is either 1 or 2.
+	Since $|S_n : A_n| = 2$, $k$ is either 1 or 2.
 	Therefore, $\kcal$ is either a single conjugacy class under the action of $A_n$ or is a union of two classes of the same size in $A_n$.
 \end{sol}
 
@@ -352,7 +352,7 @@
 \begin{sol}!{4.3.21}
 	\rightimp Suppose $\sigma \in S_n$ does not commute with any odd permutation.
 	Let the cycle decomposition of $\sigma$ be $\sigma = \tau_1\tau_2\cdots\tau_k$, where each $\tau_i$ is a disjoint cycle.
-	Since $\sigma$ commutes with each $\tau_i$, then each $\tau_i$ must be of odd length; otherwise, $\tau_i$ would be an odd permutation commuting with $\sigma$.
+	Since $\sigma$ commutes with each $\tau_i$, each $\tau_i$ must be of odd length; otherwise, $\tau_i$ would be an odd permutation commuting with $\sigma$.
 	Now suppose two cycles $\tau_i$ and $\tau_j$ have the same odd length $m$.
 	Then the product of $m$ transpositions which interchanges the elements of $\tau_i$ and $\tau_j$ is an odd permutation which commutes with $\sigma$, contradicting our assumption.
 	Therefore, all cycles in the cycle decomposition of $\sigma$ must have distinct odd lengths.
@@ -403,7 +403,7 @@
 	Then by the previous exercise, the number of non-identity elements of $G$ contained in conjugates of $M$ is at most $(|M| - 1)|G : M|$.
 	Moreover, $H \leq M$ implies that any conjugate of $H$ is contained in a conjugate of $M$.
 	Therefore, the number of non-identity elements of $G$ contained in conjugates of $H$ is also at most $(|M| - 1)|G : M|$.
-	Since $M$ is a proper subgroup of $G$, then $|G : M| \geq 2$, so that $(|M| - 1)|G : M| < |G| - 1$.
+	Since $M$ is a proper subgroup of $G$, $|G : M| \geq 2$, so that $(|M| - 1)|G : M| < |G| - 1$.
 	Therefore, there exists at least one non-identity element of $G$ that is not contained in any conjugate of $H$, hence
 	\[
 		G \neq \bigcup_{g \in G} gHg\inv. \qh
@@ -514,7 +514,7 @@
 	Then $g^2 \in C_G(x)$.
 	Consider the quotient group $G/C_G(x)$.
 	Since $g^2 \in C_G(x)$, we have $(gC_G(x))^2 = C_G(x)$, so that the order of $gC_G(x)$ in $G/C_G(x)$ is 1 or 2.
-	However, since $G$ has odd order, then $G/C_G(x)$ also has odd order, so the order of $gC_G(x)$ cannot be 2.
+	However, since $G$ has odd order, $G/C_G(x)$ also has odd order, so the order of $gC_G(x)$ cannot be 2.
 	Therefore, the order of $gC_G(x)$ is 1, so that $g \in C_G(x)$.
 	But this implies that $gxg\inv = x$, contradicting our assumption.
 	Therefore, $x$ and $x\inv$ are not conjugate in $G$.
@@ -620,7 +620,7 @@
 	\item If $\sigma_g = \tau_h$, then $gx = xh\inv$ for all $x \in G$.
 	In particular, $x = 1$ implies $g = h\inv$, so that $h = g\inv$.
 	Therefore, $gx = xg\inv$ for all $x \in G$, so that by part (b), $g$ lies in the center of $G$.
-	Since $h = g\inv$, then $h$ also lies in the center of $G$.
+	Since $h = g\inv$, $h$ also lies in the center of $G$.
 	
 	If $g$ and $h$ lie in the center of $G$, then for any $x \in G$, we have $\sigma_g(x) = gx = xg = xh\inv = \tau_h(x)$.
 	Therefore, $\sigma_g = \tau_h$.
