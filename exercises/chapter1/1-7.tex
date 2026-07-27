@@ -90,7 +90,7 @@
 	If $V = \set 0$ is trivial, then $r \cdot 0 = 0$ for all $r \in F\unt$, hence the action is not faithful.
 	Otherwise, let $v \in V$ be nonzero.
 	Then $r \cdot v = v$ implies $(r - 1)v = 0$.
-	Since $v \neq 0$, then $r - 1 = 0$, or $r = 1$.
+	Since $v \neq 0$, $r - 1 = 0$, or $r = 1$.
 	Therefore, the action is faithful.
 \end{sol}
 
@@ -180,7 +180,7 @@
         P_k = \set{k, k + n/2} \quad \text{for } k = 0, \ldots, n/2 - 1.
     \]
     Let $P = \set{P_0, \ldots, P_{n/2 - 1}}$.
-    Since $D_{2n}$ is the set of symmetries of an $n$-gon, then $g \cdot P_i = P_j$ for some $j$ for all $g \in D_{2n}$ and $P_i \in P$.
+    Since $D_{2n}$ is the set of symmetries of an $n$-gon, $g \cdot P_i = P_j$ for some $j$ for all $g \in D_{2n}$ and $P_i \in P$.
     Therefore, $D_{2n}$ acts on $P$.
 
     Suppose $n = 2$.
@@ -202,7 +202,7 @@
     On the other hand, let $sr^k$ be a reflection. Then $sr^k \cdot P_j = P_{(k - j) \bmod n/2}$ for all $j$.
     In particular, $sr^k \cdot P_0 = P_{k \bmod n/2}$, so $sr^k$ does not fix $P_0$ unless $k \equiv 0 \bmod n/2$.
     If $k \equiv 0 \bmod n/2$, then $sr^k \cdot P_1 = P_{(0 - 1) \bmod n/2} = P_{n/2 - 1}$.
-    Since $n/2 \geq 3$, then $n/2 - 1 \neq 1$, so $sr^k$ does not fix $P_1$.
+    Since $n/2 \geq 3$, $n/2 - 1 \neq 1$, so $sr^k$ does not fix $P_1$.
     Hence, no reflection is in the kernel of the action.
     It follows that the kernel of the action is $\set{\id, r^{n/2}}$.
 \end{sol}
@@ -220,7 +220,7 @@
     	g \cdot (h \cdot a) = g \cdot (ah) = (ah)g = a(hg) 
     \]
     On the other hand, $(gh) \cdot a = a(gh)$.
-	Since $gh \neq hg$, then $a(hg) \neq a(gh)$ for some $a \in A$.
+	Since $gh \neq hg$, $a(hg) \neq a(gh)$ for some $a \in A$.
 	Then the maps do not satisfy the axioms of a left group action.
 \end{sol}
 
@@ -285,7 +285,7 @@
 	Therefore, $\phi$ is a bijection and $\abs \ocal = \abs H$.
 
     To deduce Lagrange's Theorem, note by the previous exercise that the orbits of the action of $H$ on $G$ partition $G$.
-	Since each orbit has cardinality $\abs H$, then $\abs G$ is a sum of multiples of $\abs H$.
+	Since each orbit has cardinality $\abs H$, $\abs G$ is a sum of multiples of $\abs H$.
 	Therefore, $\abs H$ divides $\abs G$.
 \end{sol}
 
@@ -299,7 +299,7 @@
     \]
     To see that $\phi$ is injective, suppose $\phi(\alpha)$ is the identity permutation in $S_4$ for some $\alpha \in G$.
 	Then for every vertex $i \in A$, we have $\phi(\alpha)(i) = i$, so that $\alpha(i) = i$.
-	Since a rigid motion that fixes all vertices must be the identity rigid motion, then $\alpha$ is the identity element of $G$.
+	Since a rigid motion that fixes all vertices must be the identity rigid motion, $\alpha$ is the identity element of $G$.
 	Therefore, $\phi$ is injective and $G$ is isomorphic to a subgroup of $S_4$.
 \end{sol}
 
