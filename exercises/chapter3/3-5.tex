@@ -12,49 +12,49 @@
 
 \begin{sol}{3.5.3}
     Inducting on $n$, note that the base case is trivial.
-	Let $T_n = \gen{(i\ i + 1) \mid 1 \leq i \leq n - 1}$.
+	Let $T_n = \gen{\cyc{i i + 1} \mid 1 \leq i \leq n - 1}$.
 	Suppose that $S_n = T_n$ for some $n \geq 1$, and consider some $\sigma \in S_{n + 1}$.
-	Write $\sigma$ as a product of transpositions, and let $(j\ k)$ be a transposition in $\sigma$.
+	Write $\sigma$ as a product of transpositions, and let $\cyc{j k}$ be a transposition in $\sigma$.
 
     There are 2 cases to consider.
-	If $1 \leq j < k \leq n$, then $(j\ k) \in S_n = T_n$ by the inductive hypothesis.
-	If $k = n + 1$ and $j = n$, then $(j\ k) \in T_{n + 1}$ by definition.
+	If $1 \leq j < k \leq n$, then $\cyc{j k} \in S_n = T_n$ by the inductive hypothesis.
+	If $k = n + 1$ and $j = n$, then $\cyc{j k} \in T_{n + 1}$ by definition.
 	Suppose now that $1 \leq j < k = n + 1$ where $j < n$.
 	Note that
     \[
-    	(j\ n + 1) = (n\ n + 1)(j\ n)(n\ n + 1)
+    	\cyc{j n + 1} = \cyc{n n + 1}\cyc{j n}\cyc{n n + 1}
     \]
-    where each transposition on the right-hand side is in $T_{n + 1}$ (in particular, $(j\ n) \in S_n = T_n$ by the inductive hypothesis).
-	It follows that $(j\ k) \in T_{n + 1}$ for all transpositions in $\sigma$, hence $\sigma \in T_{n + 1}$.
+    where each transposition on the right-hand side is in $T_{n + 1}$ (in particular, $\cyc{j n} \in S_n = T_n$ by the inductive hypothesis).
+	It follows that $\cyc{j k} \in T_{n + 1}$ for all transpositions in $\sigma$, hence $\sigma \in T_{n + 1}$.
 	By induction, the result holds for all $n \geq 1$.
 \end{sol}
 
 \begin{sol}{3.5.4}
-    Note that $(1\ 2\ 3 \ldots n)(1\ 2)(1\ 2\ 3 \ldots n)^{-1} = (2\ 3)$.
-	We may conjugate $(2\ 3)$ by the $n$-cycle again to get $(3\ 4)$, and so on until an arbitrary $(i\ i + 1) = (1\ 2\ 3 \ldots n)^{i - 1}(1\ 2)(1\ 2\ 3 \ldots n)^{-(i - 1)}$ is obtained for each $1 \leq i < n$.
-	By the previous exercise, then $S_n = \gen{(1\ 2), (1\ 2\ 3 \ldots n)}$.
+    Note that $\cyc{1 2 3 ldots n}\cyc{1 2}\cyc{1 2 3 ldots n}^{-1} = \cyc{2 3}$.
+	We may conjugate $\cyc{2 3}$ by the $n$-cycle again to get $\cyc{3 4}$, and so on until an arbitrary $\cyc{i i + 1} = \cyc{1 2 3 ldots n}^{i - 1}\cyc{1 2}\cyc{1 2 3 ldots n}^{-(i - 1)}$ is obtained for each $1 \leq i < n$.
+	By the previous exercise, then $S_n = \gen{\cyc{1 2}, \cyc{1 2 3 ldots n}}$.
 \end{sol}
 
 \begin{sol}{3.5.5}
     It is clear that the set of all transpositions is equal to $S_n$, since any permutation in $S_n$ can be written as a product of transpositions.
-	Let $\sigma = (i\ j)$ and $\tau$ be a $p$-cycle.
+	Let $\sigma = \cyc{i j}$ and $\tau$ be a $p$-cycle.
 	Note that there exists some power $k$ such that $\tau^k(i) = 1$.
 	Then $\sigma' = \tau^k\sigma\tau^{-k} = (1\ \tau^k(j))$ is a transposition in $\gen{\sigma, \tau}$.
-	We claim that every transposition of the form $(1\ k) \in \gen{\sigma, \tau}$ for $2 \leq k \leq p$, and we proceed by induction.
+	We claim that every transposition of the form $\cyc{1 k} \in \gen{\sigma, \tau}$ for $2 \leq k \leq p$, and we proceed by induction.
 	The base case of $(1\ \tau^k(j))$ is done.
-	Suppose $(1\ m) \in \gen{\sigma, \tau}$ for some $2 \leq m < p$.
+	Suppose $\cyc{1 m} \in \gen{\sigma, \tau}$ for some $2 \leq m < p$.
 	Note that there must exist some power $n$ such that $\tau^n(1) = m$.
 	Then $\tau^n(1\ \tau^k(j))\tau^{-n} = (m\ \tau^{n + k}(j))$ lies in $\gen{\sigma, \tau}$.
-	Then $(1\ \tau^{n + k}(j)) = (1\ m)(m\ \tau^{n + k}(j))(1\ m) \in \gen{\sigma, \tau}$.
-	By induction, every transposition of the form $(1\ k)$ is in $\gen{\sigma, \tau}$.
-	Then for any transposition $(a\ b)$, we have $(a\ b) = (1\ a)(1\ b)(1\ a) \in \gen{\sigma, \tau}$.
+	Then $(1\ \tau^{n + k}(j)) = \cyc{1 m}(m\ \tau^{n + k}(j))\cyc{1 m} \in \gen{\sigma, \tau}$.
+	By induction, every transposition of the form $\cyc{1 k}$ is in $\gen{\sigma, \tau}$.
+	Then for any transposition $\cyc{a b}$, we have $\cyc{a b} = \cyc{1 a}\cyc{1 b}\cyc{1 a} \in \gen{\sigma, \tau}$.
 	It follows that all transpositions are in $\gen{\sigma, \tau}$, hence $S_p = \gen{\sigma, \tau}$.
 \end{sol}
 
 \begin{sol}{3.5.6}
-    Put $\tau = (1\ 3)$ and $\sigma = (1\ 2\ 3\ 4)$.
+    Put $\tau = \cyc{1 3}$ and $\sigma = \cyc{1 2 3 4}$.
 	Then $\sigma^4 = \tau^2 = 1$.
-	Moreover, $\sigma\tau = (1\ 2\ 3\ 4)(1\ 3) = (1\ 4)(2\ 3)$, and $\tau\sigma\inv = (1\ 3)(4\ 3\ 2\ 1) = (1\ 4)(2\ 3)$, so that $\sigma\tau = \tau\sigma\inv$.
+	Moreover, $\sigma\tau = \cyc{1 2 3 4}\cyc{1 3} = \cyc{1 4}\cyc{2 3}$, and $\tau\sigma\inv = \cyc{1 3}\cyc{4 3 2 1} = \cyc{1 4}\cyc{2 3}$, so that $\sigma\tau = \tau\sigma\inv$.
 	This satisfies the same relations in $S_4$ as $r$ and $s$ do in $D_8$.
 	We then define a surjective homomorphism $\phi : D_8 \to \gen{\sigma, \tau}$ by $\phi(r) = \sigma$ and $\phi(s) = \tau$.
 	Then $\gen{\sigma, \tau}$ has at most 8 elements, showing that it is a proper subgroup of $S_4$.
@@ -78,7 +78,7 @@
 
     We know that a subgroup of $A_4$ with order 4 must be isomorphic to either $Z_4$ or $V_4$.
 	Since the symmetries of $A_4$ have either order 1 (the identity), order 2 (the $180^\circ$ rotations about midpoints of opposite edges), or order 3 (the $120^\circ$ and $240^\circ$ rotations about vertices), there are no elements of order 4 in $A_4$.
-	Therefore, the unique subgroup of order 4 in $A_4$ must be isomorphic to $V_4$, namely $\gen{(1\ 2)(3\ 4), (1\ 3)(2\ 4)}$.
+	Therefore, the unique subgroup of order 4 in $A_4$ must be isomorphic to $V_4$, namely $\gen{\cyc{1 2}\cyc{3 4}, \cyc{1 3}\cyc{2 4}}$.
 	Moreover, this is the only subgroup of order 4 in $A_4$ since any other subgroup of order 4 would necessarily contain different elements of order 2, which there are none of besides in this subgroup.
 
     The remaining potential subgroup orders of $A_4$ are 2 or 3, both of which are cyclic.
@@ -96,7 +96,7 @@
 	Moreover, it is Abelian.
 	Therefore, we have the composition series
     \[
-    	1 \nsub \gen{(1\ 2)(3\ 4)} \nsub \gen{(1\ 2)(3\ 4), (1\ 3)(2\ 4)} \nsub A_4
+    	1 \nsub \gen{\cyc{1 2}\cyc{3 4}} \nsub \gen{\cyc{1 2}\cyc{3 4}, \cyc{1 3}\cyc{2 4}} \nsub A_4
     \]
     where each composition factor is of prime order.
 	By the characterization of solvable groups, $A_4$ is solvable.
@@ -104,7 +104,7 @@
 
 \begin{sol}{3.5.11}
     If such a subgroup $H$ of $S_4$ existed, then it would contain all elements of order 4 in $S_4$ (of which there are 6) since $Q_8$ has 6 elements of order 4.
-	However, this implies that $(1\ 2\ 3\ 4)^2 = (1\ 3)(2\ 4) \in H$ and $(1\ 4\ 3\ 2)^2 = (1\ 4)(2\ 3) \in H$.
+	However, this implies that $\cyc{1 2 3 4}^2 = \cyc{1 3}\cyc{2 4} \in H$ and $\cyc{1 4 3 2}^2 = \cyc{1 4}\cyc{2 3} \in H$.
 	Along with the identity, this shows that $H$ contains more than 8 elements, a contradiction.
 	Therefore, no such subgroup exists.
 \end{sol}
@@ -118,16 +118,16 @@
     	\phi(\sigma) = 
         \begin{cases}
             \sigma & \text{if $\sigma$ is even,}\\
-            \sigma \circ (n - 1\ n) & \text{if $\sigma$ is odd.}
+            \sigma \circ \cyc{n - 1 n} & \text{if $\sigma$ is odd.}
         \end{cases}
 	\]
     Now suppose $\sigma, \tau \in S_{n - 2}$.
 	There are 3 cases to consider:
     \begin{enumerate}
         \item If both $\sigma$ and $\tau$ are even, then $\phi(\sigma\tau) = \sigma\tau = \phi(\sigma)\phi(\tau)$.
-        \item If both $\sigma$ and $\tau$ are odd, then $\phi(\sigma\tau) = \sigma \circ (n - 1\ n)\tau \circ (n - 1\ n) = \phi(\sigma)\phi(\tau)$.
+        \item If both $\sigma$ and $\tau$ are odd, then $\phi(\sigma\tau) = \sigma \circ \cyc{n - 1 n}\tau \circ \cyc{n - 1 n} = \phi(\sigma)\phi(\tau)$.
         \item Without loss of generality, assume $\sigma$ is even and $\tau$ is odd.
-	Then $\phi(\sigma\tau) = \sigma\tau \circ (n - 1\ n) = \phi(\sigma)\phi(\tau)$.
+	Then $\phi(\sigma\tau) = \sigma\tau \circ \cyc{n - 1 n} = \phi(\sigma)\phi(\tau)$.
     \end{enumerate}
     In all cases, $\phi(\sigma\tau) = \phi(\sigma)\phi(\tau)$, so $\phi$ is a homomorphism.
 	It is clear that $\phi$ is injective, since if $\phi(\sigma) = \phi(\tau)$, either both $\sigma$ and $\tau$ are even or both are odd, so that $\sigma = \tau$.
@@ -135,8 +135,8 @@
 \end{sol}
 
 \begin{sol}{3.5.13}
-    By the hint, every element of order 2 in $A_n$ contains a pair of cycles of the form $(a\ b)(c\ d)$.
-	Note that $(a\ c\ b\ d)^2 = (a\ b)(c\ d)$, and $(a\ c\ b\ d)$ is of order 4 in $S_n$.
+    By the hint, every element of order 2 in $A_n$ contains a pair of cycles of the form $\cyc{a b}\cyc{c d}$.
+	Note that $\cyc{a c b d}^2 = \cyc{a b}\cyc{c d}$, and $\cyc{a c b d}$ is of order 4 in $S_n$.
 	Then any element of order 2 in $A_n$ can be written as the square of an element of order 4 in $S_n$ by grouping its transpositions into pairs and applying this construction to each pair.
 \end{sol}
 
@@ -164,9 +164,9 @@
 	Since $\phi$ is injective, it follows that $\phi(x) \neq \phi(y)$ and $\phi(x) \neq \phi(y)\inv$ if $x \neq y$ and $x \neq y\inv$.
 	By the previous exercise, we have distinct 3-cycles in $S_4$ such that one is not equal to the other's inverse, so that $\gen{\phi(x), \phi(y)} = A_4$.
 	Therefore, $\gen{x, y} \cong A_4$.
-    \item Put $x = (a\ b\ c)$ and $y = (a\ d\ e)$ for distinct $a, b, c, d, e \in \set{1, 2, 3, 4, 5}$.
-	Then $xy = (a\ d\ e\ b\ c)$ is a 5-cycle, hence $\gen{x, y}$ contains a subgroup of order 5.
-	Moreover, $yxy\inv = (b\ c\ d)$ and $xyx\inv = (b\ d\ e)$, both of which are distinct 3-cycles not equal to each other's inverses.
+    \item Put $x = \cyc{a b c}$ and $y = \cyc{a d e}$ for distinct $a, b, c, d, e \in \set{1, 2, 3, 4, 5}$.
+	Then $xy = \cyc{a d e b c}$ is a 5-cycle, hence $\gen{x, y}$ contains a subgroup of order 5.
+	Moreover, $yxy\inv = \cyc{b c d}$ and $xyx\inv = \cyc{b d e}$, both of which are distinct 3-cycles not equal to each other's inverses.
 	Hence, $\gen{x, y}$ contains a subgroup isomorphic to $A_4$, which has order 12.
 	By Lagrange's Theorem then $\gen{x, y}$ must have order of at least 60, hence $\gen{x, y} = A_5$.
 \end{solenum}
