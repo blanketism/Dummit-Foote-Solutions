@@ -649,7 +649,7 @@
 \begin{solitem}{3.1.29}
     \item [\rightimp] Immediate, since $gNg\inv = N$ for every $g \in G$, so $tSt\inv \subseteq N$.
     \item [\leftimp] Let $S$ and $T$ be nonempty subsets of $G$, and let $g \in G$.
-	By assumpion, $g \in \gen T$ implies that
+	By assumption, $g \in \gen T$ implies that
     \[
     	g = t_1t_2 \dots t_k, \quad t_i \in T \text{ for each } i = 1, 2, \ldots, k.
     \]
@@ -771,8 +771,7 @@
 
     We now show that $\phi$ is well-defined.
 	Suppose $\bar A = \bar B$ for some $\bar A, \bar B \in \gl_n(F)/\splin_n(F)$.
-	Then for some $AS \in \bar A$ for $S \in \splin_n(F)$.
-	there exists $S' \in \splin_n(F)$ such that $AS = BS'$.
+	Then for some $AS \in \bar A$ for $S \in \splin_n(F)$, there exists $S' \in \splin_n(F)$ such that $AS = BS'$.
 	Then
     \[
     	\phi(\bar A) = \det(A) = \det(AS) = \det(BS') = \det(B) = \phi(\bar B)
@@ -858,10 +857,10 @@
 \end{sol}
 
 \begin{sol}{3.1.39}
-    Let $\alpha, \beta \in S_3$, where $\alpha = 1$ and $\beta = (1\ 2\ 3)$ so that $\alpha\inv = \alpha$ and $\beta\inv \neq \beta$.
-	For $\gamma = (1\ 2) \in S_3$, consider $\alpha\gamma\alpha\inv$ and $\beta\gamma\beta\inv$.
-	Observe that $\alpha\gamma\alpha\inv = \gamma$, while $\beta\gamma\beta\inv = (1\ 2\ 3)(1\ 2)(3\ 2\ 1) = (2\ 3) \neq (1\ 2) = \gamma$.
-	Then $(\alpha, \beta)(\gamma, \gamma)(\alpha\inv, \beta\inv) = (\gamma, (2\ 3))$, hence $D$ is not a normal subgroup of $S_3 \times S_3$.
+    Let $\alpha, \beta \in S_3$, where $\alpha = 1$ and $\beta = \cyc{1 2 3}$ so that $\alpha\inv = \alpha$ and $\beta\inv \neq \beta$.
+	For $\gamma = \cyc{1 2} \in S_3$, consider $\alpha\gamma\alpha\inv$ and $\beta\gamma\beta\inv$.
+	Observe that $\alpha\gamma\alpha\inv = \gamma$, while $\beta\gamma\beta\inv = \cyc{1 2 3}\cyc{1 2}\cyc{3 2 1} = \cyc{2 3} \neq \cyc{1 2} = \gamma$.
+	Then $(\alpha, \beta)(\gamma, \gamma)(\alpha\inv, \beta\inv) = (\gamma, \cyc{2 3})$, hence $D$ is not a normal subgroup of $S_3 \times S_3$.
 \end{sol}
 
 \begin{sol}[spsol]

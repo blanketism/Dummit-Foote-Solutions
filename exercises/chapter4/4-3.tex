@@ -16,16 +16,16 @@
 	\item Discussed in the text, the conjugacy classes of $D_8$ are $\set{1}$, $\set{r^2}$, $\set{r, r^3}$, $\set{s, sr^2}$, and $\set{sr, sr^3}$ with sizes 1, 1, 2, 2, and 2 respectively.
 	\item Again discussed in the text, the conjugacy classes of $Q_8$ are $\set{1}$, $\set{-1}$, $\set{i, -i}$, $\set{j, -j}$, and $\set{k, -k}$ with sizes 1, 1, 2, 2, and 2 respectively.
 	\item We proceed similarly as the text.
-	The possible cycle types are $1, (1\ 2\ 3)$, and $(1\ 2)(3\ 4)$.
+	The possible cycle types are $1, \cyc{1 2 3}$, and $\cyc{1 2}\cyc{3 4}$.
 	
-	For $(1\ 2\ 3)$, we have $C_{A_4}((1\ 2\ 3)) = \gen{(1\ 2\ 3)}$ since the only permutation that fixes 1, 2, and 3 is the identity.
-	Therefore, the conjugacy class of $(1\ 2\ 3)$ has size $12/3 = 4$.
-	However, there are 8 3-cycles in $A_4$, so there exists a 3-cycle $\sigma \in A_4$ not in the conjugacy class of $(1\ 2\ 3)$.
+	For $\cyc{1 2 3}$, we have $C_{A_4}(\cyc{1 2 3}) = \gen{\cyc{1 2 3}}$ since the only permutation that fixes 1, 2, and 3 is the identity.
+	Therefore, the conjugacy class of $\cyc{1 2 3}$ has size $12/3 = 4$.
+	However, there are 8 3-cycles in $A_4$, so there exists a 3-cycle $\sigma \in A_4$ not in the conjugacy class of $\cyc{1 2 3}$.
 	By similar reasoning, the conjugacy class of $\sigma$ also has size 4.
 	There are then 2 conjugacy classes of size 4 corresponding to the 3-cycles.
 
-	For $(1\ 2)(3\ 4)$, it is trivial to calculate that the remaining double transpositions are in its conjugacy class.
-	Therefore, the conjugacy class of $(1\ 2)(3\ 4)$ has size 3.
+	For $\cyc{1 2}\cyc{3 4}$, it is trivial to calculate that the remaining double transpositions are in its conjugacy class.
+	Therefore, the conjugacy class of $\cyc{1 2}\cyc{3 4}$ has size 3.
 \end{solenum}
 
 \begin{sol}{4.3.3}
@@ -43,8 +43,8 @@
 	\begin{subexercises}
 		\item Let $Z_2 = \gen x$.
 		The conjugacy classes $\kcal_1$ and $\kcal_x$ of $Z_2$ have sizes 1 and 1 respectively.
-		For $S_3$, the partitions of 3 are 3 1-cycles, 2-cycle and 1-cycle, and a 3-cycle with representatives $1$, $(1\ 2)$, and $(1\ 2\ 3)$ respectively.
-		Since $C_{S_3}((1\ 2)) = \gen{(1\ 2)}$ and $C_{S_3}((1\ 2\ 3)) = \gen{(1\ 2\ 3)}$, the conjugacy classes $\kcal_1$, $\kcal_{(1\ 2)}$, and $\kcal_{(1\ 2\ 3)}$ of $S_3$ have sizes 1, 3, and 2 respectively.
+		For $S_3$, the partitions of 3 are 3 1-cycles, 2-cycle and 1-cycle, and a 3-cycle with representatives $1$, $\cyc{1 2}$, and $\cyc{1 2 3}$ respectively.
+		Since $C_{S_3}(\cyc{1 2}) = \gen{\cyc{1 2}}$ and $C_{S_3}(\cyc{1 2 3}) = \gen{\cyc{1 2 3}}$, the conjugacy classes $\kcal_1$, $\kcal_{\cyc{1 2}}$, and $\kcal_{\cyc{1 2 3}}$ of $S_3$ have sizes 1, 3, and 2 respectively.
 		Therefore, $Z_2 \times S_3$ has 6 conjugacy classes of size 1, 3, 2, 1, 3, and 2 respectively.
 		\item By the above, $S_3$ has 3 conjugacy classes of sizes 1, 3, and 2 respectively.
 		Then $S_3 \times S_3$ has 9 conjugacy classes with sizes $1, 3, 2, 3, 9, 6, 2, 6,$ and $4$ respectively.
@@ -105,8 +105,8 @@
 			\textbf{Partition of 3} & \textbf{Representative of Cycle Type} \\
 			\hline
 			1, 1, 1 & 1 \\
-			2, 1 & (1\ 2) \\
-			3 & (1\ 2\ 3)
+			2, 1 & \cyc{1 2} \\
+			3 & \cyc{1 2 3}
 		\end{array}
 	\]
 	$n = 4$:
@@ -115,10 +115,10 @@
 			\textbf{Partition of 4} & \textbf{Representative of Cycle Type} \\
 			\hline
 			1, 1, 1, 1 & 1 \\
-			2, 1, 1 & (1\ 2) \\
-			2, 2 & (1\ 2)(3\ 4) \\
-			3, 1 & (1\ 2\ 3) \\
-			4 & (1\ 2\ 3\ 4)
+			2, 1, 1 & \cyc{1 2} \\
+			2, 2 & \cyc{1 2}\cyc{3 4} \\
+			3, 1 & \cyc{1 2 3} \\
+			4 & \cyc{1 2 3 4}
 		\end{array}
 	\]
 	$n = 6$:
@@ -127,16 +127,16 @@
 			\textbf{Partition of 6} & \textbf{Representative of Cycle Type} \\
 			\hline
 			1, 1, 1, 1, 1, 1 & 1 \\
-			2, 1, 1, 1, 1 & (1\ 2) \\
-			2, 2, 1, 1 & (1\ 2)(3\ 4) \\
-			2, 2, 2 & (1\ 2)(3\ 4)(5\ 6) \\
-			3, 1, 1, 1 & (1\ 2\ 3) \\
-			3, 2, 1 & (1\ 2\ 3)(4\ 5) \\
-			3, 3 & (1\ 2\ 3)(4\ 5\ 6) \\
-			4, 1, 1 & (1\ 2\ 3\ 4) \\
-			4, 2 & (1\ 2\ 3\ 4)(5\ 6) \\
-			5, 1 & (1\ 2\ 3\ 4\ 5) \\
-			6 & (1\ 2\ 3\ 4\ 5\ 6)
+			2, 1, 1, 1, 1 & \cyc{1 2} \\
+			2, 2, 1, 1 & \cyc{1 2}\cyc{3 4} \\
+			2, 2, 2 & \cyc{1 2}\cyc{3 4}\cyc{5 6} \\
+			3, 1, 1, 1 & \cyc{1 2 3} \\
+			3, 2, 1 & \cyc{1 2 3}\cyc{4 5} \\
+			3, 3 & \cyc{1 2 3}\cyc{4 5 6} \\
+			4, 1, 1 & \cyc{1 2 3 4} \\
+			4, 2 & \cyc{1 2 3 4}\cyc{5 6} \\
+			5, 1 & \cyc{1 2 3 4 5} \\
+			6 & \cyc{1 2 3 4 5 6}
 		\end{array}
 	\]
 	$n = 7$:
@@ -145,20 +145,20 @@
 			\textbf{Partition of 7} & \textbf{Representative of Cycle Type} \\
 			\hline
 			1, 1, 1, 1, 1, 1, 1 & 1 \\
-			2, 1, 1, 1, 1, 1 & (1\ 2) \\
-			2, 2, 1, 1, 1 & (1\ 2)(3\ 4) \\
-			2, 2, 2, 1 & (1\ 2)(3\ 4)(5\ 6) \\
-			3, 1, 1, 1, 1 & (1\ 2\ 3) \\
-			3, 2, 1, 1 & (1\ 2\ 3)(4\ 5) \\
-			3, 2, 2 & (1\ 2\ 3)(4\ 5)(6\ 7) \\
-			3, 3, 1 & (1\ 2\ 3)(4\ 5\ 6) \\
-			4, 1, 1, 1 & (1\ 2\ 3\ 4) \\
-			4, 2, 1 & (1\ 2\ 3\ 4)(5\ 6) \\
-			4, 3 & (1\ 2\ 3\ 4)(5\ 6\ 7) \\
-			5, 1, 1 & (1\ 2\ 3\ 4\ 5) \\
-			5, 2 & (1\ 2\ 3\ 4\ 5)(6\ 7) \\
-			6, 1 & (1\ 2\ 3\ 4\ 5\ 6) \\
-			7 & (1\ 2\ 3\ 4\ 5\ 6\ 7)
+			2, 1, 1, 1, 1, 1 & \cyc{1 2} \\
+			2, 2, 1, 1, 1 & \cyc{1 2}\cyc{3 4} \\
+			2, 2, 2, 1 & \cyc{1 2}\cyc{3 4}\cyc{5 6} \\
+			3, 1, 1, 1, 1 & \cyc{1 2 3} \\
+			3, 2, 1, 1 & \cyc{1 2 3}\cyc{4 5} \\
+			3, 2, 2 & \cyc{1 2 3}\cyc{4 5}\cyc{6 7} \\
+			3, 3, 1 & \cyc{1 2 3}\cyc{4 5 6} \\
+			4, 1, 1, 1 & \cyc{1 2 3 4} \\
+			4, 2, 1 & \cyc{1 2 3 4}\cyc{5 6} \\
+			4, 3 & \cyc{1 2 3 4}\cyc{5 6 7} \\
+			5, 1, 1 & \cyc{1 2 3 4 5} \\
+			5, 2 & \cyc{1 2 3 4 5}\cyc{6 7} \\
+			6, 1 & \cyc{1 2 3 4 5 6} \\
+			7 & \cyc{1 2 3 4 5 6 7}
 		\end{array} \qedhere
 	\]
 \end{sol}
@@ -167,44 +167,44 @@
 	Suppose $\sigma \in Z(S_n)$ for some $n \geq 3$.
 	Pick some $a \in \set{1, 2, \ldots, n}$.
 	Pick some $b, c \in \set{1, 2, \ldots, n} \setminus \set{a}$ with $b \neq c$.
-	Then $\sigma(a\ b)\sigma\inv = (\sigma(a)\ \sigma(b)) = (a\ b)$, so $\set{\sigma(a), \sigma(b)} = \set{a, b}$.
-	Moreover, $\sigma(a\ c)\sigma\inv = (\sigma(a)\ \sigma(c)) = (a\ c)$, so $\set{\sigma(a), \sigma(c)} = \set{a, c}$.
+	Then $\sigma\cyc{a b}\sigma\inv = (\sigma(a)\ \sigma(b)) = \cyc{a b}$, so $\set{\sigma(a), \sigma(b)} = \set{a, b}$.
+	Moreover, $\sigma\cyc{a c}\sigma\inv = (\sigma(a)\ \sigma(c)) = \cyc{a c}$, so $\set{\sigma(a), \sigma(c)} = \set{a, c}$.
 	Then $\sigma(a) \in \set{a, b}$ and $\sigma(a) \in \set{a, c}$, so $\sigma(a) = a$.
 	Since $a$ was arbitrary, $\sigma$ fixes all elements of $\set{1, 2, \ldots, n}$.
 \end{sol}
 
 \begin{sol}{4.3.9}
-	The $(n - 4)!$ factor arises from the fact that permutations on the $n - 4$ integers not involved in the cycle $(1\ 2)(3\ 4)$ commute with it.
-	Therefore, we need only consider the permutations of $\set{1, 2, 3, 4}$ that commute with $(1\ 2)(3\ 4)$.
-	Computing $C_{S_4}((1\ 2)(3\ 4))$ directly, the permutations that fall in this set need to leave $(1\ 2)(3\ 4)$ unchanged, or swap the two transpositions.
-	The permutations that leave $(1\ 2)(3\ 4)$ unchanged are $1$, $(1\ 2)$, $(3\ 4)$, and $(1\ 2)(3\ 4)$.
-	The permutations that swap the two transpositions are $(1\ 3)(2\ 4)$, $(1\ 4)(2\ 3)$, $(1\ 3\ 2\ 4)$, and $(1\ 4\ 2\ 3)$.
+	The $(n - 4)!$ factor arises from the fact that permutations on the $n - 4$ integers not involved in the cycle $\cyc{1 2}\cyc{3 4}$ commute with it.
+	Therefore, we need only consider the permutations of $\set{1, 2, 3, 4}$ that commute with $\cyc{1 2}\cyc{3 4}$.
+	Computing $C_{S_4}(\cyc{1 2}\cyc{3 4})$ directly, the permutations that fall in this set need to leave $\cyc{1 2}\cyc{3 4}$ unchanged, or swap the two transpositions.
+	The permutations that leave $\cyc{1 2}\cyc{3 4}$ unchanged are $1$, $\cyc{1 2}$, $\cyc{3 4}$, and $\cyc{1 2}\cyc{3 4}$.
+	The permutations that swap the two transpositions are $\cyc{1 3}\cyc{2 4}$, $\cyc{1 4}\cyc{2 3}$, $\cyc{1 3 2 4}$, and $\cyc{1 4 2 3}$.
 	Therefore, 
 	\[
-		C_{S_4}((1\ 2)(3\ 4)) = \set{1, (1\ 2), (3\ 4), (1\ 2)(3\ 4), (1\ 3)(2\ 4), (1\ 4)(2\ 3), (1\ 3\ 2\ 4), (1\ 4\ 2\ 3)},
+		C_{S_4}(\cyc{1 2}\cyc{3 4}) = \set{1, \cyc{1 2}, \cyc{3 4}, \cyc{1 2}\cyc{3 4}, \cyc{1 3}\cyc{2 4}, \cyc{1 4}\cyc{2 3}, \cyc{1 3 2 4}, \cyc{1 4 2 3}},
 	\]
 	which has size 8.
-	Combining this with the $(n - 4)!$ factor, we have $|C_{S_n}((1\ 2)(3\ 4))| = 8(n - 4)!$ for all $n \geq 4$.
+	Combining this with the $(n - 4)!$ factor, we have $|C_{S_n}(\cyc{1 2}\cyc{3 4})| = 8(n - 4)!$ for all $n \geq 4$.
 \end{sol}
 
 \begin{solenum}{4.3.10}
-	\item $\sigma^2 = (1\ 3\ 5\ 2\ 4)$.
-	Then $\tau = (2\ 3\ 5\ 4)$.
-	\item $\sigma^{-1} = (1\ 5\ 4\ 3\ 2)$.
-	Then $\tau = (1\ 5)(2\ 4)$.
-	\item $\sigma^{-2} = (1\ 4\ 2\ 5\ 3)$.
-	Then $\tau = (2\ 4\ 5\ 3)$.
+	\item $\sigma^2 = \cyc{1 3 5 2 4}$.
+	Then $\tau = \cyc{2 3 5 4}$.
+	\item $\sigma^{-1} = \cyc{1 5 4 3 2}$.
+	Then $\tau = \cyc{1 5}\cyc{2 4}$.
+	\item $\sigma^{-2} = \cyc{1 4 2 5 3}$.
+	Then $\tau = \cyc{2 4 5 3}$.
 \end{solenum}
 
 \begin{solenum}{4.3.11}
-	\item Rewrite $\sigma_2$ as $(4\ 5)(1\ 2\ 3)$ so that both have the same cycle type.
-	Then $\tau = (1\ 4\ 2\ 5\ 3)$.
-	\item Rewrite $\sigma_2$ as $(4\ 9)(13\ 11\ 2)(3\ 7\ 5\ 10)$.
-	Then $\tau = (1\ 4)(8\ 5\ 9)(6\ 7\ 11\ 10\ 3\ 13)$.
-	\item Note that $\sigma_2 = (1\ 5)(6\ 10\ 11\ 8)$, which does not have the same cycle type as $\sigma_1$.
+	\item Rewrite $\sigma_2$ as $\cyc{4 5}\cyc{1 2 3}$ so that both have the same cycle type.
+	Then $\tau = \cyc{1 4 2 5 3}$.
+	\item Rewrite $\sigma_2$ as $\cyc{4 9}\cyc{13 11 2}\cyc{3 7 5 10}$.
+	Then $\tau = \cyc{1 4}\cyc{8 5 9}\cyc{6 7 11 10 3 13}$.
+	\item Note that $\sigma_2 = \cyc{1 5}\cyc{6 10 11 8}$, which does not have the same cycle type as $\sigma_1$.
 	Therefore, they are not conjugate.
-	\item $\sigma_2 = (2\ 4)(3\ 5\ 6)$.
-	Then $\tau = (1\ 2\ 3\ 4\ 5)$.
+	\item $\sigma_2 = \cyc{2 4}\cyc{3 5 6}$.
+	Then $\tau = \cyc{1 2 3 4 5}$.
 \end{solenum}
 
 \begin{sol}{4.3.12}
@@ -213,10 +213,10 @@
 		\begin{array}{c|c}
 			\textbf{Cycle Type} & \textbf{Representative} \\
 			\hline
-			4, 4 & (1\ 2\ 3\ 4)(5\ 6\ 7\ 8) \\
-			4, 2, 2 & (1\ 2\ 3\ 4)(5\ 6)(7\ 8) \\
-			4, 2, 1, 1 & (1\ 2\ 3\ 4)(5\ 6) \\
-			4, 1, 1, 1, 1 & (1\ 2\ 3\ 4)
+			4, 4 & \cyc{1 2 3 4}\cyc{5 6 7 8} \\
+			4, 2, 2 & \cyc{1 2 3 4}\cyc{5 6}\cyc{7 8} \\
+			4, 2, 1, 1 & \cyc{1 2 3 4}\cyc{5 6} \\
+			4, 1, 1, 1, 1 & \cyc{1 2 3 4}
 		\end{array}
 	\]
 	$S_{12}$:
@@ -224,15 +224,15 @@
 		\begin{array}{c|c}
 			\textbf{Cycle Type} & \textbf{Representative} \\
 			\hline
-			4, 4, 4 & (1\ 2\ 3\ 4)(5\ 6\ 7\ 8)(9\ 10\ 11\ 12) \\
-			4, 4, 2, 2 & (1\ 2\ 3\ 4)(5\ 6\ 7\ 8)(9\ 10)(11\ 12) \\
-			4, 4, 2, 1, 1 & (1\ 2\ 3\ 4)(5\ 6\ 7\ 8)(9\ 10) \\
-			4, 4, 1, 1, 1, 1 & (1\ 2\ 3\ 4)(5\ 6\ 7\ 8) \\
-			4, 2, 2, 2, 2 & (1\ 2\ 3\ 4)(5\ 6)(7\ 8)(9\ 10)(11\ 12) \\
-			4, 2, 2, 2, 1, 1 & (1\ 2\ 3\ 4)(5\ 6)(7\ 8)(9\ 10) \\
-			4, 2, 2, 1, 1, 1, 1 & (1\ 2\ 3\ 4)(5\ 6)(7\ 8) \\
-			4, 2, 1, 1, 1, 1, 1, 1 & (1\ 2\ 3\ 4)(5\ 6) \\
-			4, 1, 1, 1, 1, 1, 1, 1, 1 & (1\ 2\ 3\ 4)
+			4, 4, 4 & \cyc{1 2 3 4}\cyc{5 6 7 8}\cyc{9 10 11 12} \\
+			4, 4, 2, 2 & \cyc{1 2 3 4}\cyc{5 6 7 8}\cyc{9 10}\cyc{11 12} \\
+			4, 4, 2, 1, 1 & \cyc{1 2 3 4}\cyc{5 6 7 8}\cyc{9 10} \\
+			4, 4, 1, 1, 1, 1 & \cyc{1 2 3 4}\cyc{5 6 7 8} \\
+			4, 2, 2, 2, 2 & \cyc{1 2 3 4}\cyc{5 6}\cyc{7 8}\cyc{9 10}\cyc{11 12} \\
+			4, 2, 2, 2, 1, 1 & \cyc{1 2 3 4}\cyc{5 6}\cyc{7 8}\cyc{9 10} \\
+			4, 2, 2, 1, 1, 1, 1 & \cyc{1 2 3 4}\cyc{5 6}\cyc{7 8} \\
+			4, 2, 1, 1, 1, 1, 1, 1 & \cyc{1 2 3 4}\cyc{5 6} \\
+			4, 1, 1, 1, 1, 1, 1, 1, 1 & \cyc{1 2 3 4}
 		\end{array} \qedhere
 	\]
 \end{sol}
@@ -251,21 +251,21 @@
 
 \begin{sol}{4.3.14}
 	We will compute for $a$, as the rest follow similarly.
-	We have $\pi_1(a) = (1\ 2)(3\ 4)$ and $\pi_2(a) = (1\ 4)(2\ 3)$.
-	Then $\tau \circ \pi_1(a) \circ \tau\inv = (2\ 4)(1\ 2)(3\ 4)(2\ 4) = (1\ 4)(2\ 3) = \pi_2(a)$.
+	We have $\pi_1(a) = \cyc{1 2}\cyc{3 4}$ and $\pi_2(a) = \cyc{1 4}\cyc{2 3}$.
+	Then $\tau \circ \pi_1(a) \circ \tau\inv = \cyc{2 4}\cyc{1 2}\cyc{3 4}\cyc{2 4} = \cyc{1 4}\cyc{2 3} = \pi_2(a)$.
 \end{sol}
 
 \begin{sol}{4.3.15}
 	Recall by \exref{1.7.17} that left conjugation is an automorphism, so it suffices to find an element which sends the generators of the first subgroup to the generators of the second subgroup.
-	The generators of the first subgroup are $(1\ 2\ 3\ 4)(5\ 8\ 7\ 6)$ and $(1\ 5)(2\ 6)(3\ 7)(4\ 8)$, while the generators of the second subgroup are $(1\ 3\ 5\ 7)(2\ 8\ 6\ 4)$ and $(1\ 2)(3\ 4)(5\ 6)(7\ 8)$ respectively.
+	The generators of the first subgroup are $\cyc{1 2 3 4}\cyc{5 8 7 6}$ and $\cyc{1 5}\cyc{2 6}\cyc{3 7}\cyc{4 8}$, while the generators of the second subgroup are $\cyc{1 3 5 7}\cyc{2 8 6 4}$ and $\cyc{1 2}\cyc{3 4}\cyc{5 6}\cyc{7 8}$ respectively.
 	It suffices to check some element $\tau$ which sends the first generator to the second; the second generator will follow automatically.
-	One such element is $\tau = (5\ 2\ 3)(6\ 4\ 7)$.
+	One such element is $\tau = \cyc{5 2 3}\cyc{6 4 7}$.
 \end{sol}
 
 \begin{sol}{4.3.16}
 	We proceed similarly to the preceding exercise.
-	The generators of the first subgroup are $(1\ 2\ 3\ 4)$ and $(2\ 4)$, while the generators of the second subgrgoup are $(1\ 3\ 2\ 4)$ and $(3\ 4)$.
-	We obtain $\tau = (2\ 3)$.
+	The generators of the first subgroup are $\cyc{1 2 3 4}$ and $\cyc{2 4}$, while the generators of the second subgrgoup are $\cyc{1 3 2 4}$ and $\cyc{3 4}$.
+	We obtain $\tau = \cyc{2 3}$.
 \end{sol}
 
 \begin{sol}[spsol]
@@ -428,7 +428,7 @@
 		P\inv XP = \begin{pmatrix}
 			\lambda & \alpha \\
 			0 & \beta
-		\end{pmatrix} \in H.
+		\end{pmatrix} \in H
 	\]
 	for some $\alpha, \beta \in \cbb$ such that $X\mb w = \alpha \mb v + \beta \mb w$.
 	Therefore, every element of $G$ is conjugate to some element of the subgroup $H$, hence every element of $G$ is contained in some conjugate of $H$.
@@ -485,7 +485,7 @@
 	\]
 	Hence, $\pi(h) \in N_{S_q}(\gen{\pi(g)})$.
 	Since $h$ was arbitrary, we have $G \cong \pi(G) \leq N_{S_q}(\gen{\pi(g)})$.
-	Therefore, $G$ is isomorphic to a subgroup of the normalizer in $S_q$ of the cyclic group generated by the $q$-cycle $(1\ 2\ \cdots\ q)$.
+	Therefore, $G$ is isomorphic to a subgroup of the normalizer in $S_q$ of the cyclic group generated by the $q$-cycle $\cyc{1 2 cdots q}$.
 \end{sol}
 
 \begin{sol}{4.3.29}
