@@ -884,26 +884,24 @@
 	Therefore, $G$ has a normal subgroup of order $m$.
 \end{sol}
 
-\begin{sol}{4.5.50}
-	\leavevmode
-	\begin{itemize}
-		\item[\rightimp] Suppose $U$ is conjugate to $W$ in $G$.
+\begin{soliff}{4.5.50}
+	\rightimp Suppose $U$ is conjugate to $W$ in $G$.
 	Then there exists $g \in G$ such that $gUg\inv = W$, or $g\inv Wg = U$.
 	Taking some $p \in P$ and some $gpg\inv \in gPg\inv$, then
-		\[
-			gpg\inv W gp\inv g\inv = gpUp\inv g\inv = gUg\inv = W
-		\]
-		where $pUp\inv = U$ since $U \nsub P$.
+	\[
+		gpg\inv W gp\inv g\inv = gpUp\inv g\inv = gUg\inv = W
+	\]
+	where $pUp\inv = U$ since $U \nsub P$.
 
-		Since $gPg\inv$ is a $p$-group, and $W \nsub P$, $P \leq N_G(W)$.
+	Since $gPg\inv$ is a $p$-group, and $W \nsub P$, $P \leq N_G(W)$.
 	Hence, $P \in \syl_p(N_G(W))$.
 	By the conjugacy part of Sylow's Theorem, there exists some $n \in N_G(W)$ such that $nPn\inv = gPg\inv$.
 	Then $n\inv g \in N_G(P)$ since $n\inv gPg\inv gn\inv = P$, so that $n\inv gUg\inv n = n\inv Wn = W$.
 	Therefore, $U$ is conjugate to $W$ in $N_G(P)$.
-		\item[\leftimp] If $U$ is conjugate to $W$ in $N_G(P)$, then there exists some $n \in N_G(P)$ such that $nUn\inv = W$.
+
+	\leftimp If $U$ is conjugate to $W$ in $N_G(P)$, then there exists some $n \in N_G(P)$ such that $nUn\inv = W$.
 	Since $N_G(P) \leq G$, $U$ is conjugate to $W$ in $G$ as well because $n \in G$.
-	\end{itemize}
-\end{sol}
+\end{soliff}
 
 \begin{sol}{4.5.51}
 	Since $P \in \syl_p(G)$, $P \in \syl_p(M)$ as well since $N_G(P) \leq M$.
