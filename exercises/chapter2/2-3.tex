@@ -179,7 +179,7 @@
 	Since $p$ is prime, $|x|$ must also be a power of $p$ that is at most $n$.
 \end{sol}
 
-\begin{sol}[spsol]
+\begin{sol}!{2.3.21}
     By the binomial theorem,
     \[
     	(1 + p)^{p^{n - 1}} = \sum_{k = 0}^{p^{n - 1}} \binom{p^{n - 1}}k p^k = 1 + p^n + \sum_{k = 2}^{p^{n - 1}} \binom{p^{n - 1}}k p^k.
@@ -202,7 +202,7 @@
 	This is clearly not 1 mod $p^n$, so the order of $1 + p$ in $\units[p^n]$ is $p^{n - 1}$.
 \end{sol}
 
-\begin{sol}[spsol]
+\begin{sol}!{2.3.22}
     The process is similar to the previous exercise, where we use the Binomial Theorem to expand $(1 + 2^2)^{2^{n - 2}}$ and see that $k = 0$ and $k = 1$ terms are $1$ and $2^n$ respectively.
 	For $k \geq 2$, we have the summand as
     \[
@@ -278,7 +278,7 @@
 	Hence, the map $x \mapsto x^k$ is surjective.
 \end{sol}
 
-\begin{solenum}[spsol]
+\begin{solenum}!{2.3.26}
     \item \rightimp Suppose $\sigma_a \in \aut(Z_n)$, and let $d = (n, a)$.
 	Assume, by way of contradiction, that $d \neq 1$.
 	Then there are $s, t \in \zbb$ such that $n = ds$ and $a = dt$, so that $as = dts = nt$.
