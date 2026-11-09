@@ -2,7 +2,7 @@
 
 \begin{sol}{1.4.1}
     The first column of a matrix in $\gl_2(\fbb_2)$ cannot be the zero vector, so there are $2^2 - 1 = 3$ choices for the first column.
-    The second column cannot lie in the span of the first column, so there are $2^2 - 2 = 2$ choices for the second column, and therefore $|\gl_2(\fbb_2)| = 3 \cdot 2 = 6$.
+    The second column cannot lie in the span of the first column, so there are $2^2 - 2 = 2$ choices for the second column, and therefore $\abs{\gl_2(\fbb_2)} = 3 \cdot 2 = 6$.
 \end{sol}
 
 \begin{sol}{1.4.2}
@@ -35,7 +35,7 @@
                 1 & 1
             \end{pmatrix} \\
             \hline
-            |A| & 1 & 2 & 2 & 2 & 3 & 3
+            \abs{A} & 1 & 2 & 2 & 2 & 3 & 3
         \end{array} \qedhere
     \]
 \end{sol}
@@ -81,7 +81,7 @@
 \begin{soliff}{1.4.5}
     \rightimp If $\gl_n(F)$ is finite, the subset $\set{\alpha I \mid \alpha\in F\unt}$ must also be finite, which implies that $F$ has a finite number of elements.
 
-    \leftimp Suppose $|F| = q$.
+    \leftimp Suppose $\abs{F} = q$.
     Each $n \times n$ matrix over $F$ has $n^2$ entries, and each entry has $q$ possible values, so there are $q^{n^2}$ total $n \times n$ matrices over $F$.
     Since $\gl_n(F)$ is a subset of the set of all $n \times n$ matrices over $F$, it follows that $\gl_n(F)$ is finite.
 \end{soliff}
@@ -205,7 +205,7 @@
         \end{pmatrix} = (-a, -b + ac, -c),
     \]
     and thus $H(F)$ is closed under inverses.
-    \item For each $(s, t, u) \in H(F)$, there are $|F|$ choices for each of $s$, $t$, and $u$, so $|H(F)| = |F|^3$.
+    \item For each $(s, t, u) \in H(F)$, there are $\abs{F}$ choices for each of $s$, $t$, and $u$, so $\abs{H(F)} = \abs{F}^3$.
 	Now let $(g, h, i) \in H(F)$.
 	Then we have
     \begin{align*}
