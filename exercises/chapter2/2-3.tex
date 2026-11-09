@@ -152,7 +152,7 @@
 \end{sol}
 
 \begin{sol}{2.3.18}
-    Define the map $\phi : x^k \mapsto h^k$ so that $\phi(x) = h$.
+    Define the map $\phi \colon x^k \mapsto h^k$ so that $\phi(x) = h$.
 	Suppose $x^a = x^b$ for some $a, b \in \zbb$.
 	Then $n \mid (a - b)$, or $a - b = nk$ for some $k \in \zbb$.
 	It follows that
@@ -165,12 +165,12 @@
     	\phi(x^{a + b}) = h^{a + b} = h^a h^b = \phi(x^a) \phi(x^b)
     \]
     so that $\phi$ is a homomorphism.
-	Lastly, if $\psi : Z_n \to H$ is another homomorphism such that $\psi(x) = h$, it must satisfy $\psi(x^k) = \psi(x)^k = h^k$.
+	Lastly, if $\psi \colon Z_n \to H$ is another homomorphism such that $\psi(x) = h$, it must satisfy $\psi(x^k) = \psi(x)^k = h^k$.
 	This shows that $\psi = \phi$.
 \end{sol}
 
 \begin{sol}{2.3.19}
-    Define the map $\phi : n \mapsto h^n$ so that $\phi(1) = h$.
+    Define the map $\phi \colon n \mapsto h^n$ so that $\phi(1) = h$.
 	The homomorphism and uniqueness follow similarly to \exref{2.3.18}.
 \end{sol}
 
@@ -260,7 +260,7 @@
 
 \begin{sol}{2.3.25}
     Fix $k \in \zp$ such that $(k, n) = 1$.
-	Let $\phi : x \mapsto x^k$.
+	Let $\phi \colon x \mapsto x^k$.
 	Since $G$ is cyclic, $G = \gen x$ for some $x \in G$.
 	For any $y \in G$, there exists some integer $m$ such that $y = x^m$.
 	Since $(k, n) = 1$, there exist integers $s, t$ such that $ks + nt = 1$.
@@ -331,7 +331,7 @@
     so that $\sigma_a \circ \sigma_b = \sigma_{ab}$.
 	Consider the map
     \[
-    	\phi : \units \to \aut(Z_n) \quad \text{by} \quad \phi(\bar a) = \sigma_a
+    	\phi \colon \units \to \aut(Z_n) \quad \text{by} \quad \phi(\bar a) = \sigma_a
     \]
     By part (b), $\phi$ is well-defined.
 	Part (a) shows that $\phi$ is injective, while part (c) shows that $\phi$ is surjective.

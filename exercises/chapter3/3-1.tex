@@ -191,7 +191,7 @@
         \end{pmatrix}~\right|~s \in F}
 	\]
     with $\ker\psi = \psi\inv((1, 1))$.
-    \item Define the mapping $\pi_1 : H \to F$ given by
+    \item Define the mapping $\pi_1 \colon H \to F$ given by
     \[
     	\pi_1\left(
         \begin{pmatrix}
@@ -199,7 +199,7 @@
             0 & 1
         \end{pmatrix}\right) = b
 	\]
-    Define another map $\pi_2 : F \to H$ given by
+    Define another map $\pi_2 \colon F \to H$ given by
     \[
     	\pi_2(b) = 
         \begin{pmatrix}
@@ -375,14 +375,14 @@
 	The above calculations show that for every $\bar g \in \bar G$, then $\bar{gr^2g\inv}, \bar{gsg\inv} \in H$ so that $\bar{gHg\inv} = \bar H$, hence $\bar H \nsub \bar G$.
 	Moreover, it is easy to see that every element of $\bar H$ is of order 2 so that $\bar H \cong V_4$.
 
-    Let $\pi : G \to \bar G$ be the natural projection of $G$ onto $\bar G$.
+    Let $\pi \colon G \to \bar G$ be the natural projection of $G$ onto $\bar G$.
 	Then $\pi\inv(\bar H)$ is the complete preimage of $\bar H$, or the set of elements that map to a coset in $\bar H$.
 	Using part (b), we see that
     \[
     	\pi\inv(\bar H) = \set{1, r^2, r^4, r^6, s, sr^2, sr^4, sr^6}
     \]
     Note that $|\pi\inv(\bar H)| = 8$, and the elements of $\bar H$ satisfy the relations $(r^2)^4 = s^2 = 1$.
-	Then the mapping $\phi : D_8 \to \pi\inv(\bar H)$ given by $\phi(r) = r^2$ and $\phi(s) = s$ extends to a homomorphism that is clearly surjective.
+	Then the mapping $\phi \colon D_8 \to \pi\inv(\bar H)$ given by $\phi(r) = r^2$ and $\phi(s) = s$ extends to a homomorphism that is clearly surjective.
 	Then $\phi$ is an isomorphism, and $\pi\inv(\bar H) \cong D_8$.
     \item From the previous exercise, we have that $\bar G = \gen{\bar r, \bar s}$.
 	Since $\bar r^2$ commutes with both $\bar r$ and $\bar s$, $\bar r^2 \in Z(\bar G)$.
@@ -416,7 +416,7 @@
     \]
     \item $\bar{\sigma\tau} = \bar{\tau\sigma^3}, \bar{\tau\sigma^{-2}\tau} = \bar\sigma^2, \bar{\tau\inv\sigma\inv\tau\sigma} = \bar\sigma^2$.
     \item Note that $\bar\sigma^4 = \bar\tau^2 = \bar 1$, and $\bar{\sigma\tau} = \bar{\tau\sigma^3} = \bar{\tau\sigma^7} = \bar{\tau\sigma}$ so that $\bar G$ satisfies the same relations in $D_8$.
-	Then the mapping $\phi : \bar G \to D_8$ given by $\phi(\bar\sigma) = r$ and $\phi(\bar\tau) = s$ extends to a surjective homomorphism, hence $\bar G \cong D_8$.
+	Then the mapping $\phi \colon \bar G \to D_8$ given by $\phi(\bar\sigma) = r$ and $\phi(\bar\tau) = s$ extends to a surjective homomorphism, hence $\bar G \cong D_8$.
 \end{solenum}
 
 \begin{solenum}{3.1.19}
@@ -440,7 +440,7 @@
     \item $\bar{vu} = \bar{uv^5} = \bar{uv},\; \bar{uv^{-2}u} = \bar{v^2},\; \bar{u\inv v\inv uv} = \bar{v^2}$.
     \item Since $\bar{vu} = \bar{uv^5} = \bar{uv}$, $\bar G$ is abelian.
 	Moreover, using the presentation of $Z_2 \times Z_4$ in \exref{2.5.12}, we see that $\bar u^2 = \bar v^4 = 1$ so that $\bar G$ satisfies the same relations.
-	Then $\phi : \bar G \to Z_2 \times Z_4$ given by $\phi(\bar u) = a$ and $\phi(\bar v) = b$ is a surjective homomorphism, hence $\bar G \cong Z_2 \times Z_4$.
+	Then $\phi \colon \bar G \to Z_2 \times Z_4$ given by $\phi(\bar u) = a$ and $\phi(\bar v) = b$ is a surjective homomorphism, hence $\bar G \cong Z_2 \times Z_4$.
 \end{solenum}
 
 \begin{solenum}!{3.1.20}
@@ -454,7 +454,7 @@
             \abs{\wt x} & 1 & 12 & 6 & 4 & 3 & 12 & 2 & 12 & 3 & 4 & 6 & 12
         \end{array}
     \]
-    \item Define the mapping $\phi : \wt G \to \intmod[12]$ given by $\phi(\wt x) = \bar x$.
+    \item Define the mapping $\phi \colon \wt G \to \intmod[12]$ given by $\phi(\wt x) = \bar x$.
 	This map is trivially a bijection, and for any $\wt x, \wt y \in \wt G$, then
     \[
     	\phi(\wt x + \wt y) = \phi(\wt{x + y}) = \bar{x + y} = \bar x + \bar y = \phi(\wt x) + \phi(\wt y)
@@ -482,7 +482,7 @@
             \abs{\bar g} & 1 & 4 & 2 & 4 & 4 & 2 & 4 & 2
         \end{array}
     \]
-    \item Using the presentation of $Z_2 \times Z_4$ in \exref{2.5.12}, and noting that $\bar{xy}^2 = \bar x^4 = 1$ then the mapping $\phi : Z_2 \times Z_4 \to \bar G$ given by
+    \item Using the presentation of $Z_2 \times Z_4$ in \exref{2.5.12}, and noting that $\bar{xy}^2 = \bar x^4 = 1$ then the mapping $\phi \colon Z_2 \times Z_4 \to \bar G$ given by
     \[
     	\phi(a) = \bar{xy}, \quad \phi(b) = \bar x
     \]
@@ -612,7 +612,7 @@
 
 \begin{soliff}{3.1.27}
     \rightimp Suppose $gNg\inv \subseteq N$.
-	Let $\phi : N \to gNg\inv$ be the conjugation map.
+	Let $\phi \colon N \to gNg\inv$ be the conjugation map.
 	By \exref{1.7.17}, we know that this map is defined to be an isomorphism, hence $|gNg\inv| = |N|$.
 	Since $gNg\inv \subseteq N$ and both sets are finite with the same cardinality, it follows that $gNg\inv = N$.
 
@@ -762,8 +762,8 @@
 	Hence, $\splin_n(F) \nsub \gl_n(F)$.
 
     Observe that a normal subgroup corresponds to the kernel of some homomorphism.
-	It is clear that the mapping $\det : \gl_n(F) \to F\unt$ is a homomorphism, and the elements that map to the identity in $F\unt$ are precisely those matrices with determinant 1, i.e. $\splin_n(F)$.
-	Then we may consider the mapping $\phi : \gl_n(F)/\splin_n(F) \to F\unt$ given by $\phi(\bar X) = \det(X)$.
+	It is clear that the mapping $\det \colon \gl_n(F) \to F\unt$ is a homomorphism, and the elements that map to the identity in $F\unt$ are precisely those matrices with determinant 1, i.e. $\splin_n(F)$.
+	Then we may consider the mapping $\phi \colon \gl_n(F)/\splin_n(F) \to F\unt$ given by $\phi(\bar X) = \det(X)$.
 
     We now show that $\phi$ is well-defined.
 	Suppose $\bar A = \bar B$ for some $\bar A, \bar B \in \gl_n(F)/\splin_n(F)$.
@@ -819,7 +819,7 @@
     \]
     hence, $C \nsub A \times B$.
 
-    Let $\phi : A \times B/C \to B$ be given by $\phi((a, b)C) = b$.
+    Let $\phi \colon A \times B/C \to B$ be given by $\phi((a, b)C) = b$.
 	To show that this is well-defined, suppose $(a, b)C = (a', b')C$.
 	Then $C = (a\inv, b\inv)(a', b')C$, or that $(a\inv a', b\inv b') \in C$.
 	Then $b\inv b' = 1$, or $b = b'$ so that $\phi$ is well-defined.
@@ -838,7 +838,7 @@
 \begin{sol}{3.1.38}
     By \exref{1.1.29}, $A \times A$ is abelian since $A$ is abelian, hence every subgroup of $A \times A$ is normal, including $D$.
 
-    Let $\phi : (A \times A)/D \to A$ be given by $\phi((a, b)D) = ab\inv$.
+    Let $\phi \colon (A \times A)/D \to A$ be given by $\phi((a, b)D) = ab\inv$.
 	To show that this is well-defined, suppose $(a_1, b_1)D = (a_2, b_2)D$.
 	Then $D = (a_1\inv, b_1\inv)(a_2, b_2)D$, or that $(a_1\inv a_2, b_1\inv b_2) \in D$.
 	Then $a_1\inv a_2 = b_1\inv b_2$, or $a_2b_2\inv = a_1b_1\inv$ so that $\phi$ is well-defined.
