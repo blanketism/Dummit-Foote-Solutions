@@ -37,7 +37,7 @@
     \]
     so that $A/B$ is abelian.
 
-    To obtain abelian quotient groups, consider nonabelian groups and their centers.
+    To obtain abelian quotient groups, consider non-abelian groups and their centers.
 	Put $G = D_8$ and $N = Z(D_8) = \gen{r^2}$.
 	Then $G/N \cong V_4$ is abelian.
 \end{sol}
@@ -112,10 +112,10 @@
 \end{sol}
 
 \begin{sol}{3.1.10}
-    To show that $\phi$ is well-defined, suppose $\bar a = \bar b$ in $\intmod[8]$.
+    To show that $\phi$ is well defined, suppose $\bar a = \bar b$ in $\intmod[8]$.
 	Then $8 \mid (a - b)$, so that $a - b = 8k$ for some $k \in \zbb$.
 	Then $a - b = 4(2k)$, so that $4 \mid (a - b)$ and $\bar a = \bar b$ in $\intmod[4]$.
-	Hence, $\phi$ is well-defined.
+	Hence, $\phi$ is well defined.
 	Moreover, for any $\bar a, \bar b \in \intmod[8]$, then
     \[
     	\phi(\bar a + \bar b) = \phi(\overline{a + b}) = \overline{a + b} = \bar a + \bar b = \phi(\bar a) + \phi(\bar b)
@@ -765,14 +765,14 @@
 	It is clear that the mapping $\det \colon \gl_n(F) \to F\unt$ is a homomorphism, and the elements that map to the identity in $F\unt$ are precisely those matrices with determinant 1, i.e. $\splin_n(F)$.
 	Then we may consider the mapping $\phi \colon \gl_n(F)/\splin_n(F) \to F\unt$ given by $\phi(\bar X) = \det(X)$.
 
-    We now show that $\phi$ is well-defined.
+    We now show that $\phi$ is well defined.
 	Suppose $\bar A = \bar B$ for some $\bar A, \bar B \in \gl_n(F)/\splin_n(F)$.
 	Then for some $AS \in \bar A$ for $S \in \splin_n(F)$, there exists $S' \in \splin_n(F)$ such that $AS = BS'$.
 	Then
     \[
     	\phi(\bar A) = \det(A) = \det(AS) = \det(BS') = \det(B) = \phi(\bar B)
     \]
-    so that $\phi$ is well-defined.
+    so that $\phi$ is well defined.
 
     Suppose $\phi(\bar A) = \phi(\bar B)$ for $\bar A, \bar B \in \gl_n(F)/\splin_n(F)$.
 	Then $\det(A) = \det(B)$.
@@ -820,9 +820,9 @@
     hence, $C \nsub A \times B$.
 
     Let $\phi \colon A \times B/C \to B$ be given by $\phi((a, b)C) = b$.
-	To show that this is well-defined, suppose $(a, b)C = (a', b')C$.
+	To show that this is well defined, suppose $(a, b)C = (a', b')C$.
 	Then $C = (a\inv, b\inv)(a', b')C$, or that $(a\inv a', b\inv b') \in C$.
-	Then $b\inv b' = 1$, or $b = b'$ so that $\phi$ is well-defined.
+	Then $b\inv b' = 1$, or $b = b'$ so that $\phi$ is well defined.
 
     Suppose $\phi((a, b)C) = \phi((a', b')C)$.
 	Then $b = b'$ so that $(a, b)C = (a', b')C$, hence $\phi$ is injective.
@@ -839,9 +839,9 @@
     By \exref{1.1.29}, $A \times A$ is abelian since $A$ is abelian, hence every subgroup of $A \times A$ is normal, including $D$.
 
     Let $\phi \colon (A \times A)/D \to A$ be given by $\phi((a, b)D) = ab\inv$.
-	To show that this is well-defined, suppose $(a_1, b_1)D = (a_2, b_2)D$.
+	To show that this is well defined, suppose $(a_1, b_1)D = (a_2, b_2)D$.
 	Then $D = (a_1\inv, b_1\inv)(a_2, b_2)D$, or that $(a_1\inv a_2, b_1\inv b_2) \in D$.
-	Then $a_1\inv a_2 = b_1\inv b_2$, or $a_2b_2\inv = a_1b_1\inv$ so that $\phi$ is well-defined.
+	Then $a_1\inv a_2 = b_1\inv b_2$, or $a_2b_2\inv = a_1b_1\inv$ so that $\phi$ is well defined.
 	We may follow this argument backwards to show that $\phi$ is injective.
 	Moreover, $\phi((a, 1)D) = a$ so that $\phi$ is surjective.
 	Lastly, for $(a_1, b_1)D, (a_2, b_2)D \in (A \times A)/D$, then
