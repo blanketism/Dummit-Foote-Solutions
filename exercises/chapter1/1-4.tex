@@ -8,7 +8,7 @@
 \begin{sol}{1.4.2}
     By direct calculation, we obtain the following:
     \[
-        \begin{array}{*{7}{c|}}
+        \begin{array}{*{6}{c|}c}
             A & 
             \begin{pmatrix}
                 1 & 0 \\
@@ -68,7 +68,7 @@
             0 & 1
         \end{pmatrix}.
     \]
-    Therefore, $\gl_2(\fbb_2)$ is nonabelian.
+    Therefore, $\gl_2(\fbb_2)$ is non-abelian.
 \end{sol}
 
 \begin{sol}{1.4.4}
@@ -127,12 +127,12 @@
         \end{pmatrix}.
     \]
     Note that $\det A = \det A' = \det B = \det B' = 1$, so $A', B' \in \gl_n(F)$.
-    Moreover, $(AB)_{11} = 2 \neq 1 = (BA)_{11}$, so $AB \neq BA$, whence $A'B' \neq B'A'$ and $\gl_n(F)$ is nonabelian.
+    Moreover, $(AB)_{11} = 2 \neq 1 = (BA)_{11}$, so $AB \neq BA$, whence $A'B' \neq B'A'$ and $\gl_n(F)$ is non-abelian.
 \end{sol}
 
 \begin{sol}{1.4.9}
     Associate each $2 \times 2$ matrix $A$ with the linear map $T_A \colon \rbb^2 \to \rbb^2$ defined by $T_A(\mb x) = A \mb x$.
-    The map $A \mapsto T_A$ is clearly injective, and $T_{AB} = T_A \circ T_B$ for all $2 \times 2$ matrices $A$ and $B$.
+    The map $A \mapsto T_A$ can be shown to be injective, and $T_{AB} = T_A \circ T_B$ for all $2 \times 2$ matrices $A$ and $B$.
     Since composition of linear maps is associative, matrix multiplication is associative as well.
 \end{sol}
 
@@ -192,7 +192,7 @@
     For ease of notation, we may start representing matrices as $3$-tuples, so $X = (a, b, c)$, $Y = (d, e, f)$, and $XY = (a + d, af + b + e, c + f)$.
 
     Consider $A = (1, 0, 0)$ and $B = (0, 0, 1)$.
-    Then $AB = (1, 1, 1) \neq (1, 0, 1) = BA$, so $H(F)$ is nonabelian.
+    Then $AB = (1, 1, 1) \neq (1, 0, 1) = BA$, so $H(F)$ is non-abelian.
     \item Suppose $(a, b, c)(x, y, z) = (0, 0, 0) = I_3$.
 	Then $(a + x, az + b + y, c + z) = (0, 0, 0)$ implies $x = -a$, $y = -b + ac$, and $z = -c$.
     Moreover, $(x, y, z)(a, b, c) = (0, 0, 0)$, so
