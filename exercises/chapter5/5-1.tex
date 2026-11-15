@@ -295,13 +295,13 @@
     \item Let $\prod a_i$ be an element of $G$.
 	Then
     \[
-    	\left(\prod_{i \in I} a_i\right)\left(\prod_{i \in I} a_i^{-1}\right) = \prod_{i \in I} (a_i \star_i a_i^{-1}) = \prod_{i \in I} 1_i
+    	\left(\prod_{i \in I} a_i\right)\left(\prod_{i \in I} a_i\inv\right) = \prod_{i \in I} (a_i \star_i a_i\inv) = \prod_{i \in I} 1_i
     \]
     and
     \[
-    	\left(\prod_{i \in I} a_i^{-1}\right)\left(\prod_{i \in I} a_i\right) = \prod_{i \in I} (a_i^{-1} \star_i a_i) = \prod_{i \in I} 1_i.
+    	\left(\prod_{i \in I} a_i\inv\right)\left(\prod_{i \in I} a_i\right) = \prod_{i \in I} (a_i\inv \star_i a_i) = \prod_{i \in I} 1_i.
     \]
-    Thus, $\prod a_i^{-1}$ is the inverse of $\prod a_i$.
+    Thus, $\prod a_i\inv$ is the inverse of $\prod a_i$.
 	We conclude that $G$ is a group with inverse and identity as described above.
 \end{solenum}
 
@@ -365,11 +365,11 @@
 	It is clear that $H$ is a subset of $G$.
 	Moreover, if $\prod a_i$ and $\prod b_i$ are elements of $H$, then there are only finitely many $i$ such that $a_i \neq 1_i$ and only finitely many $i$ such that $b_i \neq 1_i$.
 	Thus, there are only finitely many $i$ such that $a_i b_i \neq 1_i$, so $\prod a_i \prod b_i = \prod (a_i b_i)$ is an element of $H$.
-	Finally, if $\prod a_i$ is an element of $H$, then there are only finitely many $i$ such that $a_i \neq 1_i$, so there are only finitely many $i$ such that $a_i^{-1} \neq 1_i$, so $\prod a_i^{-1}$ is an element of $H$.
+	Finally, if $\prod a_i$ is an element of $H$, then there are only finitely many $i$ such that $a_i \neq 1_i$, so there are only finitely many $i$ such that $a_i\inv \neq 1_i$, so $\prod a_i\inv$ is an element of $H$.
 	Thus, $H \leq G$.
     \item Let $G = \prod_{i \in I} G_i$ and let $H$ be the restricted direct product of the $G_i$'s.
 	Let $\prod a_i$ be an element of $G$ and let $\prod b_i$ be an element of $H$.
-	Then there are only finitely many $i$ such that $b_i \neq 1_i$, so there are only finitely many $i$ such that $a_i b_i a_i^{-1} \neq 1_i$, so $\prod a_i \prod b_i \prod a_i^{-1}$ is an element of $H$.
+	Then there are only finitely many $i$ such that $b_i \neq 1_i$, so there are only finitely many $i$ such that $a_i b_i a_i\inv \neq 1_i$, so $\prod a_i \prod b_i \prod a_i\inv$ is an element of $H$.
 	Thus, $H \nsub G$.
     \item Let $G = \prod_{i \in \zbb^+} G_i$ where $G_i = \zbb/p_i\zbb$ for all $i$.
 	Let $H$ be the restricted direct product of the $G_i$'s.

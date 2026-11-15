@@ -9,45 +9,45 @@
 	But $b = g \cdot a$, so $h \cdot (g \cdot a) = g \cdot a$.
 	Applying $g\inv$ to both sides, we get $g\inv h g \cdot a = a$.
 	This means that $g\inv h g \in G_a$, so $h \in g G_a g\inv$.
-	Thus, we have shown that \(G_b \subseteq g G_a g^{-1}\).
-	For the other direction, suppose $h \in g G_a g^{-1}$.
-	Then there exists some $k \in G_a$ such that $h = g k g^{-1}$.
+	Thus, we have shown that \(G_b \subseteq g G_a g\inv\).
+	For the other direction, suppose $h \in g G_a g\inv$.
+	Then there exists some $k \in G_a$ such that $h = g k g\inv$.
 	We want to show that $h \in G_b$.
-	We have $h \cdot b = (g k g^{-1}) \cdot (g \cdot a) = g \cdot (k \cdot a) = g \cdot a = b$, since $k \in G_a$ implies $k \cdot a = a$.
+	We have $h \cdot b = (g k g\inv) \cdot (g \cdot a) = g \cdot (k \cdot a) = g \cdot a = b$, since $k \in G_a$ implies $k \cdot a = a$.
 	Thus, $h \in G_b$.
-	Therefore, we have shown that \(g G_a g^{-1} \subseteq G_b\).
-	Combining both inclusions, we conclude that \(G_b = g G_a g^{-1}\).
+	Therefore, we have shown that \(g G_a g\inv \subseteq G_b\).
+	Combining both inclusions, we conclude that \(G_b = g G_a g\inv\).
 
 	Now, if $G$ acts transitively on $A$, then for any $b \in A$, there exists some $g \in G$ such that $b = g \cdot a$.
-	From the first part, we have \(G_b = g G_a g^{-1}\).
+	From the first part, we have \(G_b = g G_a g\inv\).
 	The kernel of the action is the intersection of all stabilizers \(G_b\) for \(b \in A\).
 	Therefore, the kernel is
 	\[
-		\bigcap_{b \in A} G_b = \bigcap_{g \in G} g G_a g^{-1}. \qedhere
+		\bigcap_{b \in A} G_b = \bigcap_{g \in G} g G_a g\inv. \qedhere
 	\]
 \end{sol}
 
 \begin{sol}{4.1.2}
 	Suppose $\tau \in \sigma G_a\sigma\inv$.
 	We want to show that $\tau \in G_{\sigma(a)}$.
-	Since $\tau \in \sigma G_a \sigma^{-1}$, there exists some $\rho \in G_a$ such that $\tau = \sigma \rho \sigma^{-1}$.
-	We have $\tau \cdot \sigma(a) = (\sigma \rho \sigma^{-1}) \cdot \sigma(a) = \sigma \cdot (\rho \cdot a) = \sigma(a)$, since $\rho \in G_a$ implies $\rho \cdot a = a$.
+	Since $\tau \in \sigma G_a \sigma\inv$, there exists some $\rho \in G_a$ such that $\tau = \sigma \rho \sigma\inv$.
+	We have $\tau \cdot \sigma(a) = (\sigma \rho \sigma\inv) \cdot \sigma(a) = \sigma \cdot (\rho \cdot a) = \sigma(a)$, since $\rho \in G_a$ implies $\rho \cdot a = a$.
 	Thus, $\tau \in G_{\sigma(a)}$.
-	Therefore, we have shown that \(\sigma G_a \sigma^{-1} \subseteq G_{\sigma(a)}\).
+	Therefore, we have shown that \(\sigma G_a \sigma\inv \subseteq G_{\sigma(a)}\).
 	For the other direction, suppose $\tau \in G_{\sigma(a)}$.
-	We want to show that $\tau \in \sigma G_a \sigma^{-1}$.
+	We want to show that $\tau \in \sigma G_a \sigma\inv$.
 	We have $\tau \cdot \sigma(a) = \sigma(a)$.
-	Applying $\sigma^{-1}$ to both sides, we get $\sigma^{-1} \tau \sigma \cdot a = a$.
-	This means that $\sigma^{-1} \tau \sigma \in G_a$, so $\tau \in \sigma G_a \sigma^{-1}$.
-	Thus, we have shown that \(G_{\sigma(a)} \subseteq \sigma G_a \sigma^{-1}\).
-	Combining both inclusions, we conclude that \(\sigma G_a \sigma^{-1} = G_{\sigma(a)}\).
+	Applying $\sigma\inv$ to both sides, we get $\sigma\inv \tau \sigma \cdot a = a$.
+	This means that $\sigma\inv \tau \sigma \in G_a$, so $\tau \in \sigma G_a \sigma\inv$.
+	Thus, we have shown that \(G_{\sigma(a)} \subseteq \sigma G_a \sigma\inv\).
+	Combining both inclusions, we conclude that \(\sigma G_a \sigma\inv = G_{\sigma(a)}\).
 
 	Now, if $G$ acts transitively on $A$, then for any $b \in A$, there exists some $\sigma \in G$ such that $b = \sigma(a)$.
-	From the first part, we have \(\sigma G_a \sigma^{-1} = G_b\).
+	From the first part, we have \(\sigma G_a \sigma\inv = G_b\).
 	The kernel of the action is the intersection of all stabilizers \(G_b\) for \(b \in A\).
 	Therefore, the kernel is
 	\[
-		\bigcap_{b \in A} G_b = \bigcap_{\sigma \in G} \sigma G_a \sigma^{-1} = 1. \qedhere
+		\bigcap_{b \in A} G_b = \bigcap_{\sigma \in G} \sigma G_a \sigma\inv = 1. \qedhere
 	\]
 \end{sol}
 
