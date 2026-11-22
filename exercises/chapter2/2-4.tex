@@ -14,62 +14,70 @@
 \end{sol}
 
 \begin{sol}{2.4.3}
-    Let $g, h \in \gen{H, Z(G)}$.
-	Using Proposition 2.9, we may put them as follows:
+    Let $x, y \in \gen{H, Z(G)}$.
+    By Proposition 2.9, write $x$ and $y$ as
     \[
-    	g = g_1^{\ep_1}g_2^{\ep_2} \ldots g_m^{\ep_m}, \quad h = h_1^{\delta_1}h_2^{\delta_2} \ldots h_n^{\delta_n}
+        x
+        = x_1^{\ep_1} \cdots x_m^{\ep_m},
+        \quad y
+        = y_1^{\delta_1} \cdots y_n^{\delta_n},
     \]
-    where $\ep_i = \delta_i = \pm 1$, and $g_i, h_i \in H \cup Z(G)$ for all $i$.
-	Since elements of $H$ commute amongst each other, and elements of $Z(G)$ commute with every element, we obtain
+    where $\ep_i, \delta_j \in \set{\pm 1}$ and $x_i, y_j \in H \cup Z(G)$ for all $i$ and $j$.
+    Because elements of $H$ commute amongst themselves, elements of $Z(G)$ commute with every element of $G$, and both $H$ and $Z(G)$ are closed under inverses, we obtain
     \[
-    	gh = g_1^{\ep_1} \ldots g_m^{\ep_m}h_1^{\delta_1} \ldots h_n^{\delta_n} = h_1^{\delta_1} \ldots h_n^{\delta_n}g_1^{\ep_1} \ldots g_m^{\ep_m} = hg
+        xy
+        = x_1^{\ep_1} \cdots x_m^{\ep_m} y_1^{\delta_1} \cdots y_n^{\delta_n}
+        = y_1^{\delta_1} \cdots y_n^{\delta_n} x_1^{\ep_1} \cdots x_m^{\ep_m}
+        = yx,
     \]
-    so that $\gen{H, Z(G)}$ is abelian.
+    and thus $\gen{H, Z(G)}$ is abelian.
 
-    Consider non-abelian groups with nontrivial centers.
-	Let $G = D_8$ and $H = Z(G) = \set{1, r^2}$.
-	Then $C_G(H) = G$, but $\gen{H, C_G(H)} = \gen{Z(G), G} = G$ which is non-abelian.
+    For the explicit example, put $G = D_8$ with $H = 1$.
+    Then $C_G(H) = G$, but $\gen{H, C_G(H)} = G$, which is non-abelian.
 \end{sol}
 
 \begin{sol}{2.4.4}
-    If $H$ is trivial, then $H - \set 1 = \varnothing$ so that $\gen\varnothing = 1 = H$.
-
-    If $H$ is nontrivial, let $h \in H$.
-	If $h = 1$, then $h \in \gen{H - \set 1}$.
-	If $h \neq 1$, then $h \in H - \set 1$ so that $h \in \gen{H - \set 1}$, so $H \leq \gen{H - \set 1}$.
-	Since $H - \set 1 \subseteq H$, we have $\gen{H - \set 1} \leq H$.
-	Then $\gen{H - \set 1} = H$.
+    Let $K = H - \set{1}$.
+    Every nonidentity element in $H$ belongs to $K \subseteq \gen{K}$, and $1 \in \gen{K}$ because $\gen{K} \leq G$, so $H \subseteq \gen{K}$.
+    By \exref{2.4.2}, \exref{2.4.1}, and $K \subseteq H$, we have $\gen{K} \subseteq \gen{H} = H$, so $H = \gen{K}$.
 \end{sol}
 
 \begin{sol}{2.4.5}
-    See \exref{1.3.20} for a discussion on why a pair of 2-cycles generate $S_3$.
-	Calculations can be repeated for any other pair of distinct 2-cycles in $S_3$.
+    Observe that the elements of order $2$ in $S_3$ are exactly its three $2$-cycles.
+    Any two distinct $2$-cycles $\sigma, \tau \in S_3$ share exactly one point, so $\sigma\tau$ is a $3$-cycle.
+    Thus, $\gen{\sigma, \tau}$ contains $\gen{\sigma\tau}$, along with $\sigma$, $\tau$, and $\sigma\tau\sigma$ (which is the third $2$-cycle).
+    These are six distinct elements, so $\gen{\sigma, \tau} = S_3$.
 \end{sol}
 
 \begin{sol}{2.4.6}
-    Let $a = \cyc{1 2}$ and $b = \cyc{3 4}$.
-	Then $\gen{a, ab} = \set{1, a, b, ab}$ where $ab = ba$ since they are disjoint cycles.
-	Moreover, $\abs a = \abs b = \abs{ab} = 2$ so that it is noncyclic.
+    Put $\sigma = \cyc{1 2}$ and $\tau = \cyc{3 4}$.
+    Since $\tau = \sigma(\sigma\tau)$ and $\sigma\tau \in \gen{\sigma, \tau}$, we have $\gen{\sigma, \sigma\tau} = \gen{\sigma, \tau}$.
+    Additionally, $\sigma$ and $\tau$ are disjoint $2$-cycles, so they commute.
+    Moreover, $\abs{\sigma} = \abs{\tau} = 2$, so $\gen{\sigma, \tau} = \set{\sigma^i \tau^j \mid i, j \in \set{0, 1}} = \set{1, \sigma, \tau, \sigma\tau}$.
+    Since $\abs{\gen{\sigma, \tau}} = 4$ and it has no element of order $4$, it is not cyclic.
 \end{sol}
 
 \begin{sol}{2.4.7}
-    Let $\alpha = \cyc{1 2}$ and $\beta = \cyc{1 3}\cyc{2 4}$.
-	Let $\gamma = \alpha\beta$.
-	It is routine to verify $\gamma\alpha = \alpha\gamma\inv$ and that $\abs\gamma = 4$.
-	By \exref{1.2.6}, these satisfy the relations of $D_8$.
-	Moreover, $\gen{\alpha, \beta}$ contains $\gen\gamma$ and the distinct elements $\alpha\gamma, \alpha\gamma^2, \alpha\gamma^3$, along with the identity, giving 8 distinct elements.
-	Hence, $\gen{\alpha, \beta}$ has order 8 and is isomorphic to $D_8$.
+    Put $\sigma = \cyc{1 2}$ and $\tau = \cyc{1 3}\cyc{2 4}$, and let $\rho = \sigma\tau$.
+    Because $\rho = \sigma\tau$ and $\tau = \sigma\rho$, we have $\gen{\sigma, \rho} = \gen{\sigma, \tau}$.
+    Note that $\abs{\sigma} = \abs{\tau} = 2$ and $\abs{\rho} = 4$.
+    Using \exref{1.2.6} with $x = \sigma$ and $y = \tau$, there exists a surjective homomorphism $\phi \colon D_8 \to \gen{\sigma, \rho}$ with $r \mapsto \rho$ and $s \mapsto \sigma$.
+    Since $\phi$ is surjective, $\abs{\gen{\sigma, \rho}} \leq 8$.
+    Moreover, $\gen{\rho} \leq \gen{\sigma, \rho}$ and $\sigma \notin \gen{\rho}$.
+    Because the elements $\sigma\rho^i$ for $i = 0, 1, 2, 3$ are all distinct by cancellation and in $\gen{\sigma, \rho}$, we have $\abs{\gen{\sigma, \rho}} \geq 8$, so $\abs{\gen{\sigma, \rho}} = 8$ and $\phi$ is an isomorphism.
 \end{sol}
 
 \begin{sol}{2.4.8}
-    Let $\alpha = \cyc{1 2 3 4}$ and $\beta = \cyc{1 2 4 3}$.
-	Since $\abs\alpha = 4$ and $\abs{\alpha\beta} = \abs{\cyc{1 3 2}} = 3$, $\gen{\alpha, \beta}$ must have order 12 or 24 by Lagrange's.
-	Observe that $\alpha^2 = \cyc{1 3}\cyc{2 4}$ and $\alpha^3\beta\alpha^3 = \cyc{1 2}$.
-	Then $\gen{\alpha, \beta}$ has a subgroup of order 8 by \exref{2.4.7}, so $\gen{\alpha, \beta}$ must have order 24 and hence equals $S_4$.
+    Let $\sigma = \cyc{1 2 3 4}$ and $\tau = \cyc{1 2 4 3}$.
+	Observe that $\sigma\tau = \cyc{1 3 2} \in \gen{\sigma, \tau}$.
+    Moreover, $\sigma^2 = \cyc{1 3}\cyc{2 4}$ and $\sigma^3\tau\sigma^3 = \cyc{1 2}$, so $\gen{\sigma, \tau}$ contains a subgroup of order 8 by \exref{2.4.7}.
+    By Lagrange's Theorem, $\lcm(8, 3) \mid \abs{\gen{\sigma, \tau}}$, so $S_4 = \gen{\sigma, \tau}$.
 \end{sol}
 
 \begin{sol}{2.4.9}
-    Consider the 12 distinct matrices in $\splin_2(\fbb_3)$ along with $I_2$:
+    Let $A$ and $B$ be the two matrices given in the exercise.
+    Note that $\gen{A, B} \leq \SL_2(\fbb_3)$.
+    Consider the 12 distinct matrices in $\gen{A, B}$ along with $I_2$:
     \begin{align*}
         A & = 
         \begin{pmatrix}
@@ -143,222 +151,210 @@
         0 & 2
         \end{pmatrix}
     \end{align*}
-    Since $\abs{\gen{A, B}} > 12$ and $\gen{A, B} \leq \splin_2(\fbb_3)$ which has order 24, we must have $\gen{A, B} = \splin_2(\fbb_3)$.
+    Since $\abs{\gen{A, B}} > 12$, $\gen{A, B} \leq \SL_2(\fbb_3)$, and $\abs{\gen{A, B}} \mid \abs{\SL_2(\fbb_3)} = 24$ by Lagrange's Theorem, $\abs{\gen{A, B}} = 24$, so $\gen{A, B} = \SL_2(\fbb_3)$.
 \end{sol}
 
 \begin{sol}{2.4.10}
-    Let
-    \[
-    	A = 
-        \begin{pmatrix}
-            0 & -1 \\
-            1 & 0
-        \end{pmatrix}, \quad B = 
-        \begin{pmatrix}
-            1 & 1 \\
-            1 & -1
-        \end{pmatrix}
-	\]
-    By direct computation, we have that $A^4 = B^4 = I_2$, and $A^2 = B^2 = -I_2$.
-	Moreover, $AB = -BA$.
-	Hence, the subgroup generated by $A$ and $B$ satisfies the relations of the quaternion group $Q_8$.
-	Then the map
-    \[
-    	\phi \colon Q_8 \to \gen{A, B} \quad \text{by} \quad i \mapsto A, \quad j \mapsto B
-    \]
-    extends to a homomorphism since the relations are satisfied.
-	Moreover, $\phi$ maps generators of $Q_8$ to generators of $\gen{A, B}$ so that $\phi$ is surjective.
-	In particular, this implies $\abs{\gen{A, B}} \leq \abs{Q_8} = 8$.
-	Since $B \notin \gen A$, we must have $\abs{\gen{A, B}} = 8$, and hence $\phi$ is an isomorphism.
+    Let $A$ and $B$ be the matrices given in the exercise.
+    Direct computation gives $A^4 = I_2$ and $A^2 = B^2 = (AB)^2 = -I_2$, which are exactly the relations given in \exref{1.5.3} for $Q_8$.
+    Therefore, there exists a surjective homomorphism $\phi \colon Q_8 \to \gen{A, B}$ defined by $i \mapsto A$ and $j \mapsto B$, where surjectivity yields $\abs{\gen{A, B}} \leq 8$.
+    Because $A^2 = -I_2$ and $A^4 = I_2$, we have $\abs{A} = 4$, so $\gen{A} = \set{I_2, A, -I_2, -A}$, which doesn't contain $B$.
+    By Lagrange's Theorem, $4 \mid \abs{\gen{A, B}}$ and $4 < \abs{\gen{A, B}} \leq 8$, so $\abs{\gen{A, B}} = 8$.
+    Thus, $\gen{A, B} \cong Q_8$.
 \end{sol}
 
 \begin{sol}{2.4.11}
-    Recall that $Q_8$ and $S_4$ both have 6 elements of order 4.
-	However, no two elements in $Q_8$ can generate the entirety of $\splin_2(\fbb_3)$ since $\abs{Q_8} = 8$, while $S_4 = \gen{\cyc{1 2 3 4}, \cyc{1 2 4 3}}$, hence they cannot be isomorphic.
+    Note that $\abs{S_4} = 24$ and \exref{2.4.9} assumes $\abs{\SL_2(\fbb_3)} = 24$.
+    Suppose
+    \[
+        A = 
+        \begin{pmatrix}
+            a & b \\
+            c & d
+        \end{pmatrix}
+        \in \SL_2(\fbb_3)
+    \]
+    has order $2$.
+    Then $\det A = 1$ and $A^2 = I_2$, giving the equations
+    \[
+        \begin{cases}
+            1 = ad - bc \\
+            1 = a^2 + bc \\
+            0 = ab + bd \\
+            0 = ac + cd.
+        \end{cases}
+    \]
+    Suppose $a + d \neq 0$.
+    Then $b = c = 0$, which gives $1 = ad$, so $a = d = \pm 1$, and $A = \pm I_2$.
+    If $a + d = 0$, then $a = -d = 2d$ in $\fbb_3$.
+    This yields $1 = 2d^2 - bc$ and $1 = (2d)^2 + bc = d^2 + bc$.
+    Adding these two equations yields $2 = 3d^2 = 0$ in $\fbb_3$, which is a contradiction.
+    Therefore, the only element of order $2$ is $-I_2$, while $\cyc{1 2}$ and $\cyc{1 3}$ are two elements of order $2$ in $S_4$, so $\SL_2(\fbb_3)$ and $S_4$ are not isomorphic.
 \end{sol}
 
 \begin{sol}{2.4.12}
-    Let $\ut_3(\fbb_2)$ denote the upper triangular matrices in $\gl_3(\fbb_2)$.
-	Note each matrix has 1's on the diagonal, and the 3 entries above the diagonal can each be either 0 or 1.
-	Therefore, there are $2^3 = 8$ such matrices, so $\abs{\ut_3(\fbb_2)} = 8$.
-	Using the notation from \exref{1.4.11}, we must find $X, Y \in \ut_3(\fbb_2)$ such that $X^4 = Y^2 = I_3$ and $XY = YX^3$.
-
-    From \exref{1.4.11} (d), pick out elements of order 4 and 2, namely $X = (1, 0, 1)$ and $Y = (1, 0, 0)$.
-	The first set of relations are easily verified, while the relation $XY = YX^3$ can be checked by direct computation:
+    Any matrix in $\ut_3(\fbb_2)$ must have nonzero determinant.
+    Since an upper triangular matrix's determinant is the product of its diagonal entries, it must have $1$'s on the diagonal, so $\ut_3(\fbb_2) = H(\intmod[2])$.
+    By \exref{1.4.11}(c), $\abs{\ut_3(\fbb_2)} = 8$.
+    Put $A = (1, 0, 1)$ and $B = (1, 0, 0)$.
+    By \exref{1.4.11}(b) and (d), $A\inv = (1, 1, 1)$, $\abs{A} = 4$, and $\abs{B} = 2$.
+    Direct computation gives $AB = BA\inv$ and
     \[
-    	XY = (1, 0, 1)(1, 0, 0) = (0, 0, 1) = (1, 0, 0)(1, 1, 1) = YX^3.
+        A^2 = (0, 1, 0), \quad BA = (0, 1, 1), \quad BA^2 = (1, 1, 0), \quad BA^3 = (0, 0, 1).
     \]
-    Moreover, $Y \notin \gen X$, so $\gen{X, Y}$ has more than 4 elements.
-	Since $\ut_3(\fbb_2)$ has 8 elements, it follows that $\gen{X, Y} = \ut_3(\fbb_2)$, and thus $\ut_3(\fbb_2) \cong D_8$.
+    Along with $I_3$, $A$, $A\inv$, and $B$, there are $8$ distinct elements in $\gen{A, B} \leq \ut_3(\fbb_2)$.
+    Because $\abs{\ut_3(\fbb_2)} = 8$, we have $\gen{A, B} = \ut_3(\fbb_2)$.
+    Given that $A$ and $B$ satisfy the relations of $D_8$, there exists a surjective homomorphism $\phi \colon D_8 \to \ut_3(\fbb_2)$ with $r \mapsto A$ and $s \mapsto B$.
+    Since $\abs{\ut_3(\fbb_2)} = 8 = \abs{D_8}$, $\phi$ is an isomorphism.
 \end{sol}
 
 \begin{sol}{2.4.13}
-    Let $P$ be the set in question and $\qbb_+\unt$ be the multiplicative group of positive rationals.
-	Since $\gen P \leq \qbb_+\unt$, $(1 / p)\inv = p \in \gen P$, so $p^k \in \gen P$ for $k \in \zbb$.
-	Then for any $q \in \qbb_+\unt$ with $q = m/n$ for $m, n \in \zp$, we may write $m$ and $n$ as products of primes.
-	Then $m/n = q \in \gen P$, hence $\qbb_+\unt \leq \gen P$.
+    Let $P$ be the set in question and let $\qbb_+\unt$ be the multiplicative group of positive rational numbers.
+    By definition, $\gen P \leq \qbb_+\unt$.
+    For any prime $p$, we have $(1/p)\inv = p \in \gen P$, so $p^k \in \gen P$ for any integer $k$.
+    Let $q \in \qbb_+\unt$ with $q = m/n$ for some $m, n \in \zp$.
+    By the Fundamental Theorem of Arithmetic, $m$ and $n$ can be written as products of primes.
+    Hence, $q = m/n$ can be expressed as a product of powers of primes, all of which are in $\gen P$.
+    Therefore, $q \in \gen P$, so $\qbb_+\unt \leq \gen P$, and thus $\qbb_+\unt = \gen P$.
 \end{sol}
 
 \begin{solenum}!{2.4.14}
-    \item Since $G$ is finite and generates itself, $G = \gen G$. 
+    \item Let $G$ be a finite group.
+    Since $G$ is a subgroup containing itself, $G = \gen G$.
     \item $\zbb = \gen 1$.
     \item Let $H = \gen A$, where
     \[
-    	A = \set*{\frac{p_1}{q_1}, \frac{p_2}{q_2}, \ldots, \frac{p_n}{q_n}}
+    	A = \set*{\frac{p_1}{q_1}, \frac{p_2}{q_2}, \ldots, \frac{p_n}{q_n}}.
     \]
-    where $(p_i, q_i) = 1$ for all $1 \leq i \leq n$.
-	Then every element $h \in H$ is of the form
-    \[
-    	h = \sum_{i = 1}^n a_i\frac{p_i}{q_i}, \quad a_i \in \zbb
-    \]
-    since $\qbb$ is abelian.
 	Define the quantities
     \[
-    	k = \prod_{i = 1}^n q_i, \quad k_j = k/q_j
+    	k = \prod_{i = 1}^n q_i, \quad k_j = \frac{k}{q_j}.
     \]
-    so that $k$ is the product of all denominators in $A$, and $k_j$ is the product of all denominators except the denominator in the $j$-th fraction of $A$.
-	We may then rewrite $h$ as
-    \[
-    	h = \frac 1k \sum_{i = 1}^n a_ip_ik_i
-    \]
-    so that $h \in \gen{1/k}$, which is a cyclic subgroup of $\qbb$.
-	Then $H \leq \gen{1/k}$, hence it is cyclic.
-    \item Suppose $\qbb$ was finitely generated.
-	Then $\qbb = \gen{p/q}$ where $(p, q) = 1$, by the previous part.
-	Let $r \in \zbb$ such that $r$ does not divide $q$.
-	Then there is some $n \in \zbb$ such that
-    \[
-    	n \frac pq = \frac 1r
-    \]
-    Then $q = npr$, contradicting that $r$ doesn't divide $q$.
+	Observe that $p_j/q_j = p_jk_j/k \in \gen{\frac{1}{k}}$ for each $j$, so $A \subseteq \gen{1/k}$.
+    By minimality, $H = \gen A \leq \gen{1/k}$.
+    By Theorem 2.7(1), every subgroup of a cyclic group is cyclic, so $H$ is cyclic.
+    \item For any $p/q \in \qbb$ and for every $n \in \zbb$, $2q \cdot np/q = 2np$ is even, so $np/q \neq 1/(2q)$.
+    Therefore, $1/(2q) \notin \gen{p/q}$, which implies that $\qbb$ is not cyclic.
+    By the contrapositive of part (c), $\qbb$ is not finitely generated.
 \end{solenum}
 
 \begin{sol}{2.4.15}
-    By the previous exercise, such a subgroup cannot be finitely generated.
 	Consider the set
     \[
-    	A = \set*{\left. \frac 1{2^k} \right| k \in \zp \cup \set 0}
+    	A = \set*{\frac 1{2^k} \setmid k \in \zp \cup \set 0}.
     \]
-    where $\gen A \leq \qbb$.
-	Note that $\gen A < \qbb$ since $1/3 \notin \gen A$.
-	Moreover, if $\gen A = \gen{p/q}$, then $q = 2^m$ since every element of $A$ has a power of 2.
-	Then $1/2^{m + 1} \notin \gen{p/q}$, but $1/2^{m + 1} \in \gen A$, hence $\gen A$ cannot be cyclic.
+	Each element of $\gen{A}$ is a $\zbb$-combination of the $1/2^k$ for $k \in \zp \cup \set 0$, so every element of $\gen{A}$ is of the form $m/2^k$ for some $m \in \zbb$ and $k \geq 0$.
+    If $m/2^k = 1/3$, then $3m = 2^k$, which is impossible, so $1/3 \notin \gen{A}$, wherefore $\gen{A} < \qbb$.
+    Moreover, for every $m/2^k \in \gen{A}$, we have $1/2^{k+1} \in \gen{A}$.
+    Because $n \cdot m/2^k = 1/2^{k+1}$ yields $2nm = 1$, which is impossible for $n, m \in \zbb$, we see that $1/2^{k+1} \notin \gen{m/2^k}$, and therefore $\gen{A}$ cannot be cyclic.
 \end{sol}
 
-\begin{solenum}!{2.4.16}
-    \item If $H$ is maximal, we are done.
-	If not, there exists $H_1 < G$ such that $H < H_1$.
-	If $H_1$ is maximal, then we are done.
-	Otherwise, construct subgroups $H_i$ such that $H_i < H_{i + 1} < G$.
-	Since $G$ is finite, this process must terminate at some $H_k$ which is maximal.
-	Then $H_k$ is a maximal subgroup with $H < H_k$.
-    \item Since $s \notin \gen r$, $\gen r < D_{2n}$.
-	If $\gen r$ is not maximal, there exists $H < G$ such that $sr^k \in H$ for $1 \leq k < n$.
-	Since $r^{n - k} \in H$, $sr^kr^{n - k} = s \in H$, which implies $H = D_{2n}$, contradicting that $H$ is a proper subgroup.
-	It follows that $\gen r$ is maximal.
-    \item \rightimp Suppose $H$ is maximal, and put $H = \gen{x^k}$ and $d = (n, k)$.
-	Note that $d > 1$ for the subgroup to be proper.
-	Since $d \mid k$, $H \leq \gen{x^d}$.
-	By maximality of $H$, we must have either $H = \gen{x^d}$ or $\gen{x^d} = G$.
-	In the first case, $d = k$ so that $k \mid n$.
-	In the second case, $\gen{x^d} = G$, so that $d = 1$.
-	However, this would imply that $k = n/d = n/1 = n$, which contradicts that $H$ is a proper subgroup.
-	Hence, $k$ must be a prime dividing $n$.
-	If $k$ is composite, say $k = ab$ for $1 < a, b < k$, then $H < \gen{x^a} < G$, contradicting maximality.
-	Then $k$ must be prime.
+\begin{solenum}![Maximal Subgroups]{2.4.16}
+    \item Observe that the set of proper subgroups containing $H$ is nonempty and finite.
+    Take $M$ to have maximal order in this set.
+    If $M \leq K < G$, then $K$ is in the set of proper subgroups containing $H$ with $\abs{K} \leq \abs{M}$, so $\abs{K} = \abs{M}$, whence $K = M$.
+    Therefore, $M$ is maximal.
+    \item Let $G = D_{2n} = \gen{r, s}$.
+    Because $s \notin \gen{r}$, $\gen{r} < G$.
+    Let $\gen{r} < H \leq G$.
+    Then $H$ contains some $sr^k$ for $0 \leq k < n$, so $s = sr^k r^{n-k} \in H$.
+    Therefore, $H = G$, and $\gen{r}$ is maximal.
+    \item \rightimp Suppose $H$ is maximal.
+    By Theorem 2.7(1) and (3), $H = \gen{x^d}$ for some $d \mid n$.
+    Since $H \neq G$, $d > 1$ by Proposition 2.6(2).
+    Let $p$ be a prime such that $p \mid d$.
+    By Proposition 2.6(2), $(p, n) = p$ gives $\gen{x^p} < G$.
+    Because $p \mid d$, $H \leq \gen{x^p}$, whereby maximality of $H$ forces $H = \gen{x^p}$.
+    By Theorem 2.7(3), $d = p$.
 
-    \leftimp Suppose that $H = \gen{x^p}$ for prime $p \mid n$.
-	If $H$ is not maximal, there exists $\gen{x^d}$ such that $d \mid p$.
-	Since $p$ is prime, either $d = 1$ or $p$.
-	If $d = 1$, then $\gen{x^d} = G$ which shows that $\gen{x^d}$ is not a proper subgroup of $G$.
-	If $d = p$, then $\gen{x^d} = \gen{x^p}$ so that $H$ is not a proper subgroup of $\gen{x^d}$.
-	It follows that $H$ is maximal.
+    \leftimp Suppose that $H = \gen{x^p}$ for some prime $p \mid n$.
+    Since $(p, n) = p$, Proposition 2.6(2) gives $H \neq G$.
+    Suppose $H \leq K \leq G$ for some subgroup $K$.
+    Then $K = \gen{x^d}$ for some $d \mid n$ by Theorem 2.7(1) and (3).
+    Since $H \leq K$, we have $d \mid p$.
+    Primality of $p$ gives $d = 1$ or $d = p$, so $K = G$ or $K = H$, whence $H$ is maximal.
 \end{solenum}
 
-\begin{solenum}!{2.4.17}
-    \item Let $\ccal \subseteq \scal$ be a chain.
-	Put
-    \[
-    	H = \bigcup_{K \in \ccal}K
-    \]
-    Since at least one subgroup is in $\ccal$ and subgroups are nonempty, $\ccal$ is nonempty.
-	Suppose $g, h \in H$.
-	Then $g \in K_1$ and $h \in K_2$ for some $K_1, K_2 \in \ccal$ such that $K_1 \leq K_2$ or $K_2 \leq K_1$, or both.
-	Without loss of generality, suppose $K_1 \leq K_2$.
-	Then $g \in K_2$ as well so that $gh\inv \in K_2 \subseteq H$.
-	Then $H \leq G$.
-    \item If $H$ was not a proper subgroup, then $H$ must contain all generators $g_i$.
-	Associate each generator with a (not necessarily distinct) subgroup $K_i$ so that $g_i \in K_i$ for every $1 \leq i \leq n$.
-	Since $\ccal$ is a chain, we may order the subgroups such that $K_j \leq K_{j + 1}$ for all $1 \leq j \leq n - 1$.
-	It follows that $K_n$ contains every generator $g_i$ so that $K_n = G$, contradicting that $\ccal$ is a chain of proper subgroups of $G$. 
-    \item Because $G$ is nontrivial, then $\set 1 \in \scal$ so that $\scal$ is nonempty.
-	Moreover, $H \in \scal$ by the previous part, and for any $K \in \ccal$, we have $K \leq H$ so that $H$ is an upper bound for $\ccal$.
-	Then every chain in $\scal$ has an upper bound, so by Zorn's Lemma, $\scal$ must have a maximal element.
-\end{solenum}
+\begin{sol}!{2.4.17}
+    For parts (a) and (b), assume $\ccal \neq \emptyset$.
+    \begin{subexercises}
+        \item Since $1 \in K$ for every $K \in \ccal$, we have $1 \in H$.
+        Suppose $g, h \in H$.
+        Then $g \in K_1$ and $h \in K_2$ for some $K_1, K_2 \in \ccal$.
+        Since $\ccal$ is a chain, either $K_1 \leq K_2$ or $K_2 \leq K_1$.
+        Without loss of generality, suppose $K_1 \leq K_2$.
+        Then $g \in K_2$ as well, so $gh\inv \in K_2 \subseteq H$, and therefore $H \leq G$.
 
-\begin{solenum}{2.4.18}
-    \item Note that $\abs{H_k} = p^k$ for any $k$ as there are exactly $p^k$ roots of unity.
-	Now, if $H_k \leq H_m$, then $p^k \mid p^m$ by Lagrange's Theorem.
-	Then $p^k \leq p^m$, or $k \leq m$ since $p > 0$.
-    
-    If $k \leq m$, then $p^k \leq p^m$.
-	In particular, $p^k \mid p^m$.
-	Then for any $z \in H_k$, we have
-    \[
-    	z^{p^m} = (z^{p^k})^{p^{m - k}} = 1
-    \]
-    so that $z \in H_m$.
-	Then $H_k \leq H_m$.
-    \item Let $\theta = e^{2\pi i/p^k}$.
-	Note that $\gen\theta$ has order $p^k$, and $\gen\theta \subseteq H_k$.
-	Now for some $z \in H_k$, we have $z = e^{2\pi ix/p^k}$ for some $0 \leq x < p^k$.
-	Then $z = (e^{2\pi i/p^k})^x \in \gen\theta$ so that $\gen\theta = H_k$.
-    \item Let $H$ be a proper subgroup of $Z$.
-	Note that every element in $Z$ has order $p^i$ for some $i \in \zp$, so elements of $H$ will have similar orders.
-	Define the set
-    \[
-    	S = \set{n \in \zp \mid \abs h = p^n \text{ for some $h \in H$}}
-    \]
-    so that $S$ is the set of integers $n$ such that $H$ contains a $p^n$-th root of unity.
-	Moreover, $H$ is trivially nonempty if we define $H_0 = \set{z \in Z \mid z^{p^0} = z = 1}$ so that the trivial proper subgroup $\set 1$ of $Z$ allows $1 \in H$.
-    
-    Suppose now that $S$ is infinite.
-	For any $n \in \zp$, there exists $h \in H$ and $m \in \zp$ such that $\abs h = p^m > p^n$, for otherwise it would be that every $h \in H$ has order $\abs h \leq p^n$, meaning that $n$ is an upper bound for $S$.
-	Then $\abs h = p^m$ so that $H_m = \gen h$, and $H_m \leq H$.
-	Since $H_n \leq H_m$ for every $n \in \zp$,
-    \[
-    	Z = \bigcup_{n \in \zp} H_n \subseteq H
-    \]
-    which shows $Z \leq H$.
-	But $H \leq Z$, hence $Z = H$, which contradicts that $H < Z$.
-	It must be that $S$ is finite, so it has some maximal element $s$.
-	Because $s \in S$, then there is $h_0 \in H$ where $\abs{h_0} = p^s$ so that $H_s = \gen{h_0} \leq H$.
-	Suppose $h \in H$ with $\abs h = p^k$ for some $k \in \zp$.
-	Then $k \in S$ where $k \leq s$ so that $H_k \leq H_s$.
-	Since $h \in H_k$, $h \in H_s$ so $H \leq H_s$.
-	Hence, $H = H_s$.
-    \item Put $Z = \gen{z_1, z_2, \ldots, z_n}$ for some $n \in \zp$ such that $\abs{z_i} = p^{x_i}$.
-	Let $x = \max(x_1, x_2, \ldots, x_n)$.
-	Then $z_i \in H_x$ for every $1 \leq i \leq n$ so that $Z \leq H_x$.
-	But recall that $Z$ comprises every $p$-power roots of unity so that $Z$ is not a subgroup of $H_x$, contradicting part (a).
-	It must be that $Z$ is infinitely generated.
-\end{solenum}
+        \item If $H$ was not a proper subgroup, then $H$ must contain all generators $g_i$.
+        Associate each generator with a (not necessarily distinct) subgroup $K_i$ so that $g_i \in K_i$ for every $1 \leq i \leq n$.
+        The set $\set{K_1, \ldots, K_n}$ is a finite totally ordered set under inclusion, so it has a largest element $K$ that contains all generators $g_i$.
+        Therefore, $K = G$, contradicting that $\ccal$ consists of proper subgroups of $G$.
 
-\begin{solenum}!{2.4.19}
-    \item Suppose $p/q \in \qbb$.
-	Then $(p/qn)n = p/q$, where $p/qn \in \qbb$.
+        \item Because $G$ is nontrivial, $1 \in \scal$ so that $\scal$ is nonempty.
+        If $\ccal = \emptyset$, then $1$ is an upper bound for $\ccal$.
+        Otherwise, $H \in \scal$ by parts (a) and (b), and for any $K \in \ccal$, we have $K \leq H$ so that $H$ is an upper bound for $\ccal$.
+        Then every chain in $\scal$ has an upper bound, so by Zorn's Lemma, $\scal$ must have a maximal element. \qedhere
+    \end{subexercises}
+\end{sol}
+
+\begin{sol}![The Pr\"ufer $p$-group]{2.4.18}
+    Extend the convention that $H_0 = 1$.
+    Moreover, $|H_k| = p^k$ for all $k \geq 0$ as there are exactly $p^k$ $p^k$th roots of unity.
+    \begin{subexercises}
+        \item \rightimp If $H_k \leq H_m$, then $p^k \mid p^m$ by Lagrange's Theorem, and thus $k \leq m$.
+        
+        \leftimp Suppose $k \leq m$, so $m - k \geq 0$.
+        Then for any $z \in H_k$, we have
+        \[
+            z^{p^m} = (z^{p^k})^{p^{m - k}} = 1
+        \]
+        so that $z \in H_m$, and thus $H_k \leq H_m$.
+
+        \item Let $\theta = e^{2\pi i/p^k}$.
+        By part (a), $\abs{H_k} = p^k = \abs{\theta}$, and since $\gen{\theta} \subseteq H_k$, we have $\gen{\theta} = H_k$.
+
+        \item Let $H$ be a proper subgroup of $Z$.
+        Note that every element in $Z$ has order $p^i$ for some $i \in \zp$.
+        Define the set
+        \[
+            S = \set{n \in \zp \mid \abs h = p^n \text{ for some $h \in H$}}.
+        \]
+        Since $1 \in H$ has order $p^0$, $0 \in S$.
+        If $n \in S$, then there exists $h \in H$ with $\abs h = p^n$, so $\gen{h} \leq H_n$.
+        Since $\abs{\gen{h}} = p^n = \abs{H_n}$, we have $\gen{h} = H_n \leq H$.
+        Note that $S$ must be finite, for otherwise
+        \[
+            Z = \bigcup_{n \in S} H_n \subseteq H,
+        \]
+        contradicting that $H \neq Z$.
+        Put $s = \max S$.
+
+        We claim that $H = H_s$.
+        Indeed, $H_s \leq H$ by the beginning observation.
+        Conversely, let $h \in H$ with $\abs h = p^k$.
+        Then $k \in S$ and $k \leq s$, so by part (a), $H_k \leq H_s$.
+        Since $h \in H_k$, we have $h \in H_s$.
+        Therefore, $H \subseteq H_s$, so $H = H_s$.
+        In particular, $H$ is cyclic of order $p^s$ by part (b).
+
+        \item Suppose $Z = \gen{z_1, z_2, \ldots, z_n}$ for some $n \in \zp$.
+        Let $\abs{z_i} = p^{x_i}$ for some $x_i \in \zp$, and put $x = \max_i x_i$.
+        Then $z_i \in H_x$ for every $1 \leq i \leq n$ so that $Z \leq H_x$.
+        However, $H_x$ is finite by the preliminary observation, while $Z$ is infinite, contradicting the assumption that $Z$ is finitely generated. \qedhere
+    \end{subexercises}
+\end{sol}
+
+\begin{solenum}![Divisibility]{2.4.19}
+    \item Suppose $p/q \in \qbb$ and let $n$ be a nonzero integer.
+    Then $n \cdot p/(qn) = p/q$, where $p/(qn) \in \qbb$.
     \item Let $G$ be finite abelian with $\abs{G} = n$.
-	For some nontrivial $g \in G$, we have $g^n = 1$.
-	If $G$ was divisible, then there would be some $x \in G$ such that $x^n = g$.
-	But then $g = x^n = 1$, contradicting that $g$ is nontrivial.
+    If $G = 1$, then $G$ cannot be divisible by definition.
+    Otherwise, fix $g \in G$ with $g \neq 1$.
+    By Lagrange's Theorem, $x^n = 1 \neq g$ for all $x \in G$, so $G$ is not divisible.
 \end{solenum}
 
 \begin{sol}{2.4.20}
-    Suppose $A \times B$ is divisible, and let $a \in A, b \in B$, and $k \in \zp$.
-	Then there exists $(c, d) \in A \times B$ such that $(c, d)^k = (c^k, d^k) = (a, b)$.
-	But then $c^k = a$ and $d^k = b$ so that $A$ and $B$ are divisible.
-    
-    If $A$ and $B$ are both divisible, pick $(a, b) \in A \times B$ and let $k \in \zp$.
-	Then there exists $c \in A$ and $d \in B$ such that $c^k = a$ and $d^k = b$.
-	Then $(c, d)^k = (c^k, d^k) = (a, b)$ so that $A \times B$ is divisible.
+    Since $A \neq 1$, $A \times B \neq 1$.
+    For a fixed nonzero integer $k$ and fixed $a \in A$ and $b \in B$, there exists $(c, d) \in A \times B$ such that $(c, d)^k = (c^k, d^k) = (a, b)$ if and only if there exist $c \in A$ and $d \in B$ such that $c^k = a$ and $d^k = b$.
+    Quantifying over all nonzero integers $k$ and all elements $a \in A$ and $b \in B$, we see that $A \times B$ is divisible if and only if both $A$ and $B$ are divisible.
 \end{sol}

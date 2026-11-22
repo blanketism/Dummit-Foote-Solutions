@@ -751,47 +751,47 @@
 \end{solenum}
 
 \begin{sol}!{3.1.35}
-    Since $\splin_n(F) \leq \gl_n(F)$ by \exref{2.1.9}, it remains to be shown that $\splin_n(F)$ is normal in $\gl_n(F)$.
-	Let $S \in \splin_n(F)$ and $X \in \gl_n(F)$.
+    Since $\SL_n(F) \leq \gl_n(F)$ by \exref{2.1.9}, it remains to be shown that $\SL_n(F)$ is normal in $\gl_n(F)$.
+	Let $S \in \SL_n(F)$ and $X \in \gl_n(F)$.
 	Then
     \[
     	\det(XSX\inv) = \det(X)\det(S)\det(X\inv) = 1
     \]
-    so that $XSX\inv \in \splin_n(F)$.
-	Then $X\splin_n(F)X\inv \subseteq \splin_n(F)$ for every $X \in \gl_n(F)$, and since conjugation is an isomorphism, $X\splin_n(F)X\inv = \splin_n(F)$.
-	Hence, $\splin_n(F) \nsub \gl_n(F)$.
+    so that $XSX\inv \in \SL_n(F)$.
+	Then $X\SL_n(F)X\inv \subseteq \SL_n(F)$ for every $X \in \gl_n(F)$, and since conjugation is an isomorphism, $X\SL_n(F)X\inv = \SL_n(F)$.
+	Hence, $\SL_n(F) \nsub \gl_n(F)$.
 
     Observe that a normal subgroup corresponds to the kernel of some homomorphism.
-	It is clear that the mapping $\det \colon \gl_n(F) \to F\unt$ is a homomorphism, and the elements that map to the identity in $F\unt$ are precisely those matrices with determinant 1, i.e. $\splin_n(F)$.
-	Then we may consider the mapping $\phi \colon \gl_n(F)/\splin_n(F) \to F\unt$ given by $\phi(\bar X) = \det(X)$.
+	It is clear that the mapping $\det \colon \gl_n(F) \to F\unt$ is a homomorphism, and the elements that map to the identity in $F\unt$ are precisely those matrices with determinant 1, i.e. $\SL_n(F)$.
+	Then we may consider the mapping $\phi \colon \gl_n(F)/\SL_n(F) \to F\unt$ given by $\phi(\bar X) = \det(X)$.
 
     We now show that $\phi$ is well defined.
-	Suppose $\bar A = \bar B$ for some $\bar A, \bar B \in \gl_n(F)/\splin_n(F)$.
-	Then for some $AS \in \bar A$ for $S \in \splin_n(F)$, there exists $S' \in \splin_n(F)$ such that $AS = BS'$.
+	Suppose $\bar A = \bar B$ for some $\bar A, \bar B \in \gl_n(F)/\SL_n(F)$.
+	Then for some $AS \in \bar A$ for $S \in \SL_n(F)$, there exists $S' \in \SL_n(F)$ such that $AS = BS'$.
 	Then
     \[
     	\phi(\bar A) = \det(A) = \det(AS) = \det(BS') = \det(B) = \phi(\bar B)
     \]
     so that $\phi$ is well defined.
 
-    Suppose $\phi(\bar A) = \phi(\bar B)$ for $\bar A, \bar B \in \gl_n(F)/\splin_n(F)$.
+    Suppose $\phi(\bar A) = \phi(\bar B)$ for $\bar A, \bar B \in \gl_n(F)/\SL_n(F)$.
 	Then $\det(A) = \det(B)$.
-	Let $AS \in \bar A$ for some $S \in \splin_n(F)$.
+	Let $AS \in \bar A$ for some $S \in \SL_n(F)$.
 	Note that $B\inv$ exists since $B \in \gl_n(F)$.
 	Then
     \[
     	\det(B\inv AS) = \det(B\inv)\det(A)\det(S) = \det(A)\inv\det(A)\det(S) = 1
     \]
-    so that $B\inv AS \in \splin_n(F)$, hence $B\inv AS = S'$ for some $S' \in \splin_n(F)$.
+    so that $B\inv AS \in \SL_n(F)$, hence $B\inv AS = S'$ for some $S' \in \SL_n(F)$.
 	It follows that $AS = BS'$ so that $AS \in \bar B$, hence $\bar A \subseteq \bar B$.
 	A similar argument shows that $\bar B \subseteq \bar A$, so that $\bar A = \bar B$ and $\phi$ is injective.
 	Moreover, for some $f \in F\unt$, then $\det(fI_n) = f\det(I_n) = f$ so that $\phi$ is surjective.
-	Lastly, for $\bar A, \bar B \in \splin_n(F)$, then
+	Lastly, for $\bar A, \bar B \in \SL_n(F)$, then
     \[
     	\phi(\bar{AB}) = \det(AB) = \det(A)\det(B) = \phi(\bar A)\phi(\bar B)
     \]
     so that $\phi$ is a homomorphism.
-	Then $\phi$ is a bijective homomorphism, and $\gl_n(F)/\splin_n(F) \cong F\unt$.
+	Then $\phi$ is a bijective homomorphism, and $\gl_n(F)/\SL_n(F) \cong F\unt$.
 \end{sol}
 
 \begin{sol}{3.1.36}
