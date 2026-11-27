@@ -125,7 +125,9 @@
 	There are 3 cases to consider:
     \begin{enumerate}
         \item If both $\sigma$ and $\tau$ are even, then $\phi(\sigma\tau) = \sigma\tau = \phi(\sigma)\phi(\tau)$.
+
         \item If both $\sigma$ and $\tau$ are odd, then $\phi(\sigma\tau) = \sigma \circ \cyc{n - 1 n}\tau \circ \cyc{n - 1 n} = \phi(\sigma)\phi(\tau)$.
+
         \item Without loss of generality, assume $\sigma$ is even and $\tau$ is odd.
 	Then $\phi(\sigma\tau) = \sigma\tau \circ \cyc{n - 1 n} = \phi(\sigma)\phi(\tau)$.
     \end{enumerate}
@@ -164,6 +166,7 @@
 	Since $\phi$ is injective, it follows that $\phi(x) \neq \phi(y)$ and $\phi(x) \neq \phi(y)\inv$ if $x \neq y$ and $x \neq y\inv$.
 	By the previous exercise, we have distinct 3-cycles in $S_4$ such that one is not equal to the other's inverse, so that $\gen{\phi(x), \phi(y)} = A_4$.
 	Therefore, $\gen{x, y} \cong A_4$.
+
     \item Put $x = \cyc{a b c}$ and $y = \cyc{a d e}$ for distinct $a, b, c, d, e \in \set{1, 2, 3, 4, 5}$.
 	Then $xy = \cyc{a d e b c}$ is a 5-cycle, hence $\gen{x, y}$ contains a subgroup of order 5.
 	Moreover, $yxy\inv = \cyc{b c d}$ and $xyx\inv = \cyc{b d e}$, both of which are distinct 3-cycles not equal to each other's inverses.
@@ -176,8 +179,11 @@
     \begin{enumerate}
         \item If $x$ and $y$ act on the same 3 elements, they are either the same cycle or inverses of each other.
 		In this case, $\gen{x, y} = \gen x \cong Z_3$.
+
         \item If $x$ and $y$ act on 4 elements, they must fix a common element, hence $\gen{x, y} \cong A_4$ by part (a) of the previous exercise.
+
         \item If $x$ and $y$ act on 5 elements and do not fix a common element, then $\gen{x, y} = A_5$ by part (b) of the previous exercise.
+
         \item If $x$ and $y$ act on 6 elements, then they are disjoint and commute.
 		We show that $\gen{x, y} \cong Z_3 \times Z_3$.
 		Let $z \in Z_3$ such that $\gen z = Z_3$, and define the map $\phi \colon \gen{x, y} \to Z_3 \times Z_3$ by $\phi(x^a y^b) = (z^a, z^b)$ for $a, b \in \set{0, 1, 2}$.

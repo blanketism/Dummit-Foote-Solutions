@@ -95,6 +95,7 @@
     Consider the cases for the first row of a noninvertible matrix:
     \begin{itemize}
         \item If the first row is $(0, 0)$, then there are $p^2$ choices for the second row.
+
         \item There are $p^2 - 1$ nonzero choices for the first row $(a, b)$.
         The second row must be some $c(a, b)$ for $c \in \FF_p$, giving $p$ choices.
     \end{itemize}
@@ -209,6 +210,7 @@
         \end{pmatrix}
 	\]
     Since $a_i \neq 0$ and $c_i \neq 0$, $a_1a_2 \neq 0$ and $c_1c_2 \neq 0$ so that $G$ is closed under matrix multiplication.
+
     \item The determinant is $ac$.
 	We then have the inverse
     \[
@@ -227,8 +229,10 @@
         \end{pmatrix}.
     \]
     Because $a \neq 0$ and $c \neq 0$, $1/a$ and $1/c$ exist and are nonzero, so the inverse matrix is also in $G$.
+
     \item For any $A \in G$, $\det A = A_{11}A_{22} \neq 0$ by assumption, so $A \in \gl_2(\RR)$.
     Since $I_2 \in G$ and $G$ is closed under matrix multiplication and inverses, it follows that $G$ is a subgroup of $\gl_2(\RR)$.
+
     \item Let $H = \set{X \in G \mid X_{11} = X_{22}}$.
     Setting $a_i = c_i$ for $i = 1, 2$ in part (a) gives diagonal entries $a_1a_2$ and $a_1a_2$, showing that the product of two elements of $H$ is again in $H$.
     Similarly, setting $a = c$ in part (b) yields diagonal entries $1/a$ and $1/a$, showing that the inverse of an element of $H$ is again in $H$.
@@ -249,6 +253,7 @@
 
     Consider $A = (1, 0, 0)$ and $B = (0, 0, 1)$.
     Then $AB = (1, 1, 1) \neq (1, 0, 1) = BA$, so $H(F)$ is non-abelian.
+
     \item Suppose $(a, b, c)(x, y, z) = (0, 0, 0) = I_3$.
 	Then $(a + x, az + b + y, c + z) = (0, 0, 0)$ implies $x = -a$, $y = -b + ac$, and $z = -c$.
     Moreover, $(x, y, z)(a, b, c) = (0, 0, 0)$, so
@@ -261,6 +266,7 @@
         \end{pmatrix} = (-a, -b + ac, -c),
     \]
     and thus $H(F)$ is closed under inverses.
+
     \item For each $(s, t, u) \in H(F)$, there are $\abs{F}$ choices for each of $s$, $t$, and $u$, so $\abs{H(F)} = \abs{F}^3$.
 	Now let $(g, h, i) \in H(F)$.
 	Then we have
@@ -273,6 +279,7 @@
     \end{align*}
     so matrix multiplication in $H(F)$ is associative.
     Since closure under matrix multiplication holds by part (a), $H(F)$ contains the identity $(0, 0, 0) = I_3$, and is closed under inverses by part (b), it follows that $H(F)$ is a group under matrix multiplication.
+
     \item The elements of $H(\intmod[2])$ are
     \[
     	 (0, 0, 0), (1, 0, 0), (0, 1, 0), (0, 0, 1), (1, 1, 0), (1, 0, 1), (0, 1, 1), (1, 1, 1).
@@ -280,8 +287,10 @@
     Since $(a, b, c)^2 = (2a, 2b + ac, 2c) = (0, ac, 0)$ in $\intmod[2]$, we have two cases:
     \begin{itemize}
         \item If $ac = 0$, then $(a, b, c)^2 = (0, 0, 0)$, so these elements have order 1 or 2.
+
         \item If $ac = 1$, then $(a, b, c)^2 = (0, 1, 0)$, so $(a, b, c)^4 = (0, 0, 0)$, and these elements have order 4.
     \end{itemize}
+
     \item Let $X \in H(\RR)$ be nonidentity.
 	It is easy to see by induction that
     \[

@@ -5,7 +5,7 @@
 \begin{sol}{2.1.1}
     Let $G$ be the group and $H$ be the subset in question.
     Each result follows from the Subgroup Criterion.
-    \begin{subexercises}
+    \begin{subsolutions}
         \item Since $0 + 0i \in H$, $H$ is nonempty.
         Let $a + ai, b + bi \in H$.
         Then
@@ -13,6 +13,7 @@
         	(a + ai) - (b + bi) = (a - b) + (a - b)i \in H
         \]
         so that $H \leq G$.
+
         \item Since $\abs 1 = 1$, $1 \in H$ so that it is nonempty.
         Let $z, w \in H$.
         Then
@@ -20,6 +21,7 @@
         	\abs{zw\inv} = fr{\abs{z}}{\abs{w}} = 1
         \]
         so that $zw\inv \in H$, hence $H \leq G$.
+
         \item Fix $n \in \zp$.
         Since $1 \mid n$, $0 = 0/1 \in H$ so that $H$ is nonempty.
         Let $a/b, c/d \in H$, and let $\ell = \lcm(b, d)$.
@@ -29,6 +31,7 @@
             fr ab - fr cd = fr{a\ell/b - c\ell/d}{\ell},
         \]
         where reducing denominators still gives an integer dividing $\ell$, hence dividing $n$, so that $H \leq G$.
+
         \item Fix $n \in \zp$.
         Since $(1, n) = 1$, $0 = 0/1 \in H$ so that $H$ is nonempty.
         Let $a/b, c/d \in H$ so that $(b, n) = (d, n) = 1$.
@@ -38,6 +41,7 @@
         \]
         Any prime $p$ such that $p \mid bd$ gives $p \mid b$ or $p \mid d$, and thus $p \nmid n$.
         Reducing denominators gives an integer dividing $bd$ which is still relatively prime to $n$, wherefore $H \leq G$.
+
         \item Since $1 = 1^2 = 1/1$, $1 \in H$ so that $H$ is nonempty.
         Let $x, y \in H$ so $x^2, y^2 \in \QQ$.
         Then
@@ -45,26 +49,30 @@
         	\left(fr xy\right)^2 = fr{x^2}{y^2} \in \QQ
         \]
         so that $x/y \in H$, hence $H \leq G$. \qedhere
-    \end{subexercises}
+    \end{subsolutions}
 \end{sol}
 
 \begin{sol}{2.1.2}
     Let $G$ be the group and $H$ be the subset in question.
-    \begin{subexercises}
+    \begin{subsolutions}
         \item For all $S_n$ with $n \geq 3$, $\cyc{1 2}, \cyc{1 3} \in H$, but $\cyc{1 2}\cyc{1 3} = \cyc{1 3 2} \notin H$.
+
         \item For all $D_{2n}$ with $n \geq 3$, $s, sr \in H$, but $s(sr) = r \notin H$ since $\abs{r} = n \geq 3$.
+
         \item Let $n = ab$ for some $a, b \in \zp$ with $1 < a, b < n$.
 	    Let $x \in G$ with $\abs x = n$, so $x \in H$.
 	    If $H \leq G$, then $x^a \in H$, but $(x^a)^b = x^n = 1$ implies that $\abs{x^a} \leq b < n$.
         Because $0 < a < n$, $x^a \neq 1$, so $x^a \notin H$.
+
         \item Observe that $1 \in H$, but $1 + 1 = 2 \notin H$.
+
         \item Observe that $\sqrt 2, \sqrt 3 \in H$, but $(\sqrt 2 + \sqrt 3)^2 = 5 + 2\sqrt 6 \notin \QQ$. \qedhere
-    \end{subexercises}
+    \end{subsolutions}
 \end{sol}
 
 \begin{sol}{2.1.3}
     \leavevmode
-    \begin{subexercises}
+    \begin{subsolutions}
         \item 
         \[
             \begin{array}{*{4}{c|}c}
@@ -76,6 +84,7 @@
                 sr^2 & sr^2 & s & r^2 & 1
             \end{array}
         \]
+
         \item 
         \[
             \begin{array}{*{4}{c|}c}
@@ -87,7 +96,7 @@
                 sr^3 & sr^3 & sr & r^2 & 1
             \end{array}
         \]
-    \end{subexercises}
+    \end{subsolutions}
     Both tables show closure, so each subset is a subgroup of $D_8$ by the finite case of the Subgroup Criterion.
 \end{sol}
 
@@ -195,7 +204,7 @@
 
 \begin{sol}{2.1.11}
     Let $C$ be the set in each part.
-    \begin{subexercises}
+    \begin{subsolutions}
         \item Since $1 \in A$, $(1, 1) \in C$ so that $C$ is nonempty.
         Suppose $(a_1, 1), (a_2, 1) \in C$.
         Then
@@ -204,7 +213,9 @@
         \]
         since $a_1a_2\inv \in A$.
         Hence, $C \leq A \times B$ by the Subgroup Criterion.
+
         \item This is part (a) with the roles of $A$ and $B$ reversed.
+
         \item Since $1 \in A$, $(1, 1) \in C$ so that $C$ is nonempty.
         Suppose $(a_1, a_1), (a_2, a_2) \in C$.
         Then
@@ -213,12 +224,12 @@
         \]
         since $a_1a_2\inv \in A$.
 	    Hence, $C \leq A \times B$ by the Subgroup Criterion. \qedhere
-    \end{subexercises}
+    \end{subsolutions}
 \end{sol}
 
 \begin{sol}{2.1.12}
     Let $B$ be the set in each part.
-    \begin{subexercises}
+    \begin{subsolutions}
         \item Since $1 = 1^n$, $1 \in B$ so that $B$ is nonempty.
         Suppose $a^n, b^n \in B$.
         Since $A$ is abelian, we have
@@ -226,6 +237,7 @@
         	(a^n)(b^n)\inv = a^n b^{-n} = (ab\inv)^n \in B,
         \]
 	    and thus $B \leq A$ by the Subgroup Criterion.
+
         \item Since $1^n = 1$, $1 \in B$ so that $B$ is nonempty.
         Suppose $a, b \in B$.
         Since $A$ is abelian, we have
@@ -233,7 +245,7 @@
         	(ab\inv)^n = a^n (b\inv)^n = a^n (b^n)\inv = 1,
         \]
         so $ab\inv \in B$, and thus $B \leq A$ by the Subgroup Criterion. \qedhere
-    \end{subexercises}
+    \end{subsolutions}
 \end{sol}
 
 \begin{sol}{2.1.13}

@@ -171,7 +171,7 @@
             0 & cf
         \end{pmatrix}.
     \]
-    \begin{subexercises}
+    \begin{subsolutions}
         \item For any $x \in F\unt$, we have $\smallmat{x & 0 \\ 0 & 1} \mapsto x$, so $\phi$ is surjective.
         Moreover, $\phi(AB) = ad = \phi(A)\phi(B)$, so $\phi$ is a homomorphism.
         The fiber of $\phi$ over $x \in F\unt$ is
@@ -253,7 +253,7 @@
         \]
         so $\pi_1$ is a homomorphism.
         Therefore, $\pi_1$ is an isomorphism. \qedhere
-    \end{subexercises}
+    \end{subsolutions}
 \end{sol}
 
 \begin{sol}{3.1.12}
@@ -486,6 +486,7 @@
             \abs{\bar x} & 1 & 4 & 2 & 4 & 2 & 4 & 2 & 4
         \end{array}.
     \]
+
     \item $\bar{vu} = \bar u \bar v^5 = \bar u \bar v$, $\bar{uv^{-2}u} = \bar u \bar v^6\bar u = \bar u \bar u \bar v^{30} = \bar v^2$, $\bar{u\inv v\inv uv} = \bar u \bar v^7 \bar u \bar v = \bar u \bar u \bar v^{36} = \bar 1$.
     
     \item Since $\bar v \bar u = \bar u \bar v$, $\bar G$ is abelian.
@@ -519,6 +520,7 @@
     Moreover, $(x^2y^2)^2 = x^4y^4 = 1$ so that $\gen{x^2y^2} = \set{1, x^2y^2}$.
 	Then the cosets of $\gen{x^2y^2}$ partition $G$ into sets of size $2$, and thus there are $16/2 = 8$ cosets.
     Therefore, $\abs{\bar G} = 8$.
+
     \item Noting that $\bar x^2 \bar y^2 = \bar 1$ in $\bar G$, we have $\bar x^2 = \bar y^{-2} = \bar y^2$.
 	Then we have the elements
     \begin{align*}
@@ -531,6 +533,7 @@
         \bar x^3 &= \set{x^3, xy^2}, &
         \bar x^3 \bar y &= \set{x^3y, xy^3}.
     \end{align*}
+
     \item Note that $\bar G$ is abelian because $G$ is abelian.
     Because $\bar x^2 = \bar y^2$, we have $(\bar x^\alpha \bar y^\beta)^2 = \bar x^{2(\alpha + \beta)}$.
     Since $\bar x^2 = \set{x^2, y^2} \neq \bar 1$, it follows that $\abs{\bar x} = 4$ and $\abs{\bar x^2} = 2$.
@@ -542,6 +545,7 @@
             \abs{\bar g} & 1 & 4 & 2 & 4 & 4 & 2 & 4 & 2
         \end{array}.
     \]
+
     \item Observe that $(\bar x \bar y)^2 = \bar x^4 = \bar 1$ and $(\bar x \bar y) \bar x = \bar x (\bar x \bar y)$.
     Then $\bar x \bar y$ and $\bar x$ satisfy the relations that $a$ and $b$ satisfy in the presentation of $Z_2 \times Z_4$ given by \exref{2.5.12}, where $a$ and $b$ are the generators of $Z_2 \times Z_4$.
     Therefore, there exists a homomorphism $\phi \colon Z_2 \times Z_4 \to \bar G$ sending $a \mapsto \bar x \bar y$ and $b \mapsto \bar x$.
@@ -596,6 +600,7 @@
     Then for any $n \in N$, we have $g\inv ng \in N$, and hence $n = g(g\inv ng)g\inv \in gNg\inv$.
     Therefore, $N \subseteq gNg\inv$, and since $gNg\inv \subseteq N$ by hypothesis, we have $N = gNg\inv$.
     Since $g \in G$ was arbitrary, $N \nsub G$.
+
     \item Let $n = \smallmat{1 & x \\ 0 & 1} \in N$ for some $x \in \ZZ$.
 	Then
     \[
@@ -626,22 +631,26 @@
 \begin{solenum}{3.1.26}
     \item Observe that $g(ab)g\inv = (gag\inv)(gbg\inv)$.
 	By \exref{1.1.22} with $g\inv$ in place of $g$, $\abs{gag\inv} = \abs a$.
+
     \item For any $g \in G$,
     \[
     	(ga\inv g\inv)(gag\inv) = ga\inv (g\inv g) ag\inv = g(a\inv a)g\inv = gg\inv = 1,
     \]
     so $(gag\inv)\inv = ga\inv g\inv$.
+
     \item Let $g \in G$.
     By assumption, $gSg\inv \subseteq N$, so $S \subseteq g\inv Ng$.
     We have $g\inv 1g = 1 \in g\inv Ng$.
     For $n_1, n_2 \in N$, we have $n_1n_2\inv \in N$, so $(g\inv n_1g)(g\inv n_2g)\inv = g\inv (n_1n_2\inv) g \in g\inv Ng$, and thus $g\inv Ng \leq G$.
     By definition, $\gen{S}$ is the smallest subgroup of $G$ containing $S$, so $\gen{S} \subseteq g\inv Ng$.
     Conjugating both sides by $g$ gives $g\gen{S}g\inv \subseteq N$, i.e., $gNg\inv \subseteq N$, so $N \nsub G$ by Theorem 3.6(5).
+
     \item \rightimp For each $g \in G$, we have $gxg\inv \in gNg\inv = N = \gen{x}$, so $gxg\inv = x^k$ for some $k \in \ZZ$.
 
     \leftimp Put $S = \set{x}$.
     For each $g \in G$, $gSg\inv = \set{x^k} \subseteq N$ for some $k \in \ZZ$.
     Then use part (c).
+
     \item Let $S = \set{s \in G \mid \abs{s} = n}$.
 	Let $N = \gen S$.
 	By part (a), $\abs{gsg\inv} = \abs s = n$ for any $g \in G$ and $s \in S$, so that $gsg\inv \in S \subseteq N$.
@@ -722,6 +731,7 @@
 \begin{solenum}{3.1.34}
     \item Note that $\gen{r^k}$ is finite, and both $rr^kr\inv = r^k$ and $sr^k s\inv = r^{-k}$ lie in $\gen{r^k}$.
     By \exref{3.1.29} with $S = \set{r^k}$ and $T = \set{r, s}$, we conclude that $\gen{r^k} \nsub D_{2n}$.
+
     \item Since $k \mid n$, the order of $\gen{r^k}$ is $n/k$ by Proposition 2.5(3).
     By Lagrange's Theorem, there are $2n/(n/k) = 2k$ cosets in $D_{2n}/\gen{r^k}$.
 	Note that $\bar r^k = \bar s^2 = \bar 1$ and $\bar r \bar s = \bar s \bar r\inv$, so the relations of $D_{2k}$ are satisfied by $\bar r$ and $\bar s$.

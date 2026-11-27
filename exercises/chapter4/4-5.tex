@@ -252,6 +252,7 @@
 	Then $r^{2i}s = r^{km}s$ for some $m$.
 	It follows that $k \mid 2i$.
 	However, $k$ is odd so that $k \mid i$, hence $r^i \in \gen{r^k} \leq P$.
+
 		\item If $g = sr^i$, it also normalizes $s$.
 	Then $sr^is(sr^i)\inv = sr^isr^{-i} = r^{-2i}s \in P$.
 	Then $r^{-2i}s = r^{km}s$ for some $m$.
@@ -464,6 +465,7 @@
 	Simplicity of $G$ implies that $\ker\phi$ is either trivial or all of $G$.
 	If $\ker\phi = \set 1$, then $G \cong S_4$, which is not simple.
 	If $\ker\phi = G$, then every Sylow 3-subgroup is normal, which is also a contradiction. 
+
 		\item $\abs{G} = 36$: If $n_3 = 4$, let $P_1$ and $P_2$ be two distinct Sylow 3-subgroups.
 	Observe that $P_1 \cap P_2 \geq 3$ since $P_1P_2$ would have 81 elements otherwise.
 	Then $N_G(P_1 \cap P_2)$ contains both $P_1$ and $P_2$.
@@ -472,8 +474,10 @@
 	Then $\abs{N_G(P_1 \cap P_2)}$ is either 18 or 36.
 	If it is the former, then it has index 2 which means $N_G(P_1 \cap P_2)$ is normal in $G$, which is a contradiction.
 	If it is the latter, then $P_1 \cap P_2$ is normal in $G$, which is also a contradiction. 
+
 		\item $\abs{G} = 40$: Note that $n_5 \equiv 1 \pmod 5$ and $n_5 \mid 8$, so that $n_5 = 1$.
 	Therefore, there is a normal Sylow 5-subgroup in $G$, which is a contradiction.
+
 		\item $\abs{G} = 48$: By simplicity, we see that $n_2 = 3$.
 	Let $P$ and $Q$ be distinct Sylow-2 subgroups.
 	Note that $\abs{P \cap Q}$ cannot be 1 or 16 as $P$ and $Q$ are distinct.
@@ -482,23 +486,30 @@
 	Consider its normalizer $N_G(P \cap Q)$.
 	Observe that $\abs{N_G(P \cap Q)} > 16$ since $P$ and $Q$ are distinct, and the normalizer also divides 48.
 	It follows that $\abs{N_G(P \cap Q)} = 48$ so that $P \cap Q \nsub G$, which is a contradiction.
+
 		\item $\abs{G} = 54$: Note that $n_3 \equiv 1 \pmod 3$ and $n_3 \mid 2$, so that $n_3 = 1$.
 	Therefore, there is a normal Sylow 3-subgroup in $G$, which is a contradiction.
+
 		\item $\abs{G} = 56$: If $n_7 = 8$, then there are at least $8 \cdot 6 = 48$ elements of order 7, leaving 8 elements left.
 	Since $\abs{P} = 8$ for some $P \in \syl_2(G)$, we only have room for one Sylow 2-subgroup, so that $n_2 = 1$.
 	Therefore, there is a normal Sylow 2-subgroup in $G$, which is a contradiction.
+
 		\item $\abs{G} = 72$: Suppose $n_3 = 4$.
 	Then the induced homomorphism $\phi \colon G \to S_4$ cannot have a nontrivial kernel.
 	Then $G$ has a nontrivial normal subgroup, which is a contradiction.
+
 		\item $\abs{G} = 80$: If $n_6 = 16$, then there are at least $16 \cdot 4 = 64$ elements of order 5, leaving only 16 elements left.
 	Since $\abs{P} = 16$ for some $P \in \syl_2(G)$, we only have room for one Sylow 2-subgroup, so that $n_2 = 1$.
 	Therefore, there is a normal Sylow 2-subgroup in $G$, which is a contradiction.
+
 		\item $\abs{G} = 84$: Since $n_7 \equiv 1 \pmod 7$ and $n_7 \mid 12$, $n_7 = 1$.
 	Therefore, there is a normal Sylow 7-subgroup in $G$, which is a contradiction.
+
 		\item $\abs{G} = 90$: If $n_5 = 6$, then there are at least 24 elements of order 5.
 	Moreover, $n_3 = 10$ such that all the Sylow-3 subgroups intersect trivially, then there are at least $10 \cdot 8 = 80$ elements of order 3, which is impossible.
 	Then the Sylow-3 subgroups must intersect nontrivially.
 	If $P, Q \in \syl_3(G)$ such that $\abs{P \cap Q} = 3$, we may use a similar argument as in $\abs{G} = 36$ to determine that $N_G(P \cap Q)$ has order 45 or 90.
+
 		\item $\abs{G} = 96$: We have that either $n_3 = 4$ or $n_3 = 16$, since $n_3 \mid 32$.
 	Consider $N_G(P)$ for some $P \in \syl_3(G)$.
 	Then $\abs{G : N_G(P)} = 4$ if $n_3 = 4$ so that an induced homomorphism from $G$ to $S_4$ has a nontrivial kernel, which is a contradiction.
@@ -523,7 +534,9 @@
 		\item $n_2(A_5)$: Since $A_4 \leq A_5$ and $A_4$ contains 3 Sylow-2 subgroups, $n_2(A_5) \geq 3$.
 	Note that the elements of any $P \in \syl_2(A_5)$ are of the form $\cyc{a b}\cyc{c d}$.
 	Then there are 15 elements of order 2 in $A_5$, and each Sylow-2 subgroup has 3 elements of order 2, so that there are $15/3 = 5$ Sylow-2 subgroups in $A_5$.
+
 		\item $n_3(A_5)$: Since $A_5$ contains 20 elements of order 3, and each Sylow-3 subgroup has 2 elements of order 3, there are $20/2 = 10$ Sylow-3 subgroups in $A_5$.
+
 		\item $n_5(A_5)$: Since $n_5 \equiv 1 \pmod 5$ and $n_5 \mid 12, n_5(A_5) = 6$.
 	\end{itemize}
 	For $S_5$:
@@ -532,7 +545,9 @@
 	Subgroups of this form can be checked to see that they are indeed order 8 and are thus Sylow-2 subgroups (in fact, these are isomorphic to $D_8$).
 	We may construct 15 such subgroups so that $n_2(S_5) \geq 15$.
 	Since $n_2 \equiv 1 \pmod 2$ and $n_2 \mid 15$, $n_2(S_5) = 15$.
+
 		\item $n_3(S_5)$: We may use a similar counting argument as $n_2(A_5)$ to show that there are 10 Sylow-3 subgroups in $S_5$ as well.
+
 		\item $n_5(S_5)$: Since we have more than two Sylow-5 subgroups in $S_5$, $n_5(S_5) = 6$.
 	\end{itemize}	
 \end{sol}
@@ -614,10 +629,12 @@
 	Observe that $RP$ is a $p$-subgroup of $G$ since $R$ and $P$ are both $p$-groups.
 	Moreover, $P \leq RP$ and $P$ is a Sylow $p$-subgroup of $G$, so that $P = RP$.
 	It follows that $R \leq P$, so that $R$ is contained in every Sylow $p$-subgroup of $G$.
+
 	\item Let $g \in G$.
 	Since $R \nsub G$ and $S \nsub G$, $gRg\inv = R$ and $gSg\inv = S$.
 	Then $g(RS)g\inv = (gRg\inv)(gSg\inv) = RS$, so that $RS \nsub G$.
 	Moreover, $RS$ is a $p$-group because $R \cap S$ is a $p$-group, hence $\abs{RS}$ is a power of $p$.
+
 	\item By induction, we have that the product of any finite number of normal $p$-subgroups of $G$ is a normal $p$-subgroup of $G$.
 	Since the set of normal $p$-subgroups of $G$ is nonempty (it contains the trivial subgroup), $O_p(G)$ is a normal $p$-subgroup of $G$.
 	Moreover, if $R$ is a normal $p$-subgroup of $G$, then $R \leq O_p(G)$ by definition.
@@ -631,6 +648,7 @@
 	Moreover, since the intersection of any number of subgroups is a subgroup, $R$ is a subgroup.
 	Finally, since each Sylow $p$-subgroup is a $p$-group, their intersection is also a $p$-group.
 	Therefore, $\bigcap_{P \in \PPP} P = R \leq O_p(G)$.
+
 	\item Let $\bar R$ be a normal $p$-subgroup of $\bar G$.
 	Let $\pi \colon G \to \bar G$ be the natural projection homomorphism.
 	Then $\pi\inv(\bar R)$ is a normal subgroup of $G$ since $\bar R$ is normal in $\bar G$.
@@ -989,6 +1007,7 @@
 	Note that $\intmod[p] \times \intmod[p]$ is a noncyclic group of order $p^2$, since every nonidentity element of $\intmod[p]$ has order $p$.
 	If $G$ were cyclic, then the isomorphic copy of $\intmod[p] \times \intmod[p]$ in $G$, namely $\intmod[p] \times \intmod[p] \times \set{0}$, would also be cyclic, which is a contradiction.
 	Therefore, $\intmod[p] \times \intmod[p] \times \intmod[m]$ is a noncyclic group of order $n$.
+
 		\item By the text, if $p \mid q - 1$, then there exists a non-abelian group of order $pq$.
 	Let $H$ be such a group, and let $m$ be an integer such that $n = pqm$, and $(pq, m) = 1$.
 	Consider the group $H \times \intmod[m]$.

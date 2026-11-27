@@ -14,7 +14,9 @@
 
 \begin{solenum}{4.3.2}
 	\item Discussed in the text, the conjugacy classes of $D_8$ are $\set{1}$, $\set{r^2}$, $\set{r, r^3}$, $\set{s, sr^2}$, and $\set{sr, sr^3}$ with sizes 1, 1, 2, 2, and 2 respectively.
+
 	\item Again discussed in the text, the conjugacy classes of $Q_8$ are $\set{1}$, $\set{-1}$, $\set{i, -i}$, $\set{j, -j}$, and $\set{k, -k}$ with sizes 1, 1, 2, 2, and 2 respectively.
+
 	\item We proceed similarly as the text.
 	The possible cycle types are $1, \cyc{1 2 3}$, and $\cyc{1 2}\cyc{3 4}$.
 	
@@ -40,18 +42,20 @@
 	Therefore, $(g', h') = (x,y)(g,h)(x,y)\inv$, so $(g', h')$ is in the conjugacy class of $(g,h)$ in $G \times H$.
 	This result shows two important things: the conjugacy classes of $G \times H$ are precisely the products of the conjugacy classes of $G$ and $H$, and the size of the conjugacy class of $(g,h)$ in $G \times H$ is the product of the sizes of the conjugacy classes of $g$ in $G$ and $h$ in $H$.
 	We now use this to answer the question.
-	\begin{subexercises}
+	\begin{subsolutions}
 		\item Let $Z_2 = \gen x$.
 		The conjugacy classes $\KKK_1$ and $\KKK_x$ of $Z_2$ have sizes 1 and 1 respectively.
 		For $S_3$, the partitions of 3 are 3 1-cycles, 2-cycle and 1-cycle, and a 3-cycle with representatives $1$, $\cyc{1 2}$, and $\cyc{1 2 3}$ respectively.
 		Since $C_{S_3}(\cyc{1 2}) = \gen{\cyc{1 2}}$ and $C_{S_3}(\cyc{1 2 3}) = \gen{\cyc{1 2 3}}$, the conjugacy classes $\KKK_1$, $\KKK_{\cyc{1 2}}$, and $\KKK_{\cyc{1 2 3}}$ of $S_3$ have sizes 1, 3, and 2 respectively.
 		Therefore, $Z_2 \times S_3$ has 6 conjugacy classes of size 1, 3, 2, 1, 3, and 2 respectively.
+
 		\item By the above, $S_3$ has 3 conjugacy classes of sizes 1, 3, and 2 respectively.
 		Then $S_3 \times S_3$ has 9 conjugacy classes with sizes $1, 3, 2, 3, 9, 6, 2, 6,$ and $4$ respectively.
+
 		\item $Z_3$ has 3 conjugacy classes of size 1 each.
 		From \exref{4.3.2}, we know that $A_4$ has 4 conjugacy classes of sizes 1, 4, 4, and 3.
 		Therefore, $Z_3 \times A_4$ has 12 conjugacy classes with sizes $1, 4, 4, 3, 1, 4, 4, 3, 1, 4, 4,$ and $3$ respectively. \qedhere
-	\end{subexercises}
+	\end{subsolutions}
 \end{sol}
 
 \begin{sol}{4.3.4}
@@ -190,8 +194,10 @@
 \begin{solenum}{4.3.10}
 	\item $\sigma^2 = \cyc{1 3 5 2 4}$.
 	Then $\tau = \cyc{2 3 5 4}$.
+
 	\item $\sigma\inv = \cyc{1 5 4 3 2}$.
 	Then $\tau = \cyc{1 5}\cyc{2 4}$.
+
 	\item $\sigma^{-2} = \cyc{1 4 2 5 3}$.
 	Then $\tau = \cyc{2 4 5 3}$.
 \end{solenum}
@@ -199,10 +205,13 @@
 \begin{solenum}{4.3.11}
 	\item Rewrite $\sigma_2$ as $\cyc{4 5}\cyc{1 2 3}$ so that both have the same cycle type.
 	Then $\tau = \cyc{1 4 2 5 3}$.
+
 	\item Rewrite $\sigma_2$ as $\cyc{4 9}\cyc{13 11 2}\cyc{3 7 5 10}$.
 	Then $\tau = \cyc{1 4}\cyc{8 5 9}\cyc{6 7 11 10 3 13}$.
+
 	\item Note that $\sigma_2 = \cyc{1 5}\cyc{6 10 11 8}$, which does not have the same cycle type as $\sigma_1$.
 	Therefore, they are not conjugate.
+
 	\item $\sigma_2 = \cyc{2 4}\cyc{3 5 6}$.
 	Then $\tau = \cyc{1 2 3 4 5}$.
 \end{solenum}
@@ -611,12 +620,14 @@
 		\sigma_g(\tau_h(x)) = \sigma_g(xh\inv) = g(xh\inv) = (gx)h\inv = \tau_h(gx) = \tau_h(\sigma_g(x)).
 	\]
 	Therefore, $\sigma_g$ and $\tau_h$ commute for all $g, h \in G$.
+
 	\item If $\sigma_g = \tau_g$, then $gx = xg\inv$ for all $x \in G$.
 	In particular, $x = 1$ implies $g = g\inv$ so that $g^2 = 1$, hence $\abs g$ is 1 or 2.
 	Moreover, for any $x \in G$, we have $gx = xg\inv = xg$, so that $g \in Z(G)$
 	
 	If $g$ is an element of order 1 or 2 in the center of $G$, then for any $x \in G$, we have $\sigma_g(x) = gx = xg = xg\inv = \tau_g(x)$.
 	Therefore, $\sigma_g = \tau_g$.
+
 	\item If $\sigma_g = \tau_h$, then $gx = xh\inv$ for all $x \in G$.
 	In particular, $x = 1$ implies $g = h\inv$, so that $h = g\inv$.
 	Therefore, $gx = xg\inv$ for all $x \in G$, so that by part (b), $g$ lies in the center of $G$.

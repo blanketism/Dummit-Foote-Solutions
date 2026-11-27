@@ -8,6 +8,7 @@
     \[
     	\phi(x^{n + 1}) = \phi(x^nx) = \phi(x^n)\phi(x) = \phi(x)^n\phi(x) = \phi(x)^{n + 1}.
     \]
+
     \item Let $1_G$ and $1_H$ denote the identity elements of $G$ and $H$, respectively.
     We have $\phi(1_G) = \phi(1_G1_G) = \phi(1_G)^2$, so Proposition 1.2 gives $\phi(1_G) = 1_H$.
     Thus, for any $x \in G$, we have
@@ -92,6 +93,7 @@
 
 \begin{solenum}{1.6.10}
     \item The map $\theta \circ \sigma \circ \theta\inv$ is a composition of bijections that takes $\Omega \to \Delta \to \Delta \to \Omega$, and hence is a permutation of $\Omega$, so $\phi$ is well defined.
+
     \item Define the mapping 
     \[
     	\psi \colon S_\Omega \to S_\Delta\quad \text{by} \quad \psi(\tau) = \theta\inv \circ \tau \circ \theta \quad \text{for all } \tau \in S_\Omega.
@@ -107,6 +109,7 @@
     \]
     wherefore $\psi$ is a two-sided inverse for $\phi$.
 	Hence, $\phi$ is a bijection from $S_\Delta$ onto $S_\Omega$.
+
     \item Let $\sigma, \tau \in S_\Delta$.
 	Then
     \[
@@ -316,6 +319,7 @@
         \end{pmatrix},
     \]
     so the matrix of $T$ with respect to $\mb e_1$ and $\mb e_2$ is exactly the desired rotation matrix.
+
     \item By induction on $k$, $\phi(r)^k$ is given by
     \[
         \phi(r)^k = 
@@ -359,6 +363,7 @@
         \phi(s)\phi(r)\inv.
     \]
 	Since these relations match those of $D_{2n}$, $\phi$ extends to a homomorphism from $D_{2n}$ to $\gl_2(\RR)$.
+
     \item By \exref{1.6.14}, it suffices to show $\ker\phi = 1$.
     Let $g \in \ker\phi$, so $\phi(g) = I_2$.
     If $g = r^k$ for some $1 \leq k < n$, then $\phi(g)_{11} = \cos(k\theta) = \cos(fr{2\pi k}{n}) \neq 1$, so $\phi(g) \neq I_2$.

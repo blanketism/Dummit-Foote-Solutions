@@ -114,11 +114,13 @@
 \begin{solenum}{2.3.12}
     \item Put $Z_2 = \gen x$, so $Z_2 \times Z_2 = \set{(1, 1), (1, x), (x, 1), (x, x)}$.
     Since all elements of $Z_2 \times Z_2$ have order at most $2$, it cannot be cyclic by Proposition 2.2.
+
     \item If $(a, b)$ generated $Z_2 \times \ZZ$, then $Z_2 \times \ZZ = \set{(a^n, nb) \mid n \in \ZZ}$.
     Since the second component must generate $\ZZ$, we must have $b = \pm 1$ by Proposition 2.6(1).
     Then $(x, 0) = (a^n, nb)$ for some $n \in \ZZ$, which implies $nb = 0$ and hence $n = 0$.
     But then $(a^n, nb) = (1, 0) \neq (x, 0)$, a contradiction.
     Therefore, $Z_2 \times \ZZ$ cannot be cyclic.
+
     \item A similar argument to part (b) shows that if $\gen{(a, b)} = \ZZ \times \ZZ$, then $a = \pm 1$ and $b = \pm 1$.
     Then $\gen{(a, b)} = \set{(na, nb) \mid n \in \ZZ}$, i.e., it only contains elements where the absolute values of the components are equal.
     Since $(1, 0) \notin \gen{(a, b)}$, we conclude that $\ZZ \times \ZZ$ cannot be cyclic.
@@ -126,12 +128,13 @@
 
 \begin{sol}{2.3.13}
     Put $Z_2 = \gen{x}$.
-    \begin{subexercises}
+    \begin{subsolutions}
         \item By \exref{1.6.2}, isomorphisms preserve element orders.
         Observe that $(0, x) \in \ZZ \times Z_2$ has order 2.
         If $n \in \ZZ$ has order 2, then $2n = 0$, which implies $n = 0$, a contradiction.
+
         \item The same argument as in part (a) works with $\QQ$ in place of $\ZZ$. \qedhere
-    \end{subexercises}
+    \end{subsolutions}
 \end{sol}
 
 \begin{sol}{2.3.14}
@@ -264,6 +267,7 @@
 \begin{solenum}{2.3.24}
     \item If $g \in N_G(\gen x)$, then $g \gen x g\inv = \gen x$.
 	In particular, $gxg\inv \in \gen x$, so there exists some $a \in \ZZ$ such that $gxg\inv = x^a$.
+
     \item Suppose $gxg\inv = x^a$ for some $a \in \ZZ$.
 	We show that $gx^kg\inv = x^{ak}$ for any integer $k$.
     If $k = 0$, then $gx^0g\inv = gg\inv = 1 = x^{a \cdot 0}$.
@@ -295,7 +299,7 @@
 
 \begin{sol}!{2.3.26}
     Let $Z_n = \gen z$ for some $z \in Z_n$.
-    \begin{subexercises}
+    \begin{subsolutions}
         \item \rightimp Suppose $\sigma_a \in \aut(Z_n)$ and let $d = (n, a)$ with $n = ds$ and $a = dt$ for some integers $s$ and $t$.
         We have
         \[
@@ -312,6 +316,7 @@
         \]
         where we used the fact that $Z_n$ is abelian in the second equality.
         Therefore, $\sigma_a$ is an automorphism of $Z_n$.
+
         \item Observe that every $\sigma_c$ is a homomorphism of $Z_n$ since $Z_n$ is abelian, so
         \[
             \sigma_a = \sigma_b
@@ -319,10 +324,12 @@
             \iff n \mid (a - b) 
             \iff a \equiv b \pmod n.
         \]
+
         \item Let $\alpha \in \aut(Z_n)$.
         Since $Z_n$ is cyclic, there exists $k \in \ZZ$ such that $\alpha(z) = z^k$.
         Then for any integer $m$, we have $\alpha(z^m) = (z^k)^m = z^{km}$.
         Therefore, $\alpha = \sigma_k$.
+
         \item For any $a, b \in \ZZ$, we have
         \[
             (\sigma_a \circ \sigma_b)(x) = \sigma_a(\sigma_b(x)) = \sigma_a(x^b) = (x^b)^a = x^{ab} = \sigma_{ab}(x)
@@ -339,5 +346,5 @@
         By part (c), every automorphism of $Z_n$ is of the form $\sigma_a$ for some $a$, and $(a, n) = 1$ by the forward direction of part (a), so $\bar a \in \units$ and $\beta$ is surjective.
         Finally, $\beta(\bar{ab}) = \sigma_{ab} = \sigma_a \circ \sigma_b = \beta(\bar a) \circ \beta(\bar b)$, so $\beta$ is a homomorphism.
         Since $\units$ is abelian with order $\phi(n)$ and $\units \cong \aut(Z_n)$ via $\beta$, it follows that $\aut(Z_n)$ is abelian with order $\phi(n)$. \qedhere
-    \end{subexercises}
+    \end{subsolutions}
 \end{sol}

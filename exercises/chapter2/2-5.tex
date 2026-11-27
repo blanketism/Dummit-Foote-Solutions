@@ -29,12 +29,15 @@
 
 \begin{sol}{2.5.2}
     Using the subgroup lattice of $D_{16}$, we find:
-    \begin{subexercises}
+    \begin{subsolutions}
         \item $\gen{sr^2, r^4}$, $\gen {sr^6}$, $\gen{sr^2}$, $\gen{r^4}$, $1$.
+
         \item Note that $sr^7 = (sr^3)r^4$, so $\gen{sr^7, r^4} = \gen{sr^3, r^4}$: $\gen{sr^3, r^4}, \gen{r^4}, \gen{sr^3}, \gen{sr^7}, 1$.
+
         \item $\gen{r^4}, \gen{sr^2, r^4}, \gen{s, r^4}, \gen{r^2}, \gen{sr^3, r^4}, \gen{sr^5, r^4}, \gen{s, r^2}, \gen r, \gen{sr, r^2}, D_{16}$.
+
         \item $\gen s, \gen{s, r^4}, \gen{s, r^2}, D_{16}$. \qedhere
-    \end{subexercises}
+    \end{subsolutions}
 \end{sol}
 
 \begin{sol}{2.5.3}
@@ -60,7 +63,7 @@
 \begin{sol}{2.5.6}
     To find $C_G(a)$ for some $a \in G$, note that $\gen{a, g} \leq C_G(a)$ for any $g \in C_G(a)$.
     Moreover, $\gen{a, g} < G$ if $a \notin Z(G)$, so maximality of $\gen{a, g}$ in the subgroup lattice for $G$ gives $C_G(a) = \gen{a, g}$.
-    \begin{subexercises}
+    \begin{subsolutions}
         \item
         \begin{align*}
             C_{D_8}(1) & = D_8 & C_{D_8}(s) & = \gen{s, r^2} \\
@@ -68,6 +71,7 @@
             C_{D_8}(r^2) & = D_8 & C_{D_8}(r^2s) & = \gen{s, r^2} \\
             C_{D_8}(r^3) & = \gen r & C_{D_8}(r^3s) & = \gen{rs, r^2}.
         \end{align*}
+
         \item Note that $\pm 1 \in Z(Q_8)$, while none of $i$, $j$, and $k$ commute with each other, so
         \begin{align*}
             C_{Q_8}(\pm 1) & = Q_8 \\
@@ -75,7 +79,9 @@
             C_{Q_8}(\pm j) & = \gen j \\
             C_{Q_8}(\pm k) & = \gen k.
         \end{align*}
+
         \item Inspection gives $Z(S_3) = 1$, so $C_{S_3}(a) = \gen a$ for all $a \in S_3 - \set{1}$, while $C_{S_3}(1) = S_3$.
+
         \item Note that $r^2(sr^k) = sr^{k-2} \neq sr^{k+2} = (sr^k)r^2$, so $r^2 \notin C_{D_{16}}(sr^k)$ for any $k$.
         Moreover, any subgroup properly containing $\gen{sr^k, r^4}$ must contain $r^2$, which does not commute with $sr^k$, so $C_{D_{16}}(sr^k) = \gen{sr^k, r^4}$.
         \begin{align*}
@@ -86,7 +92,7 @@
             C_{D_{16}}(sr^2) = C_{D_{16}}(sr^6) & = \gen{sr^2, r^4} \\
             C_{D_{16}}(sr^3) = C_{D_{16}}(sr^7) & = \gen{sr^3, r^4}. \qedhere
         \end{align*}
-    \end{subexercises}
+    \end{subsolutions}
 \end{sol}
 
 \begin{sol}{2.5.7}
@@ -96,7 +102,7 @@
 \begin{sol}{2.5.8}
     Observe that $N_G(1) = N_G(G) = G$ for any group $G$.
     For $x \in G$, if $\gen{x}$ is maximal, then $N_G(\gen{x}) = \gen{x}$ or $G$, so it suffices to check if some $g \in G$ with $g \notin \gen{x}$ is such that $g\gen{x}g\inv = \gen{x}$.
-    \begin{subexercises}
+    \begin{subsolutions}
         \item The subgroup lattice of $S_3$ gives that every nontrivial proper subgroup is cyclic and maximal.
         For any $2$-cycle $\sigma$, note that $\gen{\sigma} = \set{1, \sigma}$.
         For any $\tau \in S_3$, we have $\tau\sigma\tau\inv \neq 1$, so $\tau\gen{\sigma}\tau\inv = \gen{\sigma}$ if and only if $\tau\sigma\tau\inv = \sigma$.
@@ -106,7 +112,7 @@
         \item Since $-1 \in Z(Q_8)$, $N_{Q_8}(\gen{-1}) = Q_8$.
         All subgroups of order $4$ of $Q_8$ are maximal, and $ji(-j) = -i$, so $j \in N_{Q_8}(\gen{i})$.
         A similar argument applies to $\gen{j}$ and $\gen{k}$, so $N_{Q_8}(\gen{i}) = N_{Q_8}(\gen{j}) = N_{Q_8}(\gen{k}) = Q_8$. \qedhere
-    \end{subexercises}
+    \end{subsolutions}
 \end{sol}
 
 \begin{sol}{2.5.9}

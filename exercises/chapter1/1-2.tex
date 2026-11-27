@@ -8,14 +8,16 @@
     \]
     so that every reflection has order 2.
 	We now compute the orders of the rotations in each group.
-    \begin{subexercises}
+    \begin{subsolutions}
         \item $D_6 = \set{1, r, r^2, s, sr, sr^2}$.
 	    Then $\abs{1} = 1$ and $\abs{r} = \abs{r^2} = 3$.
+
         \item $D_8 = \set{1, r, r^2, r^3, s, sr, sr^2, sr^3}$.
 	    Then $\abs{1} = 1$, $\abs{r^2} = 2$, and $\abs{r} = \abs{r^3} = 4$.
+
         \item $D_{10} = \set{1, r, r^2, r^3, r^4, s, sr, sr^2, sr^3, sr^4}$.
 	    Then $\abs{1} = 1$ and $\abs{r} = \abs{r^2} = \abs{r^3} = \abs{r^4} = 5$. \qedhere
-    \end{subexercises}
+    \end{subsolutions}
 \end{sol}
 
 \begin{sol}{1.2.2}
@@ -137,6 +139,7 @@
         x^{3k} = (r^3)^k = 1, \quad y^2 = s^2 = 1, \quad xy = rs = sr^2 = yx^2.
     \]
     Therefore, the two presentations are equivalent, and $\abs{X_{6k}} = \abs{D_6} = 6$.
+
     \item Since $(3, n) = 1$, there exist integers $a$ and $b$ such that $3a + nb = 1$.
 	From the relations of $X_{2n}$ and as in (a), $x^n = 1$ and $x^3 = 1$, so
     \[
@@ -147,14 +150,18 @@
 
 \begin{solenum}{1.2.18}
     \item $v^3 = 1 \implies v^2 = v\inv$.
+
     \item From $uv = v^2u^2$, we have $vuv = u^2$ so that $vu = u^2v\inv = u^2v^2$.
     It follows that
     \[
         v^2u^3v = (v^2u^2)(uv) = (uv)(uv) = u(vu)v = u(u^2v^2)v = u^3.
     \]
     By part (a), $v\inv = v^2$, so $v\inv u^3 v = u^3$, and thus $v$ commutes with $u^3$.
+
     \item Since $u^4 = 1$, we have $u^9 = (u^4)^2u = u$, so part (b) gives $uv = u^9v = (u^3)^3v = v(u^3)^3 = vu$.
+
     \item We have $uv = v^2u^2 = u^2v^2$, and cancellation gives $1 = uv$.
+
     \item By part (c), $u^4v^3 = u(uv)^3$, and $u(uv)^3 = u1^3 = u$ by part (d). 
     The relations $u^4 = v^3 = 1$ then give $u = 1$, and part (d) gives $v = 1$, so $Y = 1$.
 \end{solenum}

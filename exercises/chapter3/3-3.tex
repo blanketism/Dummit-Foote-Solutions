@@ -47,6 +47,7 @@
         Then $\bar a \in \bar A$ so that $\bar a \in \bar B$, hence there is some $b \in B$ such that $\bar a = \bar b$.
         It follows that $aN = bN$ so that $b\inv a \in N \subseteq B$, hence $a = b(b\inv a) \in B$.
         Therefore, $A \leq B$.
+
         \item Define the map
         \[
         	\psi \colon B/A \to \bar B / \bar A \quad \text{by} \quad \psi(bA) = \bar b \bar A
@@ -69,6 +70,7 @@
         \]
         so that $\psi$ is a homomorphism.
         Therefore, $\psi$ is an isomorphism and $\abs{B : A} = \abs{B/A} = \abs{\bar B / \bar A} = \abs{\bar B : \bar A}$.
+
         \item Let $\bar x \in \bar{\gen{A, B}}$.
         Then $x \in \gen{A, B}$ so that $x = x_1x_2 \ldots x_n$ where $x_i \in A \cup B$ for each $1 \leq i \leq n$.
         It follows that
@@ -81,6 +83,7 @@
         Then $\bar x = \bar{x_1x_2} \ldots \bar{x_n}$ where $\bar{x_i} \in \bar A \cup \bar B$ for each $1 \leq i \leq n$.
         It follows that $x = x_1x_2 \ldots x_n$ where $x_i \in A \cup B$ for each $1 \leq i \leq n$, hence $x \in \gen{A, B}$ so that $\bar x \in \bar{\gen{A, B}}$.
         Therefore, $\bar{\gen{A, B}} = \gen{\bar A, \bar B}$.
+
         \item Let $\bar x \in \bar{A \cap B}$.
         Then $x \in A \cap B$ so that $x \in A$ and $x \in B$, hence $\bar x \in \bar A$ and $\bar x \in \bar B$, so that $\bar x \in \bar A \cap \bar B$.
         It follows that $\bar{A \cap B} \subseteq \bar A \cap \bar B$.
@@ -88,6 +91,7 @@
         Conversely, let $\bar x \in \bar A \cap \bar B$.
         Then $\bar x \in \bar A$ and $\bar x \in \bar B$, so that $x \in A$ and $x \in B$, hence $x \in A \cap B$ so that $\bar x \in \bar{A \cap B}$.
         Therefore, $\bar{A \cap B} = \bar A \cap \bar B$.
+
         \item \rightimp Suppose $A \nsub G$ for some $A \in \AAA$.
 	    Let $\bar g \in \bar G$ and $\bar a \in \bar A$ for some $g \in G$ and $a \in A$.
 	    Note that
@@ -119,6 +123,7 @@
         	K/(K \cap H) \cong KH/H = G/H
         \]
         so that $\abs{K : K \cap H} = \abs{KH : H} = \abs{G : H} = p$.
+
         \item If $\abs{G : HK} = p$, then $\abs{HK : H} = 1$, hence $HK = H$.
 	It follows that $K \leq H$. \qedhere
     \end{enumerate}
