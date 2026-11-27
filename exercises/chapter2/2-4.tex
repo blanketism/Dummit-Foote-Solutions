@@ -221,7 +221,9 @@
 \begin{solenum}!{2.4.14}
     \item Let $G$ be a finite group.
     Since $G$ is a subgroup containing itself, $G = \gen G$.
+
     \item $\ZZ = \gen 1$.
+
     \item Let $H = \gen A$, where
     \[
     	A = \set*{fr{p_1}{q_1}, fr{p_2}{q_2}, \ldots, fr{p_n}{q_n}}.
@@ -233,6 +235,7 @@
 	Observe that $p_j/q_j = p_jk_j/k \in \gen{fr{1}{k}}$ for each $j$, so $A \subseteq \gen{1/k}$.
     By minimality, $H = \gen A \leq \gen{1/k}$.
     By Theorem 2.7(1), every subgroup of a cyclic group is cyclic, so $H$ is cyclic.
+
     \item For any $p/q \in \QQ$ and for every $n \in \ZZ$, $2q \cdot np/q = 2np$ is even, so $np/q \neq 1/(2q)$.
     Therefore, $1/(2q) \notin \gen{p/q}$, which implies that $\QQ$ is not cyclic.
     By the contrapositive of part (c), $\QQ$ is not finitely generated.
@@ -254,11 +257,13 @@
     Take $M$ to have maximal order in this set.
     If $M \leq K < G$, then $K$ is in the set of proper subgroups containing $H$ with $\abs{K} \leq \abs{M}$, so $\abs{K} = \abs{M}$, whence $K = M$.
     Therefore, $M$ is maximal.
+
     \item Let $G = D_{2n} = \gen{r, s}$.
     Because $s \notin \gen{r}$, $\gen{r} < G$.
     Let $\gen{r} < H \leq G$.
     Then $H$ contains some $sr^k$ for $0 \leq k < n$, so $s = sr^k r^{n-k} \in H$.
     Therefore, $H = G$, and $\gen{r}$ is maximal.
+
     \item \rightimp Suppose $H$ is maximal.
     By Theorem 2.7(1) and (3), $H = \gen{x^d}$ for some $d \mid n$.
     Since $H \neq G$, $d > 1$ by Proposition 2.6(2).
@@ -277,7 +282,7 @@
 
 \begin{sol}!{2.4.17}
     For parts (a) and (b), assume $\CCC \neq \emptyset$.
-    \begin{subexercises}
+    \begin{subsolutions}
         \item Since $1 \in K$ for every $K \in \CCC$, we have $1 \in H$.
         Suppose $g, h \in H$.
         Then $g \in K_1$ and $h \in K_2$ for some $K_1, K_2 \in \CCC$.
@@ -294,13 +299,13 @@
         If $\CCC = \emptyset$, then $1$ is an upper bound for $\CCC$.
         Otherwise, $H \in \SSS$ by parts (a) and (b), and for any $K \in \CCC$, we have $K \leq H$ so that $H$ is an upper bound for $\CCC$.
         Then every chain in $\SSS$ has an upper bound, so by Zorn's Lemma, $\SSS$ must have a maximal element. \qedhere
-    \end{subexercises}
+    \end{subsolutions}
 \end{sol}
 
 \begin{sol}![The Pr\"ufer $p$-group]{2.4.18}
     Extend the convention that $H_0 = 1$.
     Moreover, $|H_k| = p^k$ for all $k \geq 0$ as there are exactly $p^k$ $p^k$th roots of unity.
-    \begin{subexercises}
+    \begin{subsolutions}
         \item \rightimp If $H_k \leq H_m$, then $p^k \mid p^m$ by Lagrange's Theorem, and thus $k \leq m$.
         
         \leftimp Suppose $k \leq m$, so $m - k \geq 0$.
@@ -341,12 +346,13 @@
         Let $\abs{z_i} = p^{x_i}$ for some $x_i \in \zp$, and put $x = \max_i x_i$.
         Then $z_i \in H_x$ for every $1 \leq i \leq n$ so that $Z \leq H_x$.
         However, $H_x$ is finite by the preliminary observation, while $Z$ is infinite, contradicting the assumption that $Z$ is finitely generated. \qedhere
-    \end{subexercises}
+    \end{subsolutions}
 \end{sol}
 
 \begin{solenum}![Divisibility]{2.4.19}
     \item Suppose $p/q \in \QQ$ and let $n$ be a nonzero integer.
     Then $n \cdot p/(qn) = p/q$, where $p/(qn) \in \QQ$.
+
     \item Let $G$ be finite abelian with $\abs{G} = n$.
     If $G = 1$, then $G$ cannot be divisible by definition.
     Otherwise, fix $g \in G$ with $g \neq 1$.

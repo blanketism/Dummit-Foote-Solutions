@@ -40,6 +40,7 @@
             \cyc{1 3 2} & 3
         \end{array}
     \]
+
     \item 
     \[
         \begin{array}{*{1}{c|}c}
@@ -115,7 +116,9 @@
         \sigma^6 & = \cyc{1 7}\cyc{2 8}\cyc{3 9}\cyc{4 10}\cyc{5 11}\cyc{6 12}.
     \end{align*}
     Hence, the set of integers that produce a 12-cycle is the set $\set{i \in \zp \mid i \equiv 1, 5, 7, 11 \pmod{12}}$.
+
     \item By calculations similar to part (a) with $\tau^8 = 1$, the set of integers that produce an 8-cycle is $\set{i \in \zp \mid i \equiv 1, 3, 5, 7 \pmod{8}}$.
+
     \item By calculations similar to part (a) with $\omega^{14} = 1$, the set of integers that produce a 14-cycle is $\set{i \in \zp \mid i \equiv 1, 3, 5, 9, 11, 13 \pmod{14}}$. \qedhere
 \end{solenum}
 
@@ -158,6 +161,7 @@
 \begin{solenum}{1.3.12}
     \item Put $\sigma = \cyc{1 3 5 7 9 2 4 6 8 10}$.
 	Then $\sigma^5 = \tau$, so there exists a 10-cycle $\sigma$ such that $\tau = \sigma^k$ for $k = 5$.
+
     \item Assume for contradiction that there exist an $n$-cycle $\sigma$ and an integer $k$ such that $\sigma^k = \tau$.
 	Then $\tau^2(1) = 1$ and $\tau^3(3) = 3$, so $\sigma^{2k}(1) = 1$ and $\sigma^{3k}(3) = 3$.
     Equivalently, $2k \equiv 0 \pmod n$ and $3k \equiv 0 \pmod n$ by \exref{1.3.10}.

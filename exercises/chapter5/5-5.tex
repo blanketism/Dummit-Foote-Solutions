@@ -73,6 +73,7 @@
     \item Note that $\aut(H) \cong \gl_2(\FF_2) \cong S_3$ as it is a non-abelian group of order 6, by \exref{4.2.10}.
 	It follows by definition that $G = H \sdp K$, where $K \cong S_3$.
 	Hence, $\abs{G} = \abs{H}\abs{K} = 4 \cdot 6 = 24$.
+
     \item Let $G$ act on the left cosets of $K$ in $G$.
 	From $\abs{G : K} = 4$, we have a homomorphism $\phi \colon G \to S_4$.
 	Moreover, we have some homomorphism $\psi \colon K \to \aut(H)$ such that $G \cong H \sdp_\psi K$.
@@ -121,6 +122,7 @@
 	By conjugate subgroups, we know that $\phi_2(K) = \phi_2(K^a)$, where $K^a = \set{k^a \mid k \in K}$.
 	Since $\phi_2$ is injective, $K^a = K$, forcing $a = \pm 1$.
 	Then $\theta((h, k)) = (\sigma\inv(h), k^a)$ is a 2-sided inverse of $\psi$, so $\psi$ is bijective.
+
         \item We first prove a lemma: if $m \mid n$, then the map defined by
         \[
         	\nu \colon \units[n] \to \units[m], \quad \nu(a) = a \pmod m
@@ -138,6 +140,7 @@
 	We claim that $b \in \units[n]$ as follows:
         \begin{itemize}
             \item If $p \mid a$, then $p \nmid c$ by definition of $c$, hence $p \nmid b$.
+
             \item If $p \nmid a$, then $p \mid c$ by definition of $c$, hence $p \nmid b$.
         \end{itemize}
         Thus, $b \in \units[n]$, and $\nu(b) = b \pmod m = a + cm \pmod m = a$.
@@ -158,12 +161,14 @@
 \begin{solenum}!{5.5.7}
     \item Note that $56 = 2^3 \cdot 7$.
 	By the Fundamental Theorem of Finite abelian Groups, the partitions of 3 are $3, 2 + 1, 1 + 1 + 1$, so the abelian groups of order 56 are of the form $Z_8 \times Z_7$, $Z_4 \times Z_2 \times Z_7$, and $Z_2 \times Z_2 \times Z_2 \times Z_7$.
+
     \item Let $n_7$ be the number of Sylow 7-subgroups of $G$.
 	Then $n_7 \equiv 1 \pmod 7$ and $n_7 \mid 2^3$, so $n_7 = 1$ or $8$.
 	If $n_7 = 1$, then the unique Sylow 7-subgroup is normal.
 	Suppose $n_7 = 8$.
 	Then there are $8 \cdot 6 = 48$ elements of order 7 in $G$, so the remaining $56 - 48 = 8$ elements of $G$ must be the identity and the elements of a Sylow 2-subgroup.
 	Hence, the Sylow 2-subgroup is unique, so it is normal.
+
     \item Let $P \in \syl_7(G)$ such that $P \nsub G$.
 	Then $P = \gen p \cong Z_7$, and $\aut(P) \cong Z_6$.
     \begin{itemize}
@@ -202,6 +207,7 @@
         \[
         	G \cong P \sdp_{\phi_1} S \cong D_{14} \times Z_2 \times Z_2.
         \]
+
         \item Put $S = Z_4 \times Z_2 \cong \gen a \times \gen b$.
         Let $\alpha \in \aut(P)$ be the unique element of order 2 again.
         Then we have the following nontrivial homomorphisms:
@@ -240,6 +246,7 @@
         \[
         	G \cong P \sdp_{\phi_1} S \cong (Z_7 \sdp Z_4) \times Z_2.
         \]
+
         \item For $S \cong Z_8$, let $S = \gen s$.
         Since $\aut(P) \cong Z_6$, and $(8, 6) = 2$, the only nontrivial homomorphism $\phi \colon S \to \aut(P)$ is the one that sends $s$ to the inversion automorphism $\alpha$ of $P$.
         Moreover, cyclicity of $S$ guarantees uniqueness of the homomorphism.
@@ -247,6 +254,7 @@
         \[
         	G \cong P \sdp_\phi S \cong Z_7 \sdp Z_8.
         \]
+
         \item Let $S \cong Q_8 = \gen{i, j} = \set{1, i, i^2, i^3, j, ij, i^2j, i^3j}$.
         If we consider the trivial homomorphism, then $G \cong P \times S \cong Z_7 \times Q_8$.
         Now consider the nontrivial homomorphism that sends some generator of $S$ to $\alpha$.
@@ -280,6 +288,7 @@
         Note that nontriviality of the homomorphism implies that some $s \in S$ does not centralize $P$.
         If $G$ could be written as a direct product, then $S$ would centralize $P$, which is a contradiction.
         Hence, $G$ is not a direct product.
+
         \item Let $S \cong D_8 = \gen{r, s} = \set{1, r, r^2, r^3, s, rs, r^2s, r^3s}$.
         If we consider the trivial homomorphism, then $G \cong P \times S \cong Z_7 \times D_8$.
         Now consider the nontrivial homomorphism that sends some generator of $S$ to $\alpha$.
@@ -317,6 +326,7 @@
         	G \cong P \sdp_{\phi_2} S \cong D_{56}.
         \]
     \end{itemize}
+
     \item Suppose $G$ has a nonnormal Sylow 7-subgroup.
 	We know that $S \in \syl_2(G)$ must be normal by part (b).
 	Let $P \in \syl_7(G)$, and put $P = \gen p$.
@@ -330,6 +340,7 @@
     If they all had order 8, then $s^2$ would have order 4, but $(s^2)^4 = s^8 = 1$.
 	A similar reasoning eliminates the possibility of order 4.
 	Hence, all nonidentity elements of $S$ have order 2, so $S \cong Z_2 \times Z_2 \times Z_2$.
+
     \item Let $H = Z_2 \times Z_2 \times Z_2$ and $K = \gen k \cong Z_7$.
 	Then $\aut(H) \cong \gl_3(\FF_2)$, which has order 168.
 	Let $\phi \colon K \to \aut(H)$ be a homomorphism.
@@ -370,6 +381,7 @@
         
         If we consider $G \cong Q \sdp P$, then we have a homomorphism $\phi \colon P \to \aut(Q)$.
 	    Since $\abs{\aut(Q)} = 2$, the only homomorphism $\phi \colon P \to \aut(Q)$ is the trivial homomorphism, so $G \cong Q \sdp P \cong Q \times P \cong Z_3 \times Z_{25}$.
+
         \item Suppose $P \cong Z_5 \times Z_5$ with $\aut(P) \cong \gl_2(\FF_5)$, which has order 480.
         Since $\abs{Q} = 3$, there exists a nontrivial homomorphism $\phi \colon Q \to \aut(P)$, which is unique since $\abs{\aut(P)} = 480$ and $(480, 3) = 3$.
         We may use similar reasoning as the previous exercise in that $\phi_1(Q)$ and $\phi_2(Q)$ are conjugate subgroups of $\aut(P)$, and $\phi_1(Q), \phi_2(Q) \in \syl_3(\aut(P))$, so they are conjugate by the Sylow theorems.
@@ -409,9 +421,11 @@
 \begin{solenum}!{5.5.10}
     \item Note that $147 = 3 \cdot 7^2$.
 	By the Fundamental Theorem of Finite abelian Groups, the partitions of 2 are $2, 1 + 1$, so the abelian groups of order 147 are of the form $Z_{49} \times Z_3$ and $Z_7 \times Z_7 \times Z_3$.
+
     \item Let $n_7$ be the number of Sylow 7-subgroups of $G$.
 	Then $n_7 \equiv 1 \pmod 7$ and $n_7 \mid 3$, so $n_7 = 1$.
 	Hence, the unique Sylow 7-subgroup is normal.
+
     \item Let $P \cong Z_{49}$ and $Q \cong Z_3$.
 	Then $\aut(P) \cong \units[49]$, which has order $7 \cdot 6 = 42$.
 	Since $\abs{Q} = 3$, there exists nontrivial homomorphisms $\phi \colon Q \to \aut(P)$, where $q \in Q = \gen q$ is mapped to a generator of the unique subgroup of order 3 in $\aut(P)$, say $\alpha$.
@@ -419,6 +433,7 @@
 	Let $\phi_1, \phi_2 \colon Q \to \aut(P)$ be the two homomorphisms defined by $\phi_1(q) = \alpha$ and $\phi_2(q) = \alpha^2$.
 	Since $\phi_1(Q) = \phi_2(Q) = \gen\alpha$, by \exref{5.5.6}, we have $P \sdp_{\phi_1} Q \cong P \sdp_{\phi_2} Q$.
 	Hence, there is a unique non-abelian group of order 147 whose Sylow 7-subgroup is cyclic.
+
     \item Recall that $\abs{\gl_2(\FF_7)} = (7^2 - 1)(7^2 - 7) = 48 \cdot 42 = 2016 = 2^5 \cdot 3^2 \cdot 7$.
 	Observe that
     \[
@@ -448,6 +463,7 @@
 	Then $R \leq gPg\inv$ for some $g \in \gl_2(\FF_7)$ by the Sylow theorems.
 	Then $gRg\inv \leq P$, so $gRg\inv$ is a subgroup of order 3 in $P$.
 	Hence, every subgroup of order 3 is conjugate in $\gl_2(\FF_7)$ to a subgroup of $P$.
+
     \item Let $Z_7 \times Z_7 = \gen a \times \gen b$.
 	Then $\aut(Z_7 \times Z_7) \cong \gl_2(\FF_7)$, and $P_i$ is a subgroup of $\aut(Z_7 \times Z_7)$ for $i = 1, 2, 3, 4$.
 	Let $\phi_i \colon Z_3 \to P_i$ be an isomorphism.
@@ -471,18 +487,21 @@
         \[
         	G_1 \cong Z_7 \times (Z_7 \sdp_\psi Z_3).
         \]
+
         \item For $i = 2$, simply note that $t_2$ takes the place of $t_1$ in the previous case, $aq = qa$, and $qbq\inv = b^2$.
 	    Hence, we have
         \[
         	G_2 = \set{a, b, q \mid a^7 = b^7 = q^3 = 1, ab = ba, qaq\inv = a, qbq\inv = b^2}.
         \]
         By similar reasoning as the previous case, we have $G_2 \cong Z_7 \times (Z_7 \sdp_\psi Z_3)$, so $G_1 \cong G_2$.
+
         \item For $i = 3$, we have $\phi_3 \colon Z_3 \to P_3$ given by $\phi_3(q) = t_1t_2$.
         Then $qaq\inv = \phi_3(q)(a) = t_1t_2(a) = t_1(a) = a^2$, and $qbq\inv = \phi_3(q)(b) = t_1t_2(b) = t_1(b^2) = b^2$.
         A presentation of $G_3$ is
         \[
         	G_3 = \set{a, b, q \mid a^7 = b^7 = q^3 = 1, ab = ba, qaq\inv = a^2, qbq\inv = b^2}.
         \]
+
         \item For $i = 4$, we have $\phi_4 \colon Z_3 \to P_4$ given by $\phi_4(q) = t_1t_2^2$.
         Then $qaq\inv = \phi_4(q)(a) = t_1t_2^2(a) = t_1(a) = a^2$, and $qbq\inv = \phi_4(q)(b) = t_1t_2^2(b) = t_1(b^4) = b^4$.
         Then a presentation of $G_4$ is
@@ -490,6 +509,7 @@
         	G_4 = \set{a, b, q \mid a^7 = b^7 = q^3 = 1, ab = ba, qaq\inv = a^2, qbq\inv = b^4}.
         \]
     \end{itemize}
+
     \item The prior discussion showed that $Z(G_1) = \gen b$, so $\abs{Z(G_1)} = 7$.
 	Now, consider $G_3$, and let $z \in Z(G_3)$.
 	We first consider when $z \in Z(G_3) \cap (\gen a \times \gen b)$.
@@ -509,6 +529,7 @@
     However, since $q$ does not centralize $\gen a$, this is a contradiction.
 	Hence, $Z(G_3) - (\gen a \times \gen b) = 1$, so $Z(G_3) = 1$.
 	A similar argument shows that $Z(G_4) = 1$.
+
     \item To show that $G_3 \not\cong G_4$, we first observe that $G_3$ and $G_4$ have the same subgroups of order 7, since $Z_7 \times Z_7$ is the unique Sylow 7-subgroup of both groups.
 	Hence, $G_3$ and $G_4$ have the list of subgroups
     \[
@@ -529,6 +550,7 @@
     so $q$ does not stabilize $\gen{ab}$.
 	Hence, $\gen{ab}$ is not normal in $G_4$.
 	Since $G_3$ and $G_4$ have different numbers of normal subgroups of order 7, $G_3 \not\cong G_4$.
+
     \item By part (b), every group of order 147 has a normal Sylow 7-subgroup.
 	Let $P \in \syl_7(G)$ and $Q \in \syl_3(G)$.
 	Since $P \cap Q = 1$ because (49, 3) = 1, and $\abs{G} = \abs{P}\abs{Q}$, $G = PQ$, and $G \cong P \sdp Q$.
@@ -557,6 +579,7 @@
         \[
         	G \cong P \sdp S \cong Z_7 \sdp Z_4 = \set{p, s \mid p^7 = s^4 = 1, sps\inv = p\inv}.
         \]
+
         \item Suppose $S \cong Z_2 \times Z_2 = \gen s \times \gen t$.
         If we consider the trivial homomorphism, then $G \cong P \times S \cong Z_7 \times (Z_2 \times Z_2)$.
         Now consider a nontrivial homomorphism that sends some generator of $S$ to $\alpha$.
@@ -621,6 +644,7 @@
         \[
         	G \cong P \sdp_{\phi_3} S \cong \set{p, s \mid p^5 = s^4 = 1, sps\inv = p\inv} \cong Z_5 \sdp Z_4.
         \]
+
         \item If $S \cong Z_2 \times Z_2 = \gen s \times \gen t$, then we have the trivial homomorphism $\theta_1 \colon S \to \aut(P)$, which gives $G \cong P \sdp_{\theta_1} S \cong P \times S \cong Z_5 \times (Z_2 \times Z_2)$.
 	    If $\alpha^2$ is the generator of the unique subgroup of order 2 in $\aut(P)$, then we have the three nontrivial homomorphisms
         \[
@@ -688,6 +712,7 @@
         \[
         	G \cong P \sdp_{\phi_3} S \cong \set{q, s \mid q^p = s^4 = 1, sqs\inv = q\inv}.
         \]
+
         \item If $S \cong Z_2 \times Z_2 = \gen s \times \gen t$, then we have the trivial homomorphism $\theta_1 \colon S \to \aut(P)$, which gives $G \cong P \sdp_{\theta_1} S \cong P \times S \cong Z_p \times (Z_2 \times Z_2)$.
 	    If $\rho^2$ is the generator of the unique subgroup of order 2 in $\aut(P)$, then we have the three nontrivial homomorphisms
         \[
@@ -725,6 +750,7 @@
 
 \begin{solenum}!{5.5.14}
     \item Clear, from Corollary 4.22.
+
     \item If $Q$ is not normal in $G$, then $n_3 \equiv 1 \pmod 3$ and $n_3 \mid 20$ implies that $n_3 = 4$ or 10.
 	If $n_3 = 10$, then since $P \nsub G$, we know that $PQ_i$ is a subgroup of $G$ that is cyclic.
 	But then $PQ_i \cap PQ_j = 5$ intersect at $P$, which means there would be $10 \cdot 10$ elements in $G$, which would be a contradiction.
@@ -744,9 +770,11 @@
 	We now consider the classification of groups of order 12, which are $Z_{12}, Z_2 \times Z_6, D_{12}, A_4$, and $Z_3 \sdp Z_4$.
     \begin{itemize}
         \item We know $Z_{12}$ and $Z_2 \times Z_6$ are abelian, so any group of order 3 in these groups is normal, which is a contradiction.
+
         \item For $D_{12} \cong S_3 \times Z_2$, let $\alpha \in S_3$ be a 3-cycle.
 	Then $\gen{(\alpha, 1)}$ is a subgroup of order 3.
 	Recall that conjugating $\alpha$ by any cycle in $S_3$ gives $\alpha$ or $\alpha^2$, hence $\gen{(\alpha, 1)}$ is normal in $D_{12}$, which is a contradiction.
+
         \item For $Z_3 \sdp Z_4$, we know that $Z_3$ is normal in this group, which is a contradiction.
     \end{itemize}
     Then the only possibility is that $G/P \cong A_4$.
@@ -766,6 +794,7 @@
 	Then $n_3(TQ) \neq 1$, and by a similar argument as above, we conclude that $TQ \cong A_4$.
 	If we now consider $\phi \colon TQ \to \aut(P)$, note that $\phi$ is trivial since $TQ$ is generated by 3-cycles, while $\aut(P) \cong Z_4$ has no elements of order 3.
 	Then $G \cong P \times TQ \cong Z_5 \times A_4$.
+
     \item If $P$ and $Q$ are both normal in $G$, then we have $PQ \nsub G$.
 	Since $P \cap Q = 1$, $PQ \cong P \times Q \cong Z_5 \times Z_3 \cong Z_{15}$.
 	Put $P = \gen p$ and $Q = \gen q$.
@@ -828,27 +857,32 @@
             \[
             	G_1 \cong \gen{p, t} \times \gen q \cong \hol(Z_5) \times Z_3.
             \]
+
             \item For $G_2 = Z_{15} \sdp_{\phi_2} Z_4$, we have $tpt\inv = p$ and $tqt\inv = q\inv$.
 	Since $p \in G_2$ is centralized, we have the factorization
             \[
             	G_2 \cong \gen{q, t} \times \gen p \cong (Z_3 \sdp Z_4) \times Z_5.
             \]
+
             \item For $G_3 = Z_{15} \sdp_{\phi_3} Z_4$, we have $tpt\inv = p\inv$ and $tqt\inv = q\inv$.
 	Then
             \[
             	G_3 \cong Z_{15} \sdp Z_4 = \set{p, q, t \mid p^5 = q^3 = t^4 = 1, pq = qp, tpt\inv = p\inv, tqt\inv = q\inv}.
             \]
+
             \item For $G_4 = Z_{15} \sdp_{\phi_4} Z_4$, we have $tpt\inv = p^2$ and $tqt\inv = q$.
 	Since $q \in G_4$ is centralized, we have the factorization
             \[
             	G_4 \cong \gen{p, t} \times \gen q \cong F_{20} \times Z_3.
             \]
+
             \item For $G_5 = Z_{15} \sdp_{\phi_5} Z_4$, we have $tpt\inv = p^2$ and $tqt\inv = q\inv$.
 	Then
             \[
             	G_5 \cong \set{p, q, t \mid p^5 = q^3 = t^4 = 1, pq = qp, tpt\inv = p^2, tqt\inv = q\inv} = F_{20} \sdp Z_3.
             \]
         \end{enumerate}
+
         \item Suppose $T = \gen u \times \gen v \cong Z_2 \times Z_2$.
         While this may seem like a lot of cases, observe that $\beta_i^2 = \alpha_1$ for all $i = 1, 2, 3, 4$, since either $q \mapsto q\inv \mapsto q$, or $p \mapsto p^2 \mapsto p^4 = p\inv$ ($p^3$ is handled similarly).
         Hence, we only need to consider the homomorphisms that send $u$ and $v$ to the images of the $\alpha_i$'s in $\aut(Z_{15})$.
@@ -873,6 +907,7 @@
                     v \mapsto \alpha_1,
                 \end{cases}
             \]
+
             \item With image $\gen{\alpha_2}$, we have the three homomorphisms
             \[
             	\rho_1 = 
@@ -891,6 +926,7 @@
                     v \mapsto \alpha_2,
                 \end{cases}
             \]
+
             \item With image $\gen{\alpha_3}$, we have the three homomorphisms
             \[
             	\sigma_1 = 
@@ -909,6 +945,7 @@
                     v \mapsto \alpha_3,
                 \end{cases}
             \]
+
             \item With image $V_4 = \gen{\alpha_1, \alpha_2}$ (where $\alpha_1\alpha_2 = \alpha_3$), we have the homomorphisms
             \[
             	\tau_1 = 
@@ -953,6 +990,7 @@
             \[
             	G_\theta \cong \gen v \times \gen q \times \gen{p, u} \cong Z_2 \times Z_3 \times D_{10} \cong Z_6 \times D_{10}.
             \]
+
             \item For $G_\rho = Z_{15} \sdp_{\rho_1} (Z_2 \times Z_2)$, we have $u$ acting on $Z_{15}$ by $\alpha_2$, and $v$ centralizing $Z_{15}$.
 	Then we have the factorization $\gen v \times \gen{p, q, u}$.
 	Observe that $p$ is centralized by $u$, and $q$ is inverted by $u$.
@@ -960,6 +998,7 @@
             \[
             	G_\rho \cong \gen v \times \gen p \times \gen{q, u} \cong Z_2 \times Z_5 \times D_6 \cong Z_{10} \times D_6.
             \]
+
             \item For $G_\sigma = Z_{15} \sdp_{\sigma_1} (Z_2 \times Z_2)$, we have $u$ acting on $Z_{15}$ by $\alpha_3$, and $v$ centralizing $Z_{15}$.
 	Then we have the factorization $\gen v \times \gen{p, q, u}$.
 	Observe that both $p$ and $q$ are inverted by $u$.
@@ -972,6 +1011,7 @@
             \[
             	G_\sigma \cong \gen{pqv, u} \cong D_{60}.
             \]
+
             \item For $G_\tau = Z_{15} \sdp_{\tau_1} (Z_2 \times Z_2)$, we have $u$ acting on $Z_{15}$ by $\alpha_1$, and $v$ acting on $Z_{15}$ by $\alpha_2$.
 	Then we have the factorization $\gen{p, q, u, v}$.
 	Observe that $p$ is inverted by $u$ and centralized by $v$, while $q$ is inverted by $v$ and centralized by $u$.
@@ -1032,6 +1072,7 @@
         \[
         	G \cong \gen{x, q \mid x^{p^2} = q^2 = 1, qxq\inv = x\inv} \cong D_{2p^2}.
         \]
+
         \item The abelian case is $Z_p \times Z_p \times Z_2$.
 	If $P = \gen x \times \gen y \cong Z_p \times Z_p$, then $\aut(P) \cong \gl_2(\FF_p)$.
 	Then there are three homomorphisms from $Q$ to $\aut(P)$, namely
@@ -1068,6 +1109,7 @@
             \[
             	G_2 \cong Z_p \times D_{2p}.
             \]
+
             \item $G_4 \cong (Z_p \times Z_p) \sdp_{\phi_4} Z_2$ has both $x$ and $y$ inverted by $q$.
 	        Hence, it has presentation
             \[
@@ -1087,8 +1129,11 @@
     The resulting semidirect products are:
     \begin{itemize}
         \item $G_1 \cong Z_8 \sdp_{\phi_1} Z_2 \cong Z_8 \times Z_2$, since $\phi_1$ is the trivial homomorphism.
+
         \item $G_2 \cong Z_8 \sdp_{\phi_2} Z_2$ has the automorphism $bab\inv = a^3$, hence $G_2 \cong QD_{16}$.
+
         \item $G_3 \cong Z_8 \sdp_{\phi_3} Z_2$ has the automorphism $bab\inv = a^5$, hence $G_3 \cong M$.
+
         \item $G_4 \cong Z_8 \sdp_{\phi_4} Z_2$ has the inversion map $bab\inv = a\inv$, hence $G_4 \cong D_{16}$.
     \end{itemize}
     By \exref{5.3.1}, we know that the three non-abelian groups are pairwise nonisomorphic.
@@ -1107,11 +1152,14 @@
     Then the resulting semidirect products are:
     \begin{itemize}
         \item $G_1 \cong Z_{2^n} \sdp_{\phi_1} Z_2 \cong Z_{2^n} \times Z_2$, since $\phi_1$ is the trivial homomorphism.
+
         \item $G_2 \cong Z_{2^n} \sdp_{\phi_2} Z_2$ has the inversion map $bab\inv = a\inv$, hence $G_2 \cong D_{2^{n + 1}}$.
+
         \item $G_3 \cong Z_{2^n} \sdp_{\phi_3} Z_2$ has the automorphism $bab\inv = a^{2^{n - 1} + 1}$, hence we have the presentation
         \[
         	G_3 \cong \gen{a, b \mid a^{2^n} = b^2 = 1, bab\inv = a^{2^{n - 1} + 1}}.
         \]
+
         \item $G_4 \cong Z_{2^n} \sdp_{\phi_4} Z_2$ has the automorphism $bab\inv = a^{2^{n - 1} - 1}$, hence we have the presentation
         \[
         	G_4 \cong \gen{a, b \mid a^{2^n} = b^2 = 1, bab\inv = a^{2^{n - 1} - 1}}.
@@ -1130,8 +1178,10 @@
     \begin{itemize}
         \item For $G_2$, we have $r - 1 = -2$, hence $i \equiv 0 \pmod 2^{n - 1}$.
 	Then $Z(G_2) = \gen{a^{2^{n - 1}}} \cong Z_2$. (Alternatively, we know that $D_{2^{n + 1}} = D_{2k}$ for some even $k$, and $Z(D_{2k}) = \gen{r^k} \cong Z_2$.)
+
         \item For $G_3$, we have $r - 1 = 2^{n - 1}$, hence $i \equiv 0 \pmod 2$.
 	Then $Z(G_3) = \gen{a^2} \cong Z_{2^{n - 1}}$.
+
         \item For $G_4$, we have $r - 1 = 2^{n - 1} - 2$, hence $2i(2^{n - 2} - 1) \equiv 0 \pmod 2^n$.
 	Since $2^{n - 2} - 1$ is odd, $i \equiv 0 \pmod 2^{n - 1}$.
 	Then $Z(G_4) = \gen{a^{2^{n - 1}}} \cong Z_2$.
@@ -1145,6 +1195,7 @@
     \begin{itemize}
         \item For $G_2$, we have $r + 1 = 0$, hence $(a^ib)^2 = a^0 = 1$.
 	Then all elements of the form $a^ib$ have order 2, and there are $2^n$ such elements.
+
         \item For $G_4$, we have $r + 1 = 2^{n - 1}$, hence $(a^ib)^2 = a^{i2^{n - 1}}$.
 	Then $(a^ib)^2 = 1$ if and only if $i \equiv 0 \pmod 2$, hence there are $2^{n - 1}$ such elements.
     \end{itemize}
@@ -1175,6 +1226,7 @@
     	\pi(h_1)(h_2K) = (h_1, 1)(h_2K) = (h_1h_2, 1)K = (h_1h_2)K.
     \]
     Hence, $\pi$ restricted to $H$ is the regular representation of $H$.
+
     \item Let $N = N_{S_n}(\pi(H))$.
 	To see that $\pi$ is injective, let $(h, \alpha) \in \ker\pi$.
 	Then for any $h' \in H$, we have
@@ -1213,6 +1265,7 @@
     Hence, $\abs{N} = n\abs{N_\kappa} \leq n\abs{\aut(H)} = \abs{G}$.
 	Since $\pi$ is injective, $\abs{G} = \abs{\pi(G)} \leq \abs{N}$.
 	Hence, $\abs{N} = \abs{G}$, and $\pi(G) = N$.
+
     \item Let $\sigma \in S_n$ be an $n$-cycle.
 	Then $\gen\sigma \cong Z_n$ acts transitively on the set $\set{1, 2, \ldots, n}$, hence the associated permutation representation is the regular representation of $Z_n$.
 	Since any subgroup of $S_n$ isomorphic to $Z_n$ are conjugate in $S_n$, the normalizer of any subgroup generated by an $n$-cycle is isomorphic to the normalizer of $\gen\sigma$.
@@ -1286,6 +1339,7 @@
     Put $U_0 = D_0\inv A$.
     Then $U_0$ has diagonal entries $a_{ii}a_{ii}\inv = 1$, so $U_0 \in U$.
     Hence, $A = D_0U_0 \in DU = UD$, and $G = UD$.
+
     \item By \exref{3.1.11}, we have $U \cong F$ and $D \cong F\unt \times F\unt$ via the maps $\psi$ and $\pi_1$.
     For any $\diag(a, b) \in D$ and $x \in F$, we have
     \[
@@ -1321,6 +1375,7 @@
     \[
         \abs{L \wr K} = \abs{H \sdp K} = \abs{H}\abs{K} = \abs{L}^{\abs{K}}\abs{K}.
     \]
+
     \item From the above, we know that $\abs{Z_p \wr Z_p} = \abs{Z_p}^{\abs{Z_p}}\abs{Z_p} = p^p \cdot p = p^{p + 1}$.
     Let $H$ be the direct product of $p$ copies of $Z_p$, and put $K = \gen k \cong Z_p$.
     Let $H = \gen{h_1} \times \gen{h_2} \times \cdots \times \gen{h_p}$, where $\abs{h_i} = p$ for all $i$.
@@ -1386,6 +1441,7 @@
         \item If $\alpha_j = 1$, then $p_j^{\alpha_j} - 1 = p_j - 1$, and $p_i$ divides $p_j - 1$.
         Using Cauchy's theorem, we have that $\aut(Z_{p_j})$ has an element of order $p_i$.
         Then we may form the non-abelian group $Z_{p_j} \sdp Z_{p_i}$ of order $p_jp_i$.
+
         \item If $\alpha_j = 2$, then $p_i \mid p_j^2 - 1$.
         Note that $Z_{p_j} \times Z_{p_j}$ has automorphism group isomorphic to $\gl_2(\FF_{p_j})$.
         Then $\abs{\aut(Z_{p_j} \times Z_{p_j})} = \abs{\gl_2(\FF_{p_j})} = (p_j^2 - 1)(p_j^2 - p_j) = p_j(p_j - 1)^2(p_j + 1)$, which is divisible by $p_i$.

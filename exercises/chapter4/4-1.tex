@@ -66,13 +66,21 @@
 	We now label the elements of $\Omega$ accordingly:
     \begin{itemize}
         \item 1 = (1, 1)
+
         \item 2 = (2, 2)
+
         \item 3 = (3, 3)
+
         \item 4 = (1, 2)
+
         \item 5 = (2, 1)
+
         \item 6 = (1, 3)
+
         \item 7 = (3, 1)
+
         \item 8 = (2, 3)
+
         \item 9 = (3, 2)
     \end{itemize}
 	We then have the two orbits 
@@ -87,17 +95,24 @@
 	Then we have the following mappings:
 	\begin{itemize}
 		\item $(1, 1) \mapsto (2, 2) \mapsto (3, 3) \mapsto (1, 1)$, which corresponds to the cycle $\cyc{1 2 3}$ in $S_9$.
+
 		\item $(1, 2) \mapsto (2, 3) \mapsto (3, 1) \mapsto (1, 2)$, which corresponds to the cycle $\cyc{4 8 7}$ in $S_9$.
+
 		\item $(2, 1) \mapsto (3, 2) \mapsto (1, 3) \mapsto (2, 1)$, which corresponds to the cycle $\cyc{5 9 6}$ in $S_9$.
 	\end{itemize}
 	Combining these cycles, we find that the cycle decomposition of $\sigma = (1 2 3)$ in $S_9$ is $\cyc{1 2 3}\cyc{4 8 7}\cyc{5 9 6}$.
 	The cycle decompositions for all elements of $S_3$ acting on $\Omega$ are as follows:
     \begin{itemize}
         \item $1 \in S_3$ is the same as $1 \in S_9$.
+
         \item $(1 2)$: $\cyc{1 2}\cyc{4 5}\cyc{6 7}\cyc{8 9}$
+
         \item $(1 3)$: $\cyc{1 3}\cyc{4 6}\cyc{5 7}\cyc{8 9}$
+
         \item $(2 3)$: $\cyc{1 2}\cyc{2 3}\cyc{5 6}\cyc{7 8}$
+
         \item $(1 2 3)$: $\cyc{1 2 3}\cyc{4 8 7}\cyc{5 9 6}$
+
         \item $(1 3 2)$: $\cyc{1 3 2}\cyc{4 7 8}\cyc{5 6 9}$
     \end{itemize}
 	For $\OOO_1$, we pick $a = (1, 1)$.
@@ -113,9 +128,13 @@
 	There are five types of triples:
 	\begin{itemize}
 		\item Type 1: Triples with all identical elements.
+
 		\item Type 2: Triples whose two first coordinates are identical.
+
 		\item Type 3: Triples whose first and last coordinates are identical.
+
 		\item Type 4: Triples whose last two coordinates are identical.
+
 		\item Type 5: Triples with all distinct elements.
 	\end{itemize}
 	Note that this is a correct classification.
@@ -123,48 +142,83 @@
 	However, observe that no elements may be permuted such that the location of a pair of identical coordinates move to another one, i.e., there is no such permutation $\sigma$ in $S_3$ such that $(1, 1, 2)$ maps to $(1, 2, 2)$. We now label the elements of $\Omega$ lexicographically as follows, i.e., we begin by increasing the last coordinate, then increasing the middle coordinate, and finally increasing the first coordinate:
     \begin{itemize}
         \item $1 = (1, 1, 1)$
+
         \item $2 = (1, 1, 2)$
+
         \item $3 = (1, 1, 3)$
+
         \item $4 = (1, 2, 1)$
+
         \item $5 = (1, 2, 2)$
+
         \item $6 = (1, 2, 3)$
+
         \item $7 = (1, 3, 1)$
+
         \item $8 = (1, 3, 2)$
+
         \item $9 = (1, 3, 3)$
+
         \item $10 = (2, 1, 1)$
+
         \item $11 = (2, 1, 2)$
+
         \item $12 = (2, 1, 3)$
+
         \item $13 = (2, 2, 1)$
+
         \item $14 = (2, 2, 2)$
+
         \item $15 = (2, 2, 3)$
+
         \item $16 = (2, 3, 1)$
+
         \item $17 = (2, 3, 2)$
+
         \item $18 = (2, 3, 3)$
+
         \item $19 = (3, 1, 1)$
+
         \item $20 = (3, 1, 2)$
+
         \item $21 = (3, 1, 3)$
+
         \item $22 = (3, 2, 1)$
+
         \item $23 = (3, 2, 2)$
+
         \item $24 = (3, 2, 3)$
+
         \item $25 = (3, 3, 1)$
+
         \item $26 = (3, 3, 2)$
+
         \item $27 = (3, 3, 3)$
     \end{itemize}
 	The classification yields the following orbits of $S_3$ acting on $\Omega$:
 	\begin{itemize}
 		\item $\OOO_1 = \set{(i, i, i) \mid i \in \set{1, 2, 3}}$ with order 3.
+
 		\item $\OOO_2 = \set{(i, i, j) \mid i \neq j}$ with order 6.
+
 		\item $\OOO_3 = \set{(i, j, i) \mid i \neq j}$ with order 6.
+
 		\item $\OOO_4 = \set{(j, i, i) \mid i \neq j}$	with order 6.
+
 		\item $\OOO_5 = \set{(i, j, k) \mid i, j, k \text{ distinct}}$ with order 6.
 	\end{itemize}
 	The cycle decompositions for all elements of $S_3$ acting on $\Omega$ are as follows:
 	\begin{itemize}
 		\item $1 \in S_3$ is the same as $1 \in S_{27}$.
+
 		\item $\cyc{1 2}$: $\cyc{1 14}\cyc{2 13}\cyc{3 15}\cyc{4 11}\cyc{5 10}\cyc{6 12}\cyc{7 17}\cyc{8 16}\cyc{9 18}\cyc{19 23}\cyc{20 22}\cyc{21 24}\cyc{25 26}$
+
 		\item $\cyc{1 3}$: $\cyc{1 27}\cyc{2 26}\cyc{3 25}\cyc{4 24}\cyc{5 23}\cyc{6 22}\cyc{7 21}\cyc{8 20}\cyc{9 19}\cyc{10 18}\cyc{11 17}\cyc{12 16}\cyc{13 15}$
+
 		\item $\cyc{2 3}$: $\cyc{2 3}\cyc{4 7}\cyc{5 9}\cyc{6 8}\cyc{10 19}\cyc{11 21}\cyc{12 20}\cyc{13 25}\cyc{14 27}\cyc{15 26}\cyc{16 22}\cyc{17 24}\cyc{18 23}$
+
 		\item $\cyc{1 2 3}$: $\cyc{1 14 27}\cyc{2 15 25}\cyc{3 13 26}\cyc{4 17 21}\cyc{5 18 19}\cyc{6 16 20}\cyc{7 11 24}\cyc{8 12 22}\cyc{9 10 23}$
+
 		\item $\cyc{1 3 2}$: $\cyc{1 27 14}\cyc{2 25 15}\cyc{3 26 13}\cyc{4 21 17}\cyc{5 19 18}\cyc{6 20 16}\cyc{7 24 11}\cyc{8 22 12}\cyc{9 23 10}$
 	\end{itemize}
 	For $\OOO_1$, pick $a = \cyc{1 1 1}$.
@@ -175,31 +229,45 @@
 	The only element that stabilizes $a$ is the identity permutation, so the stabilizer of $a$ in $S_3$ is 1.
 	We have $\abs{G_a}\abs{\OOO_2} = 1 \cdot 6 = 6 = \abs{S_3}$.
 	The same logic applies to $\OOO_3$, $\OOO_4$, and $\OOO_5$.
+
 	\item We begin by classifying the nonempty subsets of $\set{1, 2, 3}$.
 	There are three types of subsets: 1-element subsets, 2-element subsets, and the 3-element subset.
 	We now label the elements of $\PPP(\set{1, 2, 3}) - \set{\varnothing}$ as follows:
     \begin{itemize}
         \item $1 = \set{1}$
+
         \item $2 = \set{2}$
+
         \item $3 = \set{3}$
+
         \item $4 = \set{1, 2}$
+
         \item $5 = \set{1, 3}$
+
         \item $6 = \set{2, 3}$
+
         \item $7 = \set{1, 2, 3}$
     \end{itemize}
 	The classification yields the following orbits of $S_3$ acting on $\PPP(\set{1, 2, 3}) - \set{\varnothing}$:
 	\begin{itemize}
 		\item $\OOO_1 = \set{\{1}, \set{2}, \set{3}\}$ with order 3.
+
 		\item $\OOO_2 = \set{\{1, 2}, \set{1, 3}, \set{2, 3}\}$ with order 3.
+
 		\item $\OOO_3 = \set{\{1, 2, 3}\}$ with order 1.
 	\end{itemize}
 	The cycle decompositions for all elements of $S_3$ acting on $\PPP(\set{1, 2, 3}) - \set{\varnothing}$ are as follows:
 	\begin{itemize}
 		\item $1 \in S_3$ is the same as $1 \in S_7$.
+
 		\item $\cyc{1 2}$: $\cyc{1 2}\cyc{5 6}$
+
 		\item $\cyc{1 3}$: $\cyc{1 3}\cyc{4 6}$
+
 		\item $\cyc{2 3}$: $\cyc{2 3}\cyc{4 5}$
+
 		\item $\cyc{1 2 3}$: $\cyc{1 2 3}\cyc{4 6 5}$
+
 		\item $\cyc{1 3 2}$: $\cyc{1 3 2}\cyc{4 5 6}$
 	\end{itemize}
 	For $\OOO_1$, pick $a = \set{1}$.
@@ -218,11 +286,13 @@
 	\[
 		x_1 + x_2, x_1 + x_3, x_1 + x_4, x_2 + x_3, x_2 + x_4, x_3 + x_4
 	\]
+
 	\item The size of the orbit is 3.
 	The polynomials in the orbit of $S_4$ on $R$ containing \(x_1 x_2 + x_3 x_4\) are
 	\[
 		x_1 x_2 + x_3 x_4, x_1 x_3 + x_2 x_4, x_1 x_4 + x_2 x_3
 	\]
+
 	\item Note that the stabilizer of \((x_1 + x_2)(x_3 + x_4)\) has order 8 (it is the same as that of \(x_1 x_2 + x_3 x_4\)).
 	Thus, the size of the orbit is 3.
 	The polynomials in the orbit of $S_4$ on $R$ containing \((x_1 + x_2)(x_3 + x_4)\) are
@@ -244,6 +314,7 @@
 	But $\sigma(a) = a \in B$, so $\sigma(B) \cap B \neq \varnothing$.
 	By the definition of a block, this implies that $\sigma(B) = B$, hence $\sigma \in G_B$.
 	Therefore, we have shown that $G_a \leq G_B$.
+
 	\item Let $B$ be a block and let $\sigma_1(B), \sigma_2(B), \ldots, \sigma_n(B)$ be all the distinct images of $B$ under the elements of $G$.
 	By transitivity of $G$ on $A$, then for some $a \in A$, there exists $b \in B$ such that $\sigma(b) = a$.
 	Then $a \in \sigma(B)$, and since $\sigma(B)$ is one of the sets $\sigma_1(B), \sigma_2(B), \ldots, \sigma_n(B)$, it follows that
@@ -254,6 +325,7 @@
 	Then there are $b, b' \in B$ such that $\sigma_i(b) = \sigma_j(b')$, or $(\sigma_j\inv\sigma_i)(b) = b'$, hence $\sigma_j\inv\sigma_i(B) \cap B \neq \varnothing$.
 	Since $B$ is a block, $\sigma_j\inv\sigma_i(B) = B$, hence $\sigma_i(B) = \sigma_j(B)$, contradicting the assumption that they are distinct.
 	Therefore, the sets $\sigma_1(B), \sigma_2(B), \ldots, \sigma_n(B)$ are disjoint, and we conclude that they form a partition of $A$.
+
 	\item Let $B \subset A$, i.e., a proper subset of $A$.
 	If $\abs{B} = 1$, then it is trivial.
 	Suppose $\abs{B} > 1$, and without loss of generality, let $1 \in B$ and some $1 \neq i \in B$ as well.
@@ -266,6 +338,7 @@
 	Let $B$ be the set containing the two opposite vertices.
 	Then for any $\sigma \in D_8$, either $\sigma(B) = B$ or $\sigma(B) \cap B = \varnothing$.
 	Thus, $B$ is a nontrivial block, and $D_8$ is not primitive in its action on the four vertices of a square.
+
 	\item \rightimp If $G$ is primitive on $A$.
 	Let $H \leq G$ such that $G_a \leq H \leq G$, and let $B$ be the orbit of $H$ so that $B = H \cdot a$.
 	Since $1 \in H$ because $H \leq G$, $1 \cdot a = a \in B$.
@@ -298,6 +371,7 @@
 	Note that $G_a$ is the set of all permutations that fix $a$ and permute the remaining $n - 1$ elements so that $G_a \cong S_{n - 1}$.
 	Since $S_{n - 1}$ is transitive on the set $\set{1, 2, \ldots, n} - \set{a}$ for all $n - 1 \geq 1$, $G_a$ is transitive on $A - \set{a}$ for all $n \geq 2$.
 	Therefore, $S_n$ is doubly transitive on $\set{1, 2, \ldots, n}$ for all $n \geq 2$.
+
 	\item Let $G$ be double transitive and let $B$ be a block containing some $a \in A$.
 	Take $b \in B$ such that $b \neq a$.
 	Double transitivity of $G$ implies that there exists some $\sigma \in G_a$ such that $\sigma(b) = c$ for any $c \in A - \set{a}$.
@@ -320,6 +394,7 @@
 	Then $g\OOO_i$ is the orbit of $H$ containing $b$, hence $g\OOO_i = \OOO_j$.
 	Therefore, $G$ is transitive on $\set{\OOO_1, \ldots, \OOO_r}$.
 	Since $G$ is transitive on $\set{\OOO_1, \ldots, \OOO_r}$, all orbits of $H$ on $A$ have the same cardinality.
+
 	\item Suppose $a \in \OOO_1$.
 	By Proposition 4.2, we have $\abs{\OOO_1} = \abs{H : H_a}$.
 	Since $H_a = H \cap G_a$, $\abs{\OOO_1} = \abs{H : H \cap G_a}$.
@@ -358,7 +433,9 @@
 	Since $x_iK \in \OOO$, there exists some $h' \in H$ such that $x_iK = h'xK$, hence $x_i = h'xk''$ for some $k'' \in K$.
 	Therefore, $z = x_ik' = h'xkk'' \in HxK$, so $\KKK \subseteq HxK$.
 	We have shown that $HxK = \KKK$, i.e., $HxK$ is the union of the left cosets $x_1K, \ldots, x_nK$.
+
 	\item The proof is similar to that of part (a). 
+
 	\item Let $x, y \in G$.
 	Suppose $HxK \cap HyK \neq \varnothing$.
 	Then there exist $h_1, h_2 \in H$ and $k_1, k_2 \in K$ such that $h_1 x k_1 = h_2 y k_2$.
@@ -367,11 +444,13 @@
 	By symmetry, we also have $HxK \subseteq HyK$, so $HxK = HyK$.
 	We have shown that $HxK$ and $HyK$ are either the same set or are disjoint for all $x, y \in G$.
 	Since every element of $G$ is in some double coset of the form $HxK$, the set of $HK$ double cosets partitions $G$.
+
 	\item Recall that the orbit of $xK$ under this action is $\OOO = \set{hxK \mid h \in H}$.
 	By Proposition 4.2, we have $\abs{\OOO} = \abs{H : H_{xK}}$, where $H_{xK}$ is the stabilizer of $xK$ in $H$.
 	Observe that $H_{xK} = \set{h \in H \mid hxK = xK}$.
 	Then $hxK = xK$ implies that there exists some $k \in K$ such that $hxk = x$, or equivalently, $h = x k x\inv$.
 	Therefore, $H_{xK} = H \cap x K x\inv$.
 	By part (a), we have $\abs{HxK} = \abs{\OOO} \cdot \abs{K} = \abs{H : H \cap x K x\inv} \cdot \abs{K}$.
+
 	\item Similar to part (d).
 \end{solenum}

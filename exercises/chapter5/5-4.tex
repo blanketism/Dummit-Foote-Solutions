@@ -17,6 +17,7 @@
 
 \begin{solenum}{5.4.3}
     \item $[a, bc] = a\inv (bc)\inv a(bc) = a\inv c\inv b\inv a b c = a\inv c\inv a c (c\inv a\inv b\inv a b c) = [a, c](c\inv [a, b]c)$.
+
     \item $[ab, c] = (ab)\inv c\inv (ab)c = b\inv a\inv c\inv a b c = b\inv a\inv c\inv a c (c\inv a\inv b\inv a b c) = (b\inv[a, c]b)[b, c]$. \qedhere
 \end{solenum}
 
@@ -183,9 +184,12 @@
 	We can check the following cases:
     \begin{itemize}
         \item $\alpha_1 = 0$: Then the 2-part of $n$ is trivial, so $\aut(Z_n) \cong Z_{p_2^{\alpha_2 - 1}(p_2 - 1)} \times \cdots \times Z_{p_k^{\alpha_k - 1}(p_k - 1)}$ is cyclic if and only if $k = 1$, or the $p_i^{\alpha_i - 1}(p_i - 1)$ are pairwise relatively prime.
+
         \item $\alpha_1 = 1$: Then the 2-part of $n$ is $Z_2$ with $\aut(Z_2)$ trivial, so $\aut(Z_n) \cong Z_{p_2^{\alpha_2 - 1}(p_2 - 1)} \times \cdots \times Z_{p_k^{\alpha_k - 1}(p_k - 1)}$ is cyclic if and only if the orders $p_i^{\alpha_i - 1}(p_i - 1)$ are pairwise relatively prime and relatively prime to 2, which is equivalent to the condition in the previous case.
 	Hence, the same condition as $\alpha_1 = 0$ applies here.
+
         \item $\alpha_1 = 2$: Then the 2-part of $n$ is $Z_4$, so $\aut(Z_n) \cong \aut(Z_4) \times Z_{p_2^{\alpha_2 - 1}(p_2 - 1)} \times \cdots \times Z_{p_k^{\alpha_k - 1}(p_k - 1)}$ is cyclic if and only if $k = 1$, similar to $\alpha_1 = 0$, or the $p_i^{\alpha_i - 1}(p_i - 1)$ are pairwise relatively prime and relatively prime to 2.
+
         \item $\alpha_1 \geq 3$: Then the 2-part of $n$ is $Z_2 \times Z_{2^{\alpha_1 - 2}}$, so $\aut(Z_n) \cong \aut(Z_{2^{\alpha_1}}) \times Z_{p_2^{\alpha_2 - 1}(p_2 - 1)} \times \cdots \times Z_{p_k^{\alpha_k - 1}(p_k - 1)}$ is not cyclic. \qedhere
     \end{itemize}
 \end{sol}
@@ -270,17 +274,20 @@
     \item Let $H$ be a non-abelian simple group.
 	Since $H$ is non-abelian, we have $H' \neq 1$.
 	Since $H$ is simple, the only normal subgroups of $H$ are $1$ and $H$, so we must have $H' = H$.
+
     \item Let $H$ and $K$ be perfect subgroups of a group $G$.
 	We want to show that $\gen{H, K}' = \gen{H, K}$.
 	Since $H$ and $K$ are perfect, we have $H' = H$ and $K' = K$, so $H \leq H'$ and $K \leq K'$.
 	Moreover, since $H$ and $K$ are subgroups of $\gen{H, K}$, we have $H' \leq \gen{H, K}'$ and $K' \leq \gen{H, K}'$, so $H \leq \gen{H, K}'$ and $K \leq \gen{H, K}'$.
 	Hence, $\gen{H, K} = \gen{H, K}'$.
 	The extension to any collection of perfect subgroups follows by induction on the number of perfect subgroups in the collection.
+
     \item Let $H$ be a perfect subgroup of a group $G$, and let $g \in G$ be given.
 	We want to show that $g\inv H g$ is perfect.
 	Since $H$ is perfect, we have $H' = H$, so $g\inv H' g = g\inv H g$.
 	Moreover, since conjugation is an automorphism of $G$, we have $g\inv H' g = (g\inv H g)'$, so $(g\inv H g)' = g\inv H g$.
 	Hence, $g\inv H g$ is perfect.
+
     \item Let $\PPP$ be the collection of perfect subgroups of $G$.
 	Since $1$ is a perfect subgroup of $G$, we have $\PPP$ is nonempty.
 	Let $\CCC$ be a chain in $\PPP$, and let $H = \bigcup_{K \in \CCC} K$.
