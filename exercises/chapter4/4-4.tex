@@ -130,7 +130,7 @@
 	Since $P$ is cyclic, the only permutations that centralize $P$ are the elements of $P$ itself, so that $C_{S_p}(P) = P$.
 	Therefore,
 	\[
-		\abs{N_{S_p}(P)/C_{S_p}(P)} = \frac{\abs{N_{S_p}(P)}}{\abs{C_{S_p}(P)}} = \frac{p(p - 1)}{p} = p - 1 = \abs{\aut(P)}.
+		\abs{N_{S_p}(P)/C_{S_p}(P)} = fr{\abs{N_{S_p}(P)}}{\abs{C_{S_p}(P)}} = fr{p(p - 1)}{p} = p - 1 = \abs{\aut(P)}.
 	\]
 	Hence, $\im\phi = \aut(P)$ so that $N_{S_p}(P)/C_{S_p}(P) \cong \aut(P)$.
 \end{sol}
@@ -183,16 +183,16 @@
 \end{sol}
 
 \begin{sol}!{4.4.16}
-	We first prove the lemma: let $a, b, m, n \in \zbb$ such that $(m, n) = 1$.
+	We first prove the lemma: let $a, b, m, n \in \ZZ$ such that $(m, n) = 1$.
 	If $a \equiv b \pmod m$ and $a \equiv b \pmod n$, then $a \equiv b \pmod{mn}$.
 	Indeed, we have that
 	\[
 		a - b = xm \quad \text{and} \quad a - b = yn
 	\]
-	for some $x, y \in \zbb$.
+	for some $x, y \in \ZZ$.
 	Therefore, $xm = yn$, so that $m \mid yn$.
 	Since $(m, n) = 1$, $m \mid y$.
-	Letting $y = km$ for some $k \in \zbb$, we have
+	Letting $y = km$ for some $k \in \ZZ$, we have
 	\[
 		a - b = yn = kmn,
 	\]
@@ -203,7 +203,7 @@
 	Then $\gcd(x, 24) = 1$, hence $(x, 3) = (x, 8) = 1$.
 	Since $(x, 3) = 1$, $x \equiv 1$ or $2 \pmod 3$.
 	Then $x^2 \equiv 1 \pmod 3$.
-	Since $(x, 8) = 1$, let $x = 2k + 1$ for some $k \in \zbb$.
+	Since $(x, 8) = 1$, let $x = 2k + 1$ for some $k \in \ZZ$.
 	Then
 	\[
 		x^2 = (2k + 1)^2 = 4k^2 + 4k + 1 = 4k(k + 1) + 1.
@@ -248,38 +248,38 @@
 \end{solitem}
 
 \begin{solenum}!{4.4.18}
-	\item Let $\kcal$ be a conjugacy class of $G$ and let $\sigma \in \aut(G)$.
-	For any $x \in \kcal$, we have $\sigma(x) \in G$.
-	Consider the conjugacy class $\kcal'$ of $\sigma(x)$ in $G$.
-	For any $y \in \kcal$, there exists some $g \in G$ such that $y = gxg\inv$.
+	\item Let $\KKK$ be a conjugacy class of $G$ and let $\sigma \in \aut(G)$.
+	For any $x \in \KKK$, we have $\sigma(x) \in G$.
+	Consider the conjugacy class $\KKK'$ of $\sigma(x)$ in $G$.
+	For any $y \in \KKK$, there exists some $g \in G$ such that $y = gxg\inv$.
 	Then
 	\[
-		\sigma(y) = \sigma(gxg\inv) = \sigma(g)\sigma(x)\sigma(g)\inv \in \kcal'.
+		\sigma(y) = \sigma(gxg\inv) = \sigma(g)\sigma(x)\sigma(g)\inv \in \KKK'.
 	\]
-	Therefore, $\sigma(\kcal) \subseteq \kcal'$.
+	Therefore, $\sigma(\KKK) \subseteq \KKK'$.
 
-	Now let $z \in \kcal'$.
+	Now let $z \in \KKK'$.
 	Then there exists some $h \in G$ such that $z = h\sigma(x)h\inv$.
 	Since $\sigma$ is an automorphism, there exists some $g \in G$ such that $\sigma(g) = h$.
 	Then
 	\[
-		z = h\sigma(x)h\inv = \sigma(g)\sigma(x)\sigma(g)\inv = \sigma(gxg\inv) \in \sigma(\kcal).
+		z = h\sigma(x)h\inv = \sigma(g)\sigma(x)\sigma(g)\inv = \sigma(gxg\inv) \in \sigma(\KKK).
 	\]
-	Therefore, $\kcal' \subseteq \sigma(\kcal)$.
-	Hence, $\sigma(\kcal) = \kcal'$, so that $\aut(G)$ permutes the conjugacy classes of $G$.
+	Therefore, $\KKK' \subseteq \sigma(\KKK)$.
+	Hence, $\sigma(\KKK) = \KKK'$, so that $\aut(G)$ permutes the conjugacy classes of $G$.
 	\item By \exref{4.3.33}, the formulas for each conjugacy class is given by
 	\[
-		\abs{\kcal} = \binom n2 = \frac{n(n - 1)}{2}, \quad \text{and} \quad \abs{\kcal'} = \frac{n!}{2^k k! (n - 2k)!}
+		\abs{\KKK} = \binom n2 = fr{n(n - 1)}{2}, \quad \text{and} \quad \abs{\KKK'} = fr{n!}{2^k k! (n - 2k)!}
 	\]
 	for some $k \geq 2$.
-	Assume, by way of contradiction, that $\abs{\kcal} = \abs{\kcal'}$.
+	Assume, by way of contradiction, that $\abs{\KKK} = \abs{\KKK'}$.
 	Equating the two expressions and cancellation, we obtain
 	\[
 		(n - 2)(n - 3) \cdots (n - 2k + 1) = 2^k k!.
 	\]
 	Observe that the left-hand side contains $2k - 2$ consecutive integers, which has at most $k - 1$ powers of 2.
 	The right-hand side has at least $k$ powers of 2, so that the two sides cannot be equal.
-	Therefore, $\abs{\kcal} \neq \abs{\kcal'}$.
+	Therefore, $\abs{\KKK} \neq \abs{\KKK'}$.
 	Hence, by (a), any automorphism of $S_n$ sends transpositions to transpositions.
 	\item Let $\sigma \in \aut(S_n)$.
 	By (b), we know that $\sigma$ sends transpositions to transpositions.
@@ -313,19 +313,19 @@
 	\item This is similar to (b) in the previous exercise.
 	By \exref{4.3.33}, the formulas for each conjugacy class is given by
 	\[
-		\abs{\kcal} = \binom 62 = 15, \quad \text{and} \quad \abs{\kcal'} = \frac{6!}{2^k k! (6 - 2k)!}
+		\abs{\KKK} = \binom 62 = 15, \quad \text{and} \quad \abs{\KKK'} = fr{6!}{2^k k! (6 - 2k)!}
 	\]
 	for some $k \geq 2$.
 	Since we are working in $S_6$, we only need to check $k = 2$ and $k = 3$.
 	For $k = 2$, we have
 	\[
-		\abs{\kcal'} = \frac{6!}{2^2 \cdot 2! \cdot 2!} = 45 \neq 15 = \abs{\kcal}.
+		\abs{\KKK'} = fr{6!}{2^2 \cdot 2! \cdot 2!} = 45 \neq 15 = \abs{\KKK}.
 	\]
 	For $k = 3$, we have
 	\[
-		\abs{\kcal'} = \frac{6!}{2^3 \cdot 3! \cdot 0!} = 15 = \abs{\kcal}.
+		\abs{\KKK'} = fr{6!}{2^3 \cdot 3! \cdot 0!} = 15 = \abs{\KKK}.
 	\]
-	Therefore, $\abs{\kcal} \neq \abs{\kcal'}$ unless $\kcal'$ is the conjugacy class of products of three disjoint transpositions.
+	Therefore, $\abs{\KKK} \neq \abs{\KKK'}$ unless $\KKK'$ is the conjugacy class of products of three disjoint transpositions.
 	Hence, by (a) in the previous exercise, $\aut(S_6)$ has a subgroup of index at most 2 which sends transpositions to transpositions.
 	\item Following the same steps as in (c) and (d) of the previous exercise, we can show that any automorphism that sends transpositions to transpositions is inner.
 	Therefore, by (a), we have $\abs{\aut(S_6) : \inn(S_6)} \leq 2$.

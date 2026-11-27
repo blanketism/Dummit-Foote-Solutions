@@ -104,18 +104,18 @@
 \end{sol}
 
 \begin{solenum}!{3.2.9}
-    \item Let $\scal'$ denote the set of $(p - 1)$-tuples of elements of $G$.
-	Observe that $\abs{\scal'} = \abs{G}^{p-1}$.
+    \item Let $\SSS'$ denote the set of $(p - 1)$-tuples of elements of $G$.
+	Observe that $\abs{\SSS'} = \abs{G}^{p-1}$.
 	Define the mapping
     \[
-    	\phi \colon \scal' \to \scal \quad \text{by} \quad \phi(x_1, x_2, \dots, x_{p-1}) = (x_1, x_2, \dots, x_{p-1}, (x_1x_2 \cdots x_{p-1})\inv)
+    	\phi \colon \SSS' \to \SSS \quad \text{by} \quad \phi(x_1, x_2, \dots, x_{p-1}) = (x_1, x_2, \dots, x_{p-1}, (x_1x_2 \cdots x_{p-1})\inv)
     \]
     To show that $\phi$ is injective, suppose $\phi(x_1, \dots, x_{p-1}) = \phi(y_1, \dots, y_{p-1})$.
 	Then $x_i = y_i$ for all $1 \leq i \leq p - 1$, and the last inverse term must imply $x_1x_2 \cdots x_{p - 1} = y_1y_2 \cdots y_{p - 1}$ since inverses are unique in a group.
 	Hence, $\phi$ is injective.
 	Moreover, this mapping is clearly surjective.
-	It follows that $\abs\scal = \abs{\scal'} = \abs{G}^{p-1}$.
-    \item Let $\alpha = (x_1, x_2, \dots, x_p) \in \scal$.
+	It follows that $\abs\SSS = \abs{\SSS'} = \abs{G}^{p-1}$.
+    \item Let $\alpha = (x_1, x_2, \dots, x_p) \in \SSS$.
 	A cyclic permutation of $\alpha$ shifts the $i$-th coordinate of $\alpha$ to the $(i + k)$-th coordinate of $\beta$ for some fixed $k$, where the indices are taken modulo $p$ when $i + k > p$.
 	Explicitly, $\beta = (x_k, x_{k+1}, \dots, x_p, x_1, x_2, \dots, x_{k-1})$ for some $1 \leq k \leq p$.
 	Observe that these consist of the same elements as $\alpha$, just in a different order.
@@ -124,8 +124,8 @@
     \[
     	x_k x_{k+1} \cdots x_p x_1 x_2 \cdots x_{k-1} = x_k x_{k + 1} \cdots x_p (x_k x_{k + 1} \cdots x_p)\inv = 1
     \]
-    so that $\beta \in \scal$.
-    \item Let $\alpha, \beta, \gamma \in \scal$.
+    so that $\beta \in \SSS$.
+    \item Let $\alpha, \beta, \gamma \in \SSS$.
 	We check the three properties of an equivalence relation:
     \begin{itemize}
         \item Reflexive: Since $\alpha$ shifted by 0 is itself, $\alpha \sim \alpha$.
@@ -138,26 +138,26 @@
 	If $[\alpha]$ contains a single element, then every cyclic permutation of $\alpha$ is equal to $\alpha$.
 	In particular, the cyclic permutation that shifts each coordinate by 1 must be equal to $\alpha$, hence $x_2 = x_1, x_3 = x_2, \dots, x_p = x_{p-1}, x_1 = x_p$.
 	It follows that $\alpha = (x, x, \dots, x)$ for some $x \in G$.
-	Since $\alpha \in \scal$, $x^p = 1$.
+	Since $\alpha \in \SSS$, $x^p = 1$.
     
 	\leftimp Suppose $\alpha = (x, x, \dots, x)$ for some $x \in G$ such that $x^p = 1$.
 	Then any cyclic permutation of $\alpha$ is equal to $\alpha$, hence $[\alpha]$ contains a single element.
-    \item Let $\alpha = (x_1, x_2, \dots, x_p) \in \scal$ where the $x_i$ need not be distinct, and let $[\alpha]$ be the equivalence class containing $\alpha$.
+    \item Let $\alpha = (x_1, x_2, \dots, x_p) \in \SSS$ where the $x_i$ need not be distinct, and let $[\alpha]$ be the equivalence class containing $\alpha$.
 	Let $[\alpha]$ have $n$ elements.
-	Note that for any two coordinates $x_i$ and $x_j$, if there exists some $k \in \zbb$ such that $i + kn \equiv j \pmod p$, then $x_i = x_j$ since shifting $\alpha$ by $kn$ returns $\alpha$ as there are only $n$ distinct cyclic permutations in $[\alpha]$.
+	Note that for any two coordinates $x_i$ and $x_j$, if there exists some $k \in \ZZ$ such that $i + kn \equiv j \pmod p$, then $x_i = x_j$ since shifting $\alpha$ by $kn$ returns $\alpha$ as there are only $n$ distinct cyclic permutations in $[\alpha]$.
     
     There are two cases to discuss, either $n = p$ or $1 \leq n < p$.
 	If $n = p$, then all cyclic permutations of $\alpha$ are distinct, and we are done.
 	Suppose $1 \leq n < p$.
-	Since $p$ is prime, $(n, p) = 1$, hence there exists some $k \in \zbb$ such that $kn \equiv 1 \pmod p$.
+	Since $p$ is prime, $(n, p) = 1$, hence there exists some $k \in \ZZ$ such that $kn \equiv 1 \pmod p$.
 	In particular, $i + kn \equiv i + 1 \equiv j \pmod p$ implies $x_{i + 1} = x_j$.
 	It follows that $x_i = x_j$ for all $1 \leq i, j \leq p$, hence $\alpha = (x, x, \dots, x)$ for some $x \in G$.
 	By part (c), $[\alpha]$ contains a single element.
 
-    Since the equivalence classes partition $\scal$, let $k$ be the number of classes of size 1 and $d$ be the number of classes of size $p$.
-	Then $\abs\scal = k + pd$, as desired.
+    Since the equivalence classes partition $\SSS$, let $k$ be the number of classes of size 1 and $d$ be the number of classes of size $p$.
+	Then $\abs\SSS = k + pd$, as desired.
     \item Note that $\set{(1, 1, \dots, 1)}$ is an equivalence class of size 1, hence $k \geq 1$.
-	From part (d), we have $\abs\scal = \abs{G}^{p-1} = k + pd$.
+	From part (d), we have $\abs\SSS = \abs{G}^{p-1} = k + pd$.
 	Since $p$ divides $\abs{G}$, it divides $\abs{G}^{p-1}$, hence it divides $k + pd$.
 	It follows that $p$ divides $k$.
 	Since $k \geq 1$, $k \geq p > 1$.
@@ -246,7 +246,7 @@
 
 \begin{sol}{3.2.16}
     Let $p$ be a prime.
-	For any $a \in \zbb$, then we either have $p \mid a$ or $p \nmid a$.
+	For any $a \in \ZZ$, then we either have $p \mid a$ or $p \nmid a$.
 	If $p \mid a$, then $a \equiv 0 \pmod p$, hence $a^p \equiv 0 \equiv a \pmod p$.
 	If $p \nmid a$, then $\bar a \in \units[p]$.
 	By Lagrange's Theorem and Corollary 3.9, $\abs{\bar a}$ divides $\abs{\units[p]} = p - 1$, hence $\bar a^{p - 1} = \bar 1$.
@@ -264,10 +264,10 @@
 \begin{sol}{3.2.18}
     Since $N \nsub G$, $HN \leq G$.
 	Moreover, $H \cap N \leq H$ so that $\abs{H \cap N}$ divides $\abs H$.
-	Then we have that $\abs{G} = m\abs{HN}$ and $\abs{H} = n\abs{H \cap N}$ for some $m, n \in \zbb$.
+	Then we have that $\abs{G} = m\abs{HN}$ and $\abs{H} = n\abs{H \cap N}$ for some $m, n \in \ZZ$.
 	By Corollary 13, we have that
     \[
-    	\abs{HN} = \frac{\abs H \abs N}{\abs{H \cap N}} \implies m\abs{HN} = m\frac{n\abs{H \cap N}\abs{N}}{\abs{H \cap N}} \implies \frac{\abs{G}}{\abs{N}} = \abs{G : N} = mn
+    	\abs{HN} = fr{\abs H \abs N}{\abs{H \cap N}} \implies m\abs{HN} = mfr{n\abs{H \cap N}\abs{N}}{\abs{H \cap N}} \implies fr{\abs{G}}{\abs{N}} = \abs{G : N} = mn
     \]
     Since $(\abs H, \abs{G : N}) = 1$, $n = 1$ so that $\abs H = \abs{H \cap N}$.
 	It follows that $H = H \cap N$, hence $H \leq N$.
@@ -291,12 +291,12 @@
 \end{sol}
 
 \begin{sol}{3.2.21}
-    Suppose $\qbb$ has a proper subgroup $H$ such that $\abs{\qbb : H}$ is some finite $n$.
-	Recalling that $\qbb$ is divisible by \exref{2.4.19}, then $\qbb/H$ is also divisible by \exref{3.1.15}.
-	However, $\qbb/H$ is a finite group of order $n$, hence it cannot be divisible unless it is trivial.
-	It follows that $H = \qbb$, a contradiction.
-	Therefore, $\qbb$ has no proper subgroups of finite index.
-	Moreover, $\qbb/\zbb$ has no proper subgroup of finite index for the same reasoning.
+    Suppose $\QQ$ has a proper subgroup $H$ such that $\abs{\QQ : H}$ is some finite $n$.
+	Recalling that $\QQ$ is divisible by \exref{2.4.19}, then $\QQ/H$ is also divisible by \exref{3.1.15}.
+	However, $\QQ/H$ is a finite group of order $n$, hence it cannot be divisible unless it is trivial.
+	It follows that $H = \QQ$, a contradiction.
+	Therefore, $\QQ$ has no proper subgroups of finite index.
+	Moreover, $\QQ/\ZZ$ has no proper subgroup of finite index for the same reasoning.
 \end{sol}
 
 \begin{sol}{3.2.22}
@@ -307,7 +307,7 @@
 \begin{sol}{3.2.23}
     Note that $100 = 2^2 \cdot 5^2$, then $\phi(100) = 2^1(2 - 1)5^1(5 - 1) = 40$.
 	Since $3^4 \pmod 40 = 81 \pmod 40 \equiv 1 \pmod 40$, $3^{100} \pmod 40 \equiv 1 \pmod 40$.
-	It follows that $3^{100} = 1 + 40k = 1 + \phi(100)k$ for some $k \in \zbb$, hence
+	It follows that $3^{100} = 1 + 40k = 1 + \phi(100)k$ for some $k \in \ZZ$, hence
     \[
     	3^{3^{100}} = 3^{1 + \phi(100)k} = 3 \cdot 3^{{\phi(100)}^k} \equiv 3 \cdot 1^k \pmod 100 = 3 \pmod 100
     \]

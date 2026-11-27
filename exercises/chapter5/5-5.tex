@@ -70,7 +70,7 @@
 \end{sol}
 
 \begin{solenum}{5.5.5}
-    \item Note that $\aut(H) \cong \gl_2(\fbb_2) \cong S_3$ as it is a non-abelian group of order 6, by \exref{4.2.10}.
+    \item Note that $\aut(H) \cong \gl_2(\FF_2) \cong S_3$ as it is a non-abelian group of order 6, by \exref{4.2.10}.
 	It follows by definition that $G = H \sdp K$, where $K \cong S_3$.
 	Hence, $\abs{G} = \abs{H}\abs{K} = 4 \cdot 6 = 24$.
     \item Let $G$ act on the left cosets of $K$ in $G$.
@@ -99,12 +99,12 @@
 
 \begin{sol}!{5.5.6}
     Let $K = \gen k$ and $\sigma \in \aut(H)$ such that $\sigma\phi_1(K)\sigma\inv = \phi_2(K)$.
-	Then there exists some $a \in \zbb$ such that $\sigma\phi_1(k)\sigma\inv = \phi_2(k)^a$ for all $k \in K$.
+	Then there exists some $a \in \ZZ$ such that $\sigma\phi_1(k)\sigma\inv = \phi_2(k)^a$ for all $k \in K$.
 	Define the map
     \[
     	\psi \colon H \sdp_{\phi_1} K \to H \sdp_{\phi_2} K
     \]
-    by $\psi((h, k^m)) = (\sigma(h), k^{am})$ for all $h \in H$ and $m \in \zbb$.
+    by $\psi((h, k^m)) = (\sigma(h), k^{am})$ for all $h \in H$ and $m \in \ZZ$.
 	Then for any $(h_1, k^s), (h_2, k^t) \in H \sdp_{\phi_1} K$, we have
     \begin{align*}
         \psi((h_1, k^s)(h_2, k^t)) & = \psi((h_1\phi_1(k^s)(h_2), k^{s + t})) \\
@@ -323,15 +323,15 @@
 	Let $p$ act by conjugation on the seven nonidentity elements of $S$.
 	Note that the stabilizer of any nonidentity element $s \in S$ is a subgroup of $P$, hence $\abs{G_s} = 1$ or 7.
 	If $\abs{G_s} = 7$, then the orbit is trivial, hence $psp\inv = s$, or $p = sps\inv \in P$, which contradicts that $\abs{s}$ is a power of 2.
-	Then $\abs{G_s} = 1$, so the orbit $\ocal_s$ of $s$ has size 7.
-	Since $\abs{S - 1} = 7$, $\ocal_s$ contains all nonidentity elements of $S$.
+	Then $\abs{G_s} = 1$, so the orbit $\OOO_s$ of $s$ has size 7.
+	Since $\abs{S - 1} = 7$, $\OOO_s$ contains all nonidentity elements of $S$.
 	Hence, all nonidentity elements of $S$ have the same order.
     
     If they all had order 8, then $s^2$ would have order 4, but $(s^2)^4 = s^8 = 1$.
 	A similar reasoning eliminates the possibility of order 4.
 	Hence, all nonidentity elements of $S$ have order 2, so $S \cong Z_2 \times Z_2 \times Z_2$.
     \item Let $H = Z_2 \times Z_2 \times Z_2$ and $K = \gen k \cong Z_7$.
-	Then $\aut(H) \cong \gl_3(\fbb_2)$, which has order 168.
+	Then $\aut(H) \cong \gl_3(\FF_2)$, which has order 168.
 	Let $\phi \colon K \to \aut(H)$ be a homomorphism.
 	Since $\abs{K} = 7$, $\abs{\phi(K)} = 1$ or 7.
 	If $\abs{\phi(K)} = 1$, then the resulting semidirect product is abelian, which is a contradiction.
@@ -370,7 +370,7 @@
         
         If we consider $G \cong Q \sdp P$, then we have a homomorphism $\phi \colon P \to \aut(Q)$.
 	    Since $\abs{\aut(Q)} = 2$, the only homomorphism $\phi \colon P \to \aut(Q)$ is the trivial homomorphism, so $G \cong Q \sdp P \cong Q \times P \cong Z_3 \times Z_{25}$.
-        \item Suppose $P \cong Z_5 \times Z_5$ with $\aut(P) \cong \gl_2(\fbb_5)$, which has order 480.
+        \item Suppose $P \cong Z_5 \times Z_5$ with $\aut(P) \cong \gl_2(\FF_5)$, which has order 480.
         Since $\abs{Q} = 3$, there exists a nontrivial homomorphism $\phi \colon Q \to \aut(P)$, which is unique since $\abs{\aut(P)} = 480$ and $(480, 3) = 3$.
         We may use similar reasoning as the previous exercise in that $\phi_1(Q)$ and $\phi_2(Q)$ are conjugate subgroups of $\aut(P)$, and $\phi_1(Q), \phi_2(Q) \in \syl_3(\aut(P))$, so they are conjugate by the Sylow theorems.
         Hence, by \exref{5.5.6}, we have $P \sdp_{\phi_1} Q \cong P \sdp_{\phi_2} Q$.
@@ -398,7 +398,7 @@
 	If $P \cong Z_{361}$, then $\aut(P) \cong \units[361]$, which has order $19 \cdot 18 = 342$.
 	Since $\abs{Q} = 5$, the only homomorphism $\phi \colon Q \to \aut(P)$ is the trivial homomorphism, so $G \cong P \sdp Q \cong P \times Q \cong Z_{361} \times Z_5$.
 
-    If $P \cong Z_{19} \times Z_{19}$, then $\aut(P) \cong \gl_2(\fbb_{19})$, which has order 123120.
+    If $P \cong Z_{19} \times Z_{19}$, then $\aut(P) \cong \gl_2(\FF_{19})$, which has order 123120.
 	If we take $\phi$ to be the trivial homomorphism, then $G \cong Z_{19} \times Z_{19} \times Z_5$.
 	Now, since $\abs{Q} = 5$, there exists a nontrivial homomorphism $\phi \colon Q \to \aut(P)$, which is unique since $\abs{\aut(P)} = 123120$ and $(123120, 5) = 5$.
 	We may use similar reasoning as the previous exercise in that $\phi_1(Q)$ and $\phi_2(Q)$ are conjugate subgroups of $\aut(P)$, and $\phi_1(Q), \phi_2(Q) \in \syl_5(\aut(P))$, so they are conjugate by the Sylow theorems.
@@ -419,7 +419,7 @@
 	Let $\phi_1, \phi_2 \colon Q \to \aut(P)$ be the two homomorphisms defined by $\phi_1(q) = \alpha$ and $\phi_2(q) = \alpha^2$.
 	Since $\phi_1(Q) = \phi_2(Q) = \gen\alpha$, by \exref{5.5.6}, we have $P \sdp_{\phi_1} Q \cong P \sdp_{\phi_2} Q$.
 	Hence, there is a unique non-abelian group of order 147 whose Sylow 7-subgroup is cyclic.
-    \item Recall that $\abs{\gl_2(\fbb_7)} = (7^2 - 1)(7^2 - 7) = 48 \cdot 42 = 2016 = 2^5 \cdot 3^2 \cdot 7$.
+    \item Recall that $\abs{\gl_2(\FF_7)} = (7^2 - 1)(7^2 - 7) = 48 \cdot 42 = 2016 = 2^5 \cdot 3^2 \cdot 7$.
 	Observe that
     \[
     	t_1^3 = 
@@ -442,14 +442,14 @@
 	Moreover, $t_1t_2 = t_2t_1$, so $P = \gen{t_1}\gen{t_2}$.
 	To see that this is isomorphic to $\gen{t_1} \times \gen{t_2}$, note that $\gen{t_1} \cap \gen{t_2} = 1$.
 	Moreover, commutativity shows that ${t_1} \nsub P$ and ${t_2} \nsub P$, so $P \cong \gen{t_1} \times \gen{t_2} \cong Z_3 \times Z_3$.
-	Since $\abs{P} = 9$, $P$ is a Sylow 3-subgroup of $\gl_2(\fbb_7)$.
+	Since $\abs{P} = 9$, $P$ is a Sylow 3-subgroup of $\gl_2(\FF_7)$.
 
-    Let $R$ be a subgroup of order 3 in $\gl_2(\fbb_7)$.
-	Then $R \leq gPg\inv$ for some $g \in \gl_2(\fbb_7)$ by the Sylow theorems.
+    Let $R$ be a subgroup of order 3 in $\gl_2(\FF_7)$.
+	Then $R \leq gPg\inv$ for some $g \in \gl_2(\FF_7)$ by the Sylow theorems.
 	Then $gRg\inv \leq P$, so $gRg\inv$ is a subgroup of order 3 in $P$.
-	Hence, every subgroup of order 3 is conjugate in $\gl_2(\fbb_7)$ to a subgroup of $P$.
+	Hence, every subgroup of order 3 is conjugate in $\gl_2(\FF_7)$ to a subgroup of $P$.
     \item Let $Z_7 \times Z_7 = \gen a \times \gen b$.
-	Then $\aut(Z_7 \times Z_7) \cong \gl_2(\fbb_7)$, and $P_i$ is a subgroup of $\aut(Z_7 \times Z_7)$ for $i = 1, 2, 3, 4$.
+	Then $\aut(Z_7 \times Z_7) \cong \gl_2(\FF_7)$, and $P_i$ is a subgroup of $\aut(Z_7 \times Z_7)$ for $i = 1, 2, 3, 4$.
 	Let $\phi_i \colon Z_3 \to P_i$ be an isomorphism.
 	We check each $i$:
     \begin{itemize}
@@ -512,16 +512,16 @@
     \item To show that $G_3 \not\cong G_4$, we first observe that $G_3$ and $G_4$ have the same subgroups of order 7, since $Z_7 \times Z_7$ is the unique Sylow 7-subgroup of both groups.
 	Hence, $G_3$ and $G_4$ have the list of subgroups
     \[
-    	\scal = \set{\gen a, \gen b, \gen{ab}, \gen{ab^2}, \gen{ab^3}, \gen{ab^4}, \gen{ab^5}, \gen{ab^6}}.
+    	\SSS = \set{\gen a, \gen b, \gen{ab}, \gen{ab^2}, \gen{ab^3}, \gen{ab^4}, \gen{ab^5}, \gen{ab^6}}.
     \]
-    Let $q$ act on $\scal$ by conjugation.
-	In $G_3$, for any $\gen{ab^i} \in \scal$, then
+    Let $q$ act on $\SSS$ by conjugation.
+	In $G_3$, for any $\gen{ab^i} \in \SSS$, then
     \[
     	q(ab^i)q\inv = (qaq\inv)(qb^iq\inv) = a^2b^{2i}.
     \]
     It is clear that $a^2b^{2i} \in \gen{ab^i}$, so $q$ stabilizes $\gen{ab^i}$.
 	Hence, $q$ stabilizes all subgroups of order 7 in $G_3$, and each subgroup of order 7 is normal in $G_3$.
-	In $G_4$, consider $\gen{ab} \in \scal$.
+	In $G_4$, consider $\gen{ab} \in \SSS$.
 	Then
     \[
     	q(ab)q\inv = (qaq\inv)(qbq\inv) = a^2b^4 \notin \gen{ab},
@@ -534,8 +534,8 @@
 	Since $P \cap Q = 1$ because (49, 3) = 1, and $\abs{G} = \abs{P}\abs{Q}$, $G = PQ$, and $G \cong P \sdp Q$.
 	If the homomorphism is trivial, then we have the two abelian groups from part (a).
 	If the homomorphism is nontrivial and $P$ is cyclic, then we have the unique non-abelian group from part (c).
-	If the homomorphism is nontrivial and $P$ is not cyclic, then $\phi(Q)$ is a subgroup of order 3 in $\aut(P) \cong \gl_2(\fbb_7)$.
-	By part (d), every subgroup of order 3 is conjugate in $\gl_2(\fbb_7)$ to a subgroup of $P$, so by \exref{5.5.6} we have the three non-abelian groups $G_1, G_3$, and $G_4$ from part (e).
+	If the homomorphism is nontrivial and $P$ is not cyclic, then $\phi(Q)$ is a subgroup of order 3 in $\aut(P) \cong \gl_2(\FF_7)$.
+	By part (d), every subgroup of order 3 is conjugate in $\gl_2(\FF_7)$ to a subgroup of $P$, so by \exref{5.5.6} we have the three non-abelian groups $G_1, G_3$, and $G_4$ from part (e).
 	Hence, the six nonisomorphic groups described above are all the groups of order 147.
 \end{solenum}
 
@@ -1033,7 +1033,7 @@
         	G \cong \gen{x, q \mid x^{p^2} = q^2 = 1, qxq\inv = x\inv} \cong D_{2p^2}.
         \]
         \item The abelian case is $Z_p \times Z_p \times Z_2$.
-	If $P = \gen x \times \gen y \cong Z_p \times Z_p$, then $\aut(P) \cong \gl_2(\fbb_p)$.
+	If $P = \gen x \times \gen y \cong Z_p \times Z_p$, then $\aut(P) \cong \gl_2(\FF_p)$.
 	Then there are three homomorphisms from $Q$ to $\aut(P)$, namely
         \[
         	\phi_1 = 
@@ -1366,7 +1366,7 @@
     Calculating the order of a Sylow $p$-subgroup of $S_{p^2}$, we have $\abs{S_{p^2}} = p^2!$.
     Using the formula in \exref{0.2.8}, the largest power of $p$ dividing $p^2!$ is
     \[
-        \sum_{i=1}^m \floor*{\frac{p^2}{p^i}} = \floor*{\frac{p^2}{p}} + \floor*{\frac{p^2}{p^2}} + \cdots + \floor*{\frac{p^2}{p^m}}.
+        \sum_{i=1}^m \floor*{fr{p^2}{p^i}} = \floor*{fr{p^2}{p}} + \floor*{fr{p^2}{p^2}} + \cdots + \floor*{fr{p^2}{p^m}}.
     \]
     Since $p^2/p^i < 1$ for all $i > 2$, then $\floor{p^2/p^i} = 0$ for all $i > 2$.
     Hence, the largest power of $p$ dividing $p^2!$ is $p + 1$, and the order of a Sylow $p$-subgroup of $S_{p^2}$ is $p^{p + 1}$.
@@ -1387,8 +1387,8 @@
         Using Cauchy's theorem, we have that $\aut(Z_{p_j})$ has an element of order $p_i$.
         Then we may form the non-abelian group $Z_{p_j} \sdp Z_{p_i}$ of order $p_jp_i$.
         \item If $\alpha_j = 2$, then $p_i \mid p_j^2 - 1$.
-        Note that $Z_{p_j} \times Z_{p_j}$ has automorphism group isomorphic to $\gl_2(\fbb_{p_j})$.
-        Then $\abs{\aut(Z_{p_j} \times Z_{p_j})} = \abs{\gl_2(\fbb_{p_j})} = (p_j^2 - 1)(p_j^2 - p_j) = p_j(p_j - 1)^2(p_j + 1)$, which is divisible by $p_i$.
+        Note that $Z_{p_j} \times Z_{p_j}$ has automorphism group isomorphic to $\gl_2(\FF_{p_j})$.
+        Then $\abs{\aut(Z_{p_j} \times Z_{p_j})} = \abs{\gl_2(\FF_{p_j})} = (p_j^2 - 1)(p_j^2 - p_j) = p_j(p_j - 1)^2(p_j + 1)$, which is divisible by $p_i$.
         Again, we may use Cauchy's theorem to find an element of order $p_i$ in $\aut(Z_{p_j} \times Z_{p_j})$, and form the non-abelian group $(Z_{p_j} \times Z_{p_j}) \sdp Z_{p_i}$ of order $p_j^2p_i$.
     \end{itemize}
     In either case, we may form a direct product of the non-abelian group with the cyclic groups of order $p_k^{\alpha_k}$ for $k \neq i, j$ to obtain a non-abelian group of order $n$.
@@ -1425,16 +1425,16 @@
 \end{soliff}
 
 \begin{sol}{5.5.25}
-    That $H(\fbb_2) \cong D_8$ follows from \exref{2.4.12}.
-    Using the formulation in \exref{1.4.11}, we know that for any $(a, b, c) \in H(\fbb_p)$, then
+    That $H(\FF_2) \cong D_8$ follows from \exref{2.4.12}.
+    Using the formulation in \exref{1.4.11}, we know that for any $(a, b, c) \in H(\FF_p)$, then
     \[
-        (a, b, c)^p = \left(pa, \frac{p(p - 1)ac}{2} + pb, pc\right) = (0, 0, 0) \in H(\fbb_p),
+        (a, b, c)^p = \left(pa, fr{p(p - 1)ac}{2} + pb, pc\right) = (0, 0, 0) \in H(\FF_p),
     \]
-    showing that $H(\fbb_p)$ has exponent $p$ since $p$ is an odd prime. Finally, to see that $H(\fbb_p)$ is isomorphic to the given example, consider the matrices
+    showing that $H(\FF_p)$ has exponent $p$ since $p$ is an odd prime. Finally, to see that $H(\FF_p)$ is isomorphic to the given example, consider the matrices
     \[
         X = (1, 0, 0), \quad A = (0, 1, 0), \quad B = (0, 0, 1).
     \]
-    Since $H(\fbb_p)$ has exponent $p$, then $X^p = A^p = B^p = 1$.
+    Since $H(\FF_p)$ has exponent $p$, then $X^p = A^p = B^p = 1$.
     We also have the following relations:
     \begin{align*}
         X A X\inv &= (1, 0, 0)(0, 1, 0)(-1, 0, 0) = (0, 1, 1) = AB, \\
@@ -1445,5 +1445,5 @@
     \[
         \gen{x, a, b \mid x^p = a^p = b^p = 1, ab = ba, xax\inv = ab, xbx\inv = b}.
     \]
-    The map $\phi \colon H(\fbb_p) \to (Z_p \times Z_p) \sdp Z_p$ given by $\phi(X) = x$, $\phi(A) = a$, and $\phi(B) = b$ is clearly a surjective homomorphism, and since $\abs{H(\fbb_p)} = p^3 = \abs{(Z_p \times Z_p) \sdp Z_p}$, we have that $\phi$ is an isomorphism.
+    The map $\phi \colon H(\FF_p) \to (Z_p \times Z_p) \sdp Z_p$ given by $\phi(X) = x$, $\phi(A) = a$, and $\phi(B) = b$ is clearly a surjective homomorphism, and since $\abs{H(\FF_p)} = p^3 = \abs{(Z_p \times Z_p) \sdp Z_p}$, we have that $\phi$ is an isomorphism.
 \end{sol}

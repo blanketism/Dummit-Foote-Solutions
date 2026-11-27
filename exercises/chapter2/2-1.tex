@@ -17,7 +17,7 @@
         Let $z, w \in H$.
         Then
         \[
-        	\abs{zw\inv} = \frac{\abs{z}}{\abs{w}} = 1
+        	\abs{zw\inv} = fr{\abs{z}}{\abs{w}} = 1
         \]
         so that $zw\inv \in H$, hence $H \leq G$.
         \item Fix $n \in \zp$.
@@ -26,7 +26,7 @@
         From $b \mid n$ and $d \mid n$, we have $\ell \mid n$.
         Then
         \[
-            \frac ab - \frac cd = \frac{a\ell/b - c\ell/d}{\ell},
+            fr ab - fr cd = fr{a\ell/b - c\ell/d}{\ell},
         \]
         where reducing denominators still gives an integer dividing $\ell$, hence dividing $n$, so that $H \leq G$.
         \item Fix $n \in \zp$.
@@ -34,15 +34,15 @@
         Let $a/b, c/d \in H$ so that $(b, n) = (d, n) = 1$.
         Then
         \[
-        	\frac ab - \frac cd = \frac{ad - bc}{bd}.
+        	fr ab - fr cd = fr{ad - bc}{bd}.
         \]
         Any prime $p$ such that $p \mid bd$ gives $p \mid b$ or $p \mid d$, and thus $p \nmid n$.
         Reducing denominators gives an integer dividing $bd$ which is still relatively prime to $n$, wherefore $H \leq G$.
         \item Since $1 = 1^2 = 1/1$, $1 \in H$ so that $H$ is nonempty.
-        Let $x, y \in H$ so $x^2, y^2 \in \qbb$.
+        Let $x, y \in H$ so $x^2, y^2 \in \QQ$.
         Then
         \[
-        	\left(\frac xy\right)^2 = \frac{x^2}{y^2} \in \qbb
+        	\left(fr xy\right)^2 = fr{x^2}{y^2} \in \QQ
         \]
         so that $x/y \in H$, hence $H \leq G$. \qedhere
     \end{subexercises}
@@ -58,7 +58,7 @@
 	    If $H \leq G$, then $x^a \in H$, but $(x^a)^b = x^n = 1$ implies that $\abs{x^a} \leq b < n$.
         Because $0 < a < n$, $x^a \neq 1$, so $x^a \notin H$.
         \item Observe that $1 \in H$, but $1 + 1 = 2 \notin H$.
-        \item Observe that $\sqrt 2, \sqrt 3 \in H$, but $(\sqrt 2 + \sqrt 3)^2 = 5 + 2\sqrt 6 \notin \qbb$. \qedhere
+        \item Observe that $\sqrt 2, \sqrt 3 \in H$, but $(\sqrt 2 + \sqrt 3)^2 = 5 + 2\sqrt 6 \notin \QQ$. \qedhere
     \end{subexercises}
 \end{sol}
 
@@ -92,7 +92,7 @@
 \end{sol}
 
 \begin{sol}{2.1.4}
-    Let $G = \zbb$ and $H = \zp$.
+    Let $G = \ZZ$ and $H = \zp$.
 	Then for any $m, n \in \zp$, we have $m + n \in \zp$ but $m - n \notin \zp$ when $m < n$.
 	Hence, $H$ is not a subgroup of $G$.
 \end{sol}
@@ -112,7 +112,7 @@
     \]
     Thus, $\abs{gh\inv} \leq mn$, so $gh\inv \in \tor(G)$ and $\tor(G) \leq G$ by the Subgroup Criterion.
 
-    Consider $G = \gl_2(\rbb)$ where
+    Consider $G = \gl_2(\RR)$ where
     \[
     	A = 
         \begin{pmatrix}
@@ -147,16 +147,16 @@
 \end{sol}
 
 \begin{sol}{2.1.7}
-	If $(x, \bar y) \in \zbb \times (\intmod)$ is such that $k(x, \bar y) = (0, \bar 0)$ for $k \geq 1$, then $kx = 0$ in $\zbb$, so $x = 0$.
+	If $(x, \bar y) \in \ZZ \times (\intmod)$ is such that $k(x, \bar y) = (0, \bar 0)$ for $k \geq 1$, then $kx = 0$ in $\ZZ$, so $x = 0$.
     Conversely, $n(0, \bar y) = (0, \bar 0)$, so $(0, \bar y)$ has finite order.
-    Therefore, $(x, \bar y) \in \tor(\zbb \times (\intmod))$ if and only if $x = 0$, so
+    Therefore, $(x, \bar y) \in \tor(\ZZ \times (\intmod))$ if and only if $x = 0$, so
     \[
-    	\tor(\zbb \times (\intmod)) = \set{(0, \bar y) \mid \bar y \in \intmod}.
+    	\tor(\ZZ \times (\intmod)) = \set{(0, \bar y) \mid \bar y \in \intmod}.
     \]
-    Consider $H = \set{(x, \bar y) \in \zbb \times (\intmod) \mid x \neq 0} \cup \set{(0, \bar 0)}$.
-    By the first part, $(x, \bar y) \in \zbb \times (\intmod)$ has infinite order if and only if $x \neq 0$, so $H$ is exactly the set of elements of infinite order together with the identity.
+    Consider $H = \set{(x, \bar y) \in \ZZ \times (\intmod) \mid x \neq 0} \cup \set{(0, \bar 0)}$.
+    By the first part, $(x, \bar y) \in \ZZ \times (\intmod)$ has infinite order if and only if $x \neq 0$, so $H$ is exactly the set of elements of infinite order together with the identity.
 	We have $(1, \bar 1), (-1, \bar 0) \in H$, but $(0, \bar 1) = (1, \bar 1) + (-1, \bar 0) \notin H$ since $\bar 1 \neq \bar 0$.
-	Hence, $H$ is not a subgroup of $\zbb \times (\intmod)$.
+	Hence, $H$ is not a subgroup of $\ZZ \times (\intmod)$.
 \end{sol}
 
 \begin{soliff}{2.1.8}
@@ -174,7 +174,7 @@
 	Suppose $A, B \in \SL_n(F)$.
 	Then
     \[
-    	\det(AB\inv) = \det(A)\det(B\inv) = \frac{\det(A)}{\det(B)} = 1,
+    	\det(AB\inv) = \det(A)\det(B\inv) = fr{\det(A)}{\det(B)} = 1,
     \]
     wherefore $AB\inv \in \SL_n(F)$, and hence $\SL_n(F) \leq \gl_n(F)$ by the Subgroup Criterion.
 \end{sol}
@@ -238,11 +238,11 @@
 
 \begin{sol}{2.1.13}
     If $H$ has no nonzero element, then $H = 0$.
-    Otherwise, let $a/b \in H$ be nonzero with $a, b \in \zbb$, where $b \neq 0$ and $a \neq 0$ since $a/b \neq 0$.
+    Otherwise, let $a/b \in H$ be nonzero with $a, b \in \ZZ$, where $b \neq 0$ and $a \neq 0$ since $a/b \neq 0$.
     Then $b(a/b) = a \in H$ so that $1/a \in H$, whence $1 \in H$.
-	Now let $c/d \in \qbb$ for some $c, d \in \zbb$ with $d \neq 0$.
+	Now let $c/d \in \QQ$ for some $c, d \in \ZZ$ with $d \neq 0$.
 	Then $d(1) = d \in H$ so that $1/d \in H$, and $c(1/d) = c/d \in H$.
-	Since $c/d$ was arbitrary, $H = \qbb$.
+	Since $c/d$ was arbitrary, $H = \QQ$.
 \end{sol}
 
 \begin{sol}{2.1.14}

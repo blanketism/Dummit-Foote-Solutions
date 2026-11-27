@@ -78,37 +78,37 @@
 
 \begin{sol}{3.1.6}
     The fibers $\phi\inv(+1)$ and $\phi\inv(-1)$ are the sets of positive and negative real numbers, respectively.
-	Let $x, y \in \rbb\unt$.
+	Let $x, y \in \RR\unt$.
 	Then
     \[
-    	\phi(xy) = \frac{xy}{\abs{xy}} = \frac{x}{\abs x} \cdot \frac{y}{\abs y} = \phi(x)\phi(y). \qedhere
+    	\phi(xy) = fr{xy}{\abs{xy}} = fr{x}{\abs x} \cdot fr{y}{\abs y} = \phi(x)\phi(y). \qedhere
     \]
 \end{sol}
 
 \begin{sol}{3.1.7}
-    Let $(x_1, y_1), (x_2, y_2) \in \rbb^2$.
+    Let $(x_1, y_1), (x_2, y_2) \in \RR^2$.
 	Then
     \[
     	\pi((x_1, y_1) + (x_2, y_2)) = (x_1 + x_2) + (y_1 + y_2) = (x_1 + y_1) + (x_2 + y_2) = \pi((x_1, y_1)) + \pi((x_2, y_2)),
     \]
     and hence $\pi$ is a homomorphism.
-	Moreover, $\pi$ is surjective since $\pi((a, 0)) = a$ for all $a \in \rbb$.
+	Moreover, $\pi$ is surjective since $\pi((a, 0)) = a$ for all $a \in \RR$.
 	Finally, $\ker\pi$ is the line $y = -x$, and $\pi\inv(a)$ is the line $y = a - x$.
 \end{sol}
 
 \begin{sol}{3.1.8}
-    Let $x, y \in \rbb\unt$.
+    Let $x, y \in \RR\unt$.
 	Then
     \[
     	\phi(xy) = \abs{xy} = \abs x \abs y = \phi(x)\phi(y)
     \]
     so that $\phi$ is a homomorphism.
-	Note that $\abs x > 0$ for any $x \in \rbb\unt$, and conversely, $\phi(a) = \abs a = a$ for all $a \in \rbb^+$, and therefore $\im(\phi) = \rbb^+$.
-    Moreover, $\ker\phi = \set{\pm 1}$, and $\phi\inv(a) = \set{\pm a}$ for any $a \in \rbb^+$.
+	Note that $\abs x > 0$ for any $x \in \RR\unt$, and conversely, $\phi(a) = \abs a = a$ for all $a \in \RR^+$, and therefore $\im(\phi) = \RR^+$.
+    Moreover, $\ker\phi = \set{\pm 1}$, and $\phi\inv(a) = \set{\pm a}$ for any $a \in \RR^+$.
 \end{sol}
 
 \begin{sol}{3.1.9}
-    Let $a + bi, c + di \in \cbb\unt$.
+    Let $a + bi, c + di \in \CC\unt$.
 	Then
     \begin{align*}
         \phi((a + bi)(c + di)) & = \phi((ac - bd) + (ad + bc)i) \\
@@ -118,13 +118,13 @@
         & = \phi(a + bi)\phi(c + di)
     \end{align*}
     so that $\phi$ is a homomorphism.
-	Observe that $a^2 + b^2 > 0$ for any $a + bi \in \cbb\unt$, and conversely, for any $r \in \rbb^+$, $\phi(\sqrt{r}) = r$, and thus $\im(\phi) = \rbb^+$.
-    Moreover, $\ker\phi$ is the unit circle in the complex plane, and for each $r \in \rbb^+$, $\phi\inv(r)$ is the circle of radius $\sqrt r$ centered at the origin.
+	Observe that $a^2 + b^2 > 0$ for any $a + bi \in \CC\unt$, and conversely, for any $r \in \RR^+$, $\phi(\sqrt{r}) = r$, and thus $\im(\phi) = \RR^+$.
+    Moreover, $\ker\phi$ is the unit circle in the complex plane, and for each $r \in \RR^+$, $\phi\inv(r)$ is the circle of radius $\sqrt r$ centered at the origin.
 \end{sol}
 
 \begin{sol}{3.1.10}
     Suppose $\bar a = \bar b$ in $\intmod[8]$.
-    Then $8 \mid (a - b)$, so $a - b = 8k = 4(2k)$ for some $k \in \zbb$, and hence $4 \mid (a - b)$.
+    Then $8 \mid (a - b)$, so $a - b = 8k = 4(2k)$ for some $k \in \ZZ$, and hence $4 \mid (a - b)$.
     Therefore, $\bar a = \bar b$ in $\intmod[4]$, and thus $\phi$ is well defined.
     For any $\bar a \in \intmod[4]$, the class of the same representative $a$ in $\intmod[8]$ maps to $\bar a$ under $\phi$, so $\phi$ is surjective.
     Moreover, for $\bar a, \bar b \in \intmod[8]$, we have
@@ -257,7 +257,7 @@
 \end{sol}
 
 \begin{sol}{3.1.12}
-    Since $e^{2\pi ir} = 1$ if and only if $r$ is an integer, $\ker\phi = \zbb$.
+    Since $e^{2\pi ir} = 1$ if and only if $r$ is an integer, $\ker\phi = \ZZ$.
 	On a number line, this is shown as
     \begin{center}
         \begin{tikzpicture}
@@ -271,16 +271,16 @@
         \end{tikzpicture}
     \end{center}
     Note that $-1 = e^{2\pi i/2}$, $i = e^{2\pi i/4}$, and $e^{4\pi i/3} = e^{2\pi i(2/3)}$.
-    Because $e^{2 \pi ir} = e^{2\pi is}$ if and only if $r - s \in \zbb$, the fibers of $\phi$ over these points
+    Because $e^{2 \pi ir} = e^{2\pi is}$ if and only if $r - s \in \ZZ$, the fibers of $\phi$ over these points
     \[
-        \phi\inv(-1) = \frac 12 + \zbb, \quad
-        \phi\inv(i) = \frac 14 + \zbb, \quad
-        \phi\inv(e^{4\pi i/3}) = \frac 23 + \zbb. \qedhere
+        \phi\inv(-1) = fr 12 + \ZZ, \quad
+        \phi\inv(i) = fr 14 + \ZZ, \quad
+        \phi\inv(e^{4\pi i/3}) = fr 23 + \ZZ. \qedhere
     \]
 \end{sol}
 
 \begin{sol}{3.1.13}
-    We have $e^{4\pi ir} = e^{2\pi i(2r)} = 1$ if and only if $2r \in \zbb$, so $\ker\phi = \frac12\zbb$.
+    We have $e^{4\pi ir} = e^{2\pi i(2r)} = 1$ if and only if $2r \in \ZZ$, so $\ker\phi = fr12\ZZ$.
     On a number line, this is seen as
     \begin{center}
         \begin{tikzpicture}
@@ -294,68 +294,68 @@
         \end{tikzpicture}
     \end{center}
     Again, $-1 = e^{4\pi i(1/4)}$, $i = e^{4\pi i(1/8)}$, and $e^{4\pi i/3} = e^{4\pi i(1/3)}$.
-    Moreover, $e^{4\pi ir} = e^{4\pi is}$ if and only if $r - s \in \frac12\zbb$.
+    Moreover, $e^{4\pi ir} = e^{4\pi is}$ if and only if $r - s \in fr12\ZZ$.
     Therefore, the fibers of $\phi$ over these points are
     \[
-        \phi\inv(-1) = \frac 14 + \frac12\zbb, \quad
-        \phi\inv(i) = \frac 18 + \frac12\zbb, \quad
-        \phi\inv(e^{4\pi i/3}) = \frac 13 + \frac12\zbb. \qedhere
+        \phi\inv(-1) = fr 14 + fr12\ZZ, \quad
+        \phi\inv(i) = fr 18 + fr12\ZZ, \quad
+        \phi\inv(e^{4\pi i/3}) = fr 13 + fr12\ZZ. \qedhere
     \]
 \end{sol}
 
 \begin{solenum}!{3.1.14}
-    \item Let $a/b \in \qbb$ with $b > 0$.
+    \item Let $a/b \in \QQ$ with $b > 0$.
     By the Division Algorithm, there exist unique integers $q_0$ and $r$ such that $a = bq_0 + r$ with $0 \leq r < b$.
-    Equivalently, $a/b = q_0 + r/b$, so $a/b + \zbb = r/b + \zbb$, where $0 \leq r/b < 1$.
-    Moreover, if $q + \zbb = q' + \zbb$ with $0 \leq q, q' < 1$, then $q - q' \in \zbb \cap (-1, 1) = \set{0}$, so $q = q'$.
+    Equivalently, $a/b = q_0 + r/b$, so $a/b + \ZZ = r/b + \ZZ$, where $0 \leq r/b < 1$.
+    Moreover, if $q + \ZZ = q' + \ZZ$ with $0 \leq q, q' < 1$, then $q - q' \in \ZZ \cap (-1, 1) = \set{0}$, so $q = q'$.
     Therefore, the representative of each coset in the range $0 \leq q < 1$ is unique.
 
-    \item Let $a/b \in \qbb$.
-	Then $b(a/b + \zbb) = a + \zbb = \zbb$, so that $a/b + \zbb$ has finite order.
-	Moreover, for any $m, k \in \zp$, $m(1/k + \zbb) = \zbb$ if and only if $k \mid m$, so $1/k + \zbb$ has order $k$.
+    \item Let $a/b \in \QQ$.
+	Then $b(a/b + \ZZ) = a + \ZZ = \ZZ$, so that $a/b + \ZZ$ has finite order.
+	Moreover, for any $m, k \in \zp$, $m(1/k + \ZZ) = \ZZ$ if and only if $k \mid m$, so $1/k + \ZZ$ has order $k$.
 	Since $k$ can be made arbitrarily large, there are elements of arbitrarily large order.
 
-    \item By part (b), $\qbb/\zbb \subseteq \tor(\rbb/\zbb)$.
-	Let $x + \zbb \in \tor(\rbb/\zbb)$.
-	Then $\abs{x + \zbb}$ is finite, so there exists some $n \in \zp$ such that $n(x + \zbb) = nx + \zbb = \zbb$.
-	Since $nx \in \zbb$, we can write $nx = m$ for some $m \in \zbb$, so $x = m/n \in \qbb$.
-	Therefore, $x + \zbb \in \qbb/\zbb$, and $\tor(\rbb/\zbb) \subseteq \qbb/\zbb$, so $\tor(\rbb/\zbb) = \qbb/\zbb$.
+    \item By part (b), $\QQ/\ZZ \subseteq \tor(\RR/\ZZ)$.
+	Let $x + \ZZ \in \tor(\RR/\ZZ)$.
+	Then $\abs{x + \ZZ}$ is finite, so there exists some $n \in \zp$ such that $n(x + \ZZ) = nx + \ZZ = \ZZ$.
+	Since $nx \in \ZZ$, we can write $nx = m$ for some $m \in \ZZ$, so $x = m/n \in \QQ$.
+	Therefore, $x + \ZZ \in \QQ/\ZZ$, and $\tor(\RR/\ZZ) \subseteq \QQ/\ZZ$, so $\tor(\RR/\ZZ) = \QQ/\ZZ$.
 
-    \item Let $H$ denote the multiplicative group of roots of unity in $\cbb\unt$, and consider the map $\phi \colon \qbb/\zbb \to H$ defined by $\phi(x + \zbb) = e^{2\pi i x}$.
-    For any $x \in \qbb$ with $x = m/n$ for $m \in \zbb$ and $n \in \zp$, we have $(e^{2\pi i x})^n = e^{2\pi i m} = 1$, so $e^{2\pi i x} \in H$.
-    For any $x + \zbb, y + \zbb \in \qbb/\zbb$,
+    \item Let $H$ denote the multiplicative group of roots of unity in $\CC\unt$, and consider the map $\phi \colon \QQ/\ZZ \to H$ defined by $\phi(x + \ZZ) = e^{2\pi i x}$.
+    For any $x \in \QQ$ with $x = m/n$ for $m \in \ZZ$ and $n \in \zp$, we have $(e^{2\pi i x})^n = e^{2\pi i m} = 1$, so $e^{2\pi i x} \in H$.
+    For any $x + \ZZ, y + \ZZ \in \QQ/\ZZ$,
     \[
-        x + \zbb = y + \zbb
-        \iff x - y \in \zbb
+        x + \ZZ = y + \ZZ
+        \iff x - y \in \ZZ
         \iff e^{2\pi i (x - y)} = 1
         \iff e^{2\pi i x} = e^{2\pi i y},
     \]
     so $\phi$ is well defined and injective.
-    Additionally, for any $z \in H$, we have $z = e^{2\pi i m/n}$ for some $m \in \zbb$ and $n \in \zp$.
-    Then $\phi(m/n + \zbb) = e^{2\pi i m/n} = z$, so $\phi$ is surjective.
-    Finally, for any $x + \zbb, y + \zbb \in \qbb/\zbb$, we have
+    Additionally, for any $z \in H$, we have $z = e^{2\pi i m/n}$ for some $m \in \ZZ$ and $n \in \zp$.
+    Then $\phi(m/n + \ZZ) = e^{2\pi i m/n} = z$, so $\phi$ is surjective.
+    Finally, for any $x + \ZZ, y + \ZZ \in \QQ/\ZZ$, we have
     \[
-    	\phi((x + \zbb) + (y + \zbb)) = \phi((x + y) + \zbb) = e^{2\pi i (x + y)} = e^{2\pi i x} e^{2\pi i y} = \phi(x + \zbb) \phi(y + \zbb),
+    	\phi((x + \ZZ) + (y + \ZZ)) = \phi((x + y) + \ZZ) = e^{2\pi i (x + y)} = e^{2\pi i x} e^{2\pi i y} = \phi(x + \ZZ) \phi(y + \ZZ),
     \]
     so $\phi$ is a homomorphism.
-    Therefore, $\qbb/\zbb \cong H$.
+    Therefore, $\QQ/\ZZ \cong H$.
 \end{solenum}
 
 \begin{sol}{3.1.15}
     Let $A$ be a divisible abelian group, and let $B$ be a proper subgroup of $A$.
     Since $A$ is abelian, $B \nsub A$.
     Since $B$ is proper, $A/B \neq 1$.
-    Let $aB \in A/B$ and let $n \in \zbb$ be nonzero.
+    Let $aB \in A/B$ and let $n \in \ZZ$ be nonzero.
     Because $A$ is divisible, there exists $x \in A$ such that $x^n = a$.
     Then $(xB)^n = x^n B = aB$, so $A/B$ is divisible.
-    By \exref{2.4.19}(a), $\qbb$ is divisible with $\zbb$ as a proper subgroup, so $\qbb/\zbb$ is divisible.
+    By \exref{2.4.19}(a), $\QQ$ is divisible with $\ZZ$ as a proper subgroup, so $\QQ/\ZZ$ is divisible.
 \end{sol}
 
 \begin{sol}!{3.1.16}
     We prove the general case, where the first part is the case $S = \set{x, y}$.
     Since $G = \gen{S}$, we may write any $g \in G$ as
     \[
-        g = s_1^{\alpha_1} \cdots s_k^{\alpha_k}, \quad s_i \in S, \alpha_i \in \zbb.
+        g = s_1^{\alpha_1} \cdots s_k^{\alpha_k}, \quad s_i \in S, \alpha_i \in \ZZ.
     \]
     Write $\bar S = \set{\bar s \mid s \in S}$.
     Then for any $\bar g \in \bar G$, we have
@@ -596,7 +596,7 @@
     Then for any $n \in N$, we have $g\inv ng \in N$, and hence $n = g(g\inv ng)g\inv \in gNg\inv$.
     Therefore, $N \subseteq gNg\inv$, and since $gNg\inv \subseteq N$ by hypothesis, we have $N = gNg\inv$.
     Since $g \in G$ was arbitrary, $N \nsub G$.
-    \item Let $n = \smallmat{1 & x \\ 0 & 1} \in N$ for some $x \in \zbb$.
+    \item Let $n = \smallmat{1 & x \\ 0 & 1} \in N$ for some $x \in \ZZ$.
 	Then
     \[
     	gng\inv = 
@@ -617,9 +617,9 @@
             0 & 1
         \end{pmatrix} \in N
 	\]
-    since $2x \in \zbb$, so $gNg\inv \subseteq N$.
+    since $2x \in \ZZ$, so $gNg\inv \subseteq N$.
 	Observe that $\smallmat{1 & 1 \\ 0 & 1} \in N$.
-    If $\smallmat{1 & 1 \\ 0 & 1} = gng\inv$ for some $n \in N$, then $1 = 2x$, which has no solution in $\zbb$.
+    If $\smallmat{1 & 1 \\ 0 & 1} = gng\inv$ for some $n \in N$, then $1 = 2x$, which has no solution in $\ZZ$.
     Therefore, $N \nsubseteq gNg\inv$, so $gNg\inv \neq N$.
 \end{solenum}
 
@@ -637,10 +637,10 @@
     For $n_1, n_2 \in N$, we have $n_1n_2\inv \in N$, so $(g\inv n_1g)(g\inv n_2g)\inv = g\inv (n_1n_2\inv) g \in g\inv Ng$, and thus $g\inv Ng \leq G$.
     By definition, $\gen{S}$ is the smallest subgroup of $G$ containing $S$, so $\gen{S} \subseteq g\inv Ng$.
     Conjugating both sides by $g$ gives $g\gen{S}g\inv \subseteq N$, i.e., $gNg\inv \subseteq N$, so $N \nsub G$ by Theorem 3.6(5).
-    \item \rightimp For each $g \in G$, we have $gxg\inv \in gNg\inv = N = \gen{x}$, so $gxg\inv = x^k$ for some $k \in \zbb$.
+    \item \rightimp For each $g \in G$, we have $gxg\inv \in gNg\inv = N = \gen{x}$, so $gxg\inv = x^k$ for some $k \in \ZZ$.
 
     \leftimp Put $S = \set{x}$.
-    For each $g \in G$, $gSg\inv = \set{x^k} \subseteq N$ for some $k \in \zbb$.
+    For each $g \in G$, $gSg\inv = \set{x^k} \subseteq N$ for some $k \in \ZZ$.
     Then use part (c).
     \item Let $S = \set{s \in G \mid \abs{s} = n}$.
 	Let $N = \gen S$.
@@ -759,7 +759,7 @@
 \begin{sol}!{3.1.36}
     Suppose $G/Z(G) = \gen{xZ(G)}$ for some $x \in G$.
     Let $g, h \in G$.
-    Then there exist integers $a, b \in \zbb$ such that $gZ(G) = (xZ(G))^a = x^a Z(G)$ and $hZ(G) = (xZ(G))^b = x^b Z(G)$ by \exref{3.1.4}.
+    Then there exist integers $a, b \in \ZZ$ such that $gZ(G) = (xZ(G))^a = x^a Z(G)$ and $hZ(G) = (xZ(G))^b = x^b Z(G)$ by \exref{3.1.4}.
     Therefore, there are $z, z' \in Z(G)$ such that $g = x^a z$ and $h = x^b z'$.
     It follows that
     \[
@@ -833,7 +833,7 @@
 \end{sol}
 
 \begin{sol}!{3.1.43}
-    For notation, let $\wt g \in \pcal$ denote the element such that $g \in \wt g$.
+    For notation, let $\wt g \in \PPP$ denote the element such that $g \in \wt g$.
     To see $\wt 1 \leq G$, note that $1 \in \wt 1$ by definition.
     Additionally, $g, h \in \wt 1$ implies $\wt{gh} = \wt g \cdot \wt h = \wt 1 \cdot \wt 1 = \wt 1$, so $gh \in \wt 1$.
     Finally, if $g \in \wt 1$, then $\wt{g\inv} = \wt{g\inv} \cdot \wt g = \wt{g\inv g} = \wt 1$, so $g\inv \in \wt 1$, and thus $\wt 1 \leq G$.
@@ -860,7 +860,7 @@
     so $x \in \wt g$.
 
     Hence, $\wt g = g\wt 1$ for all $g \in G$.
-    Since $\pcal$ is a partition of $G$, every $A_i \in \pcal$ is nonempty, so $A_i = \wt{a_i} = a_i \wt 1$ for any $a_i \in A_i$.
-    On the other hand, every coset $g \wt 1 = \wt g$ lies in $\pcal$.
-    Therefore, the elements of $\pcal$ are precisely the cosets of $\wt 1$.
+    Since $\PPP$ is a partition of $G$, every $A_i \in \PPP$ is nonempty, so $A_i = \wt{a_i} = a_i \wt 1$ for any $a_i \in A_i$.
+    On the other hand, every coset $g \wt 1 = \wt g$ lies in $\PPP$.
+    Therefore, the elements of $\PPP$ are precisely the cosets of $\wt 1$.
 \end{sol}

@@ -1,7 +1,7 @@
 \subsection{\texorpdfstring{$\intmod$: The Integers Modulo $n$}{Z/nZ: The Integers Modulo n}}
 
 \begin{sol}{0.3.1}
-    Note that $\bar x = \set{x + 18k \mid k \in \zbb}$ for $0 \leq x \leq 17$, so
+    Note that $\bar x = \set{x + 18k \mid k \in \ZZ}$ for $0 \leq x \leq 17$, so
     \begin{align*}
         \bar 0 & = \set{0, 18, -18, 36, -36, \ldots} & \bar 1 & = \set{1, 19, -17, 37, -35, \ldots} & \bar 2 & = \set{2, 20, -16, 38, -34, \ldots} \\
         \bar 3 & = \set{3, 21, -15, 39, -33, \ldots} & \bar 4 & = \set{4, 22, -14, 40, -32, \ldots} & \bar 5 & = \set{5, 23, -13, 41, -31, \ldots} \\
@@ -13,8 +13,8 @@
 \end{sol}
 
 \begin{sol}{0.3.2}
-    Let $m \in \zbb$ be given.
-    By the Division Algorithm there exist $q, r \in \zbb$ such that
+    Let $m \in \ZZ$ be given.
+    By the Division Algorithm there exist $q, r \in \ZZ$ such that
     \[
         m = nq + r, \quad 0 \leq r < n.
     \]
@@ -74,7 +74,7 @@
 \end{sol}
 
 \begin{sol}{0.3.9}
-    Put $a = 2k + 1$ for $k \in \zbb$.
+    Put $a = 2k + 1$ for $k \in \ZZ$.
 	Then $a^2 = 4k(k + 1) + 1 \equiv 1 \pmod 8$ since $k(k + 1)$ is even.
 \end{sol}
 
@@ -93,17 +93,17 @@
 
 \begin{sol}{0.3.12}
     Let $(a, n) = d > 1$.
-	Then $a/d, n/d \in \zbb$.
+	Then $a/d, n/d \in \ZZ$.
 	Put $b = n/d$, so that $1 \leq b < n$ and
     \[
     	ab = a(n/d) = (a/d)n \equiv 0 \pmod n.
     \]
-    If there existed some $c \in \zbb$ such that $ac \equiv 1 \pmod n$, then $c(ab) \equiv b \pmod n$.
+    If there existed some $c \in \ZZ$ such that $ac \equiv 1 \pmod n$, then $c(ab) \equiv b \pmod n$.
 	However, $ab \equiv 0 \pmod n$, so $0 \equiv b \pmod n$, which is impossible since $1 \leq b < n$.
 \end{sol}
 
 \begin{sol}{0.3.13}
-    Since $(a, n) = 1$, there exist $c, x \in \zbb$ such that $ac + nx = 1$.
+    Since $(a, n) = 1$, there exist $c, x \in \ZZ$ such that $ac + nx = 1$.
 	Then $ac \equiv 1 \pmod n$.
 \end{sol}
 
@@ -117,7 +117,7 @@
 \end{sol}
 
 \begin{sol}{0.3.15}
-    We use the Euclidean Algorithm to find $x, y \in \zbb$ such that $ax + ny = 1$ for each pair, so that $(a, n) = 1$.
+    We use the Euclidean Algorithm to find $x, y \in \ZZ$ such that $ax + ny = 1$ for each pair, so that $(a, n) = 1$.
 	Then $ax \equiv 1 \pmod n$, and $\bar x$ is the multiplicative inverse of $\bar a$ in $\intmod$.
     \begin{subexercises}
         \item $17$.

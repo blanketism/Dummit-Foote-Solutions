@@ -118,13 +118,13 @@
 \begin{solenum}{4.2.7}
 	\item This is done in \exref{4.2.4}.
 	\item Let $Q_8$ act on a set $A$ of order $n \leq 7$.
-	For any $a \in A$, consider the orbit $\ocal_a$ of $a$ under this action.
-	By Proposition 4.2, we have $\abs{\ocal_a} = \abs{Q_8 : (Q_8)_a}$, where $(Q_8)_a$ is the stabilizer of $a$ in $Q_8$.
-	Since $\abs{\ocal_a}$ divides $\abs{A} \leq 7$, $\abs{\ocal_a}$ must be 1, 2, 4, or 7.
-	However, since $Q_8$ has no subgroup of index 7, $\abs{\ocal_a}$ cannot be 7.
-	If $\abs{\ocal_a} = 4$, then $(Q_8)_a$ has order 2, but the only subgroup of order 2 in $Q_8$ is $\gen{-1}$.
-	If $\abs{\ocal_a} = 2$, then $(Q_8)_a$ has order 4, and the only subgroups of order 4 in $Q_8$ are $\gen{i}$, $\gen{j}$, and $\gen{k}$, all of which contain $\gen{-1}$.
-	If $\abs{\ocal_a} = 1$, then $(Q_8)_a = Q_8$, which also contains $\gen{-1}$.
+	For any $a \in A$, consider the orbit $\OOO_a$ of $a$ under this action.
+	By Proposition 4.2, we have $\abs{\OOO_a} = \abs{Q_8 : (Q_8)_a}$, where $(Q_8)_a$ is the stabilizer of $a$ in $Q_8$.
+	Since $\abs{\OOO_a}$ divides $\abs{A} \leq 7$, $\abs{\OOO_a}$ must be 1, 2, 4, or 7.
+	However, since $Q_8$ has no subgroup of index 7, $\abs{\OOO_a}$ cannot be 7.
+	If $\abs{\OOO_a} = 4$, then $(Q_8)_a$ has order 2, but the only subgroup of order 2 in $Q_8$ is $\gen{-1}$.
+	If $\abs{\OOO_a} = 2$, then $(Q_8)_a$ has order 4, and the only subgroups of order 4 in $Q_8$ are $\gen{i}$, $\gen{j}$, and $\gen{k}$, all of which contain $\gen{-1}$.
+	If $\abs{\OOO_a} = 1$, then $(Q_8)_a = Q_8$, which also contains $\gen{-1}$.
 	Therefore, in all cases, the stabilizer $(Q_8)_a$ contains $\gen{-1}$.
 	Since this holds for all $a \in A$, $\gen{-1}$ is contained in the kernel of the action.
 	The action is not faithful, hence $Q_8$ cannot be isomorphic to a subgroup of $S_n$ for any $n \leq 7$.
@@ -169,7 +169,7 @@
 	Therefore, $H$ is not normal in $G$.
 
 	To classify groups of order 6, let $G$ be a group of order 6.
-	If $G$ is abelian, then $G \cong \zbb_6 \cong \zbb_2 \times \zbb_3$.
+	If $G$ is abelian, then $G \cong \ZZ_6 \cong \ZZ_2 \times \ZZ_3$.
 	If $G$ is non-abelian, then by the above result, $G$ has a nonnormal subgroup $H$ of order 2.
 	Let $K$ be the subgroup of order 3.
 	Then $G = HK$.
@@ -183,10 +183,10 @@
 \begin{sol}{4.2.11}
 	Let $x \in G$ with $\abs x = n$.
 	Consider the action of $\gen{x}$ on $G$ by left multiplication.
-	The orbit of any $g \in G$ under this action is $\ocal_g = \set{x^k g \mid k = 0, 1, \ldots, n-1}$.
-	Since $\abs x = n$, $\abs{\ocal_g} = n$ for all $g \in G$.
-	By Proposition 4.2, we have $\abs{\ocal_g} = \abs{\gen{x} : (\gen{x})_g}$, where $(\gen{x})_g$ is the stabilizer of $g$ in $\gen{x}$.
-	Since $\abs{\ocal_g} = n$, $(\gen{x})_g$ is trivial for all $g \in G$.
+	The orbit of any $g \in G$ under this action is $\OOO_g = \set{x^k g \mid k = 0, 1, \ldots, n-1}$.
+	Since $\abs x = n$, $\abs{\OOO_g} = n$ for all $g \in G$.
+	By Proposition 4.2, we have $\abs{\OOO_g} = \abs{\gen{x} : (\gen{x})_g}$, where $(\gen{x})_g$ is the stabilizer of $g$ in $\gen{x}$.
+	Since $\abs{\OOO_g} = n$, $(\gen{x})_g$ is trivial for all $g \in G$.
 	Therefore, the orbits of this action partition $G$ into subsets of size $n$.
 	Since $\abs{G} = mn$, there are exactly $m$ such orbits.
 	Each orbit corresponds to an $n$-cycle in the permutation $\pi(x)$.

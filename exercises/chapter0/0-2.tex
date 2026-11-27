@@ -17,8 +17,8 @@
 \end{sol}
 
 \begin{sol}{0.2.2}
-    Put $a = kx, b = ky$ for $x, y \in \zbb$.
-    Then for any $s, t \in \zbb$,
+    Put $a = kx, b = ky$ for $x, y \in \ZZ$.
+    Then for any $s, t \in \ZZ$,
     \[
         as + bt = (kx)s + (ky)t = k(xs + yt),
     \]
@@ -32,7 +32,7 @@
 
 \begin{sol}{0.2.4}
     \[
-        a\left(x_0 + \frac bdt\right) + b\left(y_0 - \frac adt\right) = ax_0 + by_0 + \frac{abt}{d} - \frac{abt}{d} = N. \qedhere
+        a\left(x_0 + fr bdt\right) + b\left(y_0 - fr adt\right) = ax_0 + by_0 + fr{abt}{d} - fr{abt}{d} = N. \qedhere
     \]
 \end{sol}
 
@@ -66,10 +66,10 @@
 \end{sol}
 
 \begin{sol}{0.2.7}
-    Suppose there exist $a, b \in \zbb - \set{0}$ such that $a^2 = pb^2$.
+    Suppose there exist $a, b \in \ZZ - \set{0}$ such that $a^2 = pb^2$.
     Without loss of generality, assume $(a, b) = 1$.
     Then $p \mid a^2$, so $p \mid a$.
-    Put $a = pk$ for some $k \in \zbb$.
+    Put $a = pk$ for some $k \in \ZZ$.
     Then
     \[
         a^2 = p^2k^2 = pb^2 \implies b^2 = pk^2,
@@ -83,7 +83,7 @@
     In general, an integer $m \leq n$ divisible by exactly $p^k$ appears among the multiples of $p^i$ for each $i = 1, \ldots, k$, so it is counted exactly $k$ times.
     Hence, the exponent of the largest power of $p$ which divides $n!$ is
     \[
-        \sum_{i \geq 1} \floor*{\frac{n}{p^i}},
+        \sum_{i \geq 1} \floor*{fr{n}{p^i}},
     \]
     where the terms with $p^i > n$ vanish.
 \end{sol}
@@ -114,6 +114,6 @@
     Write $n = p_1^{\alpha_1} p_2^{\alpha_2} \cdots p_k^{\alpha_k}$ and $d = p_1^{\beta_1} p_2^{\beta_2} \cdots p_j^{\beta_j}$, where $p_1, \ldots, p_j$ are the primes dividing $d$ and $1 \leq \beta_i \leq \alpha_i$ for $1 \leq i \leq j$.
     Then
     \[
-        \frac{\phi(n)}{\phi(d)} = \frac{\prod_{i=1}^k p_i^{\alpha_i - 1}(p_i - 1)}{\prod_{i=1}^j p_i^{\beta_i - 1}(p_i - 1)} = \prod_{i=1}^j p_i^{\alpha_i - \beta_i} \prod_{i=j+1}^k p_i^{\alpha_i - 1}(p_i - 1) \in \zp. \qedhere
+        fr{\phi(n)}{\phi(d)} = fr{\prod_{i=1}^k p_i^{\alpha_i - 1}(p_i - 1)}{\prod_{i=1}^j p_i^{\beta_i - 1}(p_i - 1)} = \prod_{i=1}^j p_i^{\alpha_i - \beta_i} \prod_{i=j+1}^k p_i^{\alpha_i - 1}(p_i - 1) \in \zp. \qedhere
     \]
 \end{sol}

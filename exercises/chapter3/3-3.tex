@@ -7,14 +7,14 @@
 \end{sol}
 
 \begin{sol}!{3.3.2}
-    Let $\acal = \set{A \leq G \mid N \subseteq A}$ be the set of subgroups of $G$ containing $N$.
-	Let $\bar{\acal} = \set{\bar A \leq \bar G}$ be the set of subgroups of $\bar G = G/N$.
+    Let $\AAA = \set{A \leq G \mid N \subseteq A}$ be the set of subgroups of $G$ containing $N$.
+	Let $\bar{\AAA} = \set{\bar A \leq \bar G}$ be the set of subgroups of $\bar G = G/N$.
 	Define the map
     \[
-    	\phi \colon \acal \to \bar{\acal} \quad \text{by} \quad \phi(A) = \bar A = A/N
+    	\phi \colon \AAA \to \bar{\AAA} \quad \text{by} \quad \phi(A) = \bar A = A/N
     \]
     We first show that $\phi(A) \leq \bar G$.
-	Since $1 \in A$ for any $A \in \acal$, $1N = N \in \bar A$ so that $\bar 1 \in \bar A$, hence $\bar A$ is nonempty.
+	Since $1 \in A$ for any $A \in \AAA$, $1N = N \in \bar A$ so that $\bar 1 \in \bar A$, hence $\bar A$ is nonempty.
 	Let $\bar a, \bar b \in \bar A$, where $a, b \in A$.
 	Since $A \leq G$, $ab\inv \in A$, hence
     \[
@@ -23,26 +23,26 @@
     so that $\bar A \leq \bar G$.
 
     Next, we show that $\phi$ is surjective.
-	Let $\bar A \in \bar{\acal}$, and let $\pi \colon G \to \bar G$ be the natural projection homomorphism.
+	Let $\bar A \in \bar{\AAA}$, and let $\pi \colon G \to \bar G$ be the natural projection homomorphism.
 	Consider $\pi\inv(\bar A)$.
 	Since $\pi$ is a homomorphism, $\pi\inv(\bar A) \leq G$.
-	Moreover, since $\bar 1 \in \bar A$, $N = \pi\inv(\bar 1) \subseteq \pi\inv(\bar A)$ so that $\pi\inv(\bar A) \in \acal$.
+	Moreover, since $\bar 1 \in \bar A$, $N = \pi\inv(\bar 1) \subseteq \pi\inv(\bar A)$ so that $\pi\inv(\bar A) \in \AAA$.
 	Note that
     \[
     	\phi(\pi\inv(\bar A)) = \pi\inv(\bar A)/N = \bar A
     \]
     so that $\phi$ is surjective.
-	To show that $\phi$ is injective, suppose $\phi(A) = \phi(B)$ for some $A, B \in \acal$.
+	To show that $\phi$ is injective, suppose $\phi(A) = \phi(B)$ for some $A, B \in \AAA$.
 	Then $\bar A = \bar B$ implies that for some $a \in A$, there is some $b \in B$ such that $\bar a = \bar b$, hence $aN = bN$ so that $b\inv a \in N \subseteq B$.
 	It follows that $a = b(b\inv a) \in B$, hence $A \subseteq B$.
 	A similar argument shows that $B \subseteq A$, hence $A = B$ so that $\phi$ is injective.
 	Therefore, $\phi$ is a bijection.
     \begin{enumerate}
-        \item \rightimp Suppose $A \leq B$ for $A, B \in \acal$.
+        \item \rightimp Suppose $A \leq B$ for $A, B \in \AAA$.
         Let $\bar a \in \bar A$ for some $a \in A$.
         Since $A \leq B$, $a \in B$ so that $\bar a \in \bar B$, hence $\bar A \leq \bar B$.
         
-        \leftimp Suppose $\bar A \leq \bar B$ for $A, B \in \acal$.
+        \leftimp Suppose $\bar A \leq \bar B$ for $A, B \in \AAA$.
         Let $a \in A$ for some $a \in A$.
         Then $\bar a \in \bar A$ so that $\bar a \in \bar B$, hence there is some $b \in B$ such that $\bar a = \bar b$.
         It follows that $aN = bN$ so that $b\inv a \in N \subseteq B$, hence $a = b(b\inv a) \in B$.
@@ -88,7 +88,7 @@
         Conversely, let $\bar x \in \bar A \cap \bar B$.
         Then $\bar x \in \bar A$ and $\bar x \in \bar B$, so that $x \in A$ and $x \in B$, hence $x \in A \cap B$ so that $\bar x \in \bar{A \cap B}$.
         Therefore, $\bar{A \cap B} = \bar A \cap \bar B$.
-        \item \rightimp Suppose $A \nsub G$ for some $A \in \acal$.
+        \item \rightimp Suppose $A \nsub G$ for some $A \in \AAA$.
 	    Let $\bar g \in \bar G$ and $\bar a \in \bar A$ for some $g \in G$ and $a \in A$.
 	    Note that
         \[
@@ -97,7 +97,7 @@
         Since $A \nsub G$, $gag\inv \in A$, hence $\bar{gag\inv} \in \bar A$.
 	    It follows that $(\bar g)(\bar a)(\bar g)\inv \in \bar A$, hence $\bar A \nsub \bar G$.
         
-        \leftimp Suppose $\bar A \nsub \bar G$ for some $A \in \acal$.
+        \leftimp Suppose $\bar A \nsub \bar G$ for some $A \in \AAA$.
         Let $g \in G$ and $a \in A$.
         Since $\bar{gag\inv} = (\bar g)(\bar a)(\bar g)\inv \in \bar A$, $gag\inv N \in A/N$, hence $gag\inv \in A$.
         It follows that $A \nsub G$. \qedhere
@@ -253,7 +253,7 @@
     Let $\phi(z) = z^p$ be the map.
 	For any $z, w \in G$, then $\phi(zw) = (zw)^p = z^p w^p = \phi(z)\phi(w)$, hence $\phi$ is a homomorphism.
 	Suppose $y \in G$.
-    Then $y$ is a $p^n$-th root of unity for some $n \in \zp$, so that $y = e^{2\pi i k/p^n}$ for some $k \in \zbb$.
+    Then $y$ is a $p^n$-th root of unity for some $n \in \zp$, so that $y = e^{2\pi i k/p^n}$ for some $k \in \ZZ$.
 	Let $z = e^{2\pi i k/p^{n+1}}$, so that $z^p = e^{2\pi i k/p^n} = y$. Then because $z \in G$, $\phi$ is surjective.
 
     Now $\ker\phi = \set{z \in G \mid z^p = 1} = \set{e^{2\pi i k/p} \mid k = 0, 1, \ldots, p - 1}$, which is a nontrivial subgroup of $G$.
@@ -279,7 +279,7 @@
     It follows by the Second Isomorphism Theorem that $HN \leq G$ and $HN/N \cong H/(H \cap N)$.
 	Note that
     \[
-    	\abs{HN} = \frac{\abs H \abs N}{\abs{H \cap N}} \quad \text{must divide} \quad \abs G = \abs H \abs{G : H}
+    	\abs{HN} = fr{\abs H \abs N}{\abs{H \cap N}} \quad \text{must divide} \quad \abs G = \abs H \abs{G : H}
     \]
     Hence, $\abs{N}/\abs{H \cap N}$ divides $\abs{G : H}$.
 	Since $(\abs{G : H}, \abs H) = 1$, and $\abs{N}/\abs{H \cap N}$ divides $\abs{G : H}$, it follows that $(\abs{N}/\abs{H \cap N}, \abs H) = 1$, hence $(\abs{N : H \cap N}, \abs{H \cap N}) = 1$.
