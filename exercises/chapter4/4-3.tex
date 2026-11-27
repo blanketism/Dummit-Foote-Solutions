@@ -30,21 +30,21 @@
 
 \begin{sol}{4.3.3}
 	We first prove a (somewhat) trivial idea: if $G$ and $H$ are groups, let $g \in G$ and $h \in H$.
-	Let $\kcal_g$ and $\kcal_h$ be the conjugacy classes of $g$ in $G$ and $h$ in $H$ respectively.
-	Then $\kcal_{(g,h)} = \kcal_g \times \kcal_h$ is the conjugacy class of $(g,h)$ in $G \times H$.
+	Let $\KKK_g$ and $\KKK_h$ be the conjugacy classes of $g$ in $G$ and $h$ in $H$ respectively.
+	Then $\KKK_{(g,h)} = \KKK_g \times \KKK_h$ is the conjugacy class of $(g,h)$ in $G \times H$.
 	To see this, note that for any $(x,y) \in G \times H$, we have
 	\[
-		(x,y)(g,h)(x,y)\inv = (xgx\inv, yhy\inv) \in \kcal_g \times \kcal_h.
+		(x,y)(g,h)(x,y)\inv = (xgx\inv, yhy\inv) \in \KKK_g \times \KKK_h.
 	\]
-	Conversely, for any $(g', h') \in \kcal_g \times \kcal_h$, there exist $x \in G$ and $y \in H$ such that $g' = xgx\inv$ and $h' = yhy\inv$.
+	Conversely, for any $(g', h') \in \KKK_g \times \KKK_h$, there exist $x \in G$ and $y \in H$ such that $g' = xgx\inv$ and $h' = yhy\inv$.
 	Therefore, $(g', h') = (x,y)(g,h)(x,y)\inv$, so $(g', h')$ is in the conjugacy class of $(g,h)$ in $G \times H$.
 	This result shows two important things: the conjugacy classes of $G \times H$ are precisely the products of the conjugacy classes of $G$ and $H$, and the size of the conjugacy class of $(g,h)$ in $G \times H$ is the product of the sizes of the conjugacy classes of $g$ in $G$ and $h$ in $H$.
 	We now use this to answer the question.
 	\begin{subexercises}
 		\item Let $Z_2 = \gen x$.
-		The conjugacy classes $\kcal_1$ and $\kcal_x$ of $Z_2$ have sizes 1 and 1 respectively.
+		The conjugacy classes $\KKK_1$ and $\KKK_x$ of $Z_2$ have sizes 1 and 1 respectively.
 		For $S_3$, the partitions of 3 are 3 1-cycles, 2-cycle and 1-cycle, and a 3-cycle with representatives $1$, $\cyc{1 2}$, and $\cyc{1 2 3}$ respectively.
-		Since $C_{S_3}(\cyc{1 2}) = \gen{\cyc{1 2}}$ and $C_{S_3}(\cyc{1 2 3}) = \gen{\cyc{1 2 3}}$, the conjugacy classes $\kcal_1$, $\kcal_{\cyc{1 2}}$, and $\kcal_{\cyc{1 2 3}}$ of $S_3$ have sizes 1, 3, and 2 respectively.
+		Since $C_{S_3}(\cyc{1 2}) = \gen{\cyc{1 2}}$ and $C_{S_3}(\cyc{1 2 3}) = \gen{\cyc{1 2 3}}$, the conjugacy classes $\KKK_1$, $\KKK_{\cyc{1 2}}$, and $\KKK_{\cyc{1 2 3}}$ of $S_3$ have sizes 1, 3, and 2 respectively.
 		Therefore, $Z_2 \times S_3$ has 6 conjugacy classes of size 1, 3, 2, 1, 3, and 2 respectively.
 		\item By the above, $S_3$ has 3 conjugacy classes of sizes 1, 3, and 2 respectively.
 		Then $S_3 \times S_3$ has 9 conjugacy classes with sizes $1, 3, 2, 3, 9, 6, 2, 6,$ and $4$ respectively.
@@ -71,11 +71,11 @@
 \end{sol}
 
 \begin{sol}{4.3.5}
-	Let $\kcal_g$ be the conjugacy class of some $g \in G$.
-	By Proposition 4.6, we have $\abs{\kcal_g} = \abs{G : C_G(g)}$.
+	Let $\KKK_g$ be the conjugacy class of some $g \in G$.
+	By Proposition 4.6, we have $\abs{\KKK_g} = \abs{G : C_G(g)}$.
 	Since $Z(G) \leq C_G(g)$ for all $g \in G$, Lagrange's Theorem shows that $\abs{Z(G)}$ divides $\abs{C_G(g)}$.
 	Therefore, $\abs{G : C_G(g)}$ divides $\abs{G : Z(G)} = n$.
-	Hence, $\abs{\kcal_g} \leq n$.
+	Hence, $\abs{\KKK_g} \leq n$.
 \end{sol}
 
 \begin{sol}!{4.3.6}
@@ -92,7 +92,7 @@
 	Since $\gen{g} \leq C_G(g)$, $\abs{C_G(g)}$ is 3, 5, or 15 by Lagrange's Theorem.
 	If $\abs{C_G(g)} = 15$, then $C_G(g) = G$, so $g \in Z(G)$, a contradiction.
 	Therefore, $\abs{C_G(g)}$ is 3 or 5 for all nonidentity $g \in G$.
-	By Proposition 4.6, we have $\abs{\kcal_g} = \abs{G : C_G(g)}$, so that $\abs{\kcal_g}$ is 5 or 3 respectively.
+	By Proposition 4.6, we have $\abs{\KKK_g} = \abs{G : C_G(g)}$, so that $\abs{\KKK_g}$ is 5 or 3 respectively.
 	The identity element forms a conjugacy class of size 1, and the class equation must involve a summation of sizes 3 and 5 that adds to 14.
 	The only such combination is three classes of size 3 and one class of size 5.
 	Therefore, the class equation of $G$ is $15 = 1 + 3 + 3 + 3 + 5$.
@@ -240,9 +240,9 @@
 \begin{sol}!{4.3.13}
 	Let $G$ be a finite group with exactly two conjugacy classes.
 	One of these classes must be $\set{1}$, the identity element.
-	Let $\kcal$ be the other conjugacy class, and let $g \in \kcal$.
-	By Proposition 4.6, we have $\abs{\kcal} = \abs{G : C_G(g)}$.
-	Since there are only two conjugacy classes, $\abs{\kcal} = \abs{G} - 1$.
+	Let $\KKK$ be the other conjugacy class, and let $g \in \KKK$.
+	By Proposition 4.6, we have $\abs{\KKK} = \abs{G : C_G(g)}$.
+	Since there are only two conjugacy classes, $\abs{\KKK} = \abs{G} - 1$.
 	Therefore, $\abs{G : C_G(g)} = \abs{G} - 1$, which implies that $\abs{C_G(g)} = \abs{G}/(\abs{G} - 1)$.
 	Since $\abs{C_G(g)}$ is an integer, $\abs{G} - 1$ divides $\abs{G}$.
 	This is only possible if $\abs{G} - 1 = 1$, so that $\abs{G} = 2$.
@@ -303,37 +303,37 @@
 \end{sol}
 
 \begin{sol}{4.3.19}
-	Let $G$ act on $\kcal$ by conjugation.
-	Since $\kcal$ is a conjugacy class of $G$, this action is transitive.
-	Because $H \nsub G$ and $\kcal \subseteq H$, then $H$ also acts on $\kcal$ by conjugation.
-	Let $\ocal$ be one such orbit of this action, and suppose $y \in \ocal$.
-	By Proposition 4.6, we have $\abs{\ocal} = \abs{H : C_H(y)}$.
+	Let $G$ act on $\KKK$ by conjugation.
+	Since $\KKK$ is a conjugacy class of $G$, this action is transitive.
+	Because $H \nsub G$ and $\KKK \subseteq H$, then $H$ also acts on $\KKK$ by conjugation.
+	Let $\OOO$ be one such orbit of this action, and suppose $y \in \OOO$.
+	By Proposition 4.6, we have $\abs{\OOO} = \abs{H : C_H(y)}$.
 	By normality of $H$ in $G$, we have $C_H(y) = C_G(y) \cap H$.
 	Using the Second Isomorphism Theorem, we have
 	\[
 		HC_G(y)/C_G(y) \cong H/C_H(y)
 	\]
 	so that $\abs{H : C_H(y)} = \abs{HC_G(y) : C_G(y)}$.
-	Therefore, $\abs{\ocal} = \abs{HC_G(y) : C_G(y)}$.
-	Using \exref{4.1.9}, we know that each orbit of $H$ on $\kcal$ has the same size, so every orbit has size $\abs{HC_G(y) : C_G(y)}$.
+	Therefore, $\abs{\OOO} = \abs{HC_G(y) : C_G(y)}$.
+	Using \exref{4.1.9}, we know that each orbit of $H$ on $\KKK$ has the same size, so every orbit has size $\abs{HC_G(y) : C_G(y)}$.
 	Suppose there are $k$ orbits.
 	Then
 	\[
-		\abs{\kcal} = k\abs{HC_G(y) : C_G(y)}.
+		\abs{\KKK} = k\abs{HC_G(y) : C_G(y)}.
 	\]
-	By Proposition 4.6, we also have $\abs{\kcal} = \abs{G : C_G(y)}$.
+	By Proposition 4.6, we also have $\abs{\KKK} = \abs{G : C_G(y)}$.
 	Therefore,
 	\[
 		\abs{G : C_G(y)} = k\abs{HC_G(y) : C_G(y)}.
 	\]
 	Dividing both sides by $\abs{HC_G(y) : C_G(y)}$, we obtain $k = \abs{G : HC_G(y)}$.
-	Hence, $\kcal$ is a union of $k$ conjugacy classes of equal size in $H$.
+	Hence, $\KKK$ is a union of $k$ conjugacy classes of equal size in $H$.
 
-	Now suppose $\kcal \subseteq A_n$ is a conjugacy class of $S_n$ consisting of even permutations.
-	Let $x \in \kcal$.
-	Applying the preceding result with $H = A_n$, we have that $\kcal$ is a union of $k$ conjugacy classes of equal size in $A_n$, where $k = \abs{S_n : A_nC_{S_n}(x)}$.
+	Now suppose $\KKK \subseteq A_n$ is a conjugacy class of $S_n$ consisting of even permutations.
+	Let $x \in \KKK$.
+	Applying the preceding result with $H = A_n$, we have that $\KKK$ is a union of $k$ conjugacy classes of equal size in $A_n$, where $k = \abs{S_n : A_nC_{S_n}(x)}$.
 	Since $\abs{S_n : A_n} = 2$, $k$ is either 1 or 2.
-	Therefore, $\kcal$ is either a single conjugacy class under the action of $A_n$ or is a union of two classes of the same size in $A_n$.
+	Therefore, $\KKK$ is either a single conjugacy class under the action of $A_n$ or is a union of two classes of the same size in $A_n$.
 \end{sol}
 
 \begin{soliff}{4.3.20}
@@ -419,9 +419,9 @@
 		\end{pmatrix}
 	\]
 	and consider the characteristic polynomial $\chi_X(t) = \det(X - tI) = t^2 - (a + d)t + (ad - bc)$.
-	Since $\cbb$ is closed under complex multiplication, $\chi_X(t)$ has at least one root $\lambda \in \cbb$.
-	Therefore, there exists a nonzero vector $\mb v \in \cbb^2$ such that $X\mb v = \lambda \mb v$, so that $\mb v$ is an eigenvector of $X$ corresponding to the eigenvalue $\lambda$.
-	We may extend $\mb v$ to a basis $\set{\mb v, \mb w}$ of $\cbb^2$.
+	Since $\CC$ is closed under complex multiplication, $\chi_X(t)$ has at least one root $\lambda \in \CC$.
+	Therefore, there exists a nonzero vector $\mb v \in \CC^2$ such that $X\mb v = \lambda \mb v$, so that $\mb v$ is an eigenvector of $X$ corresponding to the eigenvalue $\lambda$.
+	We may extend $\mb v$ to a basis $\set{\mb v, \mb w}$ of $\CC^2$.
 	Let $P$ be the matrix whose columns are $\mb v$ and $\mb w$.
 	Then $P$ is invertible, and we have
 	\[
@@ -430,7 +430,7 @@
 			0 & \beta
 		\end{pmatrix} \in H
 	\]
-	for some $\alpha, \beta \in \cbb$ such that $X\mb w = \alpha \mb v + \beta \mb w$.
+	for some $\alpha, \beta \in \CC$ such that $X\mb w = \alpha \mb v + \beta \mb w$.
 	Therefore, every element of $G$ is conjugate to some element of the subgroup $H$, hence every element of $G$ is contained in some conjugate of $H$.
 	Thus,
 	\[
@@ -456,7 +456,7 @@
 	Then $\abs{C_G(g_i)} \geq \abs{S} = r$ for all $i$.
 	From the class equation, we get that
 	\[
-		\abs{G} = \sum_{i = 1}^r \abs{G : C_G(g_i)} \leq \sum_{i = 1}^r \frac{\abs{G}}{r} = \abs{G}
+		\abs{G} = \sum_{i = 1}^r \abs{G : C_G(g_i)} \leq \sum_{i = 1}^r fr{\abs{G}}{r} = \abs{G}
 	\]
 	Each term in the sum must be equal to $\abs{G}/r$ so that $\abs{C_G(g_i)} = r$ for all $i$.
 	Therefore, $C_G(g_i) = S$ for all $i$.
@@ -534,7 +534,7 @@
 	\[
 		r^jsr^mr^{-j} = sr^{m - 2j}, \quad \text{and} \quad sr^jsr^mr^{-j}s = r^{-(m - 2j)}
 	\]
-	so that the conjugacy class of $sr^m$ is $\set{sr^{m - 2j} \mid j \in \zbb}$.
+	so that the conjugacy class of $sr^m$ is $\set{sr^{m - 2j} \mid j \in \ZZ}$.
 	If $m$ is even, then this conjugacy class is $\set{sr^{2b} \mid b = 1, \ldots, k}$; if $m$ is odd, then this conjugacy class is $\set{sr^{2b - 1} \mid b = 1, \ldots, k}$.
 	Therefore, the conjugacy classes in $D_{2n}$ when $n$ is even are $\set 1, \set{r^k}, \set{r^{\pm 1}}, \set{r^{\pm 2}}, \ldots, \set{r^{\pm(k - 1)}}, \set{sr^{2b} \mid b = 1, \ldots, k}$ and $\set{sr^{2b - 1} \mid b = 1, \ldots, k}$.
 	Lastly, the class equation for $D_{2n}$ is
@@ -557,7 +557,7 @@
 	\[
 		r^jsr^mr^{-j} = sr^{m - 2j}, \quad \text{and} \quad sr^jsr^mr^{-j}s = r^{-(m - 2j)}
 	\]
-	so that the conjugacy class of $sr^m$ is $\set{sr^{m - 2j} \mid j \in \zbb}$.
+	so that the conjugacy class of $sr^m$ is $\set{sr^{m - 2j} \mid j \in \ZZ}$.
 	Since $n$ is odd, this conjugacy class is $\set{sr^b \mid b = 1, \ldots, n}$.
 	Therefore, the conjugacy classes in $D_{2n}$ when $n$ is odd are $\set{1}, \set{r^{\pm 1}}, \set{r^{\pm 2}}, \ldots, \set{r^{\pm k}}$, and $\set{sr^b \mid b = 1, \ldots, n}$.
 	Lastly, the class equation for $D_{2n}$ is
@@ -575,7 +575,7 @@
 	Therefore, we must divide $n!$ by $(k_1!m_1^{k_1})$ to account for these arrangements.
 	Continuing in this manner for each $i$ from 1 to $s$, we see that the total number of distinct arrangements of the $n$ integers that correspond to the same cycle type as $\sigma$ is given by
 	\[
-		\frac{n!}{(k_1!m_1^{k_1})(k_2!m_2^{k_2}) \cdots (k_s!m_s^{k_s})}.
+		fr{n!}{(k_1!m_1^{k_1})(k_2!m_2^{k_2}) \cdots (k_s!m_s^{k_s})}.
 	\]
 	Since the conjugacy class of $\sigma$ in $S_n$ consists of all permutations with the same cycle type as $\sigma$, the number of conjugates of $\sigma$ is given by this formula.
 \end{sol}
@@ -593,7 +593,7 @@
 	However, since every $p$-cycle in $S_p$ is contained in some conjugate of $P$, we have $k(p - 1) = (p - 1)!$.
 	Therefore, $k = (p - 2)!$, so that
 	\[
-		\abs{N_{S_p}(P)} = \frac{\abs{S_p}}{k} = \frac{p!}{(p - 2)!} = p(p - 1).\qedhere
+		\abs{N_{S_p}(P)} = fr{\abs{S_p}}{k} = fr{p!}{(p - 2)!} = p(p - 1).\qedhere
 	\]
 \end{sol}
 

@@ -15,7 +15,7 @@
 
 \begin{sol}{2.3.2}
     By Proposition 2.2, $\abs{\gen x} = \abs{x} = \abs{G}$, so $\gen x = G$.
-	Moreover, this is not true if $G$ is infinite, since $\abs{\zbb} = \abs 2 = \infty$, but $\gen 2$ is a proper subgroup of $\zbb$.
+	Moreover, this is not true if $G$ is infinite, since $\abs{\ZZ} = \abs 2 = \infty$, but $\gen 2$ is a proper subgroup of $\ZZ$.
 \end{sol}
 
 \begin{sol}{2.3.3}
@@ -90,7 +90,7 @@
 
 \begin{sol}{2.3.10}
     By Proposition 2.2 and $\intmod[54] = \gen{\bar 1}$, $\abs{\bar 1} = 54$.
-    By Proposition 2.5(2), $\abs{\bar{30}} = \frac{54}{(54, 30)} = \frac{54}{6} = 9$.
+    By Proposition 2.5(2), $\abs{\bar{30}} = fr{54}{(54, 30)} = fr{54}{6} = 9$.
     By Theorem 2.7(3), $\gen{\bar{30}} = \gen{\bar 6}$, so
     \[
         \gen{\bar{30}} = \set{\bar 0, \bar 6, \bar{12}, \bar{18}, \bar{24}, \bar{30}, \bar{36}, \bar{42}, \bar{48}},
@@ -114,23 +114,23 @@
 \begin{solenum}{2.3.12}
     \item Put $Z_2 = \gen x$, so $Z_2 \times Z_2 = \set{(1, 1), (1, x), (x, 1), (x, x)}$.
     Since all elements of $Z_2 \times Z_2$ have order at most $2$, it cannot be cyclic by Proposition 2.2.
-    \item If $(a, b)$ generated $Z_2 \times \zbb$, then $Z_2 \times \zbb = \set{(a^n, nb) \mid n \in \zbb}$.
-    Since the second component must generate $\zbb$, we must have $b = \pm 1$ by Proposition 2.6(1).
-    Then $(x, 0) = (a^n, nb)$ for some $n \in \zbb$, which implies $nb = 0$ and hence $n = 0$.
+    \item If $(a, b)$ generated $Z_2 \times \ZZ$, then $Z_2 \times \ZZ = \set{(a^n, nb) \mid n \in \ZZ}$.
+    Since the second component must generate $\ZZ$, we must have $b = \pm 1$ by Proposition 2.6(1).
+    Then $(x, 0) = (a^n, nb)$ for some $n \in \ZZ$, which implies $nb = 0$ and hence $n = 0$.
     But then $(a^n, nb) = (1, 0) \neq (x, 0)$, a contradiction.
-    Therefore, $Z_2 \times \zbb$ cannot be cyclic.
-    \item A similar argument to part (b) shows that if $\gen{(a, b)} = \zbb \times \zbb$, then $a = \pm 1$ and $b = \pm 1$.
-    Then $\gen{(a, b)} = \set{(na, nb) \mid n \in \zbb}$, i.e., it only contains elements where the absolute values of the components are equal.
-    Since $(1, 0) \notin \gen{(a, b)}$, we conclude that $\zbb \times \zbb$ cannot be cyclic.
+    Therefore, $Z_2 \times \ZZ$ cannot be cyclic.
+    \item A similar argument to part (b) shows that if $\gen{(a, b)} = \ZZ \times \ZZ$, then $a = \pm 1$ and $b = \pm 1$.
+    Then $\gen{(a, b)} = \set{(na, nb) \mid n \in \ZZ}$, i.e., it only contains elements where the absolute values of the components are equal.
+    Since $(1, 0) \notin \gen{(a, b)}$, we conclude that $\ZZ \times \ZZ$ cannot be cyclic.
 \end{solenum}
 
 \begin{sol}{2.3.13}
     Put $Z_2 = \gen{x}$.
     \begin{subexercises}
         \item By \exref{1.6.2}, isomorphisms preserve element orders.
-        Observe that $(0, x) \in \zbb \times Z_2$ has order 2.
-        If $n \in \zbb$ has order 2, then $2n = 0$, which implies $n = 0$, a contradiction.
-        \item The same argument as in part (a) works with $\qbb$ in place of $\zbb$. \qedhere
+        Observe that $(0, x) \in \ZZ \times Z_2$ has order 2.
+        If $n \in \ZZ$ has order 2, then $2n = 0$, which implies $n = 0$, a contradiction.
+        \item The same argument as in part (a) works with $\QQ$ in place of $\ZZ$. \qedhere
     \end{subexercises}
 \end{sol}
 
@@ -151,12 +151,12 @@
 \end{sol}
 
 \begin{sol}{2.3.15}
-    Observe that $\zbb \times \zbb \leq \qbb \times \qbb$.
-    By Theorem 2.7, $\zbb \times \zbb$ would have to be cyclic if $\qbb \times \qbb$ were cyclic, contradicting \exref{2.3.12}(c).
+    Observe that $\ZZ \times \ZZ \leq \QQ \times \QQ$.
+    By Theorem 2.7, $\ZZ \times \ZZ$ would have to be cyclic if $\QQ \times \QQ$ were cyclic, contradicting \exref{2.3.12}(c).
 \end{sol}
 
 \begin{sol}{2.3.16}
-    Put $\ell = \lcm(m, n)$ and write $\ell = am = bn$ for some $a, b \in \zbb$.
+    Put $\ell = \lcm(m, n)$ and write $\ell = am = bn$ for some $a, b \in \ZZ$.
     Then
     \[
     	(xy)^\ell = x^\ell y^\ell = x^{bn}y^{am} = 1 \cdot 1 = 1.
@@ -172,9 +172,9 @@
 \end{sol}
 
 \begin{sol}!{2.3.18}
-    Consider the map $\phi \colon Z_n \to H$ defined by $\phi(x^k) = h^k$ for all $k \in \zbb$ so that $\phi(x) = h$.
-    Suppose $x^a = x^b$ for some $a, b \in \zbb$, so $x^{a - b} = 1$.
-    By Propositions 2.2 and 2.3, $\abs{x} = n \mid (a - b)$, so $a - b = cn$ for some $c \in \zbb$.
+    Consider the map $\phi \colon Z_n \to H$ defined by $\phi(x^k) = h^k$ for all $k \in \ZZ$ so that $\phi(x) = h$.
+    Suppose $x^a = x^b$ for some $a, b \in \ZZ$, so $x^{a - b} = 1$.
+    By Propositions 2.2 and 2.3, $\abs{x} = n \mid (a - b)$, so $a - b = cn$ for some $c \in \ZZ$.
     Therefore,
     \[
         \phi(x^a) = h^a = h^{b + cn} = h^b (h^n)^c = h^b \cdot 1 = h^b = \phi(x^b),
@@ -185,12 +185,12 @@
         \phi(x^a x^b) = \phi(x^{a + b}) = h^{a + b} = h^a h^b = \phi(x^a) \phi(x^b),
     \]
     and hence $\phi$ is a homomorphism.
-    Finally, if $\psi \colon Z_n \to H$ is another homomorphism such that $\psi(x) = h$, then by \exref{1.6.1}, $\psi(x^k) = \psi(x)^k = h^k = \phi(x^k)$ for all $k \in \zbb$, so $\psi = \phi$.
+    Finally, if $\psi \colon Z_n \to H$ is another homomorphism such that $\psi(x) = h$, then by \exref{1.6.1}, $\psi(x^k) = \psi(x)^k = h^k = \phi(x^k)$ for all $k \in \ZZ$, so $\psi = \phi$.
 \end{sol}
 
 \begin{sol}!{2.3.19}
-    Consider the map $\phi \colon \zbb \to H$ defined by $\phi(n) = h^n$ for all $n \in \zbb$ so that $\phi(1) = h$.
-    The argument follows similarly to that of \exref{2.3.18} without the well-definedness check, since $\phi$ acts directly on the elements of $\zbb$.
+    Consider the map $\phi \colon \ZZ \to H$ defined by $\phi(n) = h^n$ for all $n \in \ZZ$ so that $\phi(1) = h$.
+    The argument follows similarly to that of \exref{2.3.18} without the well-definedness check, since $\phi$ acts directly on the elements of $\ZZ$.
 \end{sol}
 
 \begin{sol}{2.3.20}
@@ -205,10 +205,10 @@
     We claim that $\nu_p(\binom{p^m}{k} p^k) \geq m + 2$.
     Indeed, by \exref{0.2.8},
     \[
-        \nu_p(k!) = \sum_{i \geq 1} \floor*{\frac{k}{p^i}} < \sum_{i \geq 1} \frac{k}{p^i} = \frac{k}{p - 1} \leq \frac{k}{2},
+        \nu_p(k!) = \sum_{i \geq 1} \floor*{fr{k}{p^i}} < \sum_{i \geq 1} fr{k}{p^i} = fr{k}{p - 1} \leq fr{k}{2},
     \]
     where the last inequality uses the oddness of $p$, so $p - 1 \geq 2$.
-    In particular, $\nu_p(k!) < \frac{k}{2}$ gives $\nu_p(k!) \leq \ceil*{\frac{k}{2}} - 1 \leq k - 2$.
+    In particular, $\nu_p(k!) < fr{k}{2}$ gives $\nu_p(k!) \leq \ceil*{fr{k}{2}} - 1 \leq k - 2$.
     Thus,
     \[
         \nu_p\left(\binom{p^m}{k} p^k\right)
@@ -230,7 +230,7 @@
     We claim for $m \geq 0$ and $2 \leq k \leq 2^m$ that $\nu_2(\binom{2^m}{k} 2^{2k}) \geq m + 3$, where we again use the notation and additivity fact of $\nu_2(\cdot)$ from \exref{0.2.8}.
     Indeed, by \exref{0.2.8},
     \[
-        \nu_2(k!) = \sum_{i \geq 1} \floor*{\frac{k}{2^i}} < \sum_{i \geq 1} \frac{k}{2^i} = k,
+        \nu_2(k!) = \sum_{i \geq 1} \floor*{fr{k}{2^i}} < \sum_{i \geq 1} fr{k}{2^i} = k,
     \]
     so $\nu_2(k!) \leq k - 1$.
     Thus,
@@ -263,8 +263,8 @@
 
 \begin{solenum}{2.3.24}
     \item If $g \in N_G(\gen x)$, then $g \gen x g\inv = \gen x$.
-	In particular, $gxg\inv \in \gen x$, so there exists some $a \in \zbb$ such that $gxg\inv = x^a$.
-    \item Suppose $gxg\inv = x^a$ for some $a \in \zbb$.
+	In particular, $gxg\inv \in \gen x$, so there exists some $a \in \ZZ$ such that $gxg\inv = x^a$.
+    \item Suppose $gxg\inv = x^a$ for some $a \in \ZZ$.
 	We show that $gx^kg\inv = x^{ak}$ for any integer $k$.
     If $k = 0$, then $gx^0g\inv = gg\inv = 1 = x^{a \cdot 0}$.
     Proceeding by induction on $k$, the base case $k = 1$ is immediate.
@@ -320,10 +320,10 @@
             \iff a \equiv b \pmod n.
         \]
         \item Let $\alpha \in \aut(Z_n)$.
-        Since $Z_n$ is cyclic, there exists $k \in \zbb$ such that $\alpha(z) = z^k$.
+        Since $Z_n$ is cyclic, there exists $k \in \ZZ$ such that $\alpha(z) = z^k$.
         Then for any integer $m$, we have $\alpha(z^m) = (z^k)^m = z^{km}$.
         Therefore, $\alpha = \sigma_k$.
-        \item For any $a, b \in \zbb$, we have
+        \item For any $a, b \in \ZZ$, we have
         \[
             (\sigma_a \circ \sigma_b)(x) = \sigma_a(\sigma_b(x)) = \sigma_a(x^b) = (x^b)^a = x^{ab} = \sigma_{ab}(x)
         \]

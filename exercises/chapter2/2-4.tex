@@ -9,8 +9,8 @@
     Since $B \subseteq \gen B$ and $A \subseteq B$, we have $A \subseteq \gen B$.
     The minimality of $\gen A$ then yields $\gen A \leq \gen B$.
 
-    Take $G = \zbb$ with $A = \set 1$ and $B = \set{1, 2}$.
-	Then $A \subseteq B$ with $A \ne B$, but $\gen A = \gen B = \zbb$.
+    Take $G = \ZZ$ with $A = \set 1$ and $B = \set{1, 2}$.
+	Then $A \subseteq B$ with $A \ne B$, but $\gen A = \gen B = \ZZ$.
 \end{sol}
 
 \begin{sol}{2.4.3}
@@ -76,7 +76,7 @@
 
 \begin{sol}{2.4.9}
     Let $A$ and $B$ be the two matrices given in the exercise.
-    Note that $\gen{A, B} \leq \SL_2(\fbb_3)$.
+    Note that $\gen{A, B} \leq \SL_2(\FF_3)$.
     Consider the 12 distinct matrices in $\gen{A, B}$ along with $I_2$:
     \begin{align*}
         A & = 
@@ -151,7 +151,7 @@
         0 & 2
         \end{pmatrix}
     \end{align*}
-    Since $\abs{\gen{A, B}} > 12$, $\gen{A, B} \leq \SL_2(\fbb_3)$, and $\abs{\gen{A, B}} \mid \abs{\SL_2(\fbb_3)} = 24$ by Lagrange's Theorem, $\abs{\gen{A, B}} = 24$, so $\gen{A, B} = \SL_2(\fbb_3)$.
+    Since $\abs{\gen{A, B}} > 12$, $\gen{A, B} \leq \SL_2(\FF_3)$, and $\abs{\gen{A, B}} \mid \abs{\SL_2(\FF_3)} = 24$ by Lagrange's Theorem, $\abs{\gen{A, B}} = 24$, so $\gen{A, B} = \SL_2(\FF_3)$.
 \end{sol}
 
 \begin{sol}{2.4.10}
@@ -164,7 +164,7 @@
 \end{sol}
 
 \begin{sol}{2.4.11}
-    Note that $\abs{S_4} = 24$ and \exref{2.4.9} assumes $\abs{\SL_2(\fbb_3)} = 24$.
+    Note that $\abs{S_4} = 24$ and \exref{2.4.9} assumes $\abs{\SL_2(\FF_3)} = 24$.
     Suppose
     \[
         A = 
@@ -172,7 +172,7 @@
             a & b \\
             c & d
         \end{pmatrix}
-        \in \SL_2(\fbb_3)
+        \in \SL_2(\FF_3)
     \]
     has order $2$.
     Then $\det A = 1$ and $A^2 = I_2$, giving the equations
@@ -186,67 +186,67 @@
     \]
     Suppose $a + d \neq 0$.
     Then $b = c = 0$, which gives $1 = ad$, so $a = d = \pm 1$, and $A = \pm I_2$.
-    If $a + d = 0$, then $a = -d = 2d$ in $\fbb_3$.
+    If $a + d = 0$, then $a = -d = 2d$ in $\FF_3$.
     This yields $1 = 2d^2 - bc$ and $1 = (2d)^2 + bc = d^2 + bc$.
-    Adding these two equations yields $2 = 3d^2 = 0$ in $\fbb_3$, which is a contradiction.
-    Therefore, the only element of order $2$ is $-I_2$, while $\cyc{1 2}$ and $\cyc{1 3}$ are two elements of order $2$ in $S_4$, so $\SL_2(\fbb_3)$ and $S_4$ are not isomorphic.
+    Adding these two equations yields $2 = 3d^2 = 0$ in $\FF_3$, which is a contradiction.
+    Therefore, the only element of order $2$ is $-I_2$, while $\cyc{1 2}$ and $\cyc{1 3}$ are two elements of order $2$ in $S_4$, so $\SL_2(\FF_3)$ and $S_4$ are not isomorphic.
 \end{sol}
 
 \begin{sol}{2.4.12}
-    Any matrix in $\ut_3(\fbb_2)$ must have nonzero determinant.
-    Since an upper triangular matrix's determinant is the product of its diagonal entries, it must have $1$'s on the diagonal, so $\ut_3(\fbb_2) = H(\intmod[2])$.
-    By \exref{1.4.11}(c), $\abs{\ut_3(\fbb_2)} = 8$.
+    Any matrix in $\ut_3(\FF_2)$ must have nonzero determinant.
+    Since an upper triangular matrix's determinant is the product of its diagonal entries, it must have $1$'s on the diagonal, so $\ut_3(\FF_2) = H(\intmod[2])$.
+    By \exref{1.4.11}(c), $\abs{\ut_3(\FF_2)} = 8$.
     Put $A = (1, 0, 1)$ and $B = (1, 0, 0)$.
     By \exref{1.4.11}(b) and (d), $A\inv = (1, 1, 1)$, $\abs{A} = 4$, and $\abs{B} = 2$.
     Direct computation gives $AB = BA\inv$ and
     \[
         A^2 = (0, 1, 0), \quad BA = (0, 1, 1), \quad BA^2 = (1, 1, 0), \quad BA^3 = (0, 0, 1).
     \]
-    Along with $I_3$, $A$, $A\inv$, and $B$, there are $8$ distinct elements in $\gen{A, B} \leq \ut_3(\fbb_2)$.
-    Because $\abs{\ut_3(\fbb_2)} = 8$, we have $\gen{A, B} = \ut_3(\fbb_2)$.
-    Given that $A$ and $B$ satisfy the relations of $D_8$, there exists a surjective homomorphism $\phi \colon D_8 \to \ut_3(\fbb_2)$ with $r \mapsto A$ and $s \mapsto B$.
-    Since $\abs{\ut_3(\fbb_2)} = 8 = \abs{D_8}$, $\phi$ is an isomorphism.
+    Along with $I_3$, $A$, $A\inv$, and $B$, there are $8$ distinct elements in $\gen{A, B} \leq \ut_3(\FF_2)$.
+    Because $\abs{\ut_3(\FF_2)} = 8$, we have $\gen{A, B} = \ut_3(\FF_2)$.
+    Given that $A$ and $B$ satisfy the relations of $D_8$, there exists a surjective homomorphism $\phi \colon D_8 \to \ut_3(\FF_2)$ with $r \mapsto A$ and $s \mapsto B$.
+    Since $\abs{\ut_3(\FF_2)} = 8 = \abs{D_8}$, $\phi$ is an isomorphism.
 \end{sol}
 
 \begin{sol}{2.4.13}
-    Let $P$ be the set in question and let $\qbb_+\unt$ be the multiplicative group of positive rational numbers.
-    By definition, $\gen P \leq \qbb_+\unt$.
+    Let $P$ be the set in question and let $\QQ_+\unt$ be the multiplicative group of positive rational numbers.
+    By definition, $\gen P \leq \QQ_+\unt$.
     For any prime $p$, we have $(1/p)\inv = p \in \gen P$, so $p^k \in \gen P$ for any integer $k$.
-    Let $q \in \qbb_+\unt$ with $q = m/n$ for some $m, n \in \zp$.
+    Let $q \in \QQ_+\unt$ with $q = m/n$ for some $m, n \in \zp$.
     By the Fundamental Theorem of Arithmetic, $m$ and $n$ can be written as products of primes.
     Hence, $q = m/n$ can be expressed as a product of powers of primes, all of which are in $\gen P$.
-    Therefore, $q \in \gen P$, so $\qbb_+\unt \leq \gen P$, and thus $\qbb_+\unt = \gen P$.
+    Therefore, $q \in \gen P$, so $\QQ_+\unt \leq \gen P$, and thus $\QQ_+\unt = \gen P$.
 \end{sol}
 
 \begin{solenum}!{2.4.14}
     \item Let $G$ be a finite group.
     Since $G$ is a subgroup containing itself, $G = \gen G$.
-    \item $\zbb = \gen 1$.
+    \item $\ZZ = \gen 1$.
     \item Let $H = \gen A$, where
     \[
-    	A = \set*{\frac{p_1}{q_1}, \frac{p_2}{q_2}, \ldots, \frac{p_n}{q_n}}.
+    	A = \set*{fr{p_1}{q_1}, fr{p_2}{q_2}, \ldots, fr{p_n}{q_n}}.
     \]
 	Define the quantities
     \[
-    	k = \prod_{i = 1}^n q_i, \quad k_j = \frac{k}{q_j}.
+    	k = \prod_{i = 1}^n q_i, \quad k_j = fr{k}{q_j}.
     \]
-	Observe that $p_j/q_j = p_jk_j/k \in \gen{\frac{1}{k}}$ for each $j$, so $A \subseteq \gen{1/k}$.
+	Observe that $p_j/q_j = p_jk_j/k \in \gen{fr{1}{k}}$ for each $j$, so $A \subseteq \gen{1/k}$.
     By minimality, $H = \gen A \leq \gen{1/k}$.
     By Theorem 2.7(1), every subgroup of a cyclic group is cyclic, so $H$ is cyclic.
-    \item For any $p/q \in \qbb$ and for every $n \in \zbb$, $2q \cdot np/q = 2np$ is even, so $np/q \neq 1/(2q)$.
-    Therefore, $1/(2q) \notin \gen{p/q}$, which implies that $\qbb$ is not cyclic.
-    By the contrapositive of part (c), $\qbb$ is not finitely generated.
+    \item For any $p/q \in \QQ$ and for every $n \in \ZZ$, $2q \cdot np/q = 2np$ is even, so $np/q \neq 1/(2q)$.
+    Therefore, $1/(2q) \notin \gen{p/q}$, which implies that $\QQ$ is not cyclic.
+    By the contrapositive of part (c), $\QQ$ is not finitely generated.
 \end{solenum}
 
 \begin{sol}{2.4.15}
 	Consider the set
     \[
-    	A = \set*{\frac 1{2^k} \setmid k \in \zp \cup \set 0}.
+    	A = \set*{fr 1{2^k} \setmid k \in \zp \cup \set 0}.
     \]
-	Each element of $\gen{A}$ is a $\zbb$-combination of the $1/2^k$ for $k \in \zp \cup \set 0$, so every element of $\gen{A}$ is of the form $m/2^k$ for some $m \in \zbb$ and $k \geq 0$.
-    If $m/2^k = 1/3$, then $3m = 2^k$, which is impossible, so $1/3 \notin \gen{A}$, wherefore $\gen{A} < \qbb$.
+	Each element of $\gen{A}$ is a $\ZZ$-combination of the $1/2^k$ for $k \in \zp \cup \set 0$, so every element of $\gen{A}$ is of the form $m/2^k$ for some $m \in \ZZ$ and $k \geq 0$.
+    If $m/2^k = 1/3$, then $3m = 2^k$, which is impossible, so $1/3 \notin \gen{A}$, wherefore $\gen{A} < \QQ$.
     Moreover, for every $m/2^k \in \gen{A}$, we have $1/2^{k+1} \in \gen{A}$.
-    Because $n \cdot m/2^k = 1/2^{k+1}$ yields $2nm = 1$, which is impossible for $n, m \in \zbb$, we see that $1/2^{k+1} \notin \gen{m/2^k}$, and therefore $\gen{A}$ cannot be cyclic.
+    Because $n \cdot m/2^k = 1/2^{k+1}$ yields $2nm = 1$, which is impossible for $n, m \in \ZZ$, we see that $1/2^{k+1} \notin \gen{m/2^k}$, and therefore $\gen{A}$ cannot be cyclic.
 \end{sol}
 
 \begin{solenum}![Maximal Subgroups]{2.4.16}
@@ -276,24 +276,24 @@
 \end{solenum}
 
 \begin{sol}!{2.4.17}
-    For parts (a) and (b), assume $\ccal \neq \emptyset$.
+    For parts (a) and (b), assume $\CCC \neq \emptyset$.
     \begin{subexercises}
-        \item Since $1 \in K$ for every $K \in \ccal$, we have $1 \in H$.
+        \item Since $1 \in K$ for every $K \in \CCC$, we have $1 \in H$.
         Suppose $g, h \in H$.
-        Then $g \in K_1$ and $h \in K_2$ for some $K_1, K_2 \in \ccal$.
-        Since $\ccal$ is a chain, either $K_1 \leq K_2$ or $K_2 \leq K_1$.
+        Then $g \in K_1$ and $h \in K_2$ for some $K_1, K_2 \in \CCC$.
+        Since $\CCC$ is a chain, either $K_1 \leq K_2$ or $K_2 \leq K_1$.
         Without loss of generality, suppose $K_1 \leq K_2$.
         Then $g \in K_2$ as well, so $gh\inv \in K_2 \subseteq H$, and therefore $H \leq G$.
 
         \item If $H$ was not a proper subgroup, then $H$ must contain all generators $g_i$.
         Associate each generator with a (not necessarily distinct) subgroup $K_i$ so that $g_i \in K_i$ for every $1 \leq i \leq n$.
         The set $\set{K_1, \ldots, K_n}$ is a finite totally ordered set under inclusion, so it has a largest element $K$ that contains all generators $g_i$.
-        Therefore, $K = G$, contradicting that $\ccal$ consists of proper subgroups of $G$.
+        Therefore, $K = G$, contradicting that $\CCC$ consists of proper subgroups of $G$.
 
-        \item Because $G$ is nontrivial, $1 \in \scal$ so that $\scal$ is nonempty.
-        If $\ccal = \emptyset$, then $1$ is an upper bound for $\ccal$.
-        Otherwise, $H \in \scal$ by parts (a) and (b), and for any $K \in \ccal$, we have $K \leq H$ so that $H$ is an upper bound for $\ccal$.
-        Then every chain in $\scal$ has an upper bound, so by Zorn's Lemma, $\scal$ must have a maximal element. \qedhere
+        \item Because $G$ is nontrivial, $1 \in \SSS$ so that $\SSS$ is nonempty.
+        If $\CCC = \emptyset$, then $1$ is an upper bound for $\CCC$.
+        Otherwise, $H \in \SSS$ by parts (a) and (b), and for any $K \in \CCC$, we have $K \leq H$ so that $H$ is an upper bound for $\CCC$.
+        Then every chain in $\SSS$ has an upper bound, so by Zorn's Lemma, $\SSS$ must have a maximal element. \qedhere
     \end{subexercises}
 \end{sol}
 
@@ -345,8 +345,8 @@
 \end{sol}
 
 \begin{solenum}![Divisibility]{2.4.19}
-    \item Suppose $p/q \in \qbb$ and let $n$ be a nonzero integer.
-    Then $n \cdot p/(qn) = p/q$, where $p/(qn) \in \qbb$.
+    \item Suppose $p/q \in \QQ$ and let $n$ be a nonzero integer.
+    Then $n \cdot p/(qn) = p/q$, where $p/(qn) \in \QQ$.
     \item Let $G$ be finite abelian with $\abs{G} = n$.
     If $G = 1$, then $G$ cannot be divisible by definition.
     Otherwise, fix $g \in G$ with $g \neq 1$.

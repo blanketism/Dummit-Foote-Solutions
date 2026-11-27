@@ -60,22 +60,22 @@
 
 \begin{sol}{1.6.4}
     By \exref{1.6.2}, isomorphisms preserve the number of elements of each order.
-    The element $i \in \cbb - \set{0}$ has order 4, and if $x \in \rbb - \set{0}$ is such that $x^4 = 1$, then $x = \pm 1$, which has order 1 or 2.
+    The element $i \in \CC - \set{0}$ has order 4, and if $x \in \RR - \set{0}$ is such that $x^4 = 1$, then $x = \pm 1$, which has order 1 or 2.
 \end{sol}
 
 \begin{sol}{1.6.5}
-    $\rbb$ is uncountable, while $\qbb$ is countable, so no such isomorphism can exist.
+    $\RR$ is uncountable, while $\QQ$ is countable, so no such isomorphism can exist.
 \end{sol}
 
 \begin{sol}{1.6.6}
-    Suppose that $\phi \colon \qbb \to \zbb$ is an isomorphism.
+    Suppose that $\phi \colon \QQ \to \ZZ$ is an isomorphism.
     Because $\phi(0) = 0$ by \exref{1.6.1}, injectivity of $\phi$ gives $r = \phi(1) \neq 0$.
     Fix $n > \abs{r}$.
     By \exref{1.6.1}(a) in additive notation, we have
     \[
-        r = \phi(1) = \phi\left(n \cdot \frac{1}{n}\right) = n \phi\left(\frac{1}{n}\right),
+        r = \phi(1) = \phi\left(n \cdot fr{1}{n}\right) = n \phi\left(fr{1}{n}\right),
     \]
-    and thus $\phi(1/n) = r/n \in \zbb$, contradicting the choice of $n$.
+    and thus $\phi(1/n) = r/n \in \ZZ$, contradicting the choice of $n$.
 \end{sol}
 
 \begin{sol}{1.6.7}
@@ -170,7 +170,7 @@
 \end{sol}
 
 \begin{sol}{1.6.15}
-    Let $(x_1, y_1), (x_2, y_2) \in \rbb^2$.
+    Let $(x_1, y_1), (x_2, y_2) \in \RR^2$.
 	Then
     \[
     	\pi((x_1, y_1) + (x_2, y_2)) = \pi((x_1 + x_2, y_1 + y_2)) = x_1 + x_2 = \pi((x_1, y_1)) + \pi((x_2, y_2)),
@@ -178,7 +178,7 @@
     so $\pi$ is a homomorphism.
     Moreover, $(x, y) \in \ker\pi$ if and only if $\pi((x, y)) = x = 0$, so
     \[
-        \ker\pi = \set{(0, y) \mid y \in \rbb}. \qedhere
+        \ker\pi = \set{(0, y) \mid y \in \RR}. \qedhere
     \]
 \end{sol}
 
@@ -219,13 +219,13 @@
 
 \begin{sol}{1.6.19}
     Define the map $\phi \colon G \to G$ by $\phi(z) = z^k$.
-    Since $G \subseteq \cbb$, $G$ is abelian, so for any $z, w \in G$,
+    Since $G \subseteq \CC$, $G$ is abelian, so for any $z, w \in G$,
     \[
     	\phi(zw) = (zw)^k = z^kw^k = \phi(z)\phi(w),
     \]
     and hence $\phi$ is a homomorphism.
 	To show surjectivity, let $w \in G$ with $w^n = 1$ for some $n \in \zp$.
-    Then there exists $z \in \cbb$ such that $z^k = w$, so $z^{nk} = (z^k)^n = w^n = 1$ and hence $z \in G$.
+    Then there exists $z \in \CC$ such that $z^k = w$, so $z^{nk} = (z^k)^n = w^n = 1$ and hence $z \in G$.
     Moreover, $\phi(z) = z^k = w$, so $\phi$ is surjective.
     Finally, $u = e^{2\pi i/k} \in G$ is such that $\phi(u) = u^k = 1$ with $u \neq 1$ since $k > 1$, so $\phi$ is not injective, and therefore not an isomorphism.
 \end{sol}
@@ -248,13 +248,13 @@
 \end{sol}
 
 \begin{sol}{1.6.21}
-    Let $\phi \colon \qbb \to \qbb$ be defined by $\phi(q) = kq$ for all $q \in \qbb$.
-	For any $p, q \in \qbb$, we have
+    Let $\phi \colon \QQ \to \QQ$ be defined by $\phi(q) = kq$ for all $q \in \QQ$.
+	For any $p, q \in \QQ$, we have
     \[
     	\phi(p + q) = k(p + q) = kp + kq = \phi(p) + \phi(q),
     \]
     so that $\phi$ is a homomorphism.
-	The map $q \mapsto q/k$ is the two-sided inverse of $\phi$, so $\phi \in \aut(\qbb)$.
+	The map $q \mapsto q/k$ is the two-sided inverse of $\phi$, so $\phi \in \aut(\QQ)$.
 \end{sol}
 
 \begin{sol}{1.6.22}
@@ -301,7 +301,7 @@
 \end{sol}
 
 \begin{solenum}{1.6.25}
-    \item Let $\rbb^2$ be spanned by the standard basis vectors $\mb e_1 = (1 \quad 0)^t$ and $\mb e_2 = (0 \quad 1)^t$ and let $T$ denote the linear transformation which rotates the $x,y$ plane about the origin in a counterclockwise direction by $\theta$ radians.
+    \item Let $\RR^2$ be spanned by the standard basis vectors $\mb e_1 = (1 \quad 0)^t$ and $\mb e_2 = (0 \quad 1)^t$ and let $T$ denote the linear transformation which rotates the $x,y$ plane about the origin in a counterclockwise direction by $\theta$ radians.
 	Then
     \[
         T(\mb e_1) = 
@@ -358,17 +358,17 @@
         \end{pmatrix} = 
         \phi(s)\phi(r)\inv.
     \]
-	Since these relations match those of $D_{2n}$, $\phi$ extends to a homomorphism from $D_{2n}$ to $\gl_2(\rbb)$.
+	Since these relations match those of $D_{2n}$, $\phi$ extends to a homomorphism from $D_{2n}$ to $\gl_2(\RR)$.
     \item By \exref{1.6.14}, it suffices to show $\ker\phi = 1$.
     Let $g \in \ker\phi$, so $\phi(g) = I_2$.
-    If $g = r^k$ for some $1 \leq k < n$, then $\phi(g)_{11} = \cos(k\theta) = \cos(\frac{2\pi k}{n}) \neq 1$, so $\phi(g) \neq I_2$.
+    If $g = r^k$ for some $1 \leq k < n$, then $\phi(g)_{11} = \cos(k\theta) = \cos(fr{2\pi k}{n}) \neq 1$, so $\phi(g) \neq I_2$.
     If $g = sr^k$ for some $0 \leq k < n$, then $\phi(g) = \phi(s)\phi(r)^k$.
     Since $\det\phi(s) = -1$ and $\det\phi(r)^k = 1$, it follows that $\det\phi(g) = - 1 \neq 1 = \det I_2$.
     Hence, $g = 1$, and $\ker\phi = 1$, so $\phi$ is injective.
 \end{solenum}
 
 \begin{sol}{1.6.26}
-    Matrix multiplication shows that the relations described in \exref{1.5.3} are satisfied, so that $\phi$ extends to a homomorphism from $Q_8$ to $\gl_2(\cbb)$.
+    Matrix multiplication shows that the relations described in \exref{1.5.3} are satisfied, so that $\phi$ extends to a homomorphism from $Q_8$ to $\gl_2(\CC)$.
 	By \exref{1.6.14}, it suffices to show that $\ker\phi = 1$.
     By \exref{1.5.1}, every element of $Q_8 - \set{\pm 1}$ squares to $-1$, so a nontrivial kernel must contain $-1$.
     However, $\phi(-1) = -I_2 \neq I_2$, so $-1 \notin \ker\phi$.

@@ -131,8 +131,8 @@
 	Thus, the number of subgroups of order $p$ in $A$ equals the number of subgroups of order $p$ in $A_p$.
 
     Note that $A_p$ is an elementary abelian $p$-group, so it is isomorphic to $E_{p^n}$ for some $n$.
-	By \exref{5.1.11}, the number of subgroups of order $p$ in $E_{p^n}$ is $\frac{p^n - 1}{p - 1}$.
-	To see that the number of subgroups of index $p$ in $E_{p^n}$ is also $\frac{p^n - 1}{p - 1}$, we note that there are $p^n - 1$ surjective homomorphisms from $E_{p^n}$ to $E_p$, and each subgroup of index $p$ is the kernel of exactly $p - 1$ such homomorphisms, so there are $\frac{p^n - 1}{p - 1}$ subgroups of index $p$ in $E_{p^n}$.
+	By \exref{5.1.11}, the number of subgroups of order $p$ in $E_{p^n}$ is $fr{p^n - 1}{p - 1}$.
+	To see that the number of subgroups of index $p$ in $E_{p^n}$ is also $fr{p^n - 1}{p - 1}$, we note that there are $p^n - 1$ surjective homomorphisms from $E_{p^n}$ to $E_p$, and each subgroup of index $p$ is the kernel of exactly $p - 1$ such homomorphisms, so there are $fr{p^n - 1}{p - 1}$ subgroups of index $p$ in $E_{p^n}$.
 \end{solenum}
 
 \begin{sol}{5.2.9}
@@ -156,8 +156,8 @@
 \end{sol}
 
 \begin{sol}{5.2.10}
-    It is easy to see that $kA = k\zbb \times \cdots \times k\zbb$.
-	Since $\zbb$ is abelian, $k\zbb \nsub \zbb$.
+    It is easy to see that $kA = k\ZZ \times \cdots \times k\ZZ$.
+	Since $\ZZ$ is abelian, $k\ZZ \nsub \ZZ$.
 	By \exref{5.1.14}, we have $A/kA \cong \intmod[k] \times \cdots \times \intmod[k].$
 \end{sol}
 
@@ -217,11 +217,11 @@
 \end{sol}
 
 \begin{solenum}!{5.2.14}
-    \item Multiplication in $\cbb$ is already associative and commutative, so pointwise multiplication of functions is also associative and commutative.
-	The map $\ep \colon G \to \cbb$ given by $\ep(g) = 1$ for all $g \in G$ is a homomorphism, since $\ep(gh) = 1 = 1 \cdot 1 = \ep(g)\ep(h)$ for all $g, h \in G$, and 1 is a root of unity.
+    \item Multiplication in $\CC$ is already associative and commutative, so pointwise multiplication of functions is also associative and commutative.
+	The map $\ep \colon G \to \CC$ given by $\ep(g) = 1$ for all $g \in G$ is a homomorphism, since $\ep(gh) = 1 = 1 \cdot 1 = \ep(g)\ep(h)$ for all $g, h \in G$, and 1 is a root of unity.
 	Moreover, for any $\chi \in \wh G$, then $(\chi\ep)(g) = \chi(g)\ep(g) = \chi(g) \cdot 1 = \chi(g)$ for all $g \in G$.
 	Thus, $\ep$ is the identity element of $\wh{G}$.
-	Finally, if $\chi \in \wh{G}$, then the map $\chi\inv \colon G \to \cbb$ given by $\chi\inv(g) = \chi(g)\inv$ is a homomorphism, since $\chi\inv(gh) = \chi(gh)\inv = (\chi(g)\chi(h))\inv = \chi(g)\inv\chi(h)\inv = \chi\inv(g)\chi\inv(h)$ for all $g, h \in G$, and $\chi(g)\inv$ is a root of unity since $\chi(g)$ is a root of unity.
+	Finally, if $\chi \in \wh{G}$, then the map $\chi\inv \colon G \to \CC$ given by $\chi\inv(g) = \chi(g)\inv$ is a homomorphism, since $\chi\inv(gh) = \chi(gh)\inv = (\chi(g)\chi(h))\inv = \chi(g)\inv\chi(h)\inv = \chi\inv(g)\chi\inv(h)$ for all $g, h \in G$, and $\chi(g)\inv$ is a root of unity since $\chi(g)$ is a root of unity.
 	Moreover, $\chi\chi\inv = \ep$, so $\chi\inv$ is the inverse of $\chi$ in $\wh{G}$.
     \item To see that $\chi_i$ has order $n_i$ in $\wh G$, let $g = x_1^{s_1} \cdots x_r^{s_r} \in G$.
 	Then
@@ -301,10 +301,10 @@
     Let $A$ be a finitely generated abelian group.
 	By Theorem 5.5, we can write $A$ as a direct product of cyclic groups:
     \[
-    	A \cong \zbb^r \times Z_{n_1} \times Z_{n_2} \times \cdots \times Z_{n_t},
+    	A \cong \ZZ^r \times Z_{n_1} \times Z_{n_2} \times \cdots \times Z_{n_t},
     \]
     where $n_i > 1$ for all $i$ and $r \geq 0$.
-	For $r > 0$, observe that $\zbb$ is not divisible, since there is no $x \in \zbb$ such that $2x = 1$.
+	For $r > 0$, observe that $\ZZ$ is not divisible, since there is no $x \in \ZZ$ such that $2x = 1$.
 	For $r = 0$, observe that $A$ is a finite abelian group.
 	By \exref{2.4.19}, finite abelian groups are not divisible.
 	Thus, no finitely generated abelian group is divisible.

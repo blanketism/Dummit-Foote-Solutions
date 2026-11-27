@@ -215,16 +215,16 @@
     For a given sequence $a_1, \ldots, a_m$, a cycle $\cyc{a_1 \ldots a_m}$ has $m$ equivalent representations, corresponding to the $m$ choices for the starting element of the cycle, which then determines the order of the remaining elements.
     Therefore, the number of distinct $m$-cycles is 
     \[
-        \frac{n(n - 1)(n - 2)\cdots(n - m + 1)}{m}. \qedhere
+        fr{n(n - 1)(n - 2)\cdots(n - m + 1)}{m}. \qedhere
     \]
 \end{sol}
 
 \begin{sol}{1.3.17}
-    By \exref{1.3.16}, the first $2$-cycle has $\frac{n(n - 1)}{2}$ choices, and the second $2$-cycle has $\frac{(n - 2)(n - 3)}{2}$ choices.
+    By \exref{1.3.16}, the first $2$-cycle has $fr{n(n - 1)}{2}$ choices, and the second $2$-cycle has $fr{(n - 2)(n - 3)}{2}$ choices.
     Since these $2$-cycles are disjoint, there are 2 representations for the same permutation corresponding to the order in which we choose the two $2$-cycles, and the permutation determines the cycles up to this order.
     Therefore, the number of permutations which are the product of two disjoint $2$-cycles is
     \[
-        \frac{\frac{n(n - 1)}{2} \cdot \frac{(n - 2)(n - 3)}{2}}{2} = \frac{n(n - 1)(n - 2)(n - 3)}{8}. \qedhere
+        fr{fr{n(n - 1)}{2} \cdot fr{(n - 2)(n - 3)}{2}}{2} = fr{n(n - 1)(n - 2)(n - 3)}{8}. \qedhere
     \]
 \end{sol}
 
