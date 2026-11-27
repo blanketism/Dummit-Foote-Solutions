@@ -15,7 +15,10 @@
     Conversely, let $z = (z_1, z_2, \ldots, z_n) \in Z(G_1) \times Z(G_2) \times \cdots \times Z(G_n)$.
 	Then for any $g = (g_1, g_2, \ldots, g_n) \in G$, we have
     \[
-    	zg = (z_1g_1, z_2g_2, \ldots, z_ng_n) = (g_1z_1, g_2z_2, \ldots, g_nz_n) = gz
+        zg
+        = (z_1g_1, z_2g_2, \ldots, z_ng_n)
+        = (g_1z_1, g_2z_2, \ldots, g_nz_n)
+        = gz
     \]
     Thus, $z \in Z(G)$, and we have shown that $Z(G_1) \times Z(G_2) \times \cdots \times Z(G_n) \subseteq Z(G)$.
 
@@ -61,7 +64,10 @@
 	Since $I$ and $K$ are disjoint, we have $J \cup L = \set{1, 2, \ldots, n}$, so every coordinate of $x$ and $y$ is the identity in at least one of them.
 	Thus, when we compute the product $xy$, we have
     \[
-    	xy = (x_1y_1, x_2y_2, \ldots, x_ny_n) = (y_1x_1, y_2x_2, \ldots, y_nx_n) = yx
+        xy
+        = (x_1y_1, x_2y_2, \ldots, x_ny_n)
+        = (y_1x_1, y_2x_2, \ldots, y_nx_n)
+        = yx
     \]
     as desired.
 \end{sol}
@@ -89,7 +95,9 @@
 	Then $H$ is a subgroup of $Q_8 \times Z_4$ that is isomorphic to $\gen{i}$.
 	However,
     \[
-    	(j, 0)(i, 1)(j, 0)\inv = (ji(-j), 0 + 1 + 0) = (-i, 1)
+        (j, 0)(i, 1)(j, 0)\inv
+        = (ji(-j), 0 + 1 + 0)
+        = (-i, 1)
     \]
     is not in $H$, so $H$ is not normal in $Q_8 \times Z_4$.
 \end{sol}
@@ -100,7 +108,9 @@
 	Note that $(a\inv, b) \in H$, since every $b \in E_{2^n}$ is its own inverse.
 	Then
     \[
-    	(x, y)(a, b)(x, y)\inv = (xax\inv, yby\inv) = (xax\inv, b),
+        (x, y)(a, b)(x, y)\inv
+        = (xax\inv, yby\inv)
+        = (xax\inv, b),
     \]
     where we used the fact that $E_{2^n}$ is abelian.
 	Since every subgroup of $Q_8$ is normal, we have $xax\inv \in \gen a$.
@@ -127,11 +137,15 @@
     Then $\phi_{\pi\inv}$ is a homomorphism by the same argument as above.
 	Moreover, $\phi_{\pi\inv}$ is the inverse of $\phi_\pi$, since
     \[
-    	\phi_\pi(\phi_{\pi\inv}(k_1, k_2, \ldots, k_n)) = \phi_\pi(k_{\pi(1)}, k_{\pi(2)}, \ldots, k_{\pi(n)}) = (k_1, k_2, \ldots, k_n)
+        \phi_\pi(\phi_{\pi\inv}(k_1, k_2, \ldots, k_n))
+        = \phi_\pi(k_{\pi(1)}, k_{\pi(2)}, \ldots, k_{\pi(n)})
+        = (k_1, k_2, \ldots, k_n)
     \]
     and
     \[
-    	\phi_{\pi\inv}(\phi_\pi(g_1, g_2, \ldots, g_n)) = \phi_{\pi\inv}(g_{\pi\inv(1)}, g_{\pi\inv(2)}, \ldots, g_{\pi\inv(n)}) = (g_1, g_2, \ldots, g_n).
+        \phi_{\pi\inv}(\phi_\pi(g_1, g_2, \ldots, g_n))
+        = \phi_{\pi\inv}(g_{\pi\inv(1)}, g_{\pi\inv(2)}, \ldots, g_{\pi\inv(n)})
+        = (g_1, g_2, \ldots, g_n).
     \]
     Therefore, $\phi_\pi$ is an isomorphism.
 \end{sol}
@@ -200,12 +214,18 @@
     We claim that the element $\mb z = \mb j \mb y\inv$ has order 2 and conjugates $\mb i$ to $\mb i\inv$.
     Note that $\abs{\mb z} \neq 1$, for otherwise $\mb j = \mb y$. This would imply $\mb j \in \pi_{Z_4}(y) = \gen{\mb y}$, but $\mb j$ does not commute with $\mb i$, so $\mb j \notin \gen{\mb y}$. Then
     \[
-        \mb z^2 = \mb j \mb y\inv \mb j \mb y\inv = \mb j^2 \mb y^{-2} = \mb 1,
+        \mb z^2
+        = \mb j \mb y\inv \mb j \mb y\inv
+        = \mb j^2 \mb y^{-2}
+        = \mb 1,
     \]
     so $\mb z$ has order 2.
     Moreover, we have
     \[
-        \mb z \mb i \mb z\inv = \mb j \mb y\inv \mb i \mb y \mb j\inv = \mb j \mb i \mb j\inv = \mb i\inv.
+        \mb z \mb i \mb z\inv
+        = \mb j \mb y\inv \mb i \mb y \mb j\inv
+        = \mb j \mb i \mb j\inv
+        = \mb i\inv.
     \]
     Then $\mb z$ has the same properties as $\mb s$, so we may define a map $\phi \colon Z_4 \ast D_8 \to Z_4 \ast Q_8$ by
     \[
@@ -217,7 +237,16 @@
     In particular, we have in $Z_4 \ast D_8$ that $\mb r^4 = \mb s^2 = \mb 1$, $\mb x^2 = \mb r^2$, and $\mb s\mb r\mb s = \mb r\inv$.
     Then in $Z_4 \ast Q_8$, we have
     \[
-        \phi(\mb r^4) = \mb i^4 = \mb 1, \quad \phi(\mb s^2) = \mb z^2 = \mb 1, \quad \phi(\mb x^2) = \mb y^2 = \mb i^2 = \phi(\mb r^2), \quad \text{and} \quad \phi(\mb s\mb r\mb s) = \mb z\mb i\mb z = \mb i\inv.
+        \phi(\mb r^4)
+        = \mb i^4
+        = \mb 1, \quad \phi(\mb s^2)
+        = \mb z^2
+        = \mb 1, \quad \phi(\mb x^2)
+        = \mb y^2
+        = \mb i^2
+        = \phi(\mb r^2), \quad \text{and} \quad \phi(\mb s\mb r\mb s)
+        = \mb z\mb i\mb z
+        = \mb i\inv.
     \]
     Additionally, $\mb y$ is central in $Z_4 \ast Q_8$, which follows from the fact that $Z_4$ is central in $Z_4 \ast D_8$ and $\phi$ preserves the relations.
     Thus, $\phi$ is a homomorphism.
@@ -272,7 +301,9 @@
     \item To show that the operation is well defined, let $\prod \alpha_i = \prod a_i$ and $\prod \beta_i = \prod b_i$.
 	Then $\alpha_i = a_i$ and $\beta_i = b_i$ for all $i$, so
     \[
-    	\left(\prod_{i \in I} \alpha_i\right)\left(\prod_{i \in I} \beta_i\right) = \prod_{i \in I} (\alpha_i \star_i \beta_i) = \prod_{i \in I} (a_i \star_i b_i)
+        \left(\prod_{i \in I} \alpha_i\right)\left(\prod_{i \in I} \beta_i\right)
+        = \prod_{i \in I} (\alpha_i \star_i \beta_i)
+        = \prod_{i \in I} (a_i \star_i b_i)
     \]
     as desired.
 	To show associativity, let $\prod a_i$, $\prod b_i$, and $\prod c_i$ be elements of $G$.
@@ -289,22 +320,30 @@
     \item Let $\prod a_i$ be an element of $G$.
 	Then
     \[
-    	\left(\prod_{i \in I} 1_i\right)\left(\prod_{i \in I} a_i\right) = \prod_{i \in I} (1_i \star_i a_i) = \prod_{i \in I} a_i
+        \left(\prod_{i \in I} 1_i\right)\left(\prod_{i \in I} a_i\right)
+        = \prod_{i \in I} (1_i \star_i a_i)
+        = \prod_{i \in I} a_i
     \]
     and
     \[
-    	\left(\prod_{i \in I} a_i\right)\left(\prod_{i \in I} 1_i\right) = \prod_{i \in I} (a_i \star_i 1_i) = \prod_{i \in I} a_i.
+        \left(\prod_{i \in I} a_i\right)\left(\prod_{i \in I} 1_i\right)
+        = \prod_{i \in I} (a_i \star_i 1_i)
+        = \prod_{i \in I} a_i.
     \]
     Thus, $\prod 1_i$ is the identity element of $G$.
 
     \item Let $\prod a_i$ be an element of $G$.
 	Then
     \[
-    	\left(\prod_{i \in I} a_i\right)\left(\prod_{i \in I} a_i\inv\right) = \prod_{i \in I} (a_i \star_i a_i\inv) = \prod_{i \in I} 1_i
+        \left(\prod_{i \in I} a_i\right)\left(\prod_{i \in I} a_i\inv\right)
+        = \prod_{i \in I} (a_i \star_i a_i\inv)
+        = \prod_{i \in I} 1_i
     \]
     and
     \[
-    	\left(\prod_{i \in I} a_i\inv\right)\left(\prod_{i \in I} a_i\right) = \prod_{i \in I} (a_i\inv \star_i a_i) = \prod_{i \in I} 1_i.
+        \left(\prod_{i \in I} a_i\inv\right)\left(\prod_{i \in I} a_i\right)
+        = \prod_{i \in I} (a_i\inv \star_i a_i)
+        = \prod_{i \in I} 1_i.
     \]
     Thus, $\prod a_i\inv$ is the inverse of $\prod a_i$.
 	We conclude that $G$ is a group with inverse and identity as described above.
@@ -363,7 +402,10 @@
         \item Let $x = \prod_{j \neq i} 1_j x_i$ and $y = \prod_{j \neq k} 1_j y_k$ for some $i \neq k$.
 	Then
         \[
-        	xy = \prod_{j \neq i, k} 1_j x_i y_k = \prod_{j \neq i, k} 1_j y_k x_i = yx
+            xy
+            = \prod_{j \neq i, k} 1_j x_i y_k
+            = \prod_{j \neq i, k} 1_j y_k x_i
+            = yx
         \]
         as desired.
     \end{enumerate}

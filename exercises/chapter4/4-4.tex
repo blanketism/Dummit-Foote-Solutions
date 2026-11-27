@@ -3,7 +3,12 @@
 \begin{sol}!{4.4.1}
 	For any $x \in G$, then
 	\[
-		(\sigma\phi_g\sigma\inv)(x) = \sigma(\phi_g(\sigma\inv(x))) = \sigma(g\sigma\inv(x)g\inv) = \sigma(g)\sigma(\sigma\inv(x))\sigma(g)\inv = \sigma(g)x\sigma(g)\inv = \phi_{\sigma(g)}(x).
+	    (\sigma\phi_g\sigma\inv)(x)
+	    = \sigma(\phi_g(\sigma\inv(x)))
+	    = \sigma(g\sigma\inv(x)g\inv)
+	    = \sigma(g)\sigma(\sigma\inv(x))\sigma(g)\inv
+	    = \sigma(g)x\sigma(g)\inv
+	    = \phi_{\sigma(g)}(x).
 	\]
 	Then $\sigma\phi_g\sigma\inv = \phi_{\sigma(g)}$.
 	Therefore, for any $\phi_g \in \inn(G)$ and any $\sigma \in \aut(G)$, we have $\sigma\phi_g\sigma\inv \in \inn(G)$, so that $\inn(G) \trianglelefteq \aut(G)$.
@@ -104,7 +109,12 @@
 	Then there exists some $a_0 \in A$ such that $h = ga_0$.
 	Then for any $a \in A$, we have
 	\[
-		\bar g \cdot a = gag\inv = ga a_0a_0\inv g\inv = ga_0a(ga_0)\inv = hah\inv = \bar h \cdot a
+	    \bar g \cdot a
+	    = gag\inv
+	    = ga a_0a_0\inv g\inv
+	    = ga_0a(ga_0)\inv
+	    = hah\inv
+	    = \bar h \cdot a
 	\]
 	since $A$ is abelian.
 	Therefore, the action is well defined.
@@ -127,12 +137,18 @@
 	Recall that $\ker\phi = C_{S_p}(P)$ by Proposition 4.13.
 	Therefore, by the First Isomorphism Theorem, we have
 	\[
-		N_{S_p}(P)/C_{S_p}(P) \cong \im\phi \leq \aut(P).
+	    N_{S_p}(P)/C_{S_p}(P)
+	    \cong \im\phi
+	    \leq \aut(P).
 	\]
 	Since $P$ is cyclic, the only permutations that centralize $P$ are the elements of $P$ itself, so that $C_{S_p}(P) = P$.
 	Therefore,
 	\[
-		\abs{N_{S_p}(P)/C_{S_p}(P)} = fr{\abs{N_{S_p}(P)}}{\abs{C_{S_p}(P)}} = fr{p(p - 1)}{p} = p - 1 = \abs{\aut(P)}.
+	    \abs{N_{S_p}(P)/C_{S_p}(P)}
+	    = fr{\abs{N_{S_p}(P)}}{\abs{C_{S_p}(P)}}
+	    = fr{p(p - 1)}{p}
+	    = p - 1
+	    = \abs{\aut(P)}.
 	\]
 	Hence, $\im\phi = \aut(P)$ so that $N_{S_p}(P)/C_{S_p}(P) \cong \aut(P)$.
 \end{sol}
@@ -150,7 +166,9 @@
 	Recall that $\ker\phi = C_G(H)$ by Proposition 4.13.
 	Therefore, by the First Isomorphism Theorem, we have
 	\[
-		G/C_G(H) \cong \im\phi \leq \aut(H).
+	    G/C_G(H)
+	    \cong \im\phi
+	    \leq \aut(H).
 	\]
 	Hence, $\abs{G/C_G(H)}$ divides $\abs{\aut(H)} = 16$.
 	However, $\abs{G} = 3825$ is relatively prime to 16, so that $\abs{G/C_G(H)} = 1$.
@@ -189,14 +207,18 @@
 	If $a \equiv b \pmod m$ and $a \equiv b \pmod n$, then $a \equiv b \pmod{mn}$.
 	Indeed, we have that
 	\[
-		a - b = xm \quad \text{and} \quad a - b = yn
+	    a - b
+	    = xm \quad \text{and} \quad a - b
+	    = yn
 	\]
 	for some $x, y \in \ZZ$.
 	Therefore, $xm = yn$, so that $m \mid yn$.
 	Since $(m, n) = 1$, $m \mid y$.
 	Letting $y = km$ for some $k \in \ZZ$, we have
 	\[
-		a - b = yn = kmn,
+	    a - b
+	    = yn
+	    = kmn,
 	\]
 	so that $a \equiv b \pmod{mn}$.
 
@@ -208,7 +230,10 @@
 	Since $(x, 8) = 1$, let $x = 2k + 1$ for some $k \in \ZZ$.
 	Then
 	\[
-		x^2 = (2k + 1)^2 = 4k^2 + 4k + 1 = 4k(k + 1) + 1.
+	    x^2
+	    = (2k + 1)^2
+	    = 4k^2 + 4k + 1
+	    = 4k(k + 1) + 1.
 	\]
 	Since one of $k$ or $k + 1$ is even, $4k(k + 1)$ is divisible by 8, so that $x^2 \equiv 1 \pmod 8$.
 	By the lemma above, we have $x^2 \equiv 1 \pmod 24$.
@@ -260,7 +285,9 @@
 	For any $y \in \KKK$, there exists some $g \in G$ such that $y = gxg\inv$.
 	Then
 	\[
-		\sigma(y) = \sigma(gxg\inv) = \sigma(g)\sigma(x)\sigma(g)\inv \in \KKK'.
+	    \sigma(y)
+	    = \sigma(gxg\inv)
+	    = \sigma(g)\sigma(x)\sigma(g)\inv \in \KKK'.
 	\]
 	Therefore, $\sigma(\KKK) \subseteq \KKK'$.
 
@@ -269,14 +296,20 @@
 	Since $\sigma$ is an automorphism, there exists some $g \in G$ such that $\sigma(g) = h$.
 	Then
 	\[
-		z = h\sigma(x)h\inv = \sigma(g)\sigma(x)\sigma(g)\inv = \sigma(gxg\inv) \in \sigma(\KKK).
+	    z
+	    = h\sigma(x)h\inv
+	    = \sigma(g)\sigma(x)\sigma(g)\inv
+	    = \sigma(gxg\inv) \in \sigma(\KKK).
 	\]
 	Therefore, $\KKK' \subseteq \sigma(\KKK)$.
 	Hence, $\sigma(\KKK) = \KKK'$, so that $\aut(G)$ permutes the conjugacy classes of $G$.
 
 	\item By \exref{4.3.33}, the formulas for each conjugacy class is given by
 	\[
-		\abs{\KKK} = \binom n2 = fr{n(n - 1)}{2}, \quad \text{and} \quad \abs{\KKK'} = fr{n!}{2^k k! (n - 2k)!}
+	    \abs{\KKK}
+	    = \binom n2
+	    = fr{n(n - 1)}{2}, \quad \text{and} \quad \abs{\KKK'}
+	    = fr{n!}{2^k k! (n - 2k)!}
 	\]
 	for some $k \geq 2$.
 	Assume, by way of contradiction, that $\abs{\KKK} = \abs{\KKK'}$.
@@ -293,12 +326,16 @@
 	By (b), we know that $\sigma$ sends transpositions to transpositions.
 	In particular,
 	\[
-		\sigma(\cyc{1 2}) = \cyc{a b_2}, \quad \sigma(\cyc{1 3}) = \cyc{c d_3}
+	    \sigma(\cyc{1 2})
+	    = \cyc{a b_2}, \quad \sigma(\cyc{1 3})
+	    = \cyc{c d_3}
 	\]
 	for distinct integers.
 	Note that if $\set{a, b_2} \cap \set{c, d_3} = \varnothing$, then
 	\[
-		\sigma(\cyc{1 2}\cyc{1 3}) = \sigma(\cyc{1 2})\sigma(\cyc{1 3}) = \cyc{a b_2}\cyc{c d_3}
+	    \sigma(\cyc{1 2}\cyc{1 3})
+	    = \sigma(\cyc{1 2})\sigma(\cyc{1 3})
+	    = \cyc{a b_2}\cyc{c d_3}
 	\]
 	is a product of two disjoint transpositions.
 	However, $\cyc{1 2}\cyc{1 3} = \cyc{1 3 2}$ is a 3-cycle, so this is impossible.
@@ -322,17 +359,27 @@
 	\item This is similar to (b) in the previous exercise.
 	By \exref{4.3.33}, the formulas for each conjugacy class is given by
 	\[
-		\abs{\KKK} = \binom 62 = 15, \quad \text{and} \quad \abs{\KKK'} = fr{6!}{2^k k! (6 - 2k)!}
+	    \abs{\KKK}
+	    = \binom 62
+	    = 15, \quad \text{and} \quad \abs{\KKK'}
+	    = fr{6!}{2^k k! (6 - 2k)!}
 	\]
 	for some $k \geq 2$.
 	Since we are working in $S_6$, we only need to check $k = 2$ and $k = 3$.
 	For $k = 2$, we have
 	\[
-		\abs{\KKK'} = fr{6!}{2^2 \cdot 2! \cdot 2!} = 45 \neq 15 = \abs{\KKK}.
+	    \abs{\KKK'}
+	    = fr{6!}{2^2 \cdot 2! \cdot 2!}
+	    = 45
+	    \neq 15
+	    = \abs{\KKK}.
 	\]
 	For $k = 3$, we have
 	\[
-		\abs{\KKK'} = fr{6!}{2^3 \cdot 3! \cdot 0!} = 15 = \abs{\KKK}.
+	    \abs{\KKK'}
+	    = fr{6!}{2^3 \cdot 3! \cdot 0!}
+	    = 15
+	    = \abs{\KKK}.
 	\]
 	Therefore, $\abs{\KKK} \neq \abs{\KKK'}$ unless $\KKK'$ is the conjugacy class of products of three disjoint transpositions.
 	Hence, by (a) in the previous exercise, $\aut(S_6)$ has a subgroup of index at most 2 which sends transpositions to transpositions.
@@ -374,7 +421,9 @@
 
 		\item Observe that
 		\[
-			\gen{\tau\sigma^2, \sigma^4} = \set{1, \sigma^4, \tau\sigma^2, \tau\sigma^6} \quad \text{and} \quad \gen{\tau, \sigma^4} = \set{1, \sigma^4, \tau, \tau\sigma^4}.
+		    \gen{\tau\sigma^2, \sigma^4}
+		    = \set{1, \sigma^4, \tau\sigma^2, \tau\sigma^6} \quad \text{and} \quad \gen{\tau, \sigma^4}
+		    = \set{1, \sigma^4, \tau, \tau\sigma^4}.
 		\]
 		The join of these two subgroups is the subgroup $\gen{\sigma^2, \tau}$, which has order 8.
 	Since $\tau^2 = (\sigma^2)^4 = 1$, and $\sigma^2\tau = \tau\sigma^6$, the mapping $\phi \colon D_8 \to \gen{\sigma^2, \tau}$ defined by $\phi(r) = \sigma^2$ and $\phi(s) = \tau$ is an isomorphism.

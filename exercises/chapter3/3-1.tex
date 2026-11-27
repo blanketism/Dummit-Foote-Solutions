@@ -25,7 +25,11 @@
     Let $w \in Z$, and define $v = u\inv w$.
 	Then
     \[
-    	\phi(v) = \phi(u\inv w) = \phi(u)\inv \phi(w) = a\inv (ab) = b
+        \phi(v)
+        = \phi(u\inv w)
+        = \phi(u)\inv \phi(w)
+        = a\inv (ab)
+        = b
     \]
     so that $v \in Y$ and $uv = w$.
 \end{sol}
@@ -35,7 +39,10 @@
     Let $aB, a'B \in A/B$.
     Then
     \[
-        (aB)(a'B) = (aa')B = (a'a)B = (a'B)(aB),
+        (aB)(a'B)
+        = (aa')B
+        = (a'a)B
+        = (a'B)(aB),
     \]
     so that $A/B$ is abelian.
     
@@ -44,7 +51,12 @@
     Direct computation gives $G/N = \set{\bar 1, \bar r, \bar s, \bar{rs}}$.
     We have
     \[
-        (\bar s)(\bar r) = \bar{sr} = \bar{r^3s} = \bar{rsr^2} = \bar{rs} = (\bar r)(\bar s),
+        (\bar s)(\bar r)
+        = \bar{sr}
+        = \bar{r^3s}
+        = \bar{rsr^2}
+        = \bar{rs}
+        = (\bar r)(\bar s),
     \]
     so $G/N$ is abelian.
 \end{sol}
@@ -55,12 +67,19 @@
     Suppose the statement holds for $\alpha \geq 0$.
     Then
     \[
-        (gN)^{\alpha + 1} = (gN)^{\alpha}(gN) = (g^{\alpha}N)(gN) = g^{\alpha + 1}N.
+        (gN)^{\alpha + 1}
+        = (gN)^{\alpha}(gN)
+        = (g^{\alpha}N)(gN)
+        = g^{\alpha + 1}N.
     \]
     Hence, the statement holds for all $\alpha \in \zp \cup \set 0$.
     For $\alpha < 0$, we have
     \[
-        (gN)^{\alpha} = ((gN)\inv)^{-\alpha} = (g\inv N)^{-\alpha} = (g\inv)^{-\alpha}N = g^{\alpha}N,
+        (gN)^{\alpha}
+        = ((gN)\inv)^{-\alpha}
+        = (g\inv N)^{-\alpha}
+        = (g\inv)^{-\alpha}N
+        = g^{\alpha}N,
     \]
     where the second equality uses Proposition 3.5, and the third equality uses $g\inv$ in place of $g$ with $-\alpha > 0$.
 \end{sol}
@@ -81,7 +100,10 @@
 	Let $x, y \in \RR\unt$.
 	Then
     \[
-    	\phi(xy) = fr{xy}{\abs{xy}} = fr{x}{\abs x} \cdot fr{y}{\abs y} = \phi(x)\phi(y). \qedhere
+        \phi(xy)
+        = fr{xy}{\abs{xy}}
+        = fr{x}{\abs x} \cdot fr{y}{\abs y}
+        = \phi(x)\phi(y). \qedhere
     \]
 \end{sol}
 
@@ -89,7 +111,10 @@
     Let $(x_1, y_1), (x_2, y_2) \in \RR^2$.
 	Then
     \[
-    	\pi((x_1, y_1) + (x_2, y_2)) = (x_1 + x_2) + (y_1 + y_2) = (x_1 + y_1) + (x_2 + y_2) = \pi((x_1, y_1)) + \pi((x_2, y_2)),
+        \pi((x_1, y_1) + (x_2, y_2))
+        = (x_1 + x_2) + (y_1 + y_2)
+        = (x_1 + y_1) + (x_2 + y_2)
+        = \pi((x_1, y_1)) + \pi((x_2, y_2)),
     \]
     and hence $\pi$ is a homomorphism.
 	Moreover, $\pi$ is surjective since $\pi((a, 0)) = a$ for all $a \in \RR$.
@@ -100,7 +125,10 @@
     Let $x, y \in \RR\unt$.
 	Then
     \[
-    	\phi(xy) = \abs{xy} = \abs x \abs y = \phi(x)\phi(y)
+        \phi(xy)
+        = \abs{xy}
+        = \abs x \abs y
+        = \phi(x)\phi(y)
     \]
     so that $\phi$ is a homomorphism.
 	Note that $\abs x > 0$ for any $x \in \RR\unt$, and conversely, $\phi(a) = \abs a = a$ for all $a \in \RR^+$, and therefore $\im(\phi) = \RR^+$.
@@ -273,9 +301,10 @@
     Note that $-1 = e^{2\pi i/2}$, $i = e^{2\pi i/4}$, and $e^{4\pi i/3} = e^{2\pi i(2/3)}$.
     Because $e^{2 \pi ir} = e^{2\pi is}$ if and only if $r - s \in \ZZ$, the fibers of $\phi$ over these points
     \[
-        \phi\inv(-1) = fr 12 + \ZZ, \quad
-        \phi\inv(i) = fr 14 + \ZZ, \quad
-        \phi\inv(e^{4\pi i/3}) = fr 23 + \ZZ. \qedhere
+        \phi\inv(-1)
+        = fr 12 + \ZZ, \quad \phi\inv(i)
+        = fr 14 + \ZZ, \quad \phi\inv(e^{4\pi i/3})
+        = fr 23 + \ZZ. \qedhere
     \]
 \end{sol}
 
@@ -297,9 +326,10 @@
     Moreover, $e^{4\pi ir} = e^{4\pi is}$ if and only if $r - s \in fr12\ZZ$.
     Therefore, the fibers of $\phi$ over these points are
     \[
-        \phi\inv(-1) = fr 14 + fr12\ZZ, \quad
-        \phi\inv(i) = fr 18 + fr12\ZZ, \quad
-        \phi\inv(e^{4\pi i/3}) = fr 13 + fr12\ZZ. \qedhere
+        \phi\inv(-1)
+        = fr 14 + fr12\ZZ, \quad \phi\inv(i)
+        = fr 18 + fr12\ZZ, \quad \phi\inv(e^{4\pi i/3})
+        = fr 13 + fr12\ZZ. \qedhere
     \]
 \end{sol}
 
@@ -325,17 +355,21 @@
     For any $x \in \QQ$ with $x = m/n$ for $m \in \ZZ$ and $n \in \zp$, we have $(e^{2\pi i x})^n = e^{2\pi i m} = 1$, so $e^{2\pi i x} \in H$.
     For any $x + \ZZ, y + \ZZ \in \QQ/\ZZ$,
     \[
-        x + \ZZ = y + \ZZ
-        \iff x - y \in \ZZ
-        \iff e^{2\pi i (x - y)} = 1
-        \iff e^{2\pi i x} = e^{2\pi i y},
+        x + \ZZ
+        = y + \ZZ \iff x - y \in \ZZ \iff e^{2\pi i (x - y)}
+        = 1 \iff e^{2\pi i x}
+        = e^{2\pi i y},
     \]
     so $\phi$ is well defined and injective.
     Additionally, for any $z \in H$, we have $z = e^{2\pi i m/n}$ for some $m \in \ZZ$ and $n \in \zp$.
     Then $\phi(m/n + \ZZ) = e^{2\pi i m/n} = z$, so $\phi$ is surjective.
     Finally, for any $x + \ZZ, y + \ZZ \in \QQ/\ZZ$, we have
     \[
-    	\phi((x + \ZZ) + (y + \ZZ)) = \phi((x + y) + \ZZ) = e^{2\pi i (x + y)} = e^{2\pi i x} e^{2\pi i y} = \phi(x + \ZZ) \phi(y + \ZZ),
+        \phi((x + \ZZ) + (y + \ZZ))
+        = \phi((x + y) + \ZZ)
+        = e^{2\pi i (x + y)}
+        = e^{2\pi i x} e^{2\pi i y}
+        = \phi(x + \ZZ) \phi(y + \ZZ),
     \]
     so $\phi$ is a homomorphism.
     Therefore, $\QQ/\ZZ \cong H$.
@@ -360,7 +394,9 @@
     Write $\bar S = \set{\bar s \mid s \in S}$.
     Then for any $\bar g \in \bar G$, we have
     \[
-        \bar g = \bar{s_1^{\alpha_1} \cdots s_k^{\alpha_k}} = \bar s_1^{\alpha_1} \cdots \bar s_k^{\alpha_k},
+        \bar g
+        = \bar{s_1^{\alpha_1} \cdots s_k^{\alpha_k}}
+        = \bar s_1^{\alpha_1} \cdots \bar s_k^{\alpha_k},
     \]
     so $\bar g \in \gen{\bar S}$, and thus $\bar G \subseteq \gen{\bar S}$.
     Since $\bar s \in \bar G$ for any $s \in S$, we also have $\gen{\bar S} \subseteq \bar G$.
@@ -421,10 +457,11 @@
 	However, neither $\bar r$ nor $\bar r^3$ commutes with any of $\bar s$, $\bar s \bar r$, $\bar s \bar r^2$, or $\bar s \bar r^3$, so $Z(\bar G) = \set{\bar 1, \bar r^2}$.
 	Put $\wt G = \bar G/Z(\bar G)$, so
     \[
-        \tilde 1 = \set{\bar 1, \bar r^2}, \quad
-        \tilde s = \set{\bar s, \bar s \bar r^2}, \quad
-        \tilde r = \set{\bar r, \bar r^3}, \quad
-        \tilde s \tilde r = \set{\bar s \bar r, \bar s \bar r^3}.
+        \tilde 1
+        = \set{\bar 1, \bar r^2}, \quad \tilde s
+        = \set{\bar s, \bar s \bar r^2}, \quad \tilde r
+        = \set{\bar r, \bar r^3}, \quad \tilde s \tilde r
+        = \set{\bar s \bar r, \bar s \bar r^3}.
     \]
     One can see that each nonidentity element of $\wt G$ has order 2 and $\abs{\wt G} = 4$, so $\wt G \cong V_4$ by \exref{1.1.36}.
 \end{solenum}
@@ -576,7 +613,9 @@
     where $gn_jg\inv \in N_{i_j}$ for each $1 \leq j \leq k$ because $N_{i_j} \nsub G$.
 	Then
     \[
-    	gng\inv = g(n_1n_2 \ldots n_k)g\inv = (gn_1g\inv)(gn_2g\inv) \cdots (gn_kg\inv).
+        gng\inv
+        = g(n_1n_2 \ldots n_k)g\inv
+        = (gn_1g\inv)(gn_2g\inv) \cdots (gn_kg\inv).
     \]
     Because $gng\inv$ is written as a product of elements where each one belongs to some $N_i$, it follows that it is in the join $N$, hence $gNg\inv \subseteq N$.
 	Then $N \nsub G$ by Theorem 3.6(5).
@@ -634,7 +673,11 @@
 
     \item For any $g \in G$,
     \[
-    	(ga\inv g\inv)(gag\inv) = ga\inv (g\inv g) ag\inv = g(a\inv a)g\inv = gg\inv = 1,
+        (ga\inv g\inv)(gag\inv)
+        = ga\inv (g\inv g) ag\inv
+        = g(a\inv a)g\inv
+        = gg\inv
+        = 1,
     \]
     so $(gag\inv)\inv = ga\inv g\inv$.
 
@@ -748,10 +791,10 @@
     Now define the mapping $\phi \colon \gl_n(F)/\SL_n(F) \to F\unt$ by $\phi(\bar X) = \det(X)$.
     For any $X, Y \in \gl_n(F)$,
     \[
-        \bar X = \bar Y
-        \iff Y\inv X \in \SL_n(F)
-        \iff \det(Y\inv X) = 1
-        \iff \det(X) = \det(Y),
+        \bar X
+        = \bar Y \iff Y\inv X \in \SL_n(F) \iff \det(Y\inv X)
+        = 1 \iff \det(X)
+        = \det(Y),
     \]
     so $\phi$ is well defined and injective.
     For any $a \in F\unt$, we have $\det(\diag(a, 1, \dots, 1)) = a$, so $\phi$ is surjective.
@@ -773,7 +816,8 @@
     Therefore, there are $z, z' \in Z(G)$ such that $g = x^a z$ and $h = x^b z'$.
     It follows that
     \[
-        gh = (x^a z)(x^b z')
+        gh
+        = (x^a z)(x^b z')
         = x^a x^b zz'
         = x^b x^a z'z
         = (x^b z')(x^a z)
@@ -799,10 +843,10 @@
     Consider the map $\pi' \colon A \times A \to A$ defined by $(a, b) \mapsto ab\inv$.
     Then for any $(a_1, b_1), (a_2, b_2) \in A \times A$, we have
     \[
-        \pi'((a_1, b_1)(a_2, b_2)) 
-        = \pi'((a_1a_2, b_1b_2)) 
-        = a_1a_2(b_1b_2)\inv 
-        = a_1b_1\inv a_2b_2\inv 
+        \pi'((a_1, b_1)(a_2, b_2))
+        = \pi'((a_1a_2, b_1b_2))
+        = a_1a_2(b_1b_2)\inv
+        = a_1b_1\inv a_2b_2\inv
         = \pi'((a_1, b_1))\pi'((a_2, b_2)),
     \]
     where we used the fact that $A$ is abelian.
@@ -824,13 +868,18 @@
     Let $g, x, y \in G$.
     Then
     \[
-        g[x, y]g\inv = g(x\inv y\inv xy)g\inv = (gx\inv g\inv)(gy\inv g\inv)(gxg\inv)(gyg\inv) = [gxg\inv, gyg\inv] \in N.
+        g[x, y]g\inv
+        = g(x\inv y\inv xy)g\inv
+        = (gx\inv g\inv)(gy\inv g\inv)(gxg\inv)(gyg\inv)
+        = [gxg\inv, gyg\inv] \in N.
     \]
     Let $n \in N$, and note that $[x, y]\inv = [y, x]$ for all $x, y \in G$.
     By Proposition 2.9, we may write $n = c_1 \cdots c_m$ for some commutators $c_i$.
     Therefore,
     \[
-        gng\inv = g c_1 \cdots c_m g\inv = (gc_1 g\inv) \cdots (gc_m g\inv) \in N,
+        gng\inv
+        = g c_1 \cdots c_m g\inv
+        = (gc_1 g\inv) \cdots (gc_m g\inv) \in N,
     \]
     so $gNg\inv \subseteq N$, and hence $N \nsub G$ by Theorem 3.6(5).
     By definition, $[x, y] \in N$, so $G/N$ is abelian by \exref{3.1.40}.
@@ -849,7 +898,11 @@
     Finally, if $g \in \wt 1$, then $\wt{g\inv} = \wt{g\inv} \cdot \wt g = \wt{g\inv g} = \wt 1$, so $g\inv \in \wt 1$, and thus $\wt 1 \leq G$.
     Moreover, for any $g \in G$ and $x \in \wt 1$, we have
     \[
-        \wt{gxg\inv} = \wt g \cdot \wt x \cdot \wt{g\inv} = \wt g \cdot \wt 1 \cdot \wt{g\inv} = \wt{gg\inv} = \wt 1,
+        \wt{gxg\inv}
+        = \wt g \cdot \wt x \cdot \wt{g\inv}
+        = \wt g \cdot \wt 1 \cdot \wt{g\inv}
+        = \wt{gg\inv}
+        = \wt 1,
     \]
     so $gxg\inv \in \wt 1$, and hence $\wt 1 \nsub G$.
 
@@ -858,14 +911,22 @@
     \rightset Suppose $x \in \wt g$.
     Then
     \[
-        \wt{g\inv x} = \wt{g\inv} \cdot \wt x = \wt{g\inv} \cdot \wt g = \wt{g\inv g} = \wt 1,
+        \wt{g\inv x}
+        = \wt{g\inv} \cdot \wt x
+        = \wt{g\inv} \cdot \wt g
+        = \wt{g\inv g}
+        = \wt 1,
     \]
     so $g\inv x \in \wt 1$, i.e., $x \in g\wt 1$.
 
     \leftset Conversely, suppose $x \in g\wt 1$, so $x = gh$ for some $h \in \wt 1$.
     Then
     \[
-        \wt x = \wt{gh} = \wt g \cdot \wt h = \wt g \cdot \wt 1 = \wt g,
+        \wt x
+        = \wt{gh}
+        = \wt g \cdot \wt h
+        = \wt g \cdot \wt 1
+        = \wt g,
     \]
     so $x \in \wt g$.
 

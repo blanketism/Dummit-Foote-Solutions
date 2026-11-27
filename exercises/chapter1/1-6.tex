@@ -6,20 +6,29 @@
 	Suppose the result holds for some $n \in \zp$, so $\phi(x^n) = \phi(x)^n$.
     We then have
     \[
-    	\phi(x^{n + 1}) = \phi(x^nx) = \phi(x^n)\phi(x) = \phi(x)^n\phi(x) = \phi(x)^{n + 1}.
+        \phi(x^{n + 1})
+        = \phi(x^nx)
+        = \phi(x^n)\phi(x)
+        = \phi(x)^n\phi(x)
+        = \phi(x)^{n + 1}.
     \]
 
     \item Let $1_G$ and $1_H$ denote the identity elements of $G$ and $H$, respectively.
     We have $\phi(1_G) = \phi(1_G1_G) = \phi(1_G)^2$, so Proposition 1.2 gives $\phi(1_G) = 1_H$.
     Thus, for any $x \in G$, we have
     \[
-        1_H = \phi(xx\inv) = \phi(x)\phi(x\inv),
+        1_H
+        = \phi(xx\inv)
+        = \phi(x)\phi(x\inv),
     \]
     and left multiplying by $\phi(x)\inv$ gives $\phi(x)\inv = \phi(x\inv)$.
     For $n = 0$, we have $\phi(x^0) = \phi(1_G) = 1_H = \phi(x)^0$.
     Then for any $n < 0$, we use part (a) with $-n$ to yield
     \[
-        \phi(x^n) = \phi((x\inv)^{-n}) = \phi(x\inv)^{-n} = \phi(x)^n. \qedhere
+        \phi(x^n)
+        = \phi((x\inv)^{-n})
+        = \phi(x\inv)^{-n}
+        = \phi(x)^n. \qedhere
     \]
 \end{solenum}
 
@@ -27,7 +36,10 @@
     Let $x \in G$ and $k \in \zp$.
     By \exref{1.6.1} and injectivity of $\phi$,
     \[
-        x^k = 1_G \iff \phi(x)^k = \phi(x^k) = 1_H.
+        x^k
+        = 1_G \iff \phi(x)^k
+        = \phi(x^k)
+        = 1_H.
     \]
     Then $x$ and $\phi(x)$ have the same set of positive integers $k$ such that $x^k = 1_G$ and $\phi(x)^k = 1_H$, respectively, and thus $\abs{x} = \abs{\phi(x)}$.
     Consequently, the restriction $\phi|_S$, where $S = \set{g \in G \mid \abs{g} = n}$, is a bijection onto $\set{h \in H \mid \abs{h} = n}$, so the number of elements of order $n$ in $G$ and $H$ is the same.
@@ -44,14 +56,22 @@
     Given $h_1, h_2 \in H$, there exist $g_1, g_2 \in G$ such that $\phi(g_1) = h_1$ and $\phi(g_2) = h_2$.
     Then
     \[
-        h_1h_2 = \phi(g_1)\phi(g_2) = \phi(g_1g_2) = \phi(g_2g_1) = \phi(g_2)\phi(g_1) = h_2h_1,
+        h_1h_2
+        = \phi(g_1)\phi(g_2)
+        = \phi(g_1g_2)
+        = \phi(g_2g_1)
+        = \phi(g_2)\phi(g_1)
+        = h_2h_1,
     \]
     so that $H$ is abelian.
 
     \leftimp Suppose that $H$ is abelian.
     Then for any $g_1, g_2 \in G$, we have
     \[
-        \phi(g_1g_2) = \phi(g_1)\phi(g_2) = \phi(g_2)\phi(g_1) = \phi(g_2g_1),
+        \phi(g_1g_2)
+        = \phi(g_1)\phi(g_2)
+        = \phi(g_2)\phi(g_1)
+        = \phi(g_2g_1),
     \]
     and injectivity of $\phi$ implies $g_1g_2 = g_2g_1$, so $G$ is abelian.
     
@@ -74,7 +94,10 @@
     Fix $n > \abs{r}$.
     By \exref{1.6.1}(a) in additive notation, we have
     \[
-        r = \phi(1) = \phi\left(n \cdot fr{1}{n}\right) = n \phi\left(fr{1}{n}\right),
+        r
+        = \phi(1)
+        = \phi\left(n \cdot fr{1}{n}\right)
+        = n \phi\left(fr{1}{n}\right),
     \]
     and thus $\phi(1/n) = r/n \in \ZZ$, contradicting the choice of $n$.
 \end{sol}
@@ -101,11 +124,17 @@
     The map $\theta\inv \circ \tau \circ \theta$ is a composition of bijections that takes $\Delta \to \Omega \to \Omega \to \Delta$, and hence is a permutation of $\Delta$, so $\psi$ is well defined.
 	For any $\sigma \in S_\Delta$, we have
     \[
-    	\psi(\phi(\sigma)) = \theta\inv \circ (\theta \circ \sigma \circ \theta\inv) \circ \theta = 1_\Delta \circ \sigma \circ 1_\Delta = \sigma,
+        \psi(\phi(\sigma))
+        = \theta\inv \circ (\theta \circ \sigma \circ \theta\inv) \circ \theta
+        = 1_\Delta \circ \sigma \circ 1_\Delta
+        = \sigma,
     \]
     and for any $\tau \in S_\Omega$, we have
     \[
-    	\phi(\psi(\tau)) = \theta \circ (\theta\inv \circ \tau \circ \theta) \circ \theta\inv = 1_\Omega \circ \tau \circ 1_\Omega = \tau,
+        \phi(\psi(\tau))
+        = \theta \circ (\theta\inv \circ \tau \circ \theta) \circ \theta\inv
+        = 1_\Omega \circ \tau \circ 1_\Omega
+        = \tau,
     \]
     wherefore $\psi$ is a two-sided inverse for $\phi$.
 	Hence, $\phi$ is a bijection from $S_\Delta$ onto $S_\Omega$.
@@ -113,7 +142,10 @@
     \item Let $\sigma, \tau \in S_\Delta$.
 	Then
     \[
-    	\phi(\sigma \circ \tau) = \theta \circ (\sigma \circ \tau) \circ \theta\inv = (\theta \circ \sigma \circ \theta\inv) \circ (\theta \circ \tau \circ \theta\inv) = \phi(\sigma) \circ \phi(\tau).
+        \phi(\sigma \circ \tau)
+        = \theta \circ (\sigma \circ \tau) \circ \theta\inv
+        = (\theta \circ \sigma \circ \theta\inv) \circ (\theta \circ \tau \circ \theta\inv)
+        = \phi(\sigma) \circ \phi(\tau).
     \]
     Therefore, $\phi$ is a homomorphism, whence it is an isomorphism, so $S_\Delta \cong S_\Omega$.
 \end{solenum}
@@ -126,7 +158,11 @@
     The map $(b, a) \mapsto (a, b)$ is the two-sided inverse of $\phi$, so $\phi$ is bijective.
 	Moreover, for all $(a_1, b_1), (a_2, b_2) \in A \times B$, we have
     \[
-    	\phi((a_1, b_1)(a_2, b_2)) = \phi((a_1a_2, b_1b_2)) = (b_1b_2, a_1a_2) = (b_1, a_1)(b_2, a_2) = \phi((a_1, b_1))\phi((a_2, b_2)).
+        \phi((a_1, b_1)(a_2, b_2))
+        = \phi((a_1a_2, b_1b_2))
+        = (b_1b_2, a_1a_2)
+        = (b_1, a_1)(b_2, a_2)
+        = \phi((a_1, b_1))\phi((a_2, b_2)).
     \]
     Therefore, $\phi$ is a homomorphism, and hence an isomorphism, so $A \times B \cong B \times A$.
 \end{sol}
@@ -144,7 +180,9 @@
     Let $g_1, g_2 \in G$.
     By \exref{1.6.1}(b), $\phi(1_G) = 1_H$, so $1_H \in \phi(G)$, and
     \[
-        \phi(g_1g_2) = \phi(g_1)\phi(g_2) \in \phi(G), \quad \phi(g_1\inv) = \phi(g_1)\inv \in \phi(G),
+        \phi(g_1g_2)
+        = \phi(g_1)\phi(g_2) \in \phi(G), \quad \phi(g_1\inv)
+        = \phi(g_1)\inv \in \phi(G),
     \]
     showing that $\phi(G)$ is a subgroup of $H$.
 
@@ -156,7 +194,13 @@
     Denote the kernel of $\phi$ by $\ker\phi$.
 	By \exref{1.6.1}(b), $\phi(1_G) = 1_H$, so $1_G \in \ker\phi$, and for $g_1, g_2 \in \ker\phi$, we have
     \[
-        \phi(g_1g_2) = \phi(g_1)\phi(g_2) = 1_H \cdot 1_H = 1_H, \quad \phi(g_1\inv) = \phi(g_1)\inv = 1_H\inv = 1_H,
+        \phi(g_1g_2)
+        = \phi(g_1)\phi(g_2)
+        = 1_H \cdot 1_H
+        = 1_H, \quad \phi(g_1\inv)
+        = \phi(g_1)\inv
+        = 1_H\inv
+        = 1_H,
     \]
     so $g_1g_2, g_1\inv \in \ker\phi$, and thus $\ker\phi$ is a subgroup of $G$.
 
@@ -166,7 +210,10 @@
     \leftimp Suppose $\ker\phi = 1$, and let $g_1, g_2 \in G$ such that $\phi(g_1) = \phi(g_2)$.
     By \exref{1.6.1}(b), we have
     \[
-        \phi(g_1g_2\inv) = \phi(g_1)\phi(g_2\inv) = \phi(g_1)\phi(g_2)\inv = 1_H,
+        \phi(g_1g_2\inv)
+        = \phi(g_1)\phi(g_2\inv)
+        = \phi(g_1)\phi(g_2)\inv
+        = 1_H,
     \]
     so $g_1g_2\inv \in \ker\phi$.
     Then $g_1g_2\inv = 1_G$, so $g_1 = g_2$, and hence $\phi$ is injective.
@@ -176,7 +223,10 @@
     Let $(x_1, y_1), (x_2, y_2) \in \RR^2$.
 	Then
     \[
-    	\pi((x_1, y_1) + (x_2, y_2)) = \pi((x_1 + x_2, y_1 + y_2)) = x_1 + x_2 = \pi((x_1, y_1)) + \pi((x_2, y_2)),
+        \pi((x_1, y_1) + (x_2, y_2))
+        = \pi((x_1 + x_2, y_1 + y_2))
+        = x_1 + x_2
+        = \pi((x_1, y_1)) + \pi((x_2, y_2)),
     \]
     so $\pi$ is a homomorphism.
     Moreover, $(x, y) \in \ker\pi$ if and only if $\pi((x, y)) = x = 0$, so
@@ -190,7 +240,9 @@
 	Moreover, $(a, b) \in \ker\pi_1$ if and only if $\pi_1((a, b)) = a = 1_A$, and $(a, b) \in \ker\pi_2$ if and only if $\pi_2((a, b)) = b = 1_B$.
     Therefore,
     \[
-        \ker\pi_1 = \set{(1_A, b) \mid b \in B}, \quad \ker\pi_2 = \set{(a, 1_B) \mid a \in A}. \qedhere
+        \ker\pi_1
+        = \set{(1_A, b) \mid b \in B}, \quad \ker\pi_2
+        = \set{(a, 1_B) \mid a \in A}. \qedhere
     \]
 \end{sol}
 
@@ -200,14 +252,22 @@
     \rightimp Suppose $\phi$ is a homomorphism.
 	Then for $g, h \in G$, we have
     \[
-        gh = (h\inv g\inv)\inv = \phi(h\inv g\inv) = \phi(h\inv)\phi(g\inv) = hg,
+        gh
+        = (h\inv g\inv)\inv
+        = \phi(h\inv g\inv)
+        = \phi(h\inv)\phi(g\inv)
+        = hg,
     \]
     so $G$ is abelian.
     
     \leftimp Suppose $G$ is abelian.
 	Then for $g, h \in G$, we have
     \[
-    	\phi(gh) = (gh)\inv = h\inv g\inv = g\inv h\inv = \phi(g)\phi(h),
+        \phi(gh)
+        = (gh)\inv
+        = h\inv g\inv
+        = g\inv h\inv
+        = \phi(g)\phi(h),
     \]
     so that $\phi$ is a homomorphism.
 \end{sol}
@@ -216,7 +276,10 @@
     Let $\phi \colon G \to G$ be defined by $\phi(g) = g^2$.
     Then for all $g, h \in G$, we have
     \[
-        \phi(gh) = \phi(g)\phi(h) \iff (gh)^2 = g^2 h^2 \iff hg = gh. \qedhere
+        \phi(gh)
+        = \phi(g)\phi(h) \iff (gh)^2
+        = g^2 h^2 \iff hg
+        = gh. \qedhere
     \]
 \end{sol}
 
@@ -224,7 +287,10 @@
     Define the map $\phi \colon G \to G$ by $\phi(z) = z^k$.
     Since $G \subseteq \CC$, $G$ is abelian, so for any $z, w \in G$,
     \[
-    	\phi(zw) = (zw)^k = z^kw^k = \phi(z)\phi(w),
+        \phi(zw)
+        = (zw)^k
+        = z^kw^k
+        = \phi(z)\phi(w),
     \]
     and hence $\phi$ is a homomorphism.
 	To show surjectivity, let $w \in G$ with $w^n = 1$ for some $n \in \zp$.
@@ -238,13 +304,20 @@
     Observe that $\aut(G)$ contains the identity map $1 \colon G \to G$ defined by $1(g) = g$ for all $g \in G$.
     For any $\phi, \psi \in \aut(G)$ and $g, h \in G$, we have
     \[
-        (\phi \circ \psi)(gh) = \phi(\psi(gh)) = \phi(\psi(g)\psi(h)) = \phi(\psi(g))\phi(\psi(h)) = (\phi \circ \psi)(g)(\phi \circ \psi)(h),
+        (\phi \circ \psi)(gh)
+        = \phi(\psi(gh))
+        = \phi(\psi(g)\psi(h))
+        = \phi(\psi(g))\phi(\psi(h))
+        = (\phi \circ \psi)(g)(\phi \circ \psi)(h),
     \]
     so $\phi \circ \psi$ is a bijective homomorphism, and hence $\aut(G)$ is closed under composition.
     Finally, for any $\phi \in \aut(G)$, $\phi\inv$ exists and is also a bijection. 
     Then for any $g, h \in G$, we have
     \[
-        \phi\inv(gh) = \phi\inv(\phi(\phi\inv(g))\phi(\phi\inv(h))) = \phi\inv(\phi(\phi\inv(g)\phi\inv(h))) = \phi\inv(g)\phi\inv(h),
+        \phi\inv(gh)
+        = \phi\inv(\phi(\phi\inv(g))\phi(\phi\inv(h)))
+        = \phi\inv(\phi(\phi\inv(g)\phi\inv(h)))
+        = \phi\inv(g)\phi\inv(h),
     \]
     so $\phi\inv$ is a homomorphism, and $\phi\inv \in \aut(G)$.
     Therefore, $(\aut(G), \circ)$ is a group.
@@ -254,7 +327,10 @@
     Let $\phi \colon \QQ \to \QQ$ be defined by $\phi(q) = kq$ for all $q \in \QQ$.
 	For any $p, q \in \QQ$, we have
     \[
-    	\phi(p + q) = k(p + q) = kp + kq = \phi(p) + \phi(q),
+        \phi(p + q)
+        = k(p + q)
+        = kp + kq
+        = \phi(p) + \phi(q),
     \]
     so that $\phi$ is a homomorphism.
 	The map $q \mapsto q/k$ is the two-sided inverse of $\phi$, so $\phi \in \aut(\QQ)$.
@@ -264,7 +340,10 @@
     Let $\phi \colon A \to A$ be defined by $\phi(a) = a^k$ for all $a \in A$.
 	For any $a_1, a_2 \in A$, we have
     \[
-    	\phi(a_1a_2) = (a_1a_2)^k = a_1^k a_2^k = \phi(a_1)\phi(a_2),
+        \phi(a_1a_2)
+        = (a_1a_2)^k
+        = a_1^k a_2^k
+        = \phi(a_1)\phi(a_2),
     \]
     and thus $\phi$ is a homomorphism.
     If $k = -1$, then $\phi \circ \phi = 1$, so $\phi = \phi\inv$, and hence $\phi \in \aut(A)$.
@@ -282,7 +361,12 @@
     For any $g \in G$, there exists $x \in G$ such that $g = x\inv \sigma(x)$.
 	Applying $\sigma$ to both sides, we have
     \[
-    	\sigma(g) = \sigma(x\inv \sigma(x)) = \sigma(x\inv) \sigma^2(x) = \sigma(x)\inv x = (x\inv \sigma(x))\inv = g\inv.
+        \sigma(g)
+        = \sigma(x\inv \sigma(x))
+        = \sigma(x\inv) \sigma^2(x)
+        = \sigma(x)\inv x
+        = (x\inv \sigma(x))\inv
+        = g\inv.
     \]
     By \exref{1.6.17}, $G$ is abelian.
 \end{sol}

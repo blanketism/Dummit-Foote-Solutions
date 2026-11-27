@@ -18,7 +18,9 @@
         Let $z, w \in H$.
         Then
         \[
-        	\abs{zw\inv} = fr{\abs{z}}{\abs{w}} = 1
+            \abs{zw\inv}
+            = fr{\abs{z}}{\abs{w}}
+            = 1
         \]
         so that $zw\inv \in H$, hence $H \leq G$.
 
@@ -117,7 +119,11 @@
 	Let $g, h \in \tor(G)$ with $\abs{g} = m$ and $\abs{h} = n$.
     Since $G$ is abelian, we have
     \[
-    	(gh\inv)^{mn} = g^{mn}(h\inv)^{mn} = (g^m)^n((h^n)\inv)^m = 1^n(1\inv)^m = 1.
+        (gh\inv)^{mn}
+        = g^{mn}(h\inv)^{mn}
+        = (g^m)^n((h^n)\inv)^m
+        = 1^n(1\inv)^m
+        = 1.
     \]
     Thus, $\abs{gh\inv} \leq mn$, so $gh\inv \in \tor(G)$ and $\tor(G) \leq G$ by the Subgroup Criterion.
 
@@ -183,7 +189,10 @@
 	Suppose $A, B \in \SL_n(F)$.
 	Then
     \[
-    	\det(AB\inv) = \det(A)\det(B\inv) = fr{\det(A)}{\det(B)} = 1,
+        \det(AB\inv)
+        = \det(A)\det(B\inv)
+        = fr{\det(A)}{\det(B)}
+        = 1,
     \]
     wherefore $AB\inv \in \SL_n(F)$, and hence $\SL_n(F) \leq \gl_n(F)$ by the Subgroup Criterion.
 \end{sol}
@@ -209,7 +218,9 @@
         Suppose $(a_1, 1), (a_2, 1) \in C$.
         Then
         \[
-        	(a_1, 1)(a_2, 1)\inv = (a_1, 1)(a_2\inv, 1) = (a_1a_2\inv, 1) \in C
+            (a_1, 1)(a_2, 1)\inv
+            = (a_1, 1)(a_2\inv, 1)
+            = (a_1a_2\inv, 1) \in C
         \]
         since $a_1a_2\inv \in A$.
         Hence, $C \leq A \times B$ by the Subgroup Criterion.
@@ -220,7 +231,9 @@
         Suppose $(a_1, a_1), (a_2, a_2) \in C$.
         Then
         \[
-        	(a_1, a_1)(a_2, a_2)\inv = (a_1, a_1)(a_2\inv, a_2\inv) = (a_1a_2\inv, a_1a_2\inv) \in C
+            (a_1, a_1)(a_2, a_2)\inv
+            = (a_1, a_1)(a_2\inv, a_2\inv)
+            = (a_1a_2\inv, a_1a_2\inv) \in C
         \]
         since $a_1a_2\inv \in A$.
 	    Hence, $C \leq A \times B$ by the Subgroup Criterion. \qedhere
@@ -234,7 +247,9 @@
         Suppose $a^n, b^n \in B$.
         Since $A$ is abelian, we have
         \[
-        	(a^n)(b^n)\inv = a^n b^{-n} = (ab\inv)^n \in B,
+            (a^n)(b^n)\inv
+            = a^n b^{-n}
+            = (ab\inv)^n \in B,
         \]
 	    and thus $B \leq A$ by the Subgroup Criterion.
 
@@ -242,7 +257,10 @@
         Suppose $a, b \in B$.
         Since $A$ is abelian, we have
         \[
-        	(ab\inv)^n = a^n (b\inv)^n = a^n (b^n)\inv = 1,
+            (ab\inv)^n
+            = a^n (b\inv)^n
+            = a^n (b^n)\inv
+            = 1,
         \]
         so $ab\inv \in B$, and thus $B \leq A$ by the Subgroup Criterion. \qedhere
     \end{subsolutions}

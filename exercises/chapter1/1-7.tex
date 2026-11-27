@@ -5,7 +5,11 @@
 	The action is well defined by closure of multiplication in $F$.
     Then
     \[
-    	g \cdot (h \cdot a) = g \cdot (ha) = g(ha) = (gh)a = (gh) \cdot a,
+        g \cdot (h \cdot a)
+        = g \cdot (ha)
+        = g(ha)
+        = (gh)a
+        = (gh) \cdot a,
     \]
     where the associativity of multiplication in $F$ was used to conclude that $g(ha) = (gh)a$.
 	Moreover, $1 \cdot a = 1a = a$ by the multiplicative identity axiom in $F$.
@@ -16,7 +20,11 @@
     Let $z, w \in \ZZ$ and $a \in \ZZ$.
 	Then
     \[
-    	z \cdot (w \cdot a) = z \cdot (w + a) = z + (w + a) = (z + w) + a = (z + w) \cdot a.
+        z \cdot (w \cdot a)
+        = z \cdot (w + a)
+        = z + (w + a)
+        = (z + w) + a
+        = (z + w) \cdot a.
     \]
     Moreover, $0 \cdot a = 0 + a = a$, so $\ZZ$ acts on itself.
 \end{sol}
@@ -25,7 +33,11 @@
     Let $r, s \in \RR$ and $(x, y) \in \RR^2$.
 	Then
     \[
-    	r \cdot (s \cdot (x, y)) = r \cdot (x + sy, y) = (x + sy + ry, y) = (x + (r + s)y, y) = (r + s) \cdot (x, y).
+        r \cdot (s \cdot (x, y))
+        = r \cdot (x + sy, y)
+        = (x + sy + ry, y)
+        = (x + (r + s)y, y)
+        = (r + s) \cdot (x, y).
     \]
     Moreover, $0 \cdot (x, y) = (x + 0y, y) = (x, y)$, and thus $\RR$ acts on $\RR^2$.
 \end{sol}
@@ -35,7 +47,14 @@
     Since $1 \cdot b = b$, we have $1 \in K$.
     Then for any $g, h \in K$, we have
     \[
-        gh \cdot b = g \cdot (h \cdot b) = g \cdot b = b, \quad g\inv \cdot b = g\inv \cdot (g \cdot b) = (g\inv g) \cdot b = 1 \cdot b = b,
+        gh \cdot b
+        = g \cdot (h \cdot b)
+        = g \cdot b
+        = b, \quad g\inv \cdot b
+        = g\inv \cdot (g \cdot b)
+        = (g\inv g) \cdot b
+        = 1 \cdot b
+        = b,
     \]
     and therefore $gh, g\inv \in K$.
     Hence, $K$ is a subgroup of $G$.
@@ -48,7 +67,9 @@
     Let $K$ denote the kernel of the action and let $\phi \colon G \to S_A$ be the permutation representation corresponding to the action, so $\phi(g)(a) = g \cdot a$ for all $g \in G$ and $a \in A$.
     Then
     \[
-        g \in K \iff g \cdot a = a \text{ for all } a \in A \iff \phi(g) = 1 \iff g \in \ker \phi. \qedhere
+        g \in K \iff g \cdot a
+        = a \text{ for all } a \in A \iff \phi(g)
+        = 1 \iff g \in \ker \phi. \qedhere
     \]
 \end{sol}
 
@@ -153,7 +174,9 @@
     Let $r$ denote the rotation from vertex $0$ to vertex $1$ and let $s$ denote the reflection across the line from the center to vertex $0$, so $r(j) = j + 1$ and $s(j) = -j$ for all $j$ with vertex labels read mod $n$.
     Let $P_k$ denote the $k$th pair of opposite vertices
     \[
-        P_k = \set{k, k + n/2} \quad \text{for } k = 0, \ldots, n/2 - 1,
+        P_k
+        = \set{k, k + n/2} \quad \text{for } k
+        = 0, \ldots, n/2 - 1,
     \]
     where the subscripts are read mod $n/2$.
     Then for any $j$, $r(j + n/2) = j + n/2 + 1 = r(j) + n/2$ and $s(j + n/2) = -j - n/2 \equiv s(j) + n/2 \pmod{n}$, so $r$ and $s$ indeed map opposite pairs to opposite pairs.
@@ -178,7 +201,11 @@
     Let $g, h \in G$.
 	Then for any $a \in A$, we have
     \[
-    	g \cdot (h \cdot a) = g \cdot (ah\inv) = a(h\inv g\inv) = a(gh)\inv = (gh) \cdot a.
+        g \cdot (h \cdot a)
+        = g \cdot (ah\inv)
+        = a(h\inv g\inv)
+        = a(gh)\inv
+        = (gh) \cdot a.
     \]
     Moreover, $1 \cdot a = a1 = a$, and thus this defines a left group action.
 \end{sol}
@@ -187,7 +214,11 @@
     Let $g, h \in G$.
 	Then for any $a \in A$, we have
     \[
-    	g \cdot (h \cdot a) = g \cdot (hah\inv) = g(hah\inv)g\inv = (gh)a(gh)\inv = (gh) \cdot a.
+        g \cdot (h \cdot a)
+        = g \cdot (hah\inv)
+        = g(hah\inv)g\inv
+        = (gh)a(gh)\inv
+        = (gh) \cdot a.
     \]
     Moreover, $1 \cdot a = 1a1\inv = a$, and therefore the maps define a left group action.
 \end{sol}
@@ -197,7 +228,10 @@
 	Let $x, y \in G$.
 	Then
     \[
-    	\phi(x y) = g(xy)g\inv = (gxg\inv)(gyg\inv) = \phi(x)\phi(y),
+        \phi(x y)
+        = g(xy)g\inv
+        = (gxg\inv)(gyg\inv)
+        = \phi(x)\phi(y),
     \]
     so $\phi$ is a homomorphism.
     Conjugation by $g\inv$ is a two-sided inverse of $\phi$, and hence $\phi$ is an isomorphism.

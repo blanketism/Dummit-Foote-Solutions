@@ -18,8 +18,7 @@
     By Proposition 2.9, write $x$ and $y$ as
     \[
         x
-        = x_1^{\ep_1} \cdots x_m^{\ep_m},
-        \quad y
+        = x_1^{\ep_1} \cdots x_m^{\ep_m}, \quad y
         = y_1^{\delta_1} \cdots y_n^{\delta_n},
     \]
     where $\ep_i, \delta_j \in \set{\pm 1}$ and $x_i, y_j \in H \cup Z(G)$ for all $i$ and $j$.
@@ -200,7 +199,11 @@
     By \exref{1.4.11}(b) and (d), $A\inv = (1, 1, 1)$, $\abs{A} = 4$, and $\abs{B} = 2$.
     Direct computation gives $AB = BA\inv$ and
     \[
-        A^2 = (0, 1, 0), \quad BA = (0, 1, 1), \quad BA^2 = (1, 1, 0), \quad BA^3 = (0, 0, 1).
+        A^2
+        = (0, 1, 0), \quad BA
+        = (0, 1, 1), \quad BA^2
+        = (1, 1, 0), \quad BA^3
+        = (0, 0, 1).
     \]
     Along with $I_3$, $A$, $A\inv$, and $B$, there are $8$ distinct elements in $\gen{A, B} \leq \ut_3(\FF_2)$.
     Because $\abs{\ut_3(\FF_2)} = 8$, we have $\gen{A, B} = \ut_3(\FF_2)$.
@@ -230,7 +233,9 @@
     \]
 	Define the quantities
     \[
-    	k = \prod_{i = 1}^n q_i, \quad k_j = fr{k}{q_j}.
+        k
+        = \prod_{i = 1}^n q_i, \quad k_j
+        = fr{k}{q_j}.
     \]
 	Observe that $p_j/q_j = p_jk_j/k \in \gen{fr{1}{k}}$ for each $j$, so $A \subseteq \gen{1/k}$.
     By minimality, $H = \gen A \leq \gen{1/k}$.
@@ -311,7 +316,9 @@
         \leftimp Suppose $k \leq m$, so $m - k \geq 0$.
         Then for any $z \in H_k$, we have
         \[
-            z^{p^m} = (z^{p^k})^{p^{m - k}} = 1
+            z^{p^m}
+            = (z^{p^k})^{p^{m - k}}
+            = 1
         \]
         so that $z \in H_m$, and thus $H_k \leq H_m$.
 
@@ -329,7 +336,9 @@
         Since $\abs{\gen{h}} = p^n = \abs{H_n}$, we have $\gen{h} = H_n \leq H$.
         Note that $S$ must be finite, for otherwise
         \[
-            Z = \bigcup_{n \in S} H_n \subseteq H,
+            Z
+            = \bigcup_{n \in S} H_n
+            \subseteq H,
         \]
         contradicting that $H \neq Z$.
         Put $s = \max S$.

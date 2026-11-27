@@ -465,7 +465,10 @@
 	Then $\abs{C_G(g_i)} \geq \abs{S} = r$ for all $i$.
 	From the class equation, we get that
 	\[
-		\abs{G} = \sum_{i = 1}^r \abs{G : C_G(g_i)} \leq \sum_{i = 1}^r fr{\abs{G}}{r} = \abs{G}
+	    \abs{G}
+	    = \sum_{i = 1}^r \abs{G : C_G(g_i)}
+	    \leq \sum_{i = 1}^r fr{\abs{G}}{r}
+	    = \abs{G}
 	\]
 	Each term in the sum must be equal to $\abs{G}/r$ so that $\abs{C_G(g_i)} = r$ for all $i$.
 	Therefore, $C_G(g_i) = S$ for all $i$.
@@ -490,7 +493,10 @@
 	From \exref{1.1.22}, it follows that $\abs{hgh\inv} = \abs{g} = q$ so that $hgh\inv = g^k$ for some integer $k$ with $1 \leq k < q$.
 	Therefore,
 	\[
-		\pi(h)\pi(g)\pi(h)\inv = \pi(hgh\inv) = \pi(g^k) = (\pi(g))^k \in \gen{\pi(g)}.
+	    \pi(h)\pi(g)\pi(h)\inv
+	    = \pi(hgh\inv)
+	    = \pi(g^k)
+	    = (\pi(g))^k \in \gen{\pi(g)}.
 	\]
 	Hence, $\pi(h) \in N_{S_q}(\gen{\pi(g)})$.
 	Since $h$ was arbitrary, we have $G \cong \pi(G) \leq N_{S_q}(\gen{\pi(g)})$.
@@ -517,7 +523,11 @@
 	Then there exists $g \in G$ such that $gxg\inv = x\inv$.
 	If we conjugate both sides by $g$ again, we obtain
 	\[
-		g^2xg^{-2} = gx\inv g\inv = (gxg\inv)\inv = (x\inv)\inv = x
+	    g^2xg^{-2}
+	    = gx\inv g\inv
+	    = (gxg\inv)\inv
+	    = (x\inv)\inv
+	    = x
 	\]
 	so that $g^2x = xg^2$.
 	Then $g^2 \in C_G(x)$.
@@ -535,13 +545,17 @@
 	Consider the conjugacy class of $r^k$ for some $1 \leq k < n$ except $k = n/2$.
 	For any $j$, we have
 	\[
-		r^jr^kr^{-j} = r^k, \quad \text{and} \quad sr^jr^kr^{-j}s = r^{-k}
+	    r^jr^kr^{-j}
+	    = r^k, \quad \text{and} \quad sr^jr^kr^{-j}s
+	    = r^{-k}
 	\]
 	so that the conjugacy class of $r^k$ is $\set{r^{\pm k}}$.
 	Now consider the conjugacy class of $sr^m$ for some integer $m$.
 	For any $j$, we have
 	\[
-		r^jsr^mr^{-j} = sr^{m - 2j}, \quad \text{and} \quad sr^jsr^mr^{-j}s = r^{-(m - 2j)}
+	    r^jsr^mr^{-j}
+	    = sr^{m - 2j}, \quad \text{and} \quad sr^jsr^mr^{-j}s
+	    = r^{-(m - 2j)}
 	\]
 	so that the conjugacy class of $sr^m$ is $\set{sr^{m - 2j} \mid j \in \ZZ}$.
 	If $m$ is even, then this conjugacy class is $\set{sr^{2b} \mid b = 1, \ldots, k}$; if $m$ is odd, then this conjugacy class is $\set{sr^{2b - 1} \mid b = 1, \ldots, k}$.
@@ -558,13 +572,17 @@
 	Consider the conjugacy class of $r^k$ for some $1 \leq k \leq n$ except $k = n/2$.
 	For any $j$, we have
 	\[
-		r^jr^kr^{-j} = r^k, \quad \text{and} \quad sr^jr^kr^{-j}s = r^{-k}
+	    r^jr^kr^{-j}
+	    = r^k, \quad \text{and} \quad sr^jr^kr^{-j}s
+	    = r^{-k}
 	\]
 	so that the conjugacy class of $r^k$ is $\set{r^{\pm k}}$.
 	Now consider the conjugacy class of $sr^m$ for some integer $m$.
 	For any $j$, we have
 	\[
-		r^jsr^mr^{-j} = sr^{m - 2j}, \quad \text{and} \quad sr^jsr^mr^{-j}s = r^{-(m - 2j)}
+	    r^jsr^mr^{-j}
+	    = sr^{m - 2j}, \quad \text{and} \quad sr^jsr^mr^{-j}s
+	    = r^{-(m - 2j)}
 	\]
 	so that the conjugacy class of $sr^m$ is $\set{sr^{m - 2j} \mid j \in \ZZ}$.
 	Since $n$ is odd, this conjugacy class is $\set{sr^b \mid b = 1, \ldots, n}$.
@@ -602,7 +620,10 @@
 	However, since every $p$-cycle in $S_p$ is contained in some conjugate of $P$, we have $k(p - 1) = (p - 1)!$.
 	Therefore, $k = (p - 2)!$, so that
 	\[
-		\abs{N_{S_p}(P)} = fr{\abs{S_p}}{k} = fr{p!}{(p - 2)!} = p(p - 1).\qedhere
+	    \abs{N_{S_p}(P)}
+	    = fr{\abs{S_p}}{k}
+	    = fr{p!}{(p - 2)!}
+	    = p(p - 1).\qedhere
 	\]
 \end{sol}
 
@@ -617,7 +638,12 @@
 \begin{solenum}!{4.3.36}
 	\item For any $x \in G$, we have
 	\[
-		\sigma_g(\tau_h(x)) = \sigma_g(xh\inv) = g(xh\inv) = (gx)h\inv = \tau_h(gx) = \tau_h(\sigma_g(x)).
+	    \sigma_g(\tau_h(x))
+	    = \sigma_g(xh\inv)
+	    = g(xh\inv)
+	    = (gx)h\inv
+	    = \tau_h(gx)
+	    = \tau_h(\sigma_g(x)).
 	\]
 	Therefore, $\sigma_g$ and $\tau_h$ commute for all $g, h \in G$.
 

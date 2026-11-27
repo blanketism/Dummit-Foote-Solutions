@@ -20,7 +20,9 @@
     Put $a = kx, b = ky$ for $x, y \in \ZZ$.
     Then for any $s, t \in \ZZ$,
     \[
-        as + bt = (kx)s + (ky)t = k(xs + yt),
+        as + bt
+        = (kx)s + (ky)t
+        = k(xs + yt),
     \]
     so $k \mid as + bt$.
 \end{sol}
@@ -32,7 +34,9 @@
 
 \begin{sol}{0.2.4}
     \[
-        a\left(x_0 + fr bdt\right) + b\left(y_0 - fr adt\right) = ax_0 + by_0 + fr{abt}{d} - fr{abt}{d} = N. \qedhere
+        a\left(x_0 + fr bdt\right) + b\left(y_0 - fr adt\right)
+        = ax_0 + by_0 + fr{abt}{d} - fr{abt}{d}
+        = N. \qedhere
     \]
 \end{sol}
 
@@ -72,7 +76,10 @@
     Put $a = pk$ for some $k \in \ZZ$.
     Then
     \[
-        a^2 = p^2k^2 = pb^2 \implies b^2 = pk^2,
+        a^2
+        = p^2k^2
+        = pb^2 \implies b^2
+        = pk^2,
     \]
     so $p \mid b^2$, hence $p \mid b$.
     But then $p \mid (a, b)$, contradicting $(a, b) = 1$.
@@ -97,7 +104,9 @@
 	Let $n = p_1^{\alpha_1} p_2^{\alpha_2} \cdots p_k^{\alpha_k}$ be the prime factorization of $n$.
 	Then
     \[
-    	\phi(n) = \prod_{i=1}^k p_i^{\alpha_i - 1}(p_i - 1) = N.
+        \phi(n)
+        = \prod_{i=1}^k p_i^{\alpha_i - 1}(p_i - 1)
+        = N.
     \]
     
     Since each factor $p_i^{\alpha_i - 1}(p_i - 1)$ divides $N$, we have $p_i - 1 \leq N$, so $p_i \leq N + 1$, bounding the number of possible primes.
@@ -114,6 +123,8 @@
     Write $n = p_1^{\alpha_1} p_2^{\alpha_2} \cdots p_k^{\alpha_k}$ and $d = p_1^{\beta_1} p_2^{\beta_2} \cdots p_j^{\beta_j}$, where $p_1, \ldots, p_j$ are the primes dividing $d$ and $1 \leq \beta_i \leq \alpha_i$ for $1 \leq i \leq j$.
     Then
     \[
-        fr{\phi(n)}{\phi(d)} = fr{\prod_{i=1}^k p_i^{\alpha_i - 1}(p_i - 1)}{\prod_{i=1}^j p_i^{\beta_i - 1}(p_i - 1)} = \prod_{i=1}^j p_i^{\alpha_i - \beta_i} \prod_{i=j+1}^k p_i^{\alpha_i - 1}(p_i - 1) \in \zp. \qedhere
+        fr{\phi(n)}{\phi(d)}
+        = fr{\prod_{i=1}^k p_i^{\alpha_i - 1}(p_i - 1)}{\prod_{i=1}^j p_i^{\beta_i - 1}(p_i - 1)}
+        = \prod_{i=1}^j p_i^{\alpha_i - \beta_i} \prod_{i=j+1}^k p_i^{\alpha_i - 1}(p_i - 1) \in \zp. \qedhere
     \]
 \end{sol}
