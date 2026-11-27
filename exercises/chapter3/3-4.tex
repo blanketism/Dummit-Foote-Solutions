@@ -72,7 +72,9 @@
     Let $G$ be a solvable group, and let $H \leq G$.
 	Then there exists a chain of subgroups
     \[
-    	1 = G_0 \nsub G_1 \nsub \cdots \nsub G_n = G
+        1
+        = G_0 \nsub G_1 \nsub \cdots \nsub G_n
+        = G
     \]
     such that $G_{i + 1}/G_i$ is abelian.
 	Define the subgroups
@@ -88,12 +90,16 @@
 	It follows that $H_i \nsub H_{i + 1}$.
 	By the Second Isomorphism Theorem, we have
     \[
-    	H_{i + 1}/H_i \cong H_{i + 1}G_i/G_i \leq G_{i + 1}/G_i
+        H_{i + 1}/H_i
+        \cong H_{i + 1}G_i/G_i
+        \leq G_{i + 1}/G_i
     \]
     Since $G_{i + 1}/G_i$ is abelian, so is $H_{i + 1}/H_i$.
 	Therefore, $H$ is solvable with the chain
     \[
-    	1 = H_0 \nsub H_1 \nsub \cdots \nsub H_n = H
+        1
+        = H_0 \nsub H_1 \nsub \cdots \nsub H_n
+        = H
     \]
     Now let $N \nsub G$.
 	Consider the subgroups
@@ -104,7 +110,9 @@
 	Let $g \in G_{i + 1}, h \in G_i$, and $n_1, n_2 \in N$.
 	Then
     \[
-    	(gn_1)(hn_2)(gn_1)\inv = g n_1 h n_2 n_1\inv g\inv = g(n_1 h n_2 n_1\inv)g \inv
+        (gn_1)(hn_2)(gn_1)\inv
+        = g n_1 h n_2 n_1\inv g\inv
+        = g(n_1 h n_2 n_1\inv)g \inv
     \]
     Note that $n_1 hn_2n_1\inv \in N_i$ since $h \in G_i \leq G$ and $N \nsub G$.
 	Since $G_i \nsub G_{i + 1}$, $g(n_1 h n_2 n_1\inv)g \inv \in G_i \subseteq N_i$.
@@ -112,12 +120,17 @@
 
     Lastly, by the Lattice Isomorphism Theorem, then $N_i/N \nsub N_{i + 1}/N$, and the Third Isomorphism Theorem concludes that
     \[
-    	(N_{i + 1}/N)/(N_i/N) \cong N_{i + 1}/N_i \cong G_{i + 1}/(G_iN \cap G_{i + 1}) = G_{i + 1}/G_i
+        (N_{i + 1}/N)/(N_i/N)
+        \cong N_{i + 1}/N_i
+        \cong G_{i + 1}/(G_iN \cap G_{i + 1})
+        = G_{i + 1}/G_i
     \]
     Since $G_{i + 1}/G_i$ is abelian, so is $(N_{i + 1}/N)/(N_i/N)$.
 	Therefore, $G/N$ is solvable with the chain
     \[
-    	1 = N_0/N \nsub N_1/N \nsub \cdots \nsub N_n/N = G/N. \qedhere
+        1
+        = N_0/N \nsub N_1/N \nsub \cdots \nsub N_n/N
+        = G/N. \qedhere
     \]
 \end{sol}
 
@@ -129,12 +142,16 @@
 	Suppose now $G$ is not simple, and let $N$ be a maximal, normal subgroup of $G$.
 	Since $\abs N < \abs G$, we may conclude by the inductive hypothesis that there exists a composition series
     \[
-    	1 = N_0 \nsub N_1 \nsub \cdots \nsub N_k = N
+        1
+        = N_0 \nsub N_1 \nsub \cdots \nsub N_k
+        = N
     \]
     for some $k \in \zp$.
 	Since $N \nsub G$ and $G/N$ is simple, the chain
     \[
-    	1 = N_0 \nsub N_1 \nsub \cdots \nsub N_k = N \nsub G
+        1
+        = N_0 \nsub N_1 \nsub \cdots \nsub N_k
+        = N \nsub G
     \]
     is a composition series for $G$.
 	By induction, the result holds for all finite groups.
@@ -148,19 +165,27 @@
 
     Since $H$ is proper, $\abs H < \abs G$, hence we have a composition series
     \[
-    	1 = H_0 \nsub H_1 \nsub \cdots \nsub H_m = H
+        1
+        = H_0 \nsub H_1 \nsub \cdots \nsub H_m
+        = H
     \]
     by the inductive hypothesis.
 	Now consider the quotient group $G/H$.
 	Since $\abs{G/H} < \abs G$, by the inductive hypothesis, there exists a composition series
     \[
-    	1 = K_0/H \nsub K_1/H \nsub \cdots \nsub K_n/H = G/H
+        1
+        = K_0/H \nsub K_1/H \nsub \cdots \nsub K_n/H
+        = G/H
     \]
     for some $n \in \zp$.
 	By the Lattice Isomorphism Theorem, we have $H = K_0 \nsub K_1 \nsub \cdots \nsub K_n = G$.
 	Since each $K_{i + 1}/K_i \cong (K_{i + 1}/H)/(K_i/H)$ is simple, the chain
     \[
-    	1 = H_0 \nsub H_1 \nsub \cdots \nsub H_m = H = K_0 \nsub K_1 \nsub \cdots \nsub K_n = G
+        1
+        = H_0 \nsub H_1 \nsub \cdots \nsub H_m
+        = H
+        = K_0 \nsub K_1 \nsub \cdots \nsub K_n
+        = G
     \]
     is a composition series for $G$ with one of its terms equal to $H$.
 	By induction, the result holds for all finite groups.
@@ -169,12 +194,16 @@
 \begin{sol}{3.4.8}
     \textbf{(i) \rightimp (ii)}: Suppose $G$ is solvable, and consider the chain of subgroups
     \[
-    	1 = G_0 \nsub G_1 \nsub \cdots \nsub G_n = G
+        1
+        = G_0 \nsub G_1 \nsub \cdots \nsub G_n
+        = G
     \]
     where $G_{i + 1}/G_i$ is abelian.
 	We prove the following lemma: if $A$ is a finite abelian group, then there exists a chain of subgroups
     \[
-    	1 = A_0 \nsub A_1 \nsub \cdots \nsub A_k = A
+        1
+        = A_0 \nsub A_1 \nsub \cdots \nsub A_k
+        = A
     \]
     such that $A_{j + 1}/A_j$ is cyclic.
 	We prove this lemma by induction on $\abs A$.
@@ -183,32 +212,44 @@
 	Since $A$ is finite abelian, there exists some nonidentity $a \in A$ such that $\gen a \nsub A$.
 	Then $\abs{\gen a} < \abs A$, hence by the inductive hypothesis, there exists a chain of subgroups
     \[
-    	1 = B_0 \nsub B_1 \nsub \cdots \nsub B_m = \gen a
+        1
+        = B_0 \nsub B_1 \nsub \cdots \nsub B_m
+        = \gen a
     \]
     such that $B_{j + 1}/B_j$ is cyclic.
 	Now consider the quotient group $A/\gen a$.
 	Since $\abs{A/\gen a} < \abs A$, by the inductive hypothesis, there exists a chain of subgroups
     \[
-    	1 = C_0/\gen a \nsub C_1/\gen a \nsub \cdots \nsub C_\ell/\gen a = A/\gen a
+        1
+        = C_0/\gen a \nsub C_1/\gen a \nsub \cdots \nsub C_\ell/\gen a
+        = A/\gen a
     \]
     for some $\ell \in \zp$.
 	By the Lattice Isomorphism Theorem, we have $\gen a = C_0 \nsub C_1 \nsub \cdots \nsub C_\ell = A$.
 	Since each $C_{i + 1}/C_i \cong (C_{i + 1}/\gen a)/(C_i/\gen a)$ is cyclic, the chain
     \[
-    	1 = B_0 \nsub B_1 \nsub \cdots \nsub B_m = \gen a = C_0 \nsub C_1 \nsub \cdots \nsub C_\ell = A
+        1
+        = B_0 \nsub B_1 \nsub \cdots \nsub B_m
+        = \gen a
+        = C_0 \nsub C_1 \nsub \cdots \nsub C_\ell
+        = A
     \]
     satisfies the lemma.
 	By induction, the lemma holds for all finite abelian groups. 
 
     Applying this lemma to each abelian quotient $G_{i + 1}/G_i$ in the original chain, we obtain a chain of subgroups
     \[
-    	1 = H_0 \nsub H_1 \nsub H_2 \nsub \cdots \nsub H_s = G
+        1
+        = H_0 \nsub H_1 \nsub H_2 \nsub \cdots \nsub H_s
+        = G
     \]
     such that $H_{i + 1}/H_i$ is cyclic, hence (ii) holds.
 
     \textbf{(ii) \rightimp (iii)}: Suppose $G$ has a chain of subgroups
     \[
-    	1 = H_0 \nsub H_1 \nsub H_2 \nsub \cdots \nsub H_s = G
+        1
+        = H_0 \nsub H_1 \nsub H_2 \nsub \cdots \nsub H_s
+        = G
     \]
     such that $H_{i + 1}/H_i$ is cyclic.
 	We prove that each composition factor of $G$ is of prime order.
@@ -228,7 +269,9 @@
     \textbf{(iii) \rightimp (iv)}: Suppose all composition factors of $G$ are of prime order.
 	We prove that $G$ has a chain of subgroups
     \[
-    	1 = N_0 \nsub N_1 \nsub N_2 \nsub \cdots \nsub N_t = G
+        1
+        = N_0 \nsub N_1 \nsub N_2 \nsub \cdots \nsub N_t
+        = G
     \]
     such that each $N_i$ is a normal subgroup of $G$ and $N_{i + 1}/N_i$ is abelian.
 	Let $M$ be a minimal, nontrivial normal subgroup of $G$, and suppose $N \nsub M$ have prime index.
@@ -253,7 +296,10 @@
 
     Noting that $M_1 \nsub G$ and $N_{r - 1} \nsub G$, we may use the Second Isomorphism Theorem to conclude that
     \[
-    	N_{r - 1}M_1/M_1 \cong N_{r - 1}/(N_{r - 1} \cap M_1) = N_{r - 1}/1 \cong N_{r - 1}.
+        N_{r - 1}M_1/M_1
+        \cong N_{r - 1}/(N_{r - 1} \cap M_1)
+        = N_{r - 1}/1
+        \cong N_{r - 1}.
     \]
 	Observe now that $M_1 \leq N_{r - 1}M_1 \leq G$, hence $N_{r - 1}M_1/M_1 \nsub G/M_1$.
 	By simplicity of $G/M_1$, it must be that $N_{r - 1}M_1 = 1$ or $N_{r - 1}M_1 = G$.
@@ -261,7 +307,11 @@
 	Now, $N_{r - 1}$ is simple, hence $N_{r - 2} = 1 = N_0$, and we may conclude that $r = 2$.
 	Moreover, the composition factors are isomorphic:
     \[
-    	G/N_{r - 1} \cong M_1/(N_{r - 1} \cap M_1) \cong M_1 \quad \text{and} \quad N_{r - 1}/1 \cong N_{r - 1} \cong G/M_1 \qedhere
+        G/N_{r - 1}
+        \cong M_1/(N_{r - 1} \cap M_1)
+        \cong M_1 \quad \text{and} \quad N_{r - 1}/1
+        \cong N_{r - 1}
+        \cong G/M_1 \qedhere
     \]
 \end{sol}
 
@@ -321,7 +371,9 @@
 \begin{sol}{3.4.11}
     Since $G$ is solvable, we have the sequence
     \[
-    	1 = G_0 \nsub G_1 \nsub \cdots \nsub G_n = G
+        1
+        = G_0 \nsub G_1 \nsub \cdots \nsub G_n
+        = G
     \]
     where $G_{i + 1}/G_i$ is abelian.
 	Let $H_i = H \cap G_i$ for each $0 \leq i \leq n$.
@@ -331,7 +383,11 @@
 	Note that $H_k \nsub G$ since $H \nsub G$ and $G_k \nsub G$.
 	Moreover, by the Second Isomorphism Theorem, we have
     \[
-    	H_k \cong H_k/1 = H_k/(H_k \cap G_{k - 1}) \cong H_k G_{k - 1}/G_{k - 1} \leq G_k/G_{k - 1}
+        H_k
+        \cong H_k/1
+        = H_k/(H_k \cap G_{k - 1})
+        \cong H_k G_{k - 1}/G_{k - 1}
+        \leq G_k/G_{k - 1}
     \]
     Since $G_k/G_{k - 1}$ is abelian, so is $H_k$.
 	Therefore, $A = H_k$ is a nontrivial, abelian normal subgroup of $G$ contained in $H$.
@@ -348,7 +404,9 @@
 	We want to show that $G$ is solvable.
 	Consider a composition series of $G$:
     \[
-    	1 = G_0 \nsub G_1 \nsub \cdots \nsub G_n = G.
+        1
+        = G_0 \nsub G_1 \nsub \cdots \nsub G_n
+        = G.
     \]
     Each composition factor $G_{i+1}/G_i$ is simple and of odd order, so by assumption, each is of prime order and hence abelian.
 	Therefore, $G$ is solvable.

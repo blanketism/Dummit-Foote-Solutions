@@ -30,7 +30,10 @@
     Let $\bar a, \bar b, \bar c \in \intmod$.
 	By associativity of addition in $\ZZ$,
     \[
-    	(\bar a + \bar b) + \bar c = \bar{(a + b) + c} = \bar{a + (b + c)} = \bar a + (\bar b + \bar c). \qedhere
+        (\bar a + \bar b) + \bar c
+        = \bar{(a + b) + c}
+        = \bar{a + (b + c)}
+        = \bar a + (\bar b + \bar c). \qedhere
     \]
 \end{sol}
 
@@ -104,7 +107,11 @@
 	Finally, let $z, w \in G$ such that $z^n = w^m = 1$ for $n, m \in \zp$.
 	Then
     \[
-    	(zw)^{nm} = z^{nm} w^{nm} = (z^n)^m (w^m)^n = 1 \cdot 1 = 1,
+        (zw)^{nm}
+        = z^{nm} w^{nm}
+        = (z^n)^m (w^m)^n
+        = 1 \cdot 1
+        = 1,
     \]
     so that $zw \in G$.
 	Hence, $G$ is a group under multiplication.
@@ -124,7 +131,11 @@
     Moreover, $ac + 2bd, ad + bc \in \QQ$, so $(a + b\sqrt 2)(c + d\sqrt 2) \in G$.
 	The identity is $1 + 0\sqrt 2 = 1$, and the inverse of a nonzero element $a + b\sqrt 2$ is
     \[
-    	(a + b\sqrt 2)\inv = fr{1}{a + b\sqrt 2} = fr{1}{a + b\sqrt 2} \cdot fr{a - b\sqrt 2}{a - b\sqrt 2} = fr{a - b\sqrt 2}{a^2 - 2b^2} = fr a{a^2 - 2b^2} - fr b{a^2 - 2b^2}\sqrt 2.
+        (a + b\sqrt 2)\inv
+        = fr{1}{a + b\sqrt 2}
+        = fr{1}{a + b\sqrt 2} \cdot fr{a - b\sqrt 2}{a - b\sqrt 2}
+        = fr{a - b\sqrt 2}{a^2 - 2b^2}
+        = fr a{a^2 - 2b^2} - fr b{a^2 - 2b^2}\sqrt 2.
     \]
     If $a - b\sqrt{2} = 0$ and $b = 0$, then $a = 0$, contradicting that $a + b\sqrt{2}$ is nonzero.
     If $a - b\sqrt{2} = 0$ and $b \neq 0$, then $a = b\sqrt{2}$, contradicting that $a \in \QQ$.
@@ -188,7 +199,9 @@
 	Suppose it holds for some $n \in \zp$.
 	By Proposition 1.1(4), (5), and the inductive hypothesis, we have
     \[
-    	(a_1 a_2 \cdots a_n a_{n+1})\inv = a_{n+1}\inv (a_1 a_2 \cdots a_n)\inv = a_{n+1}\inv a_n\inv a_{n-1}\inv \cdots a_1\inv. \qedhere
+        (a_1 a_2 \cdots a_n a_{n+1})\inv
+        = a_{n+1}\inv (a_1 a_2 \cdots a_n)\inv
+        = a_{n+1}\inv a_n\inv a_{n-1}\inv \cdots a_1\inv. \qedhere
     \]
 \end{sol}
 
@@ -227,35 +240,58 @@
         \item If $a \in \zp$ and $b < 0$, suppose $a + b \geq 0$.
         Then
         \[
-            x^a = x^{a+b-b} = x^{a+b} x^{-b} = x^{a+b} (x^b)\inv,
+            x^a
+            = x^{a+b-b}
+            = x^{a+b} x^{-b}
+            = x^{a+b} (x^b)\inv,
         \]
         where the last equality follows from part (b).
         Thus, $x^{a+b} = x^a x^b$.
         If $a + b < 0$, applying the preceding result to $-a < 0$ and $-b \in \zp$ gives $x^{-(a+b)} = x^{-b} x^{-a}$.
         By part (b), taking inverses gives
         \[
-            (x^{a+b})\inv = x^{-(a+b)} = x^{-b} x^{-a} = (x^a x^b)\inv,
+            (x^{a+b})\inv
+            = x^{-(a+b)}
+            = x^{-b} x^{-a}
+            = (x^a x^b)\inv,
         \]
         and uniqueness of inverses gives $x^{a+b} = x^a x^b$.
         The case of $a < 0$ and $b \in \zp$ is analogous to the previous case with roles of $a$ and $b$ swapped.
 
         For the multiplication law, if $a \in \zp$ and $b < 0$, then
         \[
-            (x^a)^b = ((x^a)^{-b})\inv = (x^{a(-b)})\inv = (x^{-ab})\inv = x^{ab}.
+            (x^a)^b
+            = ((x^a)^{-b})\inv
+            = (x^{a(-b)})\inv
+            = (x^{-ab})\inv
+            = x^{ab}.
         \]
         If $a < 0$ and $b \in \zp$, then
         \[
-            (x^a)^b = ((x^{-a})\inv)^b = ((x^{-a})^b)\inv = x^{ab}.
+            (x^a)^b
+            = ((x^{-a})\inv)^b
+            = ((x^{-a})^b)\inv
+            = x^{ab}.
         \]
 
         \item If $a < 0$ and $b < 0$, then $a + b < 0$ and
         \[
-        	x^{a + b} = x^{b + a} = (x^{-b - a})\inv = (x^{-b} x^{-a})\inv = (x^{-a})\inv (x^{-b})\inv = x^a x^b.
+            x^{a + b}
+            = x^{b + a}
+            = (x^{-b - a})\inv
+            = (x^{-b} x^{-a})\inv
+            = (x^{-a})\inv (x^{-b})\inv
+            = x^a x^b.
         \]
         Moreover, $((x^{-a})\inv)^b = (x^{-a})^{-b} = ((x^{-a})^b)\inv$ follows from the definition of a negative exponent, Proposition 1.1(3), and part (b).
         Therefore,
         \[
-            (x^a)^b = ((x^{-a})\inv)^b = ((x^{-a})^b)\inv = (x^{(-a)b})\inv = (x^{-ab})\inv = x^{ab}. \qedhere
+            (x^a)^b
+            = ((x^{-a})\inv)^b
+            = ((x^{-a})^b)\inv
+            = (x^{(-a)b})\inv
+            = (x^{-ab})\inv
+            = x^{ab}. \qedhere
         \]
     \end{itemize}
 \end{solenum}
@@ -264,7 +300,11 @@
     Suppose $\abs{x} = n \in \zp$.
 	Then
     \[
-        (x\inv)^n = x^{-n} = (x^n)\inv = 1\inv = 1,
+        (x\inv)^n
+        = x^{-n}
+        = (x^n)\inv
+        = 1\inv
+        = 1,
     \]
     so $\abs{x\inv} \leq n$.
     Since $(x\inv)\inv = x$, applying the preceding argument to $x\inv$ gives $n \leq \abs{x\inv}$, and therefore $\abs{x\inv} = n = \abs{x}$.
@@ -282,7 +322,10 @@
 	Let $\abs{x} = m \in \zp$.
 	Then
     \[
-    	(g\inv x g)^m = g\inv x^m g = g\inv 1 g = 1,
+        (g\inv x g)^m
+        = g\inv x^m g
+        = g\inv 1 g
+        = 1,
     \]
     so that $\abs{g\inv x g} \leq m$.
 	Note that $x = (g\inv)\inv(g\inv x g) g\inv$, so applying the preceding argument with $g\inv$ in place of $g$ and $g\inv x g$ in place of $x$ gives $m \leq \abs{g\inv x g}$.
@@ -303,13 +346,23 @@
     Suppose it holds for some $n \in \zp$.
     Noting that $b^n a = a b^n$ by another short induction, we have
     \[
-        (ab)^{n+1} = (ab)^n (ab) = (a^n b^n)(ab) = a^n (b^n a) b = a^n (ab^n) b = a^{n+1} b^{n+1}.
+        (ab)^{n+1}
+        = (ab)^n (ab)
+        = (a^n b^n)(ab)
+        = a^n (b^n a) b
+        = a^n (ab^n) b
+        = a^{n+1} b^{n+1}.
     \]
     If $n = 0$, then $(ab)^0 = 1 = a^0 b^0$.
     For $n < 0$, note that $-n > 0$.
     By the positive case,
     \[
-        (ab)^n = ((ab)^{-n})\inv = (a^{-n} b^{-n})\inv = (b^{-n})\inv (a^{-n})\inv = b^n a^n = a^n b^n. \qedhere
+        (ab)^n
+        = ((ab)^{-n})\inv
+        = (a^{-n} b^{-n})\inv
+        = (b^{-n})\inv (a^{-n})\inv
+        = b^n a^n
+        = a^n b^n. \qedhere
     \]
 \end{sol}
 
@@ -318,7 +371,10 @@
 	Let $a, b \in G$.
 	Then
     \[
-    	ab = (ab)\inv = b\inv a\inv = ba. \qedhere
+        ab
+        = (ab)\inv
+        = b\inv a\inv
+        = ba. \qedhere
     \]
 \end{sol}
 
@@ -359,7 +415,11 @@
 \begin{sol}{1.1.29}
     For all $a, a' \in A$ and $b, b' \in B$, we have
     \[
-        (a, b)(a', b') = (a', b')(a, b) \iff (aa', bb') = (a'a, b'b) \iff aa' = a'a \text{ and } bb' = b'b.
+        (a, b)(a', b')
+        = (a', b')(a, b) \iff (aa', bb')
+        = (a'a, b'b) \iff aa'
+        = a'a \text{ and } bb'
+        = b'b.
     \]
     Thus, $A \times B$ is abelian if and only if $A$ and $B$ are abelian.
 \end{sol}
@@ -368,7 +428,11 @@
     Let $a \in A$ and $b \in B$.
 	Then
     \[
-    	(a, 1)(1, b) = (a \cdot 1, 1 \cdot b) = (a, b) = (1 \cdot a, b \cdot 1) = (1, b)(a, 1)
+        (a, 1)(1, b)
+        = (a \cdot 1, 1 \cdot b)
+        = (a, b)
+        = (1 \cdot a, b \cdot 1)
+        = (1, b)(a, 1)
     \]
     so that $(a, 1)$ and $(1, b)$ commute.
 	Note that $(a, b)^k = (a, 1)^k (1, b)^k = (a^k, b^k)$ for all $k \in \zp$ by \exref{1.1.24}.
@@ -381,7 +445,9 @@
     By the division algorithm, write $\ell = q_1 \abs{a} + r_1$ with $0 \leq r_1 < \abs{a}$ and $\ell = q_2 \abs{b} + r_2$ with $0 \leq r_2 < \abs{b}$.
     Then
     \[
-        (a, b)^\ell = (a^{q_1 \abs{a} + r_1}, b^{q_2 \abs{b} + r_2}) = (a^{r_1}, b^{r_2}).
+        (a, b)^\ell
+        = (a^{q_1 \abs{a} + r_1}, b^{q_2 \abs{b} + r_2})
+        = (a^{r_1}, b^{r_2}).
     \]
     By minimality of $\abs{a}$ and $\abs{b}$, we must have $r_1 = r_2 = 0$, and thus $\ell$ is a multiple of both $\abs{a}$ and $\abs{b}$.
     Therefore, $m \mid \ell$, and since $\ell$ was arbitrary, setting $\ell = n$ gives $m \mid n$.
@@ -403,7 +469,9 @@
 	Suppose $x^a = x^b$ for some integers $0 \leq a < b < n$.
 	Then
     \[
-    	1 = x^b x^{-a} = x^{b - a},
+        1
+        = x^b x^{-a}
+        = x^{b - a},
     \]
     so $\abs{x} \leq b - a < n$, which is a contradiction.
 	Hence, the elements $1, x, x^2, \dots, x^{n-1}$ are all distinct.
@@ -428,7 +496,9 @@
     By the Division Algorithm, there exist integers $q$ and $r$ such that $m = qn + r$ with $0 \leq r < n$.
     Then
     \[
-        x^m = (x^n)^q x^r = x^r. \qedhere
+        x^m
+        = (x^n)^q x^r
+        = x^r. \qedhere
     \]
 \end{sol}
 

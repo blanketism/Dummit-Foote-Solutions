@@ -127,7 +127,10 @@
 	We proceed by induction on $i$, where the base case $i = 1$ is clear.
 	If $\sigma^i(a_k) = a_{k + i}$ for $1 \leq i \leq m - 1$, then
     \[
-    	\sigma^{i + 1}(a_k) = \sigma(\sigma^i(a_k)) = \sigma(a_{k + i}) = a_{k + i + 1}.
+        \sigma^{i + 1}(a_k)
+        = \sigma(\sigma^i(a_k))
+        = \sigma(a_{k + i})
+        = a_{k + i + 1}.
     \]
     Observe that $\sigma^m(a_k) = a_{k+m} = a_k$ for all $k \in \set{1, 2, \dots, m}$.
     Since $\sigma$ fixes all points other than the $a_k$'s, so does $\sigma^m$, and thus $\sigma^m = 1$.
@@ -204,7 +207,9 @@
     Let $\sigma \in S_n$ have cycle decomposition $\tau_1\tau_2 \cdots \tau_k$, where each $\tau_i$ is a cycle of length $m_i$.
     For any $t \geq 1$,
     \[
-        \sigma^t = 1 \iff \tau_i^t = 1 \text{ for all } i \iff m_i \mid t \text{ for all } i \iff \lcm(m_1, \ldots, m_k) \mid t,
+        \sigma^t
+        = 1 \iff \tau_i^t
+        = 1 \text{ for all } i \iff m_i \mid t \text{ for all } i \iff \lcm(m_1, \ldots, m_k) \mid t,
     \]
     where the first equivalence follows from disjointness of the cycles and commutativity of disjoint cycles;
     the second equivalence is \exref{1.3.10};

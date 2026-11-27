@@ -172,7 +172,10 @@
 	From the relation $\sigma\tau = \tau\sigma^3$, we have $\sigma^k\tau = \tau\sigma^{3k}$ for any integer $k$.
     In particular,
     \[
-        (\tau\sigma^k)^2 = \tau\sigma^k\tau\sigma^k = \tau\tau\sigma^{3k}\sigma^k = \sigma^{4k}.
+        (\tau\sigma^k)^2
+        = \tau\sigma^k\tau\sigma^k
+        = \tau\tau\sigma^{3k}\sigma^k
+        = \sigma^{4k}.
     \]
     Thus, $\tau\sigma^k$ has order $2$ if and only if $k$ is even, and otherwise it has order $4$.
     Therefore, the order $2$ subgroups are $\gen{\sigma^4}$, $\gen{\tau}$, $\gen{\tau\sigma^2}$, $\gen{\tau\sigma^4}$, and $\gen{\tau\sigma^6}$.
@@ -289,7 +292,10 @@
     Since $\gen{v}$ is assumed to be of order $8$ in $M$, $\abs{v} = 8$, so $\gen{v} \cong Z_8$.
     Moreover,
     \[
-        (uv)^2 = u(vu)v = u^2v^6 = v^6,
+        (uv)^2
+        = u(vu)v
+        = u^2v^6
+        = v^6,
     \]
     so $\abs{uv} = 8$, and hence $\gen{uv} \cong Z_8$.
     Direct computation yields $v^2u = uv^{10} = uv^2$, so $u$ and $v^2$ commute.
@@ -335,14 +341,22 @@
     From $\abs r = 8$, we deduce $\gen r \cong Z_8$.
 	For $\gen{s, r^2}$, we have
     \[
-        (r^2)^4 = s^2 = 1, \quad 
-        sr^2 = r^6s = (r^2)\inv s,
+        (r^2)^4
+        = s^2
+        = 1, \quad sr^2
+        = r^6s
+        = (r^2)\inv s,
     \]
     so there exists a surjective homomorphism from $D_8$ to $\gen{s, r^2}$ sending $r \mapsto r^2$ and $s \mapsto s$.
     Similarly, for $\gen{sr, r^2}$, we have
     \[
-        (r^2)^4 = (sr)^2 = 1, \quad 
-        (sr)r^2 = sr^3 = r^5s = r^6r^7s = (r^2)\inv(sr),
+        (r^2)^4
+        = (sr)^2
+        = 1, \quad (sr)r^2
+        = sr^3
+        = r^5s
+        = r^6r^7s
+        = (r^2)\inv(sr),
     \]
     so there exists a surjective homomorphism from $D_8$ to $\gen{sr, r^2}$ sending $r \mapsto r^2$ and $s \mapsto sr$.
     Since both $\gen{s, r^2}$ and $\gen{sr, r^2}$ have order $8$, $\gen{s, r^2} \cong D_8 \cong \gen{sr, r^2}$.
@@ -367,7 +381,10 @@
     Therefore, $\gen{x, \sigma^4}$ is abelian and $\gen{x, \sigma^4} \leq C_{QD_{16}}(x)$ for any $x \in QD_{16}$.
     Moreover, for $\tau\sigma^k$ where $k$ is any integer,
     \[
-        \sigma^2(\tau\sigma^k) = \tau\sigma^{k + 6} \neq \tau\sigma^{k + 2} = (\tau\sigma^k)\sigma^2,
+        \sigma^2(\tau\sigma^k)
+        = \tau\sigma^{k + 6}
+        \neq \tau\sigma^{k + 2}
+        = (\tau\sigma^k)\sigma^2,
     \]
     so $\sigma^2$ commutes with no such $\tau\sigma^k$.
     Put $x = \tau\sigma^k$ for some $k$.
@@ -384,7 +401,9 @@
     Recall that $\gen{s, r^4} \leq N_{D_{16}}(\gen{s, r^4})$, where $\gen{s, r^4} = \set{1, s, r^4, sr^4}$.
     Direct computation yields
     \[
-        r^2\gen{s, r^4}r^{-2} = \set{1, sr^4, r^4, s} = \gen{s, r^4},
+        r^2\gen{s, r^4}r^{-2}
+        = \set{1, sr^4, r^4, s}
+        = \gen{s, r^4},
     \]
     so $r^2 \in N_{D_{16}}(\gen{s, r^4})$, and thus $\gen{s, r^2} \leq N_{D_{16}}(\gen{s, r^4})$.
     The remaining subgroup above $\gen{s, r^2}$ in the lattice is $D_{16}$ itself, but $rsr\inv = r^2 s \notin \gen{s, r^4}$, so $r \notin N_{D_{16}}(\gen{s, r^4})$.
@@ -395,7 +414,9 @@
     \item We have $\gen{\tau\sigma} \leq N_{QD_{16}}(\gen{\tau\sigma})$, where $\gen{\tau\sigma} = \set{1, \tau\sigma, \sigma^4, \tau\sigma^5}$.
     Direct computation gives
     \[
-        \sigma^2\gen{\tau\sigma}\sigma^6 = \set{1, \tau\sigma^5, \sigma^4, \tau\sigma} = \gen{\tau\sigma},
+        \sigma^2\gen{\tau\sigma}\sigma^6
+        = \set{1, \tau\sigma^5, \sigma^4, \tau\sigma}
+        = \gen{\tau\sigma},
     \]
     so $\sigma^2 \in N_{QD_{16}}(\gen{\tau\sigma})$, and thus $\gen{\tau\sigma, \sigma^2} \leq N_{QD_{16}}(\gen{\tau\sigma})$.
     The remaining subgroup above $\gen{\tau\sigma, \sigma^2}$ in the lattice is $QD_{16}$ itself, but $\sigma(\tau\sigma)\sigma^7 = \tau\sigma^3 \notin \gen{\tau\sigma}$, so $\sigma \notin N_{QD_{16}}(\gen{\tau\sigma})$.
@@ -404,7 +425,9 @@
     \item Again, $\gen{\tau, \sigma^4} \leq N_{QD_{16}}(\gen{\tau, \sigma^4})$, where $\gen{\tau, \sigma^4} = \set{1, \tau, \sigma^4, \tau\sigma^4}$.
     By direct computation,
     \[
-        \sigma^2\gen{\tau, \sigma^4}\sigma^6 = \set{1, \tau\sigma^4, \sigma^4, \tau} = \gen{\tau, \sigma^4},
+        \sigma^2\gen{\tau, \sigma^4}\sigma^6
+        = \set{1, \tau\sigma^4, \sigma^4, \tau}
+        = \gen{\tau, \sigma^4},
     \]
     so $\sigma^2 \in N_{QD_{16}}(\gen{\tau, \sigma^4})$, and hence $\gen{\tau, \sigma^2} \leq N_{QD_{16}}(\gen{\tau, \sigma^4})$.
     The remaining subgroup above $\gen{\tau, \sigma^2}$ in the lattice is $QD_{16}$ itself, but $\sigma\tau\sigma^7 = \tau\sigma^2 \notin \gen{\tau, \sigma^4}$, so $\sigma \notin N_{QD_{16}}(\gen{\tau, \sigma^4})$.

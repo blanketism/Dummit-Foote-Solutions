@@ -250,7 +250,10 @@
     \item To see that $\chi_i$ has order $n_i$ in $\wh G$, let $g = x_1^{s_1} \cdots x_r^{s_r} \in G$.
 	Then
     \[
-    	\chi_i(g) = \chi_i(x_1^{s_1} \cdots x_r^{s_r}) = \chi_i(x_1)^{s_1} \cdots \chi_i(x_r)^{s_r} = e^{2\pi i s_i / n_i},
+        \chi_i(g)
+        = \chi_i(x_1^{s_1} \cdots x_r^{s_r})
+        = \chi_i(x_1)^{s_1} \cdots \chi_i(x_r)^{s_r}
+        = e^{2\pi i s_i / n_i},
     \]
     where all terms $\chi_i(x_j)^{s_j}$ for $j \neq i$ are 1.
 	Thus, $\chi_i^k(g) = e^{2\pi i k s_i / n_i}$ for all integers $k$, so $\chi_i^k = \ep$ if and only if $n_i \mid k$.
@@ -261,7 +264,11 @@
     Let $g = x_1^{s_1} \cdots x_r^{s_r} \in G$ such that $\phi(g) = \ep$.
 	Then for any $x_i$, we have that
     \[
-    	\phi(g)(x_i) = (\chi_1^{s_1} \cdots \chi_r^{s_r})(x_i) = \chi_i^{s_i}(x_i) = e^{2\pi i s_i / n_i} = 1.
+        \phi(g)(x_i)
+        = (\chi_1^{s_1} \cdots \chi_r^{s_r})(x_i)
+        = \chi_i^{s_i}(x_i)
+        = e^{2\pi i s_i / n_i}
+        = 1.
     \]
     Thus, $n_i \mid s_i$ for all $i$, so $g = x_1^{s_1} \cdots x_r^{s_r} = 1$.
 	Therefore, $\phi$ is injective.

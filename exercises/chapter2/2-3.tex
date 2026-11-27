@@ -162,7 +162,11 @@
     Put $\ell = \lcm(m, n)$ and write $\ell = am = bn$ for some $a, b \in \ZZ$.
     Then
     \[
-    	(xy)^\ell = x^\ell y^\ell = x^{bn}y^{am} = 1 \cdot 1 = 1.
+        (xy)^\ell
+        = x^\ell y^\ell
+        = x^{bn}y^{am}
+        = 1 \cdot 1
+        = 1.
     \]
     By Proposition 2.3, $\abs{xy}$ divides $\ell$.
 	This need not hold if $x$ and $y$ do not commute.
@@ -180,12 +184,22 @@
     By Propositions 2.2 and 2.3, $\abs{x} = n \mid (a - b)$, so $a - b = cn$ for some $c \in \ZZ$.
     Therefore,
     \[
-        \phi(x^a) = h^a = h^{b + cn} = h^b (h^n)^c = h^b \cdot 1 = h^b = \phi(x^b),
+        \phi(x^a)
+        = h^a
+        = h^{b + cn}
+        = h^b (h^n)^c
+        = h^b \cdot 1
+        = h^b
+        = \phi(x^b),
     \]
     and thus $\phi$ is well defined.
     Additionally,
     \[
-        \phi(x^a x^b) = \phi(x^{a + b}) = h^{a + b} = h^a h^b = \phi(x^a) \phi(x^b),
+        \phi(x^a x^b)
+        = \phi(x^{a + b})
+        = h^{a + b}
+        = h^a h^b
+        = \phi(x^a) \phi(x^b),
     \]
     and hence $\phi$ is a homomorphism.
     Finally, if $\psi \colon Z_n \to H$ is another homomorphism such that $\psi(x) = h$, then by \exref{1.6.1}, $\psi(x^k) = \psi(x)^k = h^k = \phi(x^k)$ for all $k \in \ZZ$, so $\psi = \phi$.
@@ -208,7 +222,11 @@
     We claim that $\nu_p(\binom{p^m}{k} p^k) \geq m + 2$.
     Indeed, by \exref{0.2.8},
     \[
-        \nu_p(k!) = \sum_{i \geq 1} \floor*{fr{k}{p^i}} < \sum_{i \geq 1} fr{k}{p^i} = fr{k}{p - 1} \leq fr{k}{2},
+        \nu_p(k!)
+        = \sum_{i \geq 1} \floor*{fr{k}{p^i}}
+        < \sum_{i \geq 1} fr{k}{p^i}
+        = fr{k}{p - 1}
+        \leq fr{k}{2},
     \]
     where the last inequality uses the oddness of $p$, so $p - 1 \geq 2$.
     In particular, $\nu_p(k!) < fr{k}{2}$ gives $\nu_p(k!) \leq \ceil*{fr{k}{2}} - 1 \leq k - 2$.
@@ -221,7 +239,10 @@
     \]
     By the Binomial Theorem,
     \[
-        (1 + p)^{p^m} = \sum_{k = 0}^{p^m} \binom{p^m}{k} p^k = 1 + p^{m + 1} + \sum_{k = 2}^{p^m} \binom{p^m}{k} p^k \equiv 1 + p^{m + 1} \pmod{p^{m + 2}}.
+        (1 + p)^{p^m}
+        = \sum_{k = 0}^{p^m} \binom{p^m}{k} p^k
+        = 1 + p^{m + 1} + \sum_{k = 2}^{p^m} \binom{p^m}{k} p^k
+        \equiv 1 + p^{m + 1} \pmod{p^{m + 2}}.
     \]
     Taking $m = n - 1$, we get $(1 + p)^{p^{n - 1}} \equiv 1 + p^n \equiv 1 \pmod{p^n}$.
     Taking $m = n - 2$, we get $(1 + p)^{p^{n - 2}} \equiv 1 + p^{n - 1} \not\equiv 1 \pmod{p^n}$, since $0 < p^{n - 1} < p^n$.
@@ -233,7 +254,10 @@
     We claim for $m \geq 0$ and $2 \leq k \leq 2^m$ that $\nu_2(\binom{2^m}{k} 2^{2k}) \geq m + 3$, where we again use the notation and additivity fact of $\nu_2(\cdot)$ from \exref{0.2.8}.
     Indeed, by \exref{0.2.8},
     \[
-        \nu_2(k!) = \sum_{i \geq 1} \floor*{fr{k}{2^i}} < \sum_{i \geq 1} fr{k}{2^i} = k,
+        \nu_2(k!)
+        = \sum_{i \geq 1} \floor*{fr{k}{2^i}}
+        < \sum_{i \geq 1} fr{k}{2^i}
+        = k,
     \]
     so $\nu_2(k!) \leq k - 1$.
     Thus,
@@ -246,7 +270,10 @@
     \]
     Now, using the Binomial Theorem,
     \[
-        (1 + 2^2)^{2^m} = \sum_{k = 0}^{2^m} \binom{2^m}{k} 2^{2k} = 1 + 2^{m + 2} + \sum_{k = 2}^{2^m} \binom{2^m}{k} 2^{2k} \equiv 1 + 2^{m + 2} \pmod{2^{m + 3}}.
+        (1 + 2^2)^{2^m}
+        = \sum_{k = 0}^{2^m} \binom{2^m}{k} 2^{2k}
+        = 1 + 2^{m + 2} + \sum_{k = 2}^{2^m} \binom{2^m}{k} 2^{2k}
+        \equiv 1 + 2^{m + 2} \pmod{2^{m + 3}}.
     \]
     Taking $m = n - 2$, we get $(1 + 2^2)^{2^{n - 2}} \equiv 1 + 2^n \equiv 1 \pmod{2^n}$.
     Taking $m = n - 3$, we get $(1 + 2^2)^{2^{n - 3}} \equiv 1 + 2^{n - 1} \not\equiv 1 \pmod{2^n}$, since $0 < 2^{n - 1} < 2^n$.
@@ -258,7 +285,11 @@
     If $\units[2^n]$ were cyclic, it would have a unique subgroup of order 2 by Theorem 2.7.
 	However,
     \[
-    	(2^n - 1)^2 \equiv (-1)^2 \equiv 1 \pmod{2^n}, \quad \text{and} \quad (2^{n - 1} + 1)^2 = 2^{2n - 2} + 2^n + 1 \equiv 1 \pmod{2^n}.
+        (2^n - 1)^2
+        \equiv (-1)^2
+        \equiv 1 \pmod{2^n}, \quad \text{and} \quad (2^{n - 1} + 1)^2
+        = 2^{2n - 2} + 2^n + 1
+        \equiv 1 \pmod{2^n}.
     \]
     Since $2 < 2^{n - 1} + 1 < 2^n - 1 < 2^n$, the elements $2^n - 1$ and $2^{n - 1} + 1$ are distinct nonidentity elements of order 2, contradicting the uniqueness of the subgroup of order 2.
     Therefore, $\units[2^n]$ cannot be cyclic for any $n \geq 3$.
@@ -274,11 +305,17 @@
     Proceeding by induction on $k$, the base case $k = 1$ is immediate.
     If it holds for some $k \geq 1$, then
     \[
-        gx^{k + 1}g\inv = gx^kg\inv gxg\inv = x^{ak} x^a = x^{a(k + 1)}.
+        gx^{k + 1}g\inv
+        = gx^kg\inv gxg\inv
+        = x^{ak} x^a
+        = x^{a(k + 1)}.
     \]
     Moreover, for $k > 0$, we have
     \[
-        gx^{-k}g\inv = (gx^kg\inv)\inv = (x^{ak})\inv = x^{-ak},
+        gx^{-k}g\inv
+        = (gx^kg\inv)\inv
+        = (x^{ak})\inv
+        = x^{-ak},
     \]
     so $gx^kg\inv = x^{ak}$ for all integers $k$, and hence $g\gen xg\inv \subseteq \gen x$.
     Now let $\abs{x} = n$, and suppose $gx^ig\inv = gx^jg\inv$ for some $0 \leq i < j \leq n - 1$.
@@ -303,7 +340,12 @@
         \item \rightimp Suppose $\sigma_a \in \aut(Z_n)$ and let $d = (n, a)$ with $n = ds$ and $a = dt$ for some integers $s$ and $t$.
         We have
         \[
-            \sigma_a(z^s) = (z^s)^a = z^{as} = z^{dts} = z^{nt} = 1.
+            \sigma_a(z^s)
+            = (z^s)^a
+            = z^{as}
+            = z^{dts}
+            = z^{nt}
+            = 1.
         \]
         Injectivity of $\sigma_a$ gives $z^s = 1$, so $n \mid s$, forcing $s = n$ and $d = 1$.
 
@@ -312,17 +354,20 @@
         Since $Z_n$ is finite, $\sigma_a$ is bijective.
         Moreover, for any $x, y \in Z_n$, we have
         \[
-            \sigma_a(xy) = (xy)^a = x^a y^a = \sigma_a(x) \sigma_a(y),
+            \sigma_a(xy)
+            = (xy)^a
+            = x^a y^a
+            = \sigma_a(x) \sigma_a(y),
         \]
         where we used the fact that $Z_n$ is abelian in the second equality.
         Therefore, $\sigma_a$ is an automorphism of $Z_n$.
 
         \item Observe that every $\sigma_c$ is a homomorphism of $Z_n$ since $Z_n$ is abelian, so
         \[
-            \sigma_a = \sigma_b
-            \iff z^a = z^b
-            \iff n \mid (a - b) 
-            \iff a \equiv b \pmod n.
+            \sigma_a
+            = \sigma_b \iff z^a
+            = z^b \iff n \mid (a - b) \iff a
+            \equiv b \pmod n.
         \]
 
         \item Let $\alpha \in \aut(Z_n)$.
@@ -332,7 +377,12 @@
 
         \item For any $a, b \in \ZZ$, we have
         \[
-            (\sigma_a \circ \sigma_b)(x) = \sigma_a(\sigma_b(x)) = \sigma_a(x^b) = (x^b)^a = x^{ab} = \sigma_{ab}(x)
+            (\sigma_a \circ \sigma_b)(x)
+            = \sigma_a(\sigma_b(x))
+            = \sigma_a(x^b)
+            = (x^b)^a
+            = x^{ab}
+            = \sigma_{ab}(x)
         \]
         for all $x \in Z_n$, so $\sigma_a \circ \sigma_b = \sigma_{ab}$.
 

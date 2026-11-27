@@ -24,9 +24,10 @@
     Because $\set{1, \cyc{1 2}} \leq C$ and $C \leq S_3$, Lagrange's Theorem gives $\abs{C} \mid 6$ and $2 \mid \abs{C}$, so $\abs{C} = 2$, and therefore $C = \set{1, \cyc{1 2}}$.
 	By symmetry, the same argument holds for $\cyc{1 3}$ and $\cyc{2 3}$, and thus
     \[
-        C_{S_3}(\cyc{1 2}) = \set{1, \cyc{1 2}}, \quad 
-    	C_{S_3}(\cyc{1 3}) = \set{1, \cyc{1 3}}, \quad 
-        C_{S_3}(\cyc{2 3}) = \set{1, \cyc{2 3}}.
+        C_{S_3}(\cyc{1 2})
+        = \set{1, \cyc{1 2}}, \quad C_{S_3}(\cyc{1 3})
+        = \set{1, \cyc{1 3}}, \quad C_{S_3}(\cyc{2 3})
+        = \set{1, \cyc{2 3}}.
     \]
     A similar argument for $\cyc{1 2 3}$, along with $\cyc{1 2 3}\cyc{1 2} \neq \cyc{1 2}\cyc{1 2 3}$, shows that $C_{S_3}(\cyc{1 2 3}) = \set{1, \cyc{1 2 3}, \cyc{1 3 2}}$.
     Since $C_G(x) = C_G(x\inv)$, we have $C_{S_3}(\cyc{1 3 2}) = C_{S_3}(\cyc{1 2 3})$.
@@ -81,7 +82,9 @@
     As a counterexample, let $G = D_6$ and $H = \set{1, r, s}$.
 	Then
     \[
-    	rHr\inv = \set{1, r, sr} \neq H
+        rHr\inv
+        = \set{1, r, sr}
+        \neq H
     \]
     so that $r$ does not normalize $H$, and thus $H \nsubseteq N_G(H)$.
 
@@ -112,7 +115,11 @@
     Pick $g \in N_G(H)$, so $gHg\inv = H$.
     Then
     \[
-        gHg\inv = \set{g1g\inv, ghg\inv} = \set{1, ghg\inv} = H = \set{1, h}.
+        gHg\inv
+        = \set{g1g\inv, ghg\inv}
+        = \set{1, ghg\inv}
+        = H
+        = \set{1, h}.
     \]
     Observe $ghg\inv \neq 1$, for otherwise $gh = g$, so $h = 1$, contradicting that $h \neq 1$.
     Then $ghg\inv = h$, so $g \in C_G(H)$, and hence $N_G(H) \subseteq C_G(H)$, whence $C_G(H) = N_G(H)$.
@@ -169,14 +176,20 @@
         The eight elements $\rho^k$ and $\pi \rho^k$ for $0 \leq k \leq 3$ are all distinct and account for all elements of $G_q$.
         By inspection, $\rho^4 = \pi^2 = 1$, and
         \[
-            \rho \pi = \cyc{1 3 2 4}\cyc{1 2} = \cyc{1 4}\cyc{2 3} = \cyc{1 2}\cyc{1 4 2 3} = \pi \rho\inv.
+            \rho \pi
+            = \cyc{1 3 2 4}\cyc{1 2}
+            = \cyc{1 4}\cyc{2 3}
+            = \cyc{1 2}\cyc{1 4 2 3}
+            = \pi \rho\inv.
         \]
         Since $\rho$ and $\pi$ satisfy the same relations as those in $D_8$, there exists a surjective homomorphism $\phi \colon D_8 \to G_q$ defined by $\phi(r) = \rho$ and $\phi(s) = \pi$.
         Since $\abs{D_8} = \abs{G_q} = 8$, $\phi$ is an isomorphism, so $G_q \cong D_8$.
 
         \item Rewrite $q$ as 
         \[
-            q = \sum_{i < j} x_ix_j - (x_1x_2 + x_3x_4) = q_0 - (x_1x_2 + x_3x_4).
+            q
+            = \sum_{i < j} x_ix_j - (x_1x_2 + x_3x_4)
+            = q_0 - (x_1x_2 + x_3x_4).
         \]
         For any $\alpha \in S_4$, we have $\alpha(\set{x_ix_j \mid i < j}) = \set{x_{\alpha(i)}x_{\alpha(j)} \mid i < j} = \set{x_ix_j \mid i < j}$, so $\alpha \cdot q_0 = q_0$.
         Moreover, for any $f, g \in R$, we have $\alpha \cdot(f + g) = \alpha \cdot f + \alpha \cdot g$, so $\alpha \cdot q = q_0 - \alpha \cdot (x_1x_2 + x_3x_4)$.
@@ -192,8 +205,9 @@
     Let $X = (a, b, c) \in Z(H(F))$ and $Y = (d, e, f) \in H(F)$.
 	Then
     \[
-        XY = (a + d, b + e + af, c + f), \quad
-        YX = (d + a, e + b + dc, f + c).
+        XY
+        = (a + d, b + e + af, c + f), \quad YX
+        = (d + a, e + b + dc, f + c).
     \]
     Since $XY = YX$, the middle entries must be equal, so $af = dc$ for all $d, f \in F$.
     In particular, $d = 0$ and $f = 1$ gives $a = 0$, and $d = 1$ and $f = 0$ gives $c = 0$.

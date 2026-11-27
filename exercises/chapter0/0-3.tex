@@ -16,7 +16,10 @@
     Let $m \in \ZZ$ be given.
     By the Division Algorithm there exist $q, r \in \ZZ$ such that
     \[
-        m = nq + r, \quad 0 \leq r < n.
+        m
+        = nq + r, \quad 0
+        \leq r
+        < n.
     \]
 
     Then $m \equiv r \pmod n$ so that $\bar m = \bar r$. Since $0 \leq r < n$, every equivalence class $\bar m$ is equal to one of $\bar 0, \bar 1, \ldots, \bar{n - 1}$.
@@ -31,7 +34,9 @@
     By Theorem 0.3, $10 \equiv 1 \pmod 9$ gives $10^i \equiv 1^i = 1 \pmod 9$ for any nonnegative integer $i$ so that each term $a_i 10^i \equiv a_i \pmod 9$.
     Summing over all terms gives
     \[
-        a = \sum_{i=0}^{n} a_i 10^i \equiv \sum_{i=0}^{n} a_i \pmod 9. \qedhere
+        a
+        = \sum_{i=0}^{n} a_i 10^i
+        \equiv \sum_{i=0}^{n} a_i \pmod 9. \qedhere
     \]
 \end{sol}
 
@@ -48,7 +53,10 @@
 \begin{sol}{0.3.5}
     Taking powers of $9 \pmod{100}$, we have
     \[
-        9^2 \equiv 81 \pmod{100}, \quad 9^4 \equiv 61 \pmod{100}, \quad 9^8 \equiv 21 \pmod{100}.
+        9^2
+        \equiv 81 \pmod{100}, \quad 9^4
+        \equiv 61 \pmod{100}, \quad 9^8
+        \equiv 21 \pmod{100}.
     \]
     Note that $9^{10} = 9^8 \cdot 9^2 \equiv 21 \cdot 81 \equiv 1 \pmod{100}$.
     By Theorem 0.3, $9^{1500} = (9^{10})^{150} \equiv 1^{150} \equiv 1 \pmod{100}$, so the last two digits are $01$.
@@ -86,7 +94,10 @@
     Since $\bar a, \bar b \in \units$, there exist $\bar c, \bar d \in \intmod$ such that $\bar a \cdot \bar c = \bar b \cdot \bar d = \bar 1$.
 	Then
     \[
-    	(\bar a \cdot \bar b)(\bar c \cdot \bar d) = (\bar a \cdot \bar c)(\bar b \cdot \bar d) = \bar 1 \cdot \bar 1 = \bar 1,
+        (\bar a \cdot \bar b)(\bar c \cdot \bar d)
+        = (\bar a \cdot \bar c)(\bar b \cdot \bar d)
+        = \bar 1 \cdot \bar 1
+        = \bar 1,
     \]
     so that $\bar a \cdot \bar b \in \units$.
 \end{sol}
@@ -96,7 +107,10 @@
 	Then $a/d, n/d \in \ZZ$.
 	Put $b = n/d$, so that $1 \leq b < n$ and
     \[
-    	ab = a(n/d) = (a/d)n \equiv 0 \pmod n.
+        ab
+        = a(n/d)
+        = (a/d)n
+        \equiv 0 \pmod n.
     \]
     If there existed some $c \in \ZZ$ such that $ac \equiv 1 \pmod n$, then $c(ab) \equiv b \pmod n$.
 	However, $ab \equiv 0 \pmod n$, so $0 \equiv b \pmod n$, which is impossible since $1 \leq b < n$.

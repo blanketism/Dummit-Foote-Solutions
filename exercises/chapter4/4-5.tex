@@ -307,13 +307,18 @@
 	If $n_q = pr$, then there are $pr(q - 1)$ elements of order $q$.
 	Then there are 
 	\[
-		pq(r - 1) + pr(q - 1) = pqr - pq + prq - pr = 2pqr - p(q + r)
+	    pq(r - 1) + pr(q - 1)
+	    = pqr - pq + prq - pr
+	    = 2pqr - p(q + r)
 	\]
 	elements of order $q$ or $r$.
 	Observe that $(q - 1)(r - 1) - 1 > 0$ since $q \geq 3$ and $r \geq 5$.
 	Then
 	\[
-		(q - 1)(r - 1) - 1 = qr - q - r = qr - (q + r) > 0
+	    (q - 1)(r - 1) - 1
+	    = qr - q - r
+	    = qr - (q + r)
+	    > 0
 	\]
 	so that $qr > q + r$.
 	Then $pqr > p(q + r)$, so that $2pqr - p(q + r) > pqr$.
@@ -579,7 +584,10 @@
 	Moreover, $Q$ being a $p$-group implies that $Q \leq gPg\inv$ for some $g \in G$.
 	By definition, $Q \leq N$ so that we have
 	\[
-		Q \leq (gPg\inv) \cap N = g(P \cap N)g\inv \leq gQg\inv
+	    Q
+	    \leq (gPg\inv) \cap N
+	    = g(P \cap N)g\inv
+	    \leq gQg\inv
 	\]
 	From this, we have that $P \cap N \leq Q \leq g(P \cap N)g\inv$.
 	By finiteness and the fact that $\abs{P \cap N} = \abs{g(P \cap N)g\inv}$, then $P \cap N = Q$.
@@ -616,7 +624,9 @@
 	Let $\bar Q \in \syl_p(G/N)$.
 	By the conjugacy part of Sylow's Theorem, there exists some $\bar g \in G/N$ such that
 	\[
-		\bar Q = \bar g\bar P\bar g\inv = \pi(gPg\inv)
+	    \bar Q
+	    = \bar g\bar P\bar g\inv
+	    = \pi(gPg\inv)
 	\]
 	where $\pi \colon G \to G/N$ is the natural projection homomorphism.
 	Since $P \in \syl_p(G)$, $gPg\inv \in \syl_p(G)$ as well.
@@ -655,7 +665,10 @@
 	Moreover, $\pi\inv(\bar R)$ is a $p$-group as follows: using the First Isomorphism Theorem, we have that $\pi\inv(\bar R)/O_p(G) \cong \bar R$.
 	It follows that
 	\[
-		\abs{\pi\inv(\bar R)} = \abs{O_p(G)}\abs{\bar R} = p^\alpha p^\beta = p^{\alpha + \beta}
+	    \abs{\pi\inv(\bar R)}
+	    = \abs{O_p(G)}\abs{\bar R}
+	    = p^\alpha p^\beta
+	    = p^{\alpha + \beta}
 	\]
 	hence $\pi\inv(\bar R)$ is a $p$-group.
 	Since $\pi\inv(\bar R)$ is a normal $p$-subgroup of $G$, $\pi\inv(\bar R) \leq O_p(G)$.
@@ -667,7 +680,9 @@
 	Let $G$ act on $\syl_p(G) = \set{P_1, P_2, \ldots P_{n_p}}$ by conjugation.
 	Note that $P = P_1$ also acts on $\syl_p(G)$ by conjugation, which we can then decompose into the orbits
 	\[
-		\syl_p(G) = \OOO_1 \cup \OOO_2 \cup \cdots \cup \OOO_k, \quad n_p = \sum_{i = 1}^k \abs{\OOO_i}
+	    \syl_p(G)
+	    = \OOO_1 \cup \OOO_2 \cup \cdots \cup \OOO_k, \quad n_p
+	    = \sum_{i = 1}^k \abs{\OOO_i}
 	\]
 	By definition, $\abs{\OOO_i} = \abs{P : N_P(P_i)}$.
 	Using Lemma 4.19, we see that $N_P(P_i) = P \cap N_G(P_i) = P \cap P_i$, hence $\abs{\OOO_i} = \abs{P : P \cap P_i}$.
@@ -677,7 +692,9 @@
 	It follows that each $\abs{\OOO_i}$ is a power of $p$.
 	If the orders of each $\OOO_i$ are all at least $p^2$, hence
 	\[
-		n_p = \abs{\OOO_1} + \sum_{i = 2}^k \abs{\OOO_i} \equiv 1 \pmod p^2
+	    n_p
+	    = \abs{\OOO_1} + \sum_{i = 2}^k \abs{\OOO_i}
+	    \equiv 1 \pmod p^2
 	\]
 	Then $n_p$ is congruent to $1 \pmod p^2$, which is a contradiction.
 	Therefore, there exists some $i > 1$ such that $\abs{\OOO_i} = p$.
@@ -689,7 +706,9 @@
 \begin{sol}{4.5.39}
 	According to the definition of $\gl_n(\FF_p)$, we have that
 	\[
-		\abs{\gl_n(\FF_p)} = \prod_{i = 0}^{n-1} (p^n - p^i) = p^{n(n - 1)/2} \prod_{i = 1}^n (p^i - 1)
+	    \abs{\gl_n(\FF_p)}
+	    = \prod_{i = 0}^{n-1} (p^n - p^i)
+	    = p^{n(n - 1)/2} \prod_{i = 1}^n (p^i - 1)
 	\]
 	Then the order of a Sylow $p$-subgroup of $\gl_n(\FF_p)$ is $p^{n(n - 1)/2}$.
 	Let $P$ be the subgroup of strictly upper triangular matrices in $\gl_n(\FF_p)$.
@@ -764,7 +783,11 @@
 	where $a, d \in \FF_p\unt$ since $X$ must be invertible.
 	We have that $\abs{N_G(P)} = p(p - 1)^2$, so that
 	\[
-		n_p = \abs{G : N_G(P)} = fr{\abs{\gl_2(\FF_p)}}{\abs{N_G(P)}} = fr{p(p - 1)^2(p + 1)}{p(p - 1)^2} = p + 1 \qedhere
+	    n_p
+	    = \abs{G : N_G(P)}
+	    = fr{\abs{\gl_2(\FF_p)}}{\abs{N_G(P)}}
+	    = fr{p(p - 1)^2(p + 1)}{p(p - 1)^2}
+	    = p + 1 \qedhere
 	\]
 \end{sol}
 
@@ -894,7 +917,9 @@
 	We claim that $K$ is the unique subgroup of $N$ of order $m$.
 	If $L \leq N$ is another subgroup with order $m$, then $K \nsub N$ implies that $KL \leq N$, hence
 	\[
-		\abs{KL} = fr{\abs{K}\abs{L}}{\abs{K \cap L}} = fr{m^2}{\abs{K \cap L}}.
+	    \abs{KL}
+	    = fr{\abs{K}\abs{L}}{\abs{K \cap L}}
+	    = fr{m^2}{\abs{K \cap L}}.
 	\]
 	Since $\abs{KL}$ divides $\abs{N}$, $m/\abs{K \cap L}$ divides $2^{n - 1}$, so that $\abs{K \cap L} = m$.
 	It follows that $K = L$, so that $K$ is the unique subgroup of $N$ of order $m$.
@@ -907,7 +932,10 @@
 	Then there exists $g \in G$ such that $gUg\inv = W$, or $g\inv Wg = U$.
 	Taking some $p \in P$ and some $gpg\inv \in gPg\inv$, then
 	\[
-		gpg\inv W gp\inv g\inv = gpUp\inv g\inv = gUg\inv = W
+	    gpg\inv W gp\inv g\inv
+	    = gpUp\inv g\inv
+	    = gUg\inv
+	    = W
 	\]
 	where $pUp\inv = U$ since $U \nsub P$.
 
@@ -930,7 +958,10 @@
 	It follows that $N_M(P) = N_G(P)$, so that $\abs{G : N_G(P)} = \abs{M : N_M(P)} \equiv 1 \pmod p$.
 	Then
 	\[
-		\abs{G : N_G(P)} = \abs{G : M}\abs{M : N_G(P)} = \abs{G : M}\abs{M : N_M(P)} \equiv 1 \pmod p
+	    \abs{G : N_G(P)}
+	    = \abs{G : M}\abs{M : N_G(P)}
+	    = \abs{G : M}\abs{M : N_M(P)}
+	    \equiv 1 \pmod p
 	\]
 	so that $\abs{G : M} \equiv 1 \pmod p$.
 \end{sol}
@@ -963,7 +994,9 @@
 	Lastly, observe that $\abs{M} \geq 2$ and $\abs{N} \geq 2$ since $M$ and $N$ are non-abelian.
 	It follows that
 	\[
-		\abs{G} - \abs{G : M} - \abs{G : N} = \abs{G}\left(1 - fr{1}{\abs{M}} - fr{1}{\abs{N}}\right) \geq 0.
+	    \abs{G} - \abs{G : M} - \abs{G : N}
+	    = \abs{G}\left(1 - fr{1}{\abs{M}} - fr{1}{\abs{N}}\right)
+	    \geq 0.
 	\]
 	From this, we see that
 	\[
@@ -985,7 +1018,9 @@
 	By $N \nsub G$, then $G$ acts on $N$ which induces the homomorphism $\psi \colon G \to \aut(N)$.
 	Moreover, cyclicity of $N$ implies that
 	\[
-		\abs{\aut(N)} = \phi(\abs{N}) = \prod_{i = 1}^s (q_i - 1).
+	    \abs{\aut(N)}
+	    = \phi(\abs{N})
+	    = \prod_{i = 1}^s (q_i - 1).
 	\]
 	By definition, we have that no $p_i$ divides any of $q_i - 1$, hence $\ker\psi = G$.
 	It follows that $G$ acts trivially on $N$, so that $N \leq Z(G)$.

@@ -57,7 +57,9 @@
 	Suppose $gh_1g\inv, gh_2g\inv \in gHg\inv$ for some $h_1, h_2 \in H$.
 	Then
     \[
-    	(gh_1g\inv)(gh_2g\inv)\inv = (gh_1g\inv)(gh_2\inv g\inv) = g(h_1h_2\inv)g\inv \in gHg\inv
+        (gh_1g\inv)(gh_2g\inv)\inv
+        = (gh_1g\inv)(gh_2\inv g\inv)
+        = g(h_1h_2\inv)g\inv \in gHg\inv
     \]
     since $h_1h_2\inv \in H$.
 	Then $gHg\inv \leq G$.
@@ -126,7 +128,9 @@
 	Moreover, observe that if $x_1x_2 \cdots x_p = 1$, then $x_1x_2 \cdots x_{k - 1} = (x_k x_{k + 1} \cdots x_p)\inv$.
 	It follows that
     \[
-    	x_k x_{k+1} \cdots x_p x_1 x_2 \cdots x_{k-1} = x_k x_{k + 1} \cdots x_p (x_k x_{k + 1} \cdots x_p)\inv = 1
+        x_k x_{k+1} \cdots x_p x_1 x_2 \cdots x_{k-1}
+        = x_k x_{k + 1} \cdots x_p (x_k x_{k + 1} \cdots x_p)\inv
+        = 1
     \]
     so that $\beta \in \SSS$.
 
@@ -215,7 +219,9 @@
 	We claim that this map is well defined. Suppose $xH = yH$.
 	Then
 	\[
-		y\inv x \in H \implies (y\inv x)\inv = x\inv y \in H \implies Hx\inv = Hy\inv.
+	    y\inv x \in H \implies (y\inv x)\inv
+	    = x\inv y \in H \implies Hx\inv
+	    = Hy\inv.
 	\]
 	Note that the map $\psi \colon R \to L$ given by $\psi(Hx) = x\inv H$ is well defined by a similar argument.
 	It is clear that $\phi \circ \psi = 1$ and $\psi \circ \phi = 1$, hence $\psi = \phi\inv$ so that $\phi$ is a bijection.
@@ -276,7 +282,11 @@
 	Then we have that $\abs{G} = m\abs{HN}$ and $\abs{H} = n\abs{H \cap N}$ for some $m, n \in \ZZ$.
 	By Corollary 13, we have that
     \[
-    	\abs{HN} = fr{\abs H \abs N}{\abs{H \cap N}} \implies m\abs{HN} = mfr{n\abs{H \cap N}\abs{N}}{\abs{H \cap N}} \implies fr{\abs{G}}{\abs{N}} = \abs{G : N} = mn
+        \abs{HN}
+        = fr{\abs H \abs N}{\abs{H \cap N}} \implies m\abs{HN}
+        = mfr{n\abs{H \cap N}\abs{N}}{\abs{H \cap N}} \implies fr{\abs{G}}{\abs{N}}
+        = \abs{G : N}
+        = mn
     \]
     Since $(\abs H, \abs{G : N}) = 1$, $n = 1$ so that $\abs H = \abs{H \cap N}$.
 	It follows that $H = H \cap N$, hence $H \leq N$.
@@ -318,7 +328,11 @@
 	Since $3^4 \pmod 40 = 81 \pmod 40 \equiv 1 \pmod 40$, $3^{100} \pmod 40 \equiv 1 \pmod 40$.
 	It follows that $3^{100} = 1 + 40k = 1 + \phi(100)k$ for some $k \in \ZZ$, hence
     \[
-    	3^{3^{100}} = 3^{1 + \phi(100)k} = 3 \cdot 3^{{\phi(100)}^k} \equiv 3 \cdot 1^k \pmod 100 = 3 \pmod 100
+        3^{3^{100}}
+        = 3^{1 + \phi(100)k}
+        = 3 \cdot 3^{{\phi(100)}^k}
+        \equiv 3 \cdot 1^k \pmod 100
+        = 3 \pmod 100
     \]
     so that the last two digits of $3^{3^{100}}$ are 03.
 \end{sol}
