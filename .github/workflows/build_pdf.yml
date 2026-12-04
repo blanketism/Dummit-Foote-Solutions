@@ -1,0 +1,59 @@
+name: Build and publish PDF
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Dummit-Foote-Solutions
+        uses: actions/checkout@v5
+
+      - name: Checkout class and style files
+        uses: actions/checkout@v5
+        with:
+          repository: blanketism/base-tex-files
+          path: mytexmf
+
+      - name: Compile with latexmk
+        uses: xu-cheng/latex-action@v3
+        env:
+          TEXINPUTS: ".:./mytexmf//:"
+        with:
+          root_file: dummit_foote_exercises.tex
+          args: -pdf -file-line-error -halt-on-error -interaction=nonstopmode
+
+      - name: Stage site files
+        run: |
+          mkdir -p site
+          cp dummit_foote_exercises.pdf site/dummit_foote_aa_exercises.pdf
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
