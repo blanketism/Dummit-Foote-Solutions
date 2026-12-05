@@ -33,13 +33,13 @@ jobs:
         env:
           TEXINPUTS: ".:./mytexmf//:"
         with:
-          root_file: dummit_foote_exercises.tex
+          root_file: dummit-foote-aa-exercises.tex
           args: -pdf -file-line-error -halt-on-error -interaction=nonstopmode
 
       - name: Stage site files
         run: |
           mkdir -p site
-          cp dummit_foote_exercises.pdf site/dummit_foote_aa_exercises.pdf
+          cp dummit-foote-aa-exercises.pdf site/
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5
