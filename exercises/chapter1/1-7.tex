@@ -42,26 +42,28 @@
     Moreover, $0 \cdot (x, y) = (x + 0y, y) = (x, y)$, and thus $\RR$ acts on $\RR^2$.
 \end{sol}
 
-\begin{solenum}![Kernel and Stabilizer of a Group Action]{1.7.4}
-    \item Let $K$ denote the kernel of the action and let $b \in A$.
-    Since $1 \cdot b = b$, we have $1 \in K$.
-    Then for any $g, h \in K$, we have
-    \[
-        gh \cdot b
-        = g \cdot (h \cdot b)
-        = g \cdot b
-        = b, \quad g\inv \cdot b
-        = g\inv \cdot (g \cdot b)
-        = (g\inv g) \cdot b
-        = 1 \cdot b
-        = b,
-    \]
-    and therefore $gh, g\inv \in K$.
-    Hence, $K$ is a subgroup of $G$.
+\begin{sol}![Kernel and Stabilizer of a Group Action]{1.7.4}
+    \begin{subsolutions}
+        \item Let $K$ denote the kernel of the action and let $b \in A$.
+        Since $1 \cdot b = b$, we have $1 \in K$.
+        Then for any $g, h \in K$, we have
+        \[
+            gh \cdot b
+            = g \cdot (h \cdot b)
+            = g \cdot b
+            = b, \quad g\inv \cdot b
+            = g\inv \cdot (g \cdot b)
+            = (g\inv g) \cdot b
+            = 1 \cdot b
+            = b,
+        \]
+        and therefore $gh, g\inv \in K$.
+        Hence, $K$ is a subgroup of $G$.
 
-    \item Let $G_a$ denote the stabilizer of $a$ in $G$.
-	The same computations as in part (a) with $b = a$ show that $G_a$ is a subgroup of $G$.
-\end{solenum}
+        \item Let $G_a$ denote the stabilizer of $a$ in $G$.
+    	The same computations as in part (a) with $b = a$ show that $G_a$ is a subgroup of $G$. \qedhere
+    \end{subsolutions}
+\end{sol}
 
 \begin{sol}{1.7.5}
     Let $K$ denote the kernel of the action and let $\phi \colon G \to S_A$ be the permutation representation corresponding to the action, so $\phi(g)(a) = g \cdot a$ for all $g \in G$ and $a \in A$.
@@ -88,59 +90,63 @@
     Since $v \neq 0$ and $F$ is a field, $r = 1$, so the action is faithful by \exref{1.7.6}.
 \end{sol}
 
-\begin{solenum}{1.7.8}
-    \item Let $\sigma, \tau \in S_A$ and let $S = \set{x_1, \ldots, x_k} \in B$.
-    Since $\sigma$ is injective, $\abs{\sigma(S)} = \abs{S} = k$, so $\sigma \cdot S \in B$.
-	Then
-    \begin{align*}
-        \sigma \cdot (\tau \cdot S) & = \sigma \cdot \set{\tau(x_1), \ldots, \tau(x_k)} \\
-        & = \set{\sigma(\tau(x_1)), \ldots, \sigma(\tau(x_k))} \\
-        & = (\sigma \circ \tau) \cdot S.
-    \end{align*}
-    Moreover, $1 \cdot S = \set{1(x_1), \ldots, 1(x_k)} = S$, so $S_A$ acts on $B$.
+\begin{sol}{1.7.8}
+    \begin{subsolutions}
+        \item Let $\sigma, \tau \in S_A$ and let $S = \set{x_1, \ldots, x_k} \in B$.
+        Since $\sigma$ is injective, $\abs{\sigma(S)} = \abs{S} = k$, so $\sigma \cdot S \in B$.
+    	Then
+        \begin{align*}
+            \sigma \cdot (\tau \cdot S) & = \sigma \cdot \set{\tau(x_1), \ldots, \tau(x_k)} \\
+            & = \set{\sigma(\tau(x_1)), \ldots, \sigma(\tau(x_k))} \\
+            & = (\sigma \circ \tau) \cdot S.
+        \end{align*}
+        Moreover, $1 \cdot S = \set{1(x_1), \ldots, 1(x_k)} = S$, so $S_A$ acts on $B$.
 
-    \item
-    \[
-        \begin{array}{*{2}{c|}c}
-            S & \cyc{1 2} \cdot S & \cyc{1 2 3} \cdot S \\
-            \hline
-            \set{1, 2} & \set{1, 2} & \set{2, 3} \\
-            \set{1, 3} & \set{2, 3} & \set{1, 2} \\
-            \set{1, 4} & \set{2, 4} & \set{2, 4} \\
-            \set{2, 3} & \set{1, 3} & \set{1, 3} \\
-            \set{2, 4} & \set{1, 4} & \set{3, 4} \\
-            \set{3, 4} & \set{3, 4} & \set{1, 4}
-        \end{array} \qedhere
-    \]
-\end{solenum}
+        \item
+        \[
+            \begin{array}{*{2}{c|}c}
+                S & \cyc{1 2} \cdot S & \cyc{1 2 3} \cdot S \\
+                \hline
+                \set{1, 2} & \set{1, 2} & \set{2, 3} \\
+                \set{1, 3} & \set{2, 3} & \set{1, 2} \\
+                \set{1, 4} & \set{2, 4} & \set{2, 4} \\
+                \set{2, 3} & \set{1, 3} & \set{1, 3} \\
+                \set{2, 4} & \set{1, 4} & \set{3, 4} \\
+                \set{3, 4} & \set{3, 4} & \set{1, 4}
+            \end{array} \qedhere
+        \] \qedhere
+    \end{subsolutions}
+\end{sol}
 
-\begin{solenum}{1.7.9}
-    \item The proof is similar to that of \exref{1.7.8}(a).
+\begin{sol}{1.7.9}
+    \begin{subsolutions}
+        \item The proof is similar to that of \exref{1.7.8}(a).
 
-    \item Since order matters, there are twice as many cases to check:
-    \[
-        \begin{array}{*{2}{c|}c}
-            S & \cyc{1 2} \cdot S & \cyc{1 2 3} \cdot S \\
-            \hline
-            (1, 2) & (2, 1) & (2, 3) \\
-            (1, 3) & (2, 3) & (2, 1) \\
-            (1, 4) & (2, 4) & (2, 4) \\
-            (2, 3) & (1, 3) & (3, 1) \\
-            (2, 4) & (1, 4) & (3, 4) \\
-            (3, 4) & (3, 4) & (1, 4)
-        \end{array} \qquad
-        \begin{array}{*{2}{c|}c}
-            S & \cyc{1 2} \cdot S & \cyc{1 2 3} \cdot S \\
-            \hline
-            (2, 1) & (1, 2) & (3, 2) \\
-            (3, 1) & (3, 2) & (1, 2) \\
-            (4, 1) & (4, 2) & (4, 2) \\
-            (3, 2) & (3, 1) & (1, 3) \\
-            (4, 2) & (4, 1) & (4, 3) \\
-            (4, 3) & (4, 3) & (4, 1)
-        \end{array} \qedhere
-    \]
-\end{solenum}
+        \item Since order matters, there are twice as many cases to check:
+        \[
+            \begin{array}{*{2}{c|}c}
+                S & \cyc{1 2} \cdot S & \cyc{1 2 3} \cdot S \\
+                \hline
+                (1, 2) & (2, 1) & (2, 3) \\
+                (1, 3) & (2, 3) & (2, 1) \\
+                (1, 4) & (2, 4) & (2, 4) \\
+                (2, 3) & (1, 3) & (3, 1) \\
+                (2, 4) & (1, 4) & (3, 4) \\
+                (3, 4) & (3, 4) & (1, 4)
+            \end{array} \qquad
+            \begin{array}{*{2}{c|}c}
+                S & \cyc{1 2} \cdot S & \cyc{1 2 3} \cdot S \\
+                \hline
+                (2, 1) & (1, 2) & (3, 2) \\
+                (3, 1) & (3, 2) & (1, 2) \\
+                (4, 1) & (4, 2) & (4, 2) \\
+                (3, 2) & (3, 1) & (1, 3) \\
+                (4, 2) & (4, 1) & (4, 3) \\
+                (4, 3) & (4, 3) & (4, 1)
+            \end{array} \qedhere
+        \] \qedhere
+    \end{subsolutions}
+\end{sol}
 
 \begin{sol}{1.7.10}
     Let $A = \set{1, \ldots, n}$.
@@ -239,16 +245,18 @@
 	Moreover, the bijection $\phi$ restricts to a bijection from $A$ to $gAg\inv$, so $\abs{A} = \abs{gAg\inv}$.
 \end{sol}
 
-\begin{solitem}{1.7.18}
-    \item Let $a \in A$.
-	Then $a = 1a$, hence $a \sim a$.
+\begin{sol}{1.7.18}
+    \begin{itemize}
+        \item Let $a \in A$.
+    	Then $a = 1a$, hence $a \sim a$.
 
-    \item Let $a, b \in A$ such that $a \sim b$.
-	Then $a = hb$ for some $h \in H$, so $b = h\inv a$ and $b \sim a$.
+        \item Let $a, b \in A$ such that $a \sim b$.
+    	Then $a = hb$ for some $h \in H$, so $b = h\inv a$ and $b \sim a$.
 
-    \item Let $a, b, c \in A$ such that $a \sim b$ and $b \sim c$.
-	Then $a = h_1b$ and $b = h_2c$ for some $h_1, h_2 \in H$, so $a = h_1(h_2c) = (h_1h_2)c$ and $a \sim c$.
-\end{solitem}
+        \item Let $a, b, c \in A$ such that $a \sim b$ and $b \sim c$.
+    	Then $a = h_1b$ and $b = h_2c$ for some $h_1, h_2 \in H$, so $a = h_1(h_2c) = (h_1h_2)c$ and $a \sim c$. \qedhere
+    \end{itemize}
+\end{sol}
 
 \begin{sol}![Lagrange's Theorem]{1.7.19}
     Let $\phi \colon H \to \OOO$ be the map defined by $\phi(h) = hx$ for all $h \in H$.

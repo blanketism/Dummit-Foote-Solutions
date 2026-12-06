@@ -12,23 +12,25 @@
 	Therefore, the relations $\sim$ and $\sim'$ are the same.
 \end{sol}
 
-\begin{solenum}{4.3.2}
-	\item Discussed in the text, the conjugacy classes of $D_8$ are $\set{1}$, $\set{r^2}$, $\set{r, r^3}$, $\set{s, sr^2}$, and $\set{sr, sr^3}$ with sizes 1, 1, 2, 2, and 2 respectively.
+\begin{sol}{4.3.2}
+    \begin{subsolutions}
+    	\item Discussed in the text, the conjugacy classes of $D_8$ are $\set{1}$, $\set{r^2}$, $\set{r, r^3}$, $\set{s, sr^2}$, and $\set{sr, sr^3}$ with sizes 1, 1, 2, 2, and 2 respectively.
 
-	\item Again discussed in the text, the conjugacy classes of $Q_8$ are $\set{1}$, $\set{-1}$, $\set{i, -i}$, $\set{j, -j}$, and $\set{k, -k}$ with sizes 1, 1, 2, 2, and 2 respectively.
+    	\item Again discussed in the text, the conjugacy classes of $Q_8$ are $\set{1}$, $\set{-1}$, $\set{i, -i}$, $\set{j, -j}$, and $\set{k, -k}$ with sizes 1, 1, 2, 2, and 2 respectively.
 
-	\item We proceed similarly as the text.
-	The possible cycle types are $1, \cyc{1 2 3}$, and $\cyc{1 2}\cyc{3 4}$.
+    	\item We proceed similarly as the text.
+    	The possible cycle types are $1, \cyc{1 2 3}$, and $\cyc{1 2}\cyc{3 4}$.
 	
-	For $\cyc{1 2 3}$, we have $C_{A_4}(\cyc{1 2 3}) = \gen{\cyc{1 2 3}}$ since the only permutation that fixes 1, 2, and 3 is the identity.
-	Therefore, the conjugacy class of $\cyc{1 2 3}$ has size $12/3 = 4$.
-	However, there are 8 3-cycles in $A_4$, so there exists a 3-cycle $\sigma \in A_4$ not in the conjugacy class of $\cyc{1 2 3}$.
-	By similar reasoning, the conjugacy class of $\sigma$ also has size 4.
-	There are then 2 conjugacy classes of size 4 corresponding to the 3-cycles.
+    	For $\cyc{1 2 3}$, we have $C_{A_4}(\cyc{1 2 3}) = \gen{\cyc{1 2 3}}$ since the only permutation that fixes 1, 2, and 3 is the identity.
+    	Therefore, the conjugacy class of $\cyc{1 2 3}$ has size $12/3 = 4$.
+    	However, there are 8 3-cycles in $A_4$, so there exists a 3-cycle $\sigma \in A_4$ not in the conjugacy class of $\cyc{1 2 3}$.
+    	By similar reasoning, the conjugacy class of $\sigma$ also has size 4.
+    	There are then 2 conjugacy classes of size 4 corresponding to the 3-cycles.
 
-	For $\cyc{1 2}\cyc{3 4}$, it is trivial to calculate that the remaining double transpositions are in its conjugacy class.
-	Therefore, the conjugacy class of $\cyc{1 2}\cyc{3 4}$ has size 3.
-\end{solenum}
+    	For $\cyc{1 2}\cyc{3 4}$, it is trivial to calculate that the remaining double transpositions are in its conjugacy class.
+    	Therefore, the conjugacy class of $\cyc{1 2}\cyc{3 4}$ has size 3. \qedhere
+    \end{subsolutions}
+\end{sol}
 
 \begin{sol}{4.3.3}
 	We first prove a (somewhat) trivial idea: if $G$ and $H$ are groups, let $g \in G$ and $h \in H$.
@@ -191,30 +193,34 @@
 	Combining this with the $(n - 4)!$ factor, we have $\abs{C_{S_n}(\cyc{1 2}\cyc{3 4})} = 8(n - 4)!$ for all $n \geq 4$.
 \end{sol}
 
-\begin{solenum}{4.3.10}
-	\item $\sigma^2 = \cyc{1 3 5 2 4}$.
-	Then $\tau = \cyc{2 3 5 4}$.
+\begin{sol}{4.3.10}
+    \begin{subsolutions}
+    	\item $\sigma^2 = \cyc{1 3 5 2 4}$.
+    	Then $\tau = \cyc{2 3 5 4}$.
 
-	\item $\sigma\inv = \cyc{1 5 4 3 2}$.
-	Then $\tau = \cyc{1 5}\cyc{2 4}$.
+    	\item $\sigma\inv = \cyc{1 5 4 3 2}$.
+    	Then $\tau = \cyc{1 5}\cyc{2 4}$.
 
-	\item $\sigma^{-2} = \cyc{1 4 2 5 3}$.
-	Then $\tau = \cyc{2 4 5 3}$.
-\end{solenum}
+    	\item $\sigma^{-2} = \cyc{1 4 2 5 3}$.
+    	Then $\tau = \cyc{2 4 5 3}$. \qedhere
+    \end{subsolutions}
+\end{sol}
 
-\begin{solenum}{4.3.11}
-	\item Rewrite $\sigma_2$ as $\cyc{4 5}\cyc{1 2 3}$ so that both have the same cycle type.
-	Then $\tau = \cyc{1 4 2 5 3}$.
+\begin{sol}{4.3.11}
+    \begin{subsolutions}
+    	\item Rewrite $\sigma_2$ as $\cyc{4 5}\cyc{1 2 3}$ so that both have the same cycle type.
+    	Then $\tau = \cyc{1 4 2 5 3}$.
 
-	\item Rewrite $\sigma_2$ as $\cyc{4 9}\cyc{13 11 2}\cyc{3 7 5 10}$.
-	Then $\tau = \cyc{1 4}\cyc{8 5 9}\cyc{6 7 11 10 3 13}$.
+    	\item Rewrite $\sigma_2$ as $\cyc{4 9}\cyc{13 11 2}\cyc{3 7 5 10}$.
+    	Then $\tau = \cyc{1 4}\cyc{8 5 9}\cyc{6 7 11 10 3 13}$.
 
-	\item Note that $\sigma_2 = \cyc{1 5}\cyc{6 10 11 8}$, which does not have the same cycle type as $\sigma_1$.
-	Therefore, they are not conjugate.
+    	\item Note that $\sigma_2 = \cyc{1 5}\cyc{6 10 11 8}$, which does not have the same cycle type as $\sigma_1$.
+    	Therefore, they are not conjugate.
 
-	\item $\sigma_2 = \cyc{2 4}\cyc{3 5 6}$.
-	Then $\tau = \cyc{1 2 3 4 5}$.
-\end{solenum}
+    	\item $\sigma_2 = \cyc{2 4}\cyc{3 5 6}$.
+    	Then $\tau = \cyc{1 2 3 4 5}$. \qedhere
+    \end{subsolutions}
+\end{sol}
 
 \begin{sol}{4.3.12}
 	$S_8$:
@@ -345,7 +351,7 @@
 	Therefore, $\KKK$ is either a single conjugacy class under the action of $A_n$ or is a union of two classes of the same size in $A_n$.
 \end{sol}
 
-\begin{soliff}{4.3.20}
+\begin{sol}{4.3.20}
 	\rightimp Recall by the previous exercise that the conjugacy class of $\sigma$ in $S_n$ is either a single conjugacy class in $A_n$ or a union of two conjugacy classes of equal size in $A_n$.
 	Suppose all elements in the conjugacy class of $\sigma$ in $S_n$ are conjugate in $A_n$.
 	Then the conjugacy class of $\sigma$ in $S_n$ is a single conjugacy class in $A_n$, so that $k = \abs{S_n : A_nC_{S_n}(\sigma)} = 1$.
@@ -356,9 +362,9 @@
 	Then $\tau \in C_{S_n}(\sigma)$, so that $A_nC_{S_n}(\sigma)$ contains odd permutations.
 	Therefore, $\abs{S_n : A_nC_{S_n}(\sigma)} = 1$, so that the conjugacy class of $\sigma$ in $S_n$ is a single conjugacy class in $A_n$.
 	Hence, all elements in the conjugacy class of $\sigma$ in $S_n$ are conjugate in $A_n$.
-\end{soliff}
+\end{sol}
 
-\begin{soliff}!{4.3.21}
+\begin{sol}!{4.3.21}
 	\rightimp Suppose $\sigma \in S_n$ does not commute with any odd permutation.
 	Let the cycle decomposition of $\sigma$ be $\sigma = \tau_1\tau_2\cdots\tau_k$, where each $\tau_i$ is a disjoint cycle.
 	Since $\sigma$ commutes with each $\tau_i$, each $\tau_i$ must be of odd length; otherwise, $\tau_i$ would be an odd permutation commuting with $\sigma$.
@@ -373,7 +379,7 @@
 	Therefore, any permutation that commutes with $\sigma$ must be a product of powers of the individual cycles $\tau_i$.
 	Since each $\tau_i$ has odd length, any such product will be an even permutation.
 	Hence, $\sigma$ does not commute with any odd permutation.
-\end{soliff}
+\end{sol}
 
 \begin{sol}{4.3.22}
 	Let $\sigma \in S_n$ be an $n$-cycle.
@@ -635,34 +641,36 @@
 	Then we have $1 \leq k \leq \floor{n/p}$, hence the number of conjugacy classes of elements of order $p$ in $S_n$ is given by $\floor{n/p}$.
 \end{sol}
 
-\begin{solenum}!{4.3.36}
-	\item For any $x \in G$, we have
-	\[
-	    \sigma_g(\tau_h(x))
-	    = \sigma_g(xh\inv)
-	    = g(xh\inv)
-	    = (gx)h\inv
-	    = \tau_h(gx)
-	    = \tau_h(\sigma_g(x)).
-	\]
-	Therefore, $\sigma_g$ and $\tau_h$ commute for all $g, h \in G$.
+\begin{sol}!{4.3.36}
+    \begin{subsolutions}
+    	\item For any $x \in G$, we have
+    	\[
+    	    \sigma_g(\tau_h(x))
+    	    = \sigma_g(xh\inv)
+    	    = g(xh\inv)
+    	    = (gx)h\inv
+    	    = \tau_h(gx)
+    	    = \tau_h(\sigma_g(x)).
+    	\]
+    	Therefore, $\sigma_g$ and $\tau_h$ commute for all $g, h \in G$.
 
-	\item If $\sigma_g = \tau_g$, then $gx = xg\inv$ for all $x \in G$.
-	In particular, $x = 1$ implies $g = g\inv$ so that $g^2 = 1$, hence $\abs g$ is 1 or 2.
-	Moreover, for any $x \in G$, we have $gx = xg\inv = xg$, so that $g \in Z(G)$
+    	\item If $\sigma_g = \tau_g$, then $gx = xg\inv$ for all $x \in G$.
+    	In particular, $x = 1$ implies $g = g\inv$ so that $g^2 = 1$, hence $\abs g$ is 1 or 2.
+    	Moreover, for any $x \in G$, we have $gx = xg\inv = xg$, so that $g \in Z(G)$
 	
-	If $g$ is an element of order 1 or 2 in the center of $G$, then for any $x \in G$, we have $\sigma_g(x) = gx = xg = xg\inv = \tau_g(x)$.
-	Therefore, $\sigma_g = \tau_g$.
+    	If $g$ is an element of order 1 or 2 in the center of $G$, then for any $x \in G$, we have $\sigma_g(x) = gx = xg = xg\inv = \tau_g(x)$.
+    	Therefore, $\sigma_g = \tau_g$.
 
-	\item If $\sigma_g = \tau_h$, then $gx = xh\inv$ for all $x \in G$.
-	In particular, $x = 1$ implies $g = h\inv$, so that $h = g\inv$.
-	Therefore, $gx = xg\inv$ for all $x \in G$, so that by part (b), $g$ lies in the center of $G$.
-	Since $h = g\inv$, $h$ also lies in the center of $G$.
+    	\item If $\sigma_g = \tau_h$, then $gx = xh\inv$ for all $x \in G$.
+    	In particular, $x = 1$ implies $g = h\inv$, so that $h = g\inv$.
+    	Therefore, $gx = xg\inv$ for all $x \in G$, so that by part (b), $g$ lies in the center of $G$.
+    	Since $h = g\inv$, $h$ also lies in the center of $G$.
 	
-	If $g$ and $h$ lie in the center of $G$, then for any $x \in G$, we have $\sigma_g(x) = gx = xg = xh\inv = \tau_h(x)$.
-	Therefore, $\sigma_g = \tau_h$.
-	Moreover, if $\sigma_g \in \pi(G) \cap \lambda(G)$, then there exists $h \in G$ such that $\sigma_g = \tau_h$.
-	By the above result, both $g$ and $h$ lie in the center of $G$, so that $\sigma_g \in \pi(Z(G))$ and $\tau_h \in \lambda(Z(G))$.
-	Conversely, if $g \in Z(G)$, then by part (b), we have $\sigma_g = \tau_g$, so that $\sigma_g \in \pi(G) \cap \lambda(G)$.
-	Therefore, $\pi(G) \cap \lambda(G) = \pi(Z(G)) = \lambda(Z(G))$.
-\end{solenum}
+    	If $g$ and $h$ lie in the center of $G$, then for any $x \in G$, we have $\sigma_g(x) = gx = xg = xh\inv = \tau_h(x)$.
+    	Therefore, $\sigma_g = \tau_h$.
+    	Moreover, if $\sigma_g \in \pi(G) \cap \lambda(G)$, then there exists $h \in G$ such that $\sigma_g = \tau_h$.
+    	By the above result, both $g$ and $h$ lie in the center of $G$, so that $\sigma_g \in \pi(Z(G))$ and $\tau_h \in \lambda(Z(G))$.
+    	Conversely, if $g \in Z(G)$, then by part (b), we have $\sigma_g = \tau_g$, so that $\sigma_g \in \pi(G) \cap \lambda(G)$.
+    	Therefore, $\pi(G) \cap \lambda(G) = \pi(Z(G)) = \lambda(Z(G))$. \qedhere
+    \end{subsolutions}
+\end{sol}

@@ -634,47 +634,49 @@
 	Therefore, $\phi$ is surjective, so that $n_p(G/N) \leq n_p(G)$.
 \end{sol}
 
-\begin{solenum}{4.5.37}
-	\item Let $P \in \syl_p(G)$.
-	Observe that $RP$ is a $p$-subgroup of $G$ since $R$ and $P$ are both $p$-groups.
-	Moreover, $P \leq RP$ and $P$ is a Sylow $p$-subgroup of $G$, so that $P = RP$.
-	It follows that $R \leq P$, so that $R$ is contained in every Sylow $p$-subgroup of $G$.
+\begin{sol}{4.5.37}
+    \begin{subsolutions}
+    	\item Let $P \in \syl_p(G)$.
+    	Observe that $RP$ is a $p$-subgroup of $G$ since $R$ and $P$ are both $p$-groups.
+    	Moreover, $P \leq RP$ and $P$ is a Sylow $p$-subgroup of $G$, so that $P = RP$.
+    	It follows that $R \leq P$, so that $R$ is contained in every Sylow $p$-subgroup of $G$.
 
-	\item Let $g \in G$.
-	Since $R \nsub G$ and $S \nsub G$, $gRg\inv = R$ and $gSg\inv = S$.
-	Then $g(RS)g\inv = (gRg\inv)(gSg\inv) = RS$, so that $RS \nsub G$.
-	Moreover, $RS$ is a $p$-group because $R \cap S$ is a $p$-group, hence $\abs{RS}$ is a power of $p$.
+    	\item Let $g \in G$.
+    	Since $R \nsub G$ and $S \nsub G$, $gRg\inv = R$ and $gSg\inv = S$.
+    	Then $g(RS)g\inv = (gRg\inv)(gSg\inv) = RS$, so that $RS \nsub G$.
+    	Moreover, $RS$ is a $p$-group because $R \cap S$ is a $p$-group, hence $\abs{RS}$ is a power of $p$.
 
-	\item By induction, we have that the product of any finite number of normal $p$-subgroups of $G$ is a normal $p$-subgroup of $G$.
-	Since the set of normal $p$-subgroups of $G$ is nonempty (it contains the trivial subgroup), $O_p(G)$ is a normal $p$-subgroup of $G$.
-	Moreover, if $R$ is a normal $p$-subgroup of $G$, then $R \leq O_p(G)$ by definition.
-	Uniqueness follows from that fact that $O_p(G)$ contains every normal $p$-subgroup of $G$ and is itself a normal $p$-subgroup of $G$.
+    	\item By induction, we have that the product of any finite number of normal $p$-subgroups of $G$ is a normal $p$-subgroup of $G$.
+    	Since the set of normal $p$-subgroups of $G$ is nonempty (it contains the trivial subgroup), $O_p(G)$ is a normal $p$-subgroup of $G$.
+    	Moreover, if $R$ is a normal $p$-subgroup of $G$, then $R \leq O_p(G)$ by definition.
+    	Uniqueness follows from that fact that $O_p(G)$ contains every normal $p$-subgroup of $G$ and is itself a normal $p$-subgroup of $G$.
 	
-	Next, we show that $O_p(G)$ equals the intersection of all Sylow $p$-subgroups of $G$.
-	Let $\PPP$ be the set of all Sylow $p$-subgroups of $G$.
-	Since every normal $p$-subgroup of $G$ is contained in every Sylow $p$-subgroup of $G$, $O_p(G)$ is contained in every Sylow $p$-subgroup of $G$, so that $O_p(G) \leq \bigcap_{P \in \PPP} P$.
-	Conversely, let $\bigcap_{P \in \PPP} P = R$.
-	Since every Sylow $p$-subgroup contains every normal $p$-subgroup, every Sylow $p$-subgroup contains $R$, so that $R$ is a normal subgroup of $G$.
-	Moreover, since the intersection of any number of subgroups is a subgroup, $R$ is a subgroup.
-	Finally, since each Sylow $p$-subgroup is a $p$-group, their intersection is also a $p$-group.
-	Therefore, $\bigcap_{P \in \PPP} P = R \leq O_p(G)$.
+    	Next, we show that $O_p(G)$ equals the intersection of all Sylow $p$-subgroups of $G$.
+    	Let $\PPP$ be the set of all Sylow $p$-subgroups of $G$.
+    	Since every normal $p$-subgroup of $G$ is contained in every Sylow $p$-subgroup of $G$, $O_p(G)$ is contained in every Sylow $p$-subgroup of $G$, so that $O_p(G) \leq \bigcap_{P \in \PPP} P$.
+    	Conversely, let $\bigcap_{P \in \PPP} P = R$.
+    	Since every Sylow $p$-subgroup contains every normal $p$-subgroup, every Sylow $p$-subgroup contains $R$, so that $R$ is a normal subgroup of $G$.
+    	Moreover, since the intersection of any number of subgroups is a subgroup, $R$ is a subgroup.
+    	Finally, since each Sylow $p$-subgroup is a $p$-group, their intersection is also a $p$-group.
+    	Therefore, $\bigcap_{P \in \PPP} P = R \leq O_p(G)$.
 
-	\item Let $\bar R$ be a normal $p$-subgroup of $\bar G$.
-	Let $\pi \colon G \to \bar G$ be the natural projection homomorphism.
-	Then $\pi\inv(\bar R)$ is a normal subgroup of $G$ since $\bar R$ is normal in $\bar G$.
-	Moreover, $\pi\inv(\bar R)$ is a $p$-group as follows: using the First Isomorphism Theorem, we have that $\pi\inv(\bar R)/O_p(G) \cong \bar R$.
-	It follows that
-	\[
-	    \abs{\pi\inv(\bar R)}
-	    = \abs{O_p(G)}\abs{\bar R}
-	    = p^\alpha p^\beta
-	    = p^{\alpha + \beta}
-	\]
-	hence $\pi\inv(\bar R)$ is a $p$-group.
-	Since $\pi\inv(\bar R)$ is a normal $p$-subgroup of $G$, $\pi\inv(\bar R) \leq O_p(G)$.
-	It follows that $\bar R = \pi(\pi\inv(\bar R)) \leq \pi(O_p(G)) = \bar 1$, so that $\bar R$ is trivial.
-	Therefore, $O_p(\bar G) = \bar 1$.
-\end{solenum}
+    	\item Let $\bar R$ be a normal $p$-subgroup of $\bar G$.
+    	Let $\pi \colon G \to \bar G$ be the natural projection homomorphism.
+    	Then $\pi\inv(\bar R)$ is a normal subgroup of $G$ since $\bar R$ is normal in $\bar G$.
+    	Moreover, $\pi\inv(\bar R)$ is a $p$-group as follows: using the First Isomorphism Theorem, we have that $\pi\inv(\bar R)/O_p(G) \cong \bar R$.
+    	It follows that
+    	\[
+    	    \abs{\pi\inv(\bar R)}
+    	    = \abs{O_p(G)}\abs{\bar R}
+    	    = p^\alpha p^\beta
+    	    = p^{\alpha + \beta}
+    	\]
+    	hence $\pi\inv(\bar R)$ is a $p$-group.
+    	Since $\pi\inv(\bar R)$ is a normal $p$-subgroup of $G$, $\pi\inv(\bar R) \leq O_p(G)$.
+    	It follows that $\bar R = \pi(\pi\inv(\bar R)) \leq \pi(O_p(G)) = \bar 1$, so that $\bar R$ is trivial.
+    	Therefore, $O_p(\bar G) = \bar 1$. \qedhere
+    \end{subsolutions}
+\end{sol}
 
 \begin{sol}{4.5.38}
 	Let $G$ act on $\syl_p(G) = \set{P_1, P_2, \ldots P_{n_p}}$ by conjugation.
@@ -927,7 +929,7 @@
 	Therefore, $G$ has a normal subgroup of order $m$.
 \end{sol}
 
-\begin{soliff}{4.5.50}
+\begin{sol}{4.5.50}
 	\rightimp Suppose $U$ is conjugate to $W$ in $G$.
 	Then there exists $g \in G$ such that $gUg\inv = W$, or $g\inv Wg = U$.
 	Taking some $p \in P$ and some $gpg\inv \in gPg\inv$, then
@@ -947,7 +949,7 @@
 
 	\leftimp If $U$ is conjugate to $W$ in $N_G(P)$, then there exists some $n \in N_G(P)$ such that $nUn\inv = W$.
 	Since $N_G(P) \leq G$, $U$ is conjugate to $W$ in $G$ as well because $n \in G$.
-\end{soliff}
+\end{sol}
 
 \begin{sol}{4.5.51}
 	Since $P \in \syl_p(G)$, $P \in \syl_p(M)$ as well since $N_G(P) \leq M$.

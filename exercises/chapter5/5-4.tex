@@ -18,11 +18,13 @@
 	Then use Proposition 5.7(2).
 \end{sol}
 
-\begin{solenum}{5.4.3}
-    \item $[a, bc] = a\inv (bc)\inv a(bc) = a\inv c\inv b\inv a b c = a\inv c\inv a c (c\inv a\inv b\inv a b c) = [a, c](c\inv [a, b]c)$.
+\begin{sol}{5.4.3}
+    \begin{subsolutions}
+        \item $[a, bc] = a\inv (bc)\inv a(bc) = a\inv c\inv b\inv a b c = a\inv c\inv a c (c\inv a\inv b\inv a b c) = [a, c](c\inv [a, b]c)$.
 
-    \item $[ab, c] = (ab)\inv c\inv (ab)c = b\inv a\inv c\inv a b c = b\inv a\inv c\inv a c (c\inv a\inv b\inv a b c) = (b\inv[a, c]b)[b, c]$. \qedhere
-\end{solenum}
+        \item $[ab, c] = (ab)\inv c\inv (ab)c = b\inv a\inv c\inv a b c = b\inv a\inv c\inv a c (c\inv a\inv b\inv a b c) = (b\inv[a, c]b)[b, c]$. \qedhere \qedhere
+    \end{subsolutions}
+\end{sol}
 
 \begin{sol}{5.4.4}
     Note that $A_4 \nsub S_4$ and $S_4/A_4 \cong Z_2$, which is abelian, so $[S_4, S_4] \leq A_4$.
@@ -306,42 +308,44 @@
 	Therefore, $N = G_I$.
 \end{sol}
 
-\begin{solenum}{5.4.19}
-    \item Let $H$ be a non-abelian simple group.
-	Since $H$ is non-abelian, we have $H' \neq 1$.
-	Since $H$ is simple, the only normal subgroups of $H$ are $1$ and $H$, so we must have $H' = H$.
+\begin{sol}{5.4.19}
+    \begin{subsolutions}
+        \item Let $H$ be a non-abelian simple group.
+    	Since $H$ is non-abelian, we have $H' \neq 1$.
+    	Since $H$ is simple, the only normal subgroups of $H$ are $1$ and $H$, so we must have $H' = H$.
 
-    \item Let $H$ and $K$ be perfect subgroups of a group $G$.
-	We want to show that $\gen{H, K}' = \gen{H, K}$.
-	Since $H$ and $K$ are perfect, we have $H' = H$ and $K' = K$, so $H \leq H'$ and $K \leq K'$.
-	Moreover, since $H$ and $K$ are subgroups of $\gen{H, K}$, we have $H' \leq \gen{H, K}'$ and $K' \leq \gen{H, K}'$, so $H \leq \gen{H, K}'$ and $K \leq \gen{H, K}'$.
-	Hence, $\gen{H, K} = \gen{H, K}'$.
-	The extension to any collection of perfect subgroups follows by induction on the number of perfect subgroups in the collection.
+        \item Let $H$ and $K$ be perfect subgroups of a group $G$.
+    	We want to show that $\gen{H, K}' = \gen{H, K}$.
+    	Since $H$ and $K$ are perfect, we have $H' = H$ and $K' = K$, so $H \leq H'$ and $K \leq K'$.
+    	Moreover, since $H$ and $K$ are subgroups of $\gen{H, K}$, we have $H' \leq \gen{H, K}'$ and $K' \leq \gen{H, K}'$, so $H \leq \gen{H, K}'$ and $K \leq \gen{H, K}'$.
+    	Hence, $\gen{H, K} = \gen{H, K}'$.
+    	The extension to any collection of perfect subgroups follows by induction on the number of perfect subgroups in the collection.
 
-    \item Let $H$ be a perfect subgroup of a group $G$, and let $g \in G$ be given.
-	We want to show that $g\inv H g$ is perfect.
-	Since $H$ is perfect, we have $H' = H$, so $g\inv H' g = g\inv H g$.
-	Moreover, since conjugation is an automorphism of $G$, we have $g\inv H' g = (g\inv H g)'$, so $(g\inv H g)' = g\inv H g$.
-	Hence, $g\inv H g$ is perfect.
+        \item Let $H$ be a perfect subgroup of a group $G$, and let $g \in G$ be given.
+    	We want to show that $g\inv H g$ is perfect.
+    	Since $H$ is perfect, we have $H' = H$, so $g\inv H' g = g\inv H g$.
+    	Moreover, since conjugation is an automorphism of $G$, we have $g\inv H' g = (g\inv H g)'$, so $(g\inv H g)' = g\inv H g$.
+    	Hence, $g\inv H g$ is perfect.
 
-    \item Let $\PPP$ be the collection of perfect subgroups of $G$.
-	Since $1$ is a perfect subgroup of $G$, we have $\PPP$ is nonempty.
-	Let $\CCC$ be a chain in $\PPP$, and let $H = \bigcup_{K \in \CCC} K$.
-	To see that $H \leq G$, note that for any $x, y \in H$, then there exists $K_x, K_y \in \CCC$ such that $x \in K_x$ and $y \in K_y$.
-	Without loss of generality, we may assume $K_x \leq K_y$, so $x, y \in K_y$, hence $xy\inv \in K_y \leq H$.
-	Thus, $H$ is a subgroup of $G$.
-	To see that $H \in \PPP$, observe that for any $x \in H$, then $x \in K$ for some $K \in \CCC$, so $x \in K' = K$, hence $x \in H'$.
-	Thus, $H \leq H'$.
-	Since $H' \leq H$ trivially, $H = H'$, hence $H \in \PPP$.
-	By Zorn's Lemma, $\PPP$ has a maximal element $M$. 
+        \item Let $\PPP$ be the collection of perfect subgroups of $G$.
+    	Since $1$ is a perfect subgroup of $G$, we have $\PPP$ is nonempty.
+    	Let $\CCC$ be a chain in $\PPP$, and let $H = \bigcup_{K \in \CCC} K$.
+    	To see that $H \leq G$, note that for any $x, y \in H$, then there exists $K_x, K_y \in \CCC$ such that $x \in K_x$ and $y \in K_y$.
+    	Without loss of generality, we may assume $K_x \leq K_y$, so $x, y \in K_y$, hence $xy\inv \in K_y \leq H$.
+    	Thus, $H$ is a subgroup of $G$.
+    	To see that $H \in \PPP$, observe that for any $x \in H$, then $x \in K$ for some $K \in \CCC$, so $x \in K' = K$, hence $x \in H'$.
+    	Thus, $H \leq H'$.
+    	Since $H' \leq H$ trivially, $H = H'$, hence $H \in \PPP$.
+    	By Zorn's Lemma, $\PPP$ has a maximal element $M$. 
     
-    To see that $M$ is normal in $G$, let $g \in G$ be given.
-	Then $g\inv M g$ is perfect by part (c), so $g\inv M g \in \PPP$.
-	Since $M$ is perfect, we may use part (b) to get that $\gen{M, g\inv M g}$ is perfect, so $\gen{M, g\inv M g} \in \PPP$.
-	Since $M \leq \gen{M, g\inv M g}$ and $M$ is maximal in $\PPP$, we must have $M = \gen{M, g\inv M g}$, so $g\inv M g \leq M$.
-	By symmetry of the argument, we also have $M \leq g\inv M g$, so $g\inv M g = M$.
-	Hence, $M$ is normal in $G$.
-\end{solenum}
+        To see that $M$ is normal in $G$, let $g \in G$ be given.
+    	Then $g\inv M g$ is perfect by part (c), so $g\inv M g \in \PPP$.
+    	Since $M$ is perfect, we may use part (b) to get that $\gen{M, g\inv M g}$ is perfect, so $\gen{M, g\inv M g} \in \PPP$.
+    	Since $M \leq \gen{M, g\inv M g}$ and $M$ is maximal in $\PPP$, we must have $M = \gen{M, g\inv M g}$, so $g\inv M g \leq M$.
+    	By symmetry of the argument, we also have $M \leq g\inv M g$, so $g\inv M g = M$.
+    	Hence, $M$ is normal in $G$. \qedhere
+    \end{subsolutions}
+\end{sol}
 
 \begin{sol}{5.4.20}
     Let

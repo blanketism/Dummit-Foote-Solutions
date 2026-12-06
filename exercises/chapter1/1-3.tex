@@ -26,65 +26,67 @@
     \end{align*}
 \end{sol}
 
-\begin{solenum}{1.3.4}
-    \item
-    \[
-        \begin{array}{*{1}{c|}c}
-            \text{Permutation} & \text{Order} \\
-            \hline
-            1 & 1 \\
-            \cyc{1 2} & 2 \\
-            \cyc{1 3} & 2 \\
-            \cyc{2 3} & 2 \\
-            \cyc{1 2 3} & 3 \\
-            \cyc{1 3 2} & 3
-        \end{array}
-    \]
+\begin{sol}{1.3.4}
+    \begin{subsolutions}
+        \item
+        \[
+            \begin{array}{*{1}{c|}c}
+                \text{Permutation} & \text{Order} \\
+                \hline
+                1 & 1 \\
+                \cyc{1 2} & 2 \\
+                \cyc{1 3} & 2 \\
+                \cyc{2 3} & 2 \\
+                \cyc{1 2 3} & 3 \\
+                \cyc{1 3 2} & 3
+            \end{array}
+        \]
 
-    \item 
-    \[
-        \begin{array}{*{1}{c|}c}
-            \text{Permutation} & \text{Order} \\
-            \hline
-            1 & 1 \\
-            \cyc{1 2} & 2 \\
-            \cyc{1 3} & 2 \\
-            \cyc{1 4} & 2 \\
-            \cyc{2 3} & 2 \\
-            \cyc{2 4} & 2
-        \end{array}\enspace
-        \begin{array}{*{1}{c|}c}
-            \text{Permutation} & \text{Order} \\
-            \hline
-            \cyc{3 4} & 2 \\
-            \cyc{1 2 3} & 3 \\
-            \cyc{1 2 4} & 3 \\
-            \cyc{1 3 2} & 3 \\
-            \cyc{1 3 4} & 3 \\
-            \cyc{1 4 2} & 3
-        \end{array}\enspace
-        \begin{array}{*{1}{c|}c}
-            \text{Permutation} & \text{Order} \\
-            \hline
-            \cyc{1 4 3} & 3 \\
-            \cyc{2 3 4} & 3 \\
-            \cyc{2 4 3} & 3 \\
-            \cyc{1 2 3 4} & 4 \\
-            \cyc{1 2 4 3} & 4 \\
-            \cyc{1 3 2 4} & 4
-        \end{array}\enspace
-        \begin{array}{*{1}{c|}c}
-            \text{Permutation} & \text{Order} \\
-            \hline
-            \cyc{1 3 4 2} & 4 \\
-            \cyc{1 4 2 3} & 4 \\
-            \cyc{1 4 3 2} & 4 \\
-            \cyc{1 2}\cyc{3 4} & 2 \\
-            \cyc{1 3}\cyc{2 4} & 2 \\
-            \cyc{1 4}\cyc{2 3} & 2
-        \end{array}
-    \]
-\end{solenum}
+        \item 
+        \[
+            \begin{array}{*{1}{c|}c}
+                \text{Permutation} & \text{Order} \\
+                \hline
+                1 & 1 \\
+                \cyc{1 2} & 2 \\
+                \cyc{1 3} & 2 \\
+                \cyc{1 4} & 2 \\
+                \cyc{2 3} & 2 \\
+                \cyc{2 4} & 2
+            \end{array}\enspace
+            \begin{array}{*{1}{c|}c}
+                \text{Permutation} & \text{Order} \\
+                \hline
+                \cyc{3 4} & 2 \\
+                \cyc{1 2 3} & 3 \\
+                \cyc{1 2 4} & 3 \\
+                \cyc{1 3 2} & 3 \\
+                \cyc{1 3 4} & 3 \\
+                \cyc{1 4 2} & 3
+            \end{array}\enspace
+            \begin{array}{*{1}{c|}c}
+                \text{Permutation} & \text{Order} \\
+                \hline
+                \cyc{1 4 3} & 3 \\
+                \cyc{2 3 4} & 3 \\
+                \cyc{2 4 3} & 3 \\
+                \cyc{1 2 3 4} & 4 \\
+                \cyc{1 2 4 3} & 4 \\
+                \cyc{1 3 2 4} & 4
+            \end{array}\enspace
+            \begin{array}{*{1}{c|}c}
+                \text{Permutation} & \text{Order} \\
+                \hline
+                \cyc{1 3 4 2} & 4 \\
+                \cyc{1 4 2 3} & 4 \\
+                \cyc{1 4 3 2} & 4 \\
+                \cyc{1 2}\cyc{3 4} & 2 \\
+                \cyc{1 3}\cyc{2 4} & 2 \\
+                \cyc{1 4}\cyc{2 3} & 2
+            \end{array}
+        \] \qedhere
+    \end{subsolutions}
+\end{sol}
 
 \begin{sol}{1.3.5}
     Let $\sigma$ be the permutation in question, and note that it is a product of commuting disjoint cycles, say $\sigma = \sigma_1 \sigma_2 \sigma_3 \sigma_4$, so $\sigma^k = \sigma_1^k \sigma_2^k \sigma_3^k \sigma_4^k$.
@@ -105,22 +107,24 @@
 	Then for $n \neq m$, $\sigma_n(1) = n \neq m = \sigma_m(1)$, so $\sigma_n \neq \sigma_m$, and hence there are infinitely many distinct permutations in $S_\Omega$.
 \end{sol}
 
-\begin{solenum}{1.3.9}
-    \item Note that $\sigma^{12} = 1$, so we only need powers of $\sigma$ up to $\sigma^{11}$:
-    \begin{align*}
-        \sigma^1 & = \sigma & \sigma^7 & = \cyc{1 8 3 10 5 12 7 2 9 4 11 6} \\
-        \sigma^2 & = \cyc{1 3 5 7 9 11}\cyc{2 4 6 8 10 12} & \sigma^8 & = \cyc{1 9 5}\cyc{2 10 6}\cyc{3 11 7}\cyc{4 12 8} \\
-        \sigma^3 & = \cyc{1 4 7 10}\cyc{2 5 8 11}\cyc{3 6 9 12} & \sigma^9 & = \cyc{1 10 7 4}\cyc{2 11 8 5}\cyc{3 12 9 6} \\
-        \sigma^4 & = \cyc{1 5 9}\cyc{2 6 10}\cyc{3 7 11}\cyc{4 8 12} & \sigma^{10} & = \cyc{1 11 9 7 5 3}\cyc{2 12 10 8 6 4} \\
-        \sigma^5 & = \cyc{1 6 11 4 9 2 7 12 5 10 3 8} & \sigma^{11} & = \cyc{1 12 11 10 9 8 7 6 5 4 3 2} \\
-        \sigma^6 & = \cyc{1 7}\cyc{2 8}\cyc{3 9}\cyc{4 10}\cyc{5 11}\cyc{6 12}.
-    \end{align*}
-    Hence, the set of integers that produce a 12-cycle is the set $\set{i \in \zp \mid i \equiv 1, 5, 7, 11 \pmod{12}}$.
+\begin{sol}{1.3.9}
+    \begin{subsolutions}
+        \item Note that $\sigma^{12} = 1$, so we only need powers of $\sigma$ up to $\sigma^{11}$:
+        \begin{align*}
+            \sigma^1 & = \sigma & \sigma^7 & = \cyc{1 8 3 10 5 12 7 2 9 4 11 6} \\
+            \sigma^2 & = \cyc{1 3 5 7 9 11}\cyc{2 4 6 8 10 12} & \sigma^8 & = \cyc{1 9 5}\cyc{2 10 6}\cyc{3 11 7}\cyc{4 12 8} \\
+            \sigma^3 & = \cyc{1 4 7 10}\cyc{2 5 8 11}\cyc{3 6 9 12} & \sigma^9 & = \cyc{1 10 7 4}\cyc{2 11 8 5}\cyc{3 12 9 6} \\
+            \sigma^4 & = \cyc{1 5 9}\cyc{2 6 10}\cyc{3 7 11}\cyc{4 8 12} & \sigma^{10} & = \cyc{1 11 9 7 5 3}\cyc{2 12 10 8 6 4} \\
+            \sigma^5 & = \cyc{1 6 11 4 9 2 7 12 5 10 3 8} & \sigma^{11} & = \cyc{1 12 11 10 9 8 7 6 5 4 3 2} \\
+            \sigma^6 & = \cyc{1 7}\cyc{2 8}\cyc{3 9}\cyc{4 10}\cyc{5 11}\cyc{6 12}.
+        \end{align*}
+        Hence, the set of integers that produce a 12-cycle is the set $\set{i \in \zp \mid i \equiv 1, 5, 7, 11 \pmod{12}}$.
 
-    \item By calculations similar to part (a) with $\tau^8 = 1$, the set of integers that produce an 8-cycle is $\set{i \in \zp \mid i \equiv 1, 3, 5, 7 \pmod{8}}$.
+        \item By calculations similar to part (a) with $\tau^8 = 1$, the set of integers that produce an 8-cycle is $\set{i \in \zp \mid i \equiv 1, 3, 5, 7 \pmod{8}}$.
 
-    \item By calculations similar to part (a) with $\omega^{14} = 1$, the set of integers that produce a 14-cycle is $\set{i \in \zp \mid i \equiv 1, 3, 5, 9, 11, 13 \pmod{14}}$. \qedhere
-\end{solenum}
+        \item By calculations similar to part (a) with $\omega^{14} = 1$, the set of integers that produce a 14-cycle is $\set{i \in \zp \mid i \equiv 1, 3, 5, 9, 11, 13 \pmod{14}}$. \qedhere \qedhere
+    \end{subsolutions}
+\end{sol}
 
 \begin{sol}!{1.3.10}
     Assume all subscripts of $a$ use the least positive residues mod $m$.
@@ -137,7 +141,7 @@
     Moreover, $\sigma^d(a_k) = a_{k+d} \neq a_k$ for all $1 \leq d < m$ by distinctness of the $a_k$'s, so no smaller positive power of $\sigma$ is the identity, and hence $\abs{\sigma} = m$.
 \end{sol}
 
-\begin{soliff}!{1.3.11}
+\begin{sol}!{1.3.11}
     \rightimp We proceed by contrapositive.
     Suppose $(m, i) = d > 1$, and write $i = dk$ for some $k \in \zp$.
     Then $(\sigma^i)^{m/d} = \sigma^{dk \cdot m/d} = \sigma^{km} = 1$.
@@ -159,20 +163,22 @@
         \sigma^i = \cyc{\bar{1} \bar{1 + i} \bar{1 + 2i} \ldots \bar{1 + (m - 1)i}},
     \]
     which is an $m$-cycle.
-\end{soliff}
+\end{sol}
 
-\begin{solenum}{1.3.12}
-    \item Put $\sigma = \cyc{1 3 5 7 9 2 4 6 8 10}$.
-	Then $\sigma^5 = \tau$, so there exists a 10-cycle $\sigma$ such that $\tau = \sigma^k$ for $k = 5$.
+\begin{sol}{1.3.12}
+    \begin{subsolutions}
+        \item Put $\sigma = \cyc{1 3 5 7 9 2 4 6 8 10}$.
+    	Then $\sigma^5 = \tau$, so there exists a 10-cycle $\sigma$ such that $\tau = \sigma^k$ for $k = 5$.
 
-    \item Assume for contradiction that there exist an $n$-cycle $\sigma$ and an integer $k$ such that $\sigma^k = \tau$.
-	Then $\tau^2(1) = 1$ and $\tau^3(3) = 3$, so $\sigma^{2k}(1) = 1$ and $\sigma^{3k}(3) = 3$.
-    Equivalently, $2k \equiv 0 \pmod n$ and $3k \equiv 0 \pmod n$ by \exref{1.3.10}.
-    Then $n \mid (3k - 2k) = k$, which implies $\sigma^k = 1$, contradicting the assumption that $\sigma^k = \tau \neq 1$.
-    Therefore, no such $n$-cycle $\sigma$ exists.
-\end{solenum}
+        \item Assume for contradiction that there exist an $n$-cycle $\sigma$ and an integer $k$ such that $\sigma^k = \tau$.
+    	Then $\tau^2(1) = 1$ and $\tau^3(3) = 3$, so $\sigma^{2k}(1) = 1$ and $\sigma^{3k}(3) = 3$.
+        Equivalently, $2k \equiv 0 \pmod n$ and $3k \equiv 0 \pmod n$ by \exref{1.3.10}.
+        Then $n \mid (3k - 2k) = k$, which implies $\sigma^k = 1$, contradicting the assumption that $\sigma^k = \tau \neq 1$.
+        Therefore, no such $n$-cycle $\sigma$ exists. \qedhere
+    \end{subsolutions}
+\end{sol}
 
-\begin{soliff}{1.3.13}
+\begin{sol}{1.3.13}
     \rightimp Let $\sigma \in S_n$ with $\abs\sigma = 2$.
 	Let $\cyc{a_1 a_2 \ldots{} a_m}$ be one of the cycles in its cycle decomposition.
 	Since $\sigma^2 = 1$, we have $\sigma(a_1) = a_2$ and $\sigma(a_2) = \sigma^2(a_1) = a_1$.
@@ -182,7 +188,7 @@
     \leftimp Suppose $\sigma$'s cycle decomposition is a product of commuting 2-cycles $\cyc{a_1 b_1}\cyc{a_2 b_2} \cdots \cyc{a_k b_k}$.
 	Since each 2-cycle has order 2, and the 2-cycles commute, $\sigma^2 = 1$.
     Because $\sigma(a_1) = b_1 \neq a_1$, we have $\sigma \neq 1$, so $\abs\sigma = 2$.
-\end{soliff}
+\end{sol}
 
 \begin{sol}{1.3.14}
     \leavevmode

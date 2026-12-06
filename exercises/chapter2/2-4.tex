@@ -221,30 +221,32 @@
     Therefore, $q \in \gen P$, so $\QQ_+\unt \leq \gen P$, and thus $\QQ_+\unt = \gen P$.
 \end{sol}
 
-\begin{solenum}!{2.4.14}
-    \item Let $G$ be a finite group.
-    Since $G$ is a subgroup containing itself, $G = \gen G$.
+\begin{sol}!{2.4.14}
+    \begin{subsolutions}
+        \item Let $G$ be a finite group.
+        Since $G$ is a subgroup containing itself, $G = \gen G$.
 
-    \item $\ZZ = \gen 1$.
+        \item $\ZZ = \gen 1$.
 
-    \item Let $H = \gen A$, where
-    \[
-    	A = \set*{fr{p_1}{q_1}, fr{p_2}{q_2}, \ldots, fr{p_n}{q_n}}.
-    \]
-	Define the quantities
-    \[
-        k
-        = \prod_{i = 1}^n q_i, \quad k_j
-        = fr{k}{q_j}.
-    \]
-	Observe that $p_j/q_j = p_jk_j/k \in \gen{fr{1}{k}}$ for each $j$, so $A \subseteq \gen{1/k}$.
-    By minimality, $H = \gen A \leq \gen{1/k}$.
-    By Theorem 2.7(1), every subgroup of a cyclic group is cyclic, so $H$ is cyclic.
+        \item Let $H = \gen A$, where
+        \[
+        	A = \set*{fr{p_1}{q_1}, fr{p_2}{q_2}, \ldots, fr{p_n}{q_n}}.
+        \]
+    	Define the quantities
+        \[
+            k
+            = \prod_{i = 1}^n q_i, \quad k_j
+            = fr{k}{q_j}.
+        \]
+    	Observe that $p_j/q_j = p_jk_j/k \in \gen{fr{1}{k}}$ for each $j$, so $A \subseteq \gen{1/k}$.
+        By minimality, $H = \gen A \leq \gen{1/k}$.
+        By Theorem 2.7(1), every subgroup of a cyclic group is cyclic, so $H$ is cyclic.
 
-    \item For any $p/q \in \QQ$ and for every $n \in \ZZ$, $2q \cdot np/q = 2np$ is even, so $np/q \neq 1/(2q)$.
-    Therefore, $1/(2q) \notin \gen{p/q}$, which implies that $\QQ$ is not cyclic.
-    By the contrapositive of part (c), $\QQ$ is not finitely generated.
-\end{solenum}
+        \item For any $p/q \in \QQ$ and for every $n \in \ZZ$, $2q \cdot np/q = 2np$ is even, so $np/q \neq 1/(2q)$.
+        Therefore, $1/(2q) \notin \gen{p/q}$, which implies that $\QQ$ is not cyclic.
+        By the contrapositive of part (c), $\QQ$ is not finitely generated. \qedhere
+    \end{subsolutions}
+\end{sol}
 
 \begin{sol}{2.4.15}
 	Consider the set
@@ -257,33 +259,35 @@
     Because $n \cdot m/2^k = 1/2^{k+1}$ yields $2nm = 1$, which is impossible for $n, m \in \ZZ$, we see that $1/2^{k+1} \notin \gen{m/2^k}$, and therefore $\gen{A}$ cannot be cyclic.
 \end{sol}
 
-\begin{solenum}![Maximal Subgroups]{2.4.16}
-    \item Observe that the set of proper subgroups containing $H$ is nonempty and finite.
-    Take $M$ to have maximal order in this set.
-    If $M \leq K < G$, then $K$ is in the set of proper subgroups containing $H$ with $\abs{K} \leq \abs{M}$, so $\abs{K} = \abs{M}$, whence $K = M$.
-    Therefore, $M$ is maximal.
+\begin{sol}![Maximal Subgroups]{2.4.16}
+    \begin{subsolutions}
+        \item Observe that the set of proper subgroups containing $H$ is nonempty and finite.
+        Take $M$ to have maximal order in this set.
+        If $M \leq K < G$, then $K$ is in the set of proper subgroups containing $H$ with $\abs{K} \leq \abs{M}$, so $\abs{K} = \abs{M}$, whence $K = M$.
+        Therefore, $M$ is maximal.
 
-    \item Let $G = D_{2n} = \gen{r, s}$.
-    Because $s \notin \gen{r}$, $\gen{r} < G$.
-    Let $\gen{r} < H \leq G$.
-    Then $H$ contains some $sr^k$ for $0 \leq k < n$, so $s = sr^k r^{n-k} \in H$.
-    Therefore, $H = G$, and $\gen{r}$ is maximal.
+        \item Let $G = D_{2n} = \gen{r, s}$.
+        Because $s \notin \gen{r}$, $\gen{r} < G$.
+        Let $\gen{r} < H \leq G$.
+        Then $H$ contains some $sr^k$ for $0 \leq k < n$, so $s = sr^k r^{n-k} \in H$.
+        Therefore, $H = G$, and $\gen{r}$ is maximal.
 
-    \item \rightimp Suppose $H$ is maximal.
-    By Theorem 2.7(1) and (3), $H = \gen{x^d}$ for some $d \mid n$.
-    Since $H \neq G$, $d > 1$ by Proposition 2.6(2).
-    Let $p$ be a prime such that $p \mid d$.
-    By Proposition 2.6(2), $(p, n) = p$ gives $\gen{x^p} < G$.
-    Because $p \mid d$, $H \leq \gen{x^p}$, whereby maximality of $H$ forces $H = \gen{x^p}$.
-    By Theorem 2.7(3), $d = p$.
+        \item \rightimp Suppose $H$ is maximal.
+        By Theorem 2.7(1) and (3), $H = \gen{x^d}$ for some $d \mid n$.
+        Since $H \neq G$, $d > 1$ by Proposition 2.6(2).
+        Let $p$ be a prime such that $p \mid d$.
+        By Proposition 2.6(2), $(p, n) = p$ gives $\gen{x^p} < G$.
+        Because $p \mid d$, $H \leq \gen{x^p}$, whereby maximality of $H$ forces $H = \gen{x^p}$.
+        By Theorem 2.7(3), $d = p$.
 
-    \leftimp Suppose that $H = \gen{x^p}$ for some prime $p \mid n$.
-    Since $(p, n) = p$, Proposition 2.6(2) gives $H \neq G$.
-    Suppose $H \leq K \leq G$ for some subgroup $K$.
-    Then $K = \gen{x^d}$ for some $d \mid n$ by Theorem 2.7(1) and (3).
-    Since $H \leq K$, we have $d \mid p$.
-    Primality of $p$ gives $d = 1$ or $d = p$, so $K = G$ or $K = H$, whence $H$ is maximal.
-\end{solenum}
+        \leftimp Suppose that $H = \gen{x^p}$ for some prime $p \mid n$.
+        Since $(p, n) = p$, Proposition 2.6(2) gives $H \neq G$.
+        Suppose $H \leq K \leq G$ for some subgroup $K$.
+        Then $K = \gen{x^d}$ for some $d \mid n$ by Theorem 2.7(1) and (3).
+        Since $H \leq K$, we have $d \mid p$.
+        Primality of $p$ gives $d = 1$ or $d = p$, so $K = G$ or $K = H$, whence $H$ is maximal. \qedhere
+    \end{subsolutions}
+\end{sol}
 
 \begin{sol}!{2.4.17}
     For parts (a) and (b), assume $\CCC \neq \emptyset$.
@@ -358,15 +362,17 @@
     \end{subsolutions}
 \end{sol}
 
-\begin{solenum}![Divisibility]{2.4.19}
-    \item Suppose $p/q \in \QQ$ and let $n$ be a nonzero integer.
-    Then $n \cdot p/(qn) = p/q$, where $p/(qn) \in \QQ$.
+\begin{sol}![Divisibility]{2.4.19}
+    \begin{subsolutions}
+        \item Suppose $p/q \in \QQ$ and let $n$ be a nonzero integer.
+        Then $n \cdot p/(qn) = p/q$, where $p/(qn) \in \QQ$.
 
-    \item Let $G$ be finite abelian with $\abs{G} = n$.
-    If $G = 1$, then $G$ cannot be divisible by definition.
-    Otherwise, fix $g \in G$ with $g \neq 1$.
-    By Lagrange's Theorem, $x^n = 1 \neq g$ for all $x \in G$, so $G$ is not divisible.
-\end{solenum}
+        \item Let $G$ be finite abelian with $\abs{G} = n$.
+        If $G = 1$, then $G$ cannot be divisible by definition.
+        Otherwise, fix $g \in G$ with $g \neq 1$.
+        By Lagrange's Theorem, $x^n = 1 \neq g$ for all $x \in G$, so $G$ is not divisible. \qedhere
+    \end{subsolutions}
+\end{sol}
 
 \begin{sol}{2.4.20}
     Since $A \neq 1$, $A \times B \neq 1$.

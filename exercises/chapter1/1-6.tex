@@ -1,36 +1,38 @@
 \subsection{Homomorphisms and Isomorphisms}
 
-\begin{solenum}!{1.6.1}
-    \item Fix $x \in G$.
-    We proceed by induction on $n$, where the base case $n = 1$ is trivial.
-	Suppose the result holds for some $n \in \zp$, so $\phi(x^n) = \phi(x)^n$.
-    We then have
-    \[
-        \phi(x^{n + 1})
-        = \phi(x^nx)
-        = \phi(x^n)\phi(x)
-        = \phi(x)^n\phi(x)
-        = \phi(x)^{n + 1}.
-    \]
+\begin{sol}!{1.6.1}
+    \begin{subsolutions}
+        \item Fix $x \in G$.
+        We proceed by induction on $n$, where the base case $n = 1$ is trivial.
+    	Suppose the result holds for some $n \in \zp$, so $\phi(x^n) = \phi(x)^n$.
+        We then have
+        \[
+            \phi(x^{n + 1})
+            = \phi(x^nx)
+            = \phi(x^n)\phi(x)
+            = \phi(x)^n\phi(x)
+            = \phi(x)^{n + 1}.
+        \]
 
-    \item Let $1_G$ and $1_H$ denote the identity elements of $G$ and $H$, respectively.
-    We have $\phi(1_G) = \phi(1_G1_G) = \phi(1_G)^2$, so Proposition 1.2 gives $\phi(1_G) = 1_H$.
-    Thus, for any $x \in G$, we have
-    \[
-        1_H
-        = \phi(xx\inv)
-        = \phi(x)\phi(x\inv),
-    \]
-    and left multiplying by $\phi(x)\inv$ gives $\phi(x)\inv = \phi(x\inv)$.
-    For $n = 0$, we have $\phi(x^0) = \phi(1_G) = 1_H = \phi(x)^0$.
-    Then for any $n < 0$, we use part (a) with $-n$ to yield
-    \[
-        \phi(x^n)
-        = \phi((x\inv)^{-n})
-        = \phi(x\inv)^{-n}
-        = \phi(x)^n. \qedhere
-    \]
-\end{solenum}
+        \item Let $1_G$ and $1_H$ denote the identity elements of $G$ and $H$, respectively.
+        We have $\phi(1_G) = \phi(1_G1_G) = \phi(1_G)^2$, so Proposition 1.2 gives $\phi(1_G) = 1_H$.
+        Thus, for any $x \in G$, we have
+        \[
+            1_H
+            = \phi(xx\inv)
+            = \phi(x)\phi(x\inv),
+        \]
+        and left multiplying by $\phi(x)\inv$ gives $\phi(x)\inv = \phi(x\inv)$.
+        For $n = 0$, we have $\phi(x^0) = \phi(1_G) = 1_H = \phi(x)^0$.
+        Then for any $n < 0$, we use part (a) with $-n$ to yield
+        \[
+            \phi(x^n)
+            = \phi((x\inv)^{-n})
+            = \phi(x\inv)^{-n}
+            = \phi(x)^n. \qedhere
+        \] \qedhere
+    \end{subsolutions}
+\end{sol}
 
 \begin{sol}!{1.6.2}
     Let $x \in G$ and $k \in \zp$.
@@ -114,41 +116,43 @@
     By \exref{1.3.15}, $S_4$ has no elements of order 12, while $r \in D_{24}$ has order 12, and thus they cannot be isomorphic by \exref{1.6.2}.
 \end{sol}
 
-\begin{solenum}{1.6.10}
-    \item The map $\theta \circ \sigma \circ \theta\inv$ is a composition of bijections that takes $\Omega \to \Delta \to \Delta \to \Omega$, and hence is a permutation of $\Omega$, so $\phi$ is well defined.
+\begin{sol}{1.6.10}
+    \begin{subsolutions}
+        \item The map $\theta \circ \sigma \circ \theta\inv$ is a composition of bijections that takes $\Omega \to \Delta \to \Delta \to \Omega$, and hence is a permutation of $\Omega$, so $\phi$ is well defined.
 
-    \item Define the mapping 
-    \[
-    	\psi \colon S_\Omega \to S_\Delta\quad \text{by} \quad \psi(\tau) = \theta\inv \circ \tau \circ \theta \quad \text{for all } \tau \in S_\Omega.
-    \]
-    The map $\theta\inv \circ \tau \circ \theta$ is a composition of bijections that takes $\Delta \to \Omega \to \Omega \to \Delta$, and hence is a permutation of $\Delta$, so $\psi$ is well defined.
-	For any $\sigma \in S_\Delta$, we have
-    \[
-        \psi(\phi(\sigma))
-        = \theta\inv \circ (\theta \circ \sigma \circ \theta\inv) \circ \theta
-        = 1_\Delta \circ \sigma \circ 1_\Delta
-        = \sigma,
-    \]
-    and for any $\tau \in S_\Omega$, we have
-    \[
-        \phi(\psi(\tau))
-        = \theta \circ (\theta\inv \circ \tau \circ \theta) \circ \theta\inv
-        = 1_\Omega \circ \tau \circ 1_\Omega
-        = \tau,
-    \]
-    wherefore $\psi$ is a two-sided inverse for $\phi$.
-	Hence, $\phi$ is a bijection from $S_\Delta$ onto $S_\Omega$.
+        \item Define the mapping 
+        \[
+        	\psi \colon S_\Omega \to S_\Delta\quad \text{by} \quad \psi(\tau) = \theta\inv \circ \tau \circ \theta \quad \text{for all } \tau \in S_\Omega.
+        \]
+        The map $\theta\inv \circ \tau \circ \theta$ is a composition of bijections that takes $\Delta \to \Omega \to \Omega \to \Delta$, and hence is a permutation of $\Delta$, so $\psi$ is well defined.
+    	For any $\sigma \in S_\Delta$, we have
+        \[
+            \psi(\phi(\sigma))
+            = \theta\inv \circ (\theta \circ \sigma \circ \theta\inv) \circ \theta
+            = 1_\Delta \circ \sigma \circ 1_\Delta
+            = \sigma,
+        \]
+        and for any $\tau \in S_\Omega$, we have
+        \[
+            \phi(\psi(\tau))
+            = \theta \circ (\theta\inv \circ \tau \circ \theta) \circ \theta\inv
+            = 1_\Omega \circ \tau \circ 1_\Omega
+            = \tau,
+        \]
+        wherefore $\psi$ is a two-sided inverse for $\phi$.
+    	Hence, $\phi$ is a bijection from $S_\Delta$ onto $S_\Omega$.
 
-    \item Let $\sigma, \tau \in S_\Delta$.
-	Then
-    \[
-        \phi(\sigma \circ \tau)
-        = \theta \circ (\sigma \circ \tau) \circ \theta\inv
-        = (\theta \circ \sigma \circ \theta\inv) \circ (\theta \circ \tau \circ \theta\inv)
-        = \phi(\sigma) \circ \phi(\tau).
-    \]
-    Therefore, $\phi$ is a homomorphism, whence it is an isomorphism, so $S_\Delta \cong S_\Omega$.
-\end{solenum}
+        \item Let $\sigma, \tau \in S_\Delta$.
+    	Then
+        \[
+            \phi(\sigma \circ \tau)
+            = \theta \circ (\sigma \circ \tau) \circ \theta\inv
+            = (\theta \circ \sigma \circ \theta\inv) \circ (\theta \circ \tau \circ \theta\inv)
+            = \phi(\sigma) \circ \phi(\tau).
+        \]
+        Therefore, $\phi$ is a homomorphism, whence it is an isomorphism, so $S_\Delta \cong S_\Omega$. \qedhere
+    \end{subsolutions}
+\end{sol}
 
 \begin{sol}{1.6.11}
     Consider the map $\phi \colon A \times B \to B \times A$ given by
@@ -387,74 +391,76 @@
     Thus, $\abs{G} = 2n$ and $G \cong D_{2n}$.
 \end{sol}
 
-\begin{solenum}{1.6.25}
-    \item Let $\RR^2$ be spanned by the standard basis vectors $\mb e_1 = (1 \quad 0)^t$ and $\mb e_2 = (0 \quad 1)^t$ and let $T$ denote the linear transformation which rotates the $x,y$ plane about the origin in a counterclockwise direction by $\theta$ radians.
-	Then
-    \[
-        T(\mb e_1) = 
-        \begin{pmatrix}
-            \cos \theta \\
-            \sin \theta
-        \end{pmatrix} \quad \text{and} \quad
-        T(\mb e_2) = 
-        \begin{pmatrix}
-            -\sin \theta \\
-            \cos \theta
-        \end{pmatrix},
-    \]
-    so the matrix of $T$ with respect to $\mb e_1$ and $\mb e_2$ is exactly the desired rotation matrix.
+\begin{sol}{1.6.25}
+    \begin{subsolutions}
+        \item Let $\RR^2$ be spanned by the standard basis vectors $\mb e_1 = (1 \quad 0)^t$ and $\mb e_2 = (0 \quad 1)^t$ and let $T$ denote the linear transformation which rotates the $x,y$ plane about the origin in a counterclockwise direction by $\theta$ radians.
+    	Then
+        \[
+            T(\mb e_1) = 
+            \begin{pmatrix}
+                \cos \theta \\
+                \sin \theta
+            \end{pmatrix} \quad \text{and} \quad
+            T(\mb e_2) = 
+            \begin{pmatrix}
+                -\sin \theta \\
+                \cos \theta
+            \end{pmatrix},
+        \]
+        so the matrix of $T$ with respect to $\mb e_1$ and $\mb e_2$ is exactly the desired rotation matrix.
 
-    \item By induction on $k$, $\phi(r)^k$ is given by
-    \[
-        \phi(r)^k = 
-        \begin{pmatrix}
-            \cos (k\theta) & -\sin (k\theta) \\
-            \sin (k\theta) & \cos (k\theta)
-        \end{pmatrix},
-    \]
-    and thus $\phi(r)^n = I_2$.
-    Since $\det\phi(r) = 1$, we have
-    \[
-        \phi(r)\inv = 
-        \begin{pmatrix}
-            \cos \theta & \sin \theta \\
-            -\sin \theta & \cos \theta
-        \end{pmatrix}.
-    \]
-	Direct computation gives $\phi(s)^2 = I_2$, and
-    \[
-        \phi(r)\phi(s) = 
-        \begin{pmatrix}
-            \cos \theta & -\sin \theta \\
-            \sin \theta & \cos \theta
-        \end{pmatrix}
-        \begin{pmatrix}
-            0 & 1 \\
-            1 & 0
-        \end{pmatrix} =
-        \begin{pmatrix}
-            -\sin\theta & \cos\theta \\
-            \cos\theta & \sin\theta
-        \end{pmatrix} = 
-        \begin{pmatrix}
-            0 & 1 \\
-            1 & 0
-        \end{pmatrix}
-        \begin{pmatrix}
-            \cos\theta & \sin\theta \\
-            -\sin\theta & \cos\theta
-        \end{pmatrix} = 
-        \phi(s)\phi(r)\inv.
-    \]
-	Since these relations match those of $D_{2n}$, $\phi$ extends to a homomorphism from $D_{2n}$ to $\gl_2(\RR)$.
+        \item By induction on $k$, $\phi(r)^k$ is given by
+        \[
+            \phi(r)^k = 
+            \begin{pmatrix}
+                \cos (k\theta) & -\sin (k\theta) \\
+                \sin (k\theta) & \cos (k\theta)
+            \end{pmatrix},
+        \]
+        and thus $\phi(r)^n = I_2$.
+        Since $\det\phi(r) = 1$, we have
+        \[
+            \phi(r)\inv = 
+            \begin{pmatrix}
+                \cos \theta & \sin \theta \\
+                -\sin \theta & \cos \theta
+            \end{pmatrix}.
+        \]
+    	Direct computation gives $\phi(s)^2 = I_2$, and
+        \[
+            \phi(r)\phi(s) = 
+            \begin{pmatrix}
+                \cos \theta & -\sin \theta \\
+                \sin \theta & \cos \theta
+            \end{pmatrix}
+            \begin{pmatrix}
+                0 & 1 \\
+                1 & 0
+            \end{pmatrix} =
+            \begin{pmatrix}
+                -\sin\theta & \cos\theta \\
+                \cos\theta & \sin\theta
+            \end{pmatrix} = 
+            \begin{pmatrix}
+                0 & 1 \\
+                1 & 0
+            \end{pmatrix}
+            \begin{pmatrix}
+                \cos\theta & \sin\theta \\
+                -\sin\theta & \cos\theta
+            \end{pmatrix} = 
+            \phi(s)\phi(r)\inv.
+        \]
+    	Since these relations match those of $D_{2n}$, $\phi$ extends to a homomorphism from $D_{2n}$ to $\gl_2(\RR)$.
 
-    \item By \exref{1.6.14}, it suffices to show $\ker\phi = 1$.
-    Let $g \in \ker\phi$, so $\phi(g) = I_2$.
-    If $g = r^k$ for some $1 \leq k < n$, then $\phi(g)_{11} = \cos(k\theta) = \cos(fr{2\pi k}{n}) \neq 1$, so $\phi(g) \neq I_2$.
-    If $g = sr^k$ for some $0 \leq k < n$, then $\phi(g) = \phi(s)\phi(r)^k$.
-    Since $\det\phi(s) = -1$ and $\det\phi(r)^k = 1$, it follows that $\det\phi(g) = - 1 \neq 1 = \det I_2$.
-    Hence, $g = 1$, and $\ker\phi = 1$, so $\phi$ is injective.
-\end{solenum}
+        \item By \exref{1.6.14}, it suffices to show $\ker\phi = 1$.
+        Let $g \in \ker\phi$, so $\phi(g) = I_2$.
+        If $g = r^k$ for some $1 \leq k < n$, then $\phi(g)_{11} = \cos(k\theta) = \cos(fr{2\pi k}{n}) \neq 1$, so $\phi(g) \neq I_2$.
+        If $g = sr^k$ for some $0 \leq k < n$, then $\phi(g) = \phi(s)\phi(r)^k$.
+        Since $\det\phi(s) = -1$ and $\det\phi(r)^k = 1$, it follows that $\det\phi(g) = - 1 \neq 1 = \det I_2$.
+        Hence, $g = 1$, and $\ker\phi = 1$, so $\phi$ is injective. \qedhere
+    \end{subsolutions}
+\end{sol}
 
 \begin{sol}{1.6.26}
     Matrix multiplication shows that the relations described in \exref{1.5.3} are satisfied, so that $\phi$ extends to a homomorphism from $Q_8$ to $\gl_2(\CC)$.

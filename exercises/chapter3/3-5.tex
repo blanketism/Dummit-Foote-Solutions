@@ -153,26 +153,28 @@
 	Since both are maximal in $A_4$, it follows that $\gen{x, y} = A_4$.
 \end{sol}
 
-\begin{solenum}{3.5.16}
-    \item Consider $X = \set{1, 2, 3, 4, 5} - \set i$, where $i \in \set{1, 2, 3, 4, 5}$ is the common element being fixed by both $x$ and $y$.
-	Then $x$ and $y$ act only on $X$.
-	Define the map $\phi \colon \gen{x, y} \to S_4$ given by $\phi(\sigma) = \sigma|_X$.
-	It is clear that $\phi$ is a homomorphism. 
+\begin{sol}{3.5.16}
+    \begin{subsolutions}
+        \item Consider $X = \set{1, 2, 3, 4, 5} - \set i$, where $i \in \set{1, 2, 3, 4, 5}$ is the common element being fixed by both $x$ and $y$.
+    	Then $x$ and $y$ act only on $X$.
+    	Define the map $\phi \colon \gen{x, y} \to S_4$ given by $\phi(\sigma) = \sigma|_X$.
+    	It is clear that $\phi$ is a homomorphism. 
     
-    Now suppose $\sigma \in \ker\phi$.
-	Then $\sigma$ fixes all elements in $X$ as well as $i$, so that $\sigma$ is the identity.
-	Therefore, $\phi$ is injective.
-	We now look at $\phi(\gen{x, y}) = \gen{\phi(x), \phi(y)}$.
-	Since $\phi$ is injective, it follows that $\phi(x) \neq \phi(y)$ and $\phi(x) \neq \phi(y)\inv$ if $x \neq y$ and $x \neq y\inv$.
-	By the previous exercise, we have distinct 3-cycles in $S_4$ such that one is not equal to the other's inverse, so that $\gen{\phi(x), \phi(y)} = A_4$.
-	Therefore, $\gen{x, y} \cong A_4$.
+        Now suppose $\sigma \in \ker\phi$.
+    	Then $\sigma$ fixes all elements in $X$ as well as $i$, so that $\sigma$ is the identity.
+    	Therefore, $\phi$ is injective.
+    	We now look at $\phi(\gen{x, y}) = \gen{\phi(x), \phi(y)}$.
+    	Since $\phi$ is injective, it follows that $\phi(x) \neq \phi(y)$ and $\phi(x) \neq \phi(y)\inv$ if $x \neq y$ and $x \neq y\inv$.
+    	By the previous exercise, we have distinct 3-cycles in $S_4$ such that one is not equal to the other's inverse, so that $\gen{\phi(x), \phi(y)} = A_4$.
+    	Therefore, $\gen{x, y} \cong A_4$.
 
-    \item Put $x = \cyc{a b c}$ and $y = \cyc{a d e}$ for distinct $a, b, c, d, e \in \set{1, 2, 3, 4, 5}$.
-	Then $xy = \cyc{a d e b c}$ is a 5-cycle, hence $\gen{x, y}$ contains a subgroup of order 5.
-	Moreover, $yxy\inv = \cyc{b c d}$ and $xyx\inv = \cyc{b d e}$, both of which are distinct 3-cycles not equal to each other's inverses.
-	Hence, $\gen{x, y}$ contains a subgroup isomorphic to $A_4$, which has order 12.
-	By Lagrange's Theorem then $\gen{x, y}$ must have order of at least 60, hence $\gen{x, y} = A_5$.
-\end{solenum}
+        \item Put $x = \cyc{a b c}$ and $y = \cyc{a d e}$ for distinct $a, b, c, d, e \in \set{1, 2, 3, 4, 5}$.
+    	Then $xy = \cyc{a d e b c}$ is a 5-cycle, hence $\gen{x, y}$ contains a subgroup of order 5.
+    	Moreover, $yxy\inv = \cyc{b c d}$ and $xyx\inv = \cyc{b d e}$, both of which are distinct 3-cycles not equal to each other's inverses.
+    	Hence, $\gen{x, y}$ contains a subgroup isomorphic to $A_4$, which has order 12.
+    	By Lagrange's Theorem then $\gen{x, y}$ must have order of at least 60, hence $\gen{x, y} = A_5$. \qedhere
+    \end{subsolutions}
+\end{sol}
 
 \begin{sol}{3.5.17}
     There are 4 cases to consider:

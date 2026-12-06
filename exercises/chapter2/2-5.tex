@@ -410,26 +410,28 @@
     Therefore, $N_{D_{16}}(\gen{s, r^4}) = \gen{s, r^2}$.
 \end{sol}
 
-\begin{solenum}{2.5.20}
-    \item We have $\gen{\tau\sigma} \leq N_{QD_{16}}(\gen{\tau\sigma})$, where $\gen{\tau\sigma} = \set{1, \tau\sigma, \sigma^4, \tau\sigma^5}$.
-    Direct computation gives
-    \[
-        \sigma^2\gen{\tau\sigma}\sigma^6
-        = \set{1, \tau\sigma^5, \sigma^4, \tau\sigma}
-        = \gen{\tau\sigma},
-    \]
-    so $\sigma^2 \in N_{QD_{16}}(\gen{\tau\sigma})$, and thus $\gen{\tau\sigma, \sigma^2} \leq N_{QD_{16}}(\gen{\tau\sigma})$.
-    The remaining subgroup above $\gen{\tau\sigma, \sigma^2}$ in the lattice is $QD_{16}$ itself, but $\sigma(\tau\sigma)\sigma^7 = \tau\sigma^3 \notin \gen{\tau\sigma}$, so $\sigma \notin N_{QD_{16}}(\gen{\tau\sigma})$.
-    Therefore, $N_{QD_{16}}(\gen{\tau\sigma}) = \gen{\tau\sigma, \sigma^2}$.
+\begin{sol}{2.5.20}
+    \begin{subsolutions}
+        \item We have $\gen{\tau\sigma} \leq N_{QD_{16}}(\gen{\tau\sigma})$, where $\gen{\tau\sigma} = \set{1, \tau\sigma, \sigma^4, \tau\sigma^5}$.
+        Direct computation gives
+        \[
+            \sigma^2\gen{\tau\sigma}\sigma^6
+            = \set{1, \tau\sigma^5, \sigma^4, \tau\sigma}
+            = \gen{\tau\sigma},
+        \]
+        so $\sigma^2 \in N_{QD_{16}}(\gen{\tau\sigma})$, and thus $\gen{\tau\sigma, \sigma^2} \leq N_{QD_{16}}(\gen{\tau\sigma})$.
+        The remaining subgroup above $\gen{\tau\sigma, \sigma^2}$ in the lattice is $QD_{16}$ itself, but $\sigma(\tau\sigma)\sigma^7 = \tau\sigma^3 \notin \gen{\tau\sigma}$, so $\sigma \notin N_{QD_{16}}(\gen{\tau\sigma})$.
+        Therefore, $N_{QD_{16}}(\gen{\tau\sigma}) = \gen{\tau\sigma, \sigma^2}$.
 
-    \item Again, $\gen{\tau, \sigma^4} \leq N_{QD_{16}}(\gen{\tau, \sigma^4})$, where $\gen{\tau, \sigma^4} = \set{1, \tau, \sigma^4, \tau\sigma^4}$.
-    By direct computation,
-    \[
-        \sigma^2\gen{\tau, \sigma^4}\sigma^6
-        = \set{1, \tau\sigma^4, \sigma^4, \tau}
-        = \gen{\tau, \sigma^4},
-    \]
-    so $\sigma^2 \in N_{QD_{16}}(\gen{\tau, \sigma^4})$, and hence $\gen{\tau, \sigma^2} \leq N_{QD_{16}}(\gen{\tau, \sigma^4})$.
-    The remaining subgroup above $\gen{\tau, \sigma^2}$ in the lattice is $QD_{16}$ itself, but $\sigma\tau\sigma^7 = \tau\sigma^2 \notin \gen{\tau, \sigma^4}$, so $\sigma \notin N_{QD_{16}}(\gen{\tau, \sigma^4})$.
-    Therefore, $N_{QD_{16}}(\gen{\tau, \sigma^4}) = \gen{\tau, \sigma^2}$.
-\end{solenum}
+        \item Again, $\gen{\tau, \sigma^4} \leq N_{QD_{16}}(\gen{\tau, \sigma^4})$, where $\gen{\tau, \sigma^4} = \set{1, \tau, \sigma^4, \tau\sigma^4}$.
+        By direct computation,
+        \[
+            \sigma^2\gen{\tau, \sigma^4}\sigma^6
+            = \set{1, \tau\sigma^4, \sigma^4, \tau}
+            = \gen{\tau, \sigma^4},
+        \]
+        so $\sigma^2 \in N_{QD_{16}}(\gen{\tau, \sigma^4})$, and hence $\gen{\tau, \sigma^2} \leq N_{QD_{16}}(\gen{\tau, \sigma^4})$.
+        The remaining subgroup above $\gen{\tau, \sigma^2}$ in the lattice is $QD_{16}$ itself, but $\sigma\tau\sigma^7 = \tau\sigma^2 \notin \gen{\tau, \sigma^4}$, so $\sigma \notin N_{QD_{16}}(\gen{\tau, \sigma^4})$.
+        Therefore, $N_{QD_{16}}(\gen{\tau, \sigma^4}) = \gen{\tau, \sigma^2}$. \qedhere
+    \end{subsolutions}
+\end{sol}

@@ -78,13 +78,13 @@
     In particular, $(a, n) \neq 1$, so Proposition 0.4 gives $\bar a \notin \units$, and hence $\intmod$ is not a field.
 \end{sol}
 
-\begin{soliff}{1.4.5}
+\begin{sol}{1.4.5}
     \rightimp If $\gl_n(F)$ is finite, the subset $\set{\alpha I \mid \alpha\in F\unt}$ must also be finite, which implies that $F$ has a finite number of elements.
 
     \leftimp Suppose $\abs{F} = q$.
     Each $n \times n$ matrix over $F$ has $n^2$ entries, and each entry has $q$ possible values, so there are $q^{n^2}$ total $n \times n$ matrices over $F$.
     Since $\gl_n(F)$ is a subset of the set of all $n \times n$ matrices over $F$, it follows that $\gl_n(F)$ is finite.
-\end{soliff}
+\end{sol}
 
 \begin{sol}{1.4.6}
     See \leftimp in \exref{1.4.5}, and note that the zero matrix is not invertible, so the inequality is strict.
@@ -193,114 +193,118 @@
     \end{align*}
 \end{sol}
 
-\begin{solenum}{1.4.10}
-    \item 
-    \[
-        \begin{pmatrix}
-            a_1 & b_1 \\
-            0 & c_1
-        \end{pmatrix}
-        \begin{pmatrix}
-            a_2 & b_2 \\
-            0 & c_2
-        \end{pmatrix} = 
-        \begin{pmatrix}
-            a_1a_2 & a_1b_2 + b_1c_2 \\
-            0 & c_1c_2
-        \end{pmatrix}
-	\]
-    Since $a_i \neq 0$ and $c_i \neq 0$, $a_1a_2 \neq 0$ and $c_1c_2 \neq 0$ so that $G$ is closed under matrix multiplication.
+\begin{sol}{1.4.10}
+    \begin{subsolutions}
+        \item 
+        \[
+            \begin{pmatrix}
+                a_1 & b_1 \\
+                0 & c_1
+            \end{pmatrix}
+            \begin{pmatrix}
+                a_2 & b_2 \\
+                0 & c_2
+            \end{pmatrix} = 
+            \begin{pmatrix}
+                a_1a_2 & a_1b_2 + b_1c_2 \\
+                0 & c_1c_2
+            \end{pmatrix}
+    	\]
+        Since $a_i \neq 0$ and $c_i \neq 0$, $a_1a_2 \neq 0$ and $c_1c_2 \neq 0$ so that $G$ is closed under matrix multiplication.
 
-    \item The determinant is $ac$.
-	We then have the inverse
-    \[
-        \begin{pmatrix}
-            a & b \\
-            0 & c
-        \end{pmatrix}\inv = 
-        fr{1}{ac}
-        \begin{pmatrix}
-            c & -b \\
-            0 & a
-        \end{pmatrix} = 
-        \begin{pmatrix}
-            fr{1}{a} & -fr{b}{ac} \\
-            0 & fr{1}{c}
-        \end{pmatrix}.
-    \]
-    Because $a \neq 0$ and $c \neq 0$, $1/a$ and $1/c$ exist and are nonzero, so the inverse matrix is also in $G$.
+        \item The determinant is $ac$.
+    	We then have the inverse
+        \[
+            \begin{pmatrix}
+                a & b \\
+                0 & c
+            \end{pmatrix}\inv = 
+            fr{1}{ac}
+            \begin{pmatrix}
+                c & -b \\
+                0 & a
+            \end{pmatrix} = 
+            \begin{pmatrix}
+                fr{1}{a} & -fr{b}{ac} \\
+                0 & fr{1}{c}
+            \end{pmatrix}.
+        \]
+        Because $a \neq 0$ and $c \neq 0$, $1/a$ and $1/c$ exist and are nonzero, so the inverse matrix is also in $G$.
 
-    \item For any $A \in G$, $\det A = A_{11}A_{22} \neq 0$ by assumption, so $A \in \gl_2(\RR)$.
-    Since $I_2 \in G$ and $G$ is closed under matrix multiplication and inverses, it follows that $G$ is a subgroup of $\gl_2(\RR)$.
+        \item For any $A \in G$, $\det A = A_{11}A_{22} \neq 0$ by assumption, so $A \in \gl_2(\RR)$.
+        Since $I_2 \in G$ and $G$ is closed under matrix multiplication and inverses, it follows that $G$ is a subgroup of $\gl_2(\RR)$.
 
-    \item Let $H = \set{X \in G \mid X_{11} = X_{22}}$.
-    Setting $a_i = c_i$ for $i = 1, 2$ in part (a) gives diagonal entries $a_1a_2$ and $a_1a_2$, showing that the product of two elements of $H$ is again in $H$.
-    Similarly, setting $a = c$ in part (b) yields diagonal entries $1/a$ and $1/a$, showing that the inverse of an element of $H$ is again in $H$.
-    Since $I_2 \in H$, it follows that $H$ is a subgroup of $\gl_2(\RR)$.
-\end{solenum}
+        \item Let $H = \set{X \in G \mid X_{11} = X_{22}}$.
+        Setting $a_i = c_i$ for $i = 1, 2$ in part (a) gives diagonal entries $a_1a_2$ and $a_1a_2$, showing that the product of two elements of $H$ is again in $H$.
+        Similarly, setting $a = c$ in part (b) yields diagonal entries $1/a$ and $1/a$, showing that the inverse of an element of $H$ is again in $H$.
+        Since $I_2 \in H$, it follows that $H$ is a subgroup of $\gl_2(\RR)$. \qedhere
+    \end{subsolutions}
+\end{sol}
 
-\begin{solenum}{1.4.11}
-    \item Calculating the product, we have
-    \[
-        XY = 
-        \begin{pmatrix}
-            1 & d + a & e + af + b \\
-            0 & 1 & f + c \\
-            0 & 0 & 1
-        \end{pmatrix} \in H(F)
-    \]
-    For ease of notation, we may start representing matrices as $3$-tuples, so $X = (a, b, c)$, $Y = (d, e, f)$, and $XY = (a + d, af + b + e, c + f)$.
+\begin{sol}{1.4.11}
+    \begin{subsolutions}
+        \item Calculating the product, we have
+        \[
+            XY = 
+            \begin{pmatrix}
+                1 & d + a & e + af + b \\
+                0 & 1 & f + c \\
+                0 & 0 & 1
+            \end{pmatrix} \in H(F)
+        \]
+        For ease of notation, we may start representing matrices as $3$-tuples, so $X = (a, b, c)$, $Y = (d, e, f)$, and $XY = (a + d, af + b + e, c + f)$.
 
-    Consider $A = (1, 0, 0)$ and $B = (0, 0, 1)$.
-    Then $AB = (1, 1, 1) \neq (1, 0, 1) = BA$, so $H(F)$ is non-abelian.
+        Consider $A = (1, 0, 0)$ and $B = (0, 0, 1)$.
+        Then $AB = (1, 1, 1) \neq (1, 0, 1) = BA$, so $H(F)$ is non-abelian.
 
-    \item Suppose $(a, b, c)(x, y, z) = (0, 0, 0) = I_3$.
-	Then $(a + x, az + b + y, c + z) = (0, 0, 0)$ implies $x = -a$, $y = -b + ac$, and $z = -c$.
-    Moreover, $(x, y, z)(a, b, c) = (0, 0, 0)$, so
-    \[
-        X\inv = 
-        \begin{pmatrix}
-            1 & -a & -b + ac \\
-            0 & 1 & -c \\
-            0 & 0 & 1
-        \end{pmatrix} = (-a, -b + ac, -c),
-    \]
-    and thus $H(F)$ is closed under inverses.
+        \item Suppose $(a, b, c)(x, y, z) = (0, 0, 0) = I_3$.
+    	Then $(a + x, az + b + y, c + z) = (0, 0, 0)$ implies $x = -a$, $y = -b + ac$, and $z = -c$.
+        Moreover, $(x, y, z)(a, b, c) = (0, 0, 0)$, so
+        \[
+            X\inv = 
+            \begin{pmatrix}
+                1 & -a & -b + ac \\
+                0 & 1 & -c \\
+                0 & 0 & 1
+            \end{pmatrix} = (-a, -b + ac, -c),
+        \]
+        and thus $H(F)$ is closed under inverses.
 
-    \item For each $(s, t, u) \in H(F)$, there are $\abs{F}$ choices for each of $s$, $t$, and $u$, so $\abs{H(F)} = \abs{F}^3$.
-	Now let $(g, h, i) \in H(F)$.
-	Then we have
-    \begin{align*}
-        ((a, b, c)(d, e, f))(g, h, i) & = (a + d, af + b + e, c + f)(g, h, i) \\
-        & = (a + d + g, (a + d)i + af + b + e + h, c + f + i) \\
-        & = (a + d + g, ai + di + af + b + e + h, c + f + i) \\
-        & = (a, b, c)(d + g, di + e + h, f + i) \\
-        & = (a, b, c)((d, e, f)(g, h, i)),
-    \end{align*}
-    so matrix multiplication in $H(F)$ is associative.
-    Since closure under matrix multiplication holds by part (a), $H(F)$ contains the identity $(0, 0, 0) = I_3$, and is closed under inverses by part (b), it follows that $H(F)$ is a group under matrix multiplication.
+        \item For each $(s, t, u) \in H(F)$, there are $\abs{F}$ choices for each of $s$, $t$, and $u$, so $\abs{H(F)} = \abs{F}^3$.
+    	Now let $(g, h, i) \in H(F)$.
+    	Then we have
+        \begin{align*}
+            ((a, b, c)(d, e, f))(g, h, i) & = (a + d, af + b + e, c + f)(g, h, i) \\
+            & = (a + d + g, (a + d)i + af + b + e + h, c + f + i) \\
+            & = (a + d + g, ai + di + af + b + e + h, c + f + i) \\
+            & = (a, b, c)(d + g, di + e + h, f + i) \\
+            & = (a, b, c)((d, e, f)(g, h, i)),
+        \end{align*}
+        so matrix multiplication in $H(F)$ is associative.
+        Since closure under matrix multiplication holds by part (a), $H(F)$ contains the identity $(0, 0, 0) = I_3$, and is closed under inverses by part (b), it follows that $H(F)$ is a group under matrix multiplication.
 
-    \item The elements of $H(\intmod[2])$ are
-    \[
-    	 (0, 0, 0), (1, 0, 0), (0, 1, 0), (0, 0, 1), (1, 1, 0), (1, 0, 1), (0, 1, 1), (1, 1, 1).
-    \]
-    Since $(a, b, c)^2 = (2a, 2b + ac, 2c) = (0, ac, 0)$ in $\intmod[2]$, we have two cases:
-    \begin{itemize}
-        \item If $ac = 0$, then $(a, b, c)^2 = (0, 0, 0)$, so these elements have order 1 or 2.
+        \item The elements of $H(\intmod[2])$ are
+        \[
+        	 (0, 0, 0), (1, 0, 0), (0, 1, 0), (0, 0, 1), (1, 1, 0), (1, 0, 1), (0, 1, 1), (1, 1, 1).
+        \]
+        Since $(a, b, c)^2 = (2a, 2b + ac, 2c) = (0, ac, 0)$ in $\intmod[2]$, we have two cases:
+        \begin{itemize}
+            \item If $ac = 0$, then $(a, b, c)^2 = (0, 0, 0)$, so these elements have order 1 or 2.
 
-        \item If $ac = 1$, then $(a, b, c)^2 = (0, 1, 0)$, so $(a, b, c)^4 = (0, 0, 0)$, and these elements have order 4.
-    \end{itemize}
+            \item If $ac = 1$, then $(a, b, c)^2 = (0, 1, 0)$, so $(a, b, c)^4 = (0, 0, 0)$, and these elements have order 4.
+        \end{itemize}
 
-    \item Let $X \in H(\RR)$ be nonidentity.
-	It is easy to see by induction that
-    \[
-    	X^n = (na, n(n - 1)ac/2 + nb, nc).
-    \]
-    Since $X \neq I_3$, at least one of $a, b, c$ is nonzero.
-	It is clear that $a \neq 0$ or $c \neq 0$ implies $X^n \neq I_3$.
-	Now suppose $a = c = 0$ and $b \neq 0$.
-	Then $X^n = (0, nb, 0)$.
-	Since $b \neq 0$, $nb \neq 0$ for all $n \in \zp$.
-	Hence, $X^n \neq I_3$ for all $n \in \zp$.
-	Therefore, every nonidentity element of $H(\RR)$ has infinite order.
-\end{solenum}
+        \item Let $X \in H(\RR)$ be nonidentity.
+    	It is easy to see by induction that
+        \[
+        	X^n = (na, n(n - 1)ac/2 + nb, nc).
+        \]
+        Since $X \neq I_3$, at least one of $a, b, c$ is nonzero.
+    	It is clear that $a \neq 0$ or $c \neq 0$ implies $X^n \neq I_3$.
+    	Now suppose $a = c = 0$ and $b \neq 0$.
+    	Then $X^n = (0, nb, 0)$.
+    	Since $b \neq 0$, $nb \neq 0$ for all $n \in \zp$.
+    	Hence, $X^n \neq I_3$ for all $n \in \zp$.
+    	Therefore, every nonidentity element of $H(\RR)$ has infinite order. \qedhere
+    \end{subsolutions}
+\end{sol}

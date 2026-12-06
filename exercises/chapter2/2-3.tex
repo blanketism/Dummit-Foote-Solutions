@@ -111,20 +111,22 @@
     Moreover, all elements of $H$ have order at most 2, so $H$ cannot be cyclic by Proposition 2.2.
 \end{sol}
 
-\begin{solenum}{2.3.12}
-    \item Put $Z_2 = \gen x$, so $Z_2 \times Z_2 = \set{(1, 1), (1, x), (x, 1), (x, x)}$.
-    Since all elements of $Z_2 \times Z_2$ have order at most $2$, it cannot be cyclic by Proposition 2.2.
+\begin{sol}{2.3.12}
+    \begin{subsolutions}
+        \item Put $Z_2 = \gen x$, so $Z_2 \times Z_2 = \set{(1, 1), (1, x), (x, 1), (x, x)}$.
+        Since all elements of $Z_2 \times Z_2$ have order at most $2$, it cannot be cyclic by Proposition 2.2.
 
-    \item If $(a, b)$ generated $Z_2 \times \ZZ$, then $Z_2 \times \ZZ = \set{(a^n, nb) \mid n \in \ZZ}$.
-    Since the second component must generate $\ZZ$, we must have $b = \pm 1$ by Proposition 2.6(1).
-    Then $(x, 0) = (a^n, nb)$ for some $n \in \ZZ$, which implies $nb = 0$ and hence $n = 0$.
-    But then $(a^n, nb) = (1, 0) \neq (x, 0)$, a contradiction.
-    Therefore, $Z_2 \times \ZZ$ cannot be cyclic.
+        \item If $(a, b)$ generated $Z_2 \times \ZZ$, then $Z_2 \times \ZZ = \set{(a^n, nb) \mid n \in \ZZ}$.
+        Since the second component must generate $\ZZ$, we must have $b = \pm 1$ by Proposition 2.6(1).
+        Then $(x, 0) = (a^n, nb)$ for some $n \in \ZZ$, which implies $nb = 0$ and hence $n = 0$.
+        But then $(a^n, nb) = (1, 0) \neq (x, 0)$, a contradiction.
+        Therefore, $Z_2 \times \ZZ$ cannot be cyclic.
 
-    \item A similar argument to part (b) shows that if $\gen{(a, b)} = \ZZ \times \ZZ$, then $a = \pm 1$ and $b = \pm 1$.
-    Then $\gen{(a, b)} = \set{(na, nb) \mid n \in \ZZ}$, i.e., it only contains elements where the absolute values of the components are equal.
-    Since $(1, 0) \notin \gen{(a, b)}$, we conclude that $\ZZ \times \ZZ$ cannot be cyclic.
-\end{solenum}
+        \item A similar argument to part (b) shows that if $\gen{(a, b)} = \ZZ \times \ZZ$, then $a = \pm 1$ and $b = \pm 1$.
+        Then $\gen{(a, b)} = \set{(na, nb) \mid n \in \ZZ}$, i.e., it only contains elements where the absolute values of the components are equal.
+        Since $(1, 0) \notin \gen{(a, b)}$, we conclude that $\ZZ \times \ZZ$ cannot be cyclic. \qedhere
+    \end{subsolutions}
+\end{sol}
 
 \begin{sol}{2.3.13}
     Put $Z_2 = \gen{x}$.
@@ -295,34 +297,36 @@
     Therefore, $\units[2^n]$ cannot be cyclic for any $n \geq 3$.
 \end{sol}
 
-\begin{solenum}{2.3.24}
-    \item If $g \in N_G(\gen x)$, then $g \gen x g\inv = \gen x$.
-	In particular, $gxg\inv \in \gen x$, so there exists some $a \in \ZZ$ such that $gxg\inv = x^a$.
+\begin{sol}{2.3.24}
+    \begin{subsolutions}
+        \item If $g \in N_G(\gen x)$, then $g \gen x g\inv = \gen x$.
+    	In particular, $gxg\inv \in \gen x$, so there exists some $a \in \ZZ$ such that $gxg\inv = x^a$.
 
-    \item Suppose $gxg\inv = x^a$ for some $a \in \ZZ$.
-	We show that $gx^kg\inv = x^{ak}$ for any integer $k$.
-    If $k = 0$, then $gx^0g\inv = gg\inv = 1 = x^{a \cdot 0}$.
-    Proceeding by induction on $k$, the base case $k = 1$ is immediate.
-    If it holds for some $k \geq 1$, then
-    \[
-        gx^{k + 1}g\inv
-        = gx^kg\inv gxg\inv
-        = x^{ak} x^a
-        = x^{a(k + 1)}.
-    \]
-    Moreover, for $k > 0$, we have
-    \[
-        gx^{-k}g\inv
-        = (gx^kg\inv)\inv
-        = (x^{ak})\inv
-        = x^{-ak},
-    \]
-    so $gx^kg\inv = x^{ak}$ for all integers $k$, and hence $g\gen xg\inv \subseteq \gen x$.
-    Now let $\abs{x} = n$, and suppose $gx^ig\inv = gx^jg\inv$ for some $0 \leq i < j \leq n - 1$.
-    Cancellation gives $x^i = x^j$, contradicting Proposition 2.2(1).
-    Therefore, the elements $gx^ig\inv$ for $i = 0, 1, \ldots, n - 1$ are distinct, wherefore $\abs{g \gen xg\inv} = n = \abs{\gen x}$ and $g \gen xg\inv = \gen x$.
-    Hence, $g \in N_G(\gen x)$.
-\end{solenum}
+        \item Suppose $gxg\inv = x^a$ for some $a \in \ZZ$.
+    	We show that $gx^kg\inv = x^{ak}$ for any integer $k$.
+        If $k = 0$, then $gx^0g\inv = gg\inv = 1 = x^{a \cdot 0}$.
+        Proceeding by induction on $k$, the base case $k = 1$ is immediate.
+        If it holds for some $k \geq 1$, then
+        \[
+            gx^{k + 1}g\inv
+            = gx^kg\inv gxg\inv
+            = x^{ak} x^a
+            = x^{a(k + 1)}.
+        \]
+        Moreover, for $k > 0$, we have
+        \[
+            gx^{-k}g\inv
+            = (gx^kg\inv)\inv
+            = (x^{ak})\inv
+            = x^{-ak},
+        \]
+        so $gx^kg\inv = x^{ak}$ for all integers $k$, and hence $g\gen xg\inv \subseteq \gen x$.
+        Now let $\abs{x} = n$, and suppose $gx^ig\inv = gx^jg\inv$ for some $0 \leq i < j \leq n - 1$.
+        Cancellation gives $x^i = x^j$, contradicting Proposition 2.2(1).
+        Therefore, the elements $gx^ig\inv$ for $i = 0, 1, \ldots, n - 1$ are distinct, wherefore $\abs{g \gen xg\inv} = n = \abs{\gen x}$ and $g \gen xg\inv = \gen x$.
+        Hence, $g \in N_G(\gen x)$. \qedhere
+    \end{subsolutions}
+\end{sol}
 
 \begin{sol}{2.3.25}
     Let $G = \gen g$ for some $g \in G$.

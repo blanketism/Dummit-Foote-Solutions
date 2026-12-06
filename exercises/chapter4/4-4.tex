@@ -71,32 +71,34 @@
 	Therefore, $H$ is characteristic in $G$.
 \end{sol}
 
-\begin{solenum}!{4.4.8}
-	\item For any $g \in G$, consider the inner automorphism $\phi_g \in \inn(G)$.
-	Since $K \nsub G$, we have $\phi_g(K) = K$.
-	Moreover, since $H \cha K$, we have $\phi_g(H) = H$.
-	Therefore, $gHg\inv = H$ for all $g \in G$, so that $H \nsub G$.
+\begin{sol}!{4.4.8}
+    \begin{subsolutions}
+    	\item For any $g \in G$, consider the inner automorphism $\phi_g \in \inn(G)$.
+    	Since $K \nsub G$, we have $\phi_g(K) = K$.
+    	Moreover, since $H \cha K$, we have $\phi_g(H) = H$.
+    	Therefore, $gHg\inv = H$ for all $g \in G$, so that $H \nsub G$.
 
-	\item For any $\sigma \in \aut(G)$, since $K \cha G$, we have $\sigma(K) = K$.
-	Moreover, since $H \cha K$, we have $\sigma(H) = H$.
-	Therefore, $H \cha G$. 
+    	\item For any $\sigma \in \aut(G)$, since $K \cha G$, we have $\sigma(K) = K$.
+    	Moreover, since $H \cha K$, we have $\sigma(H) = H$.
+    	Therefore, $H \cha G$. 
 	
-	Consider $V_4$.
-	By \exref{3.5.8}, $V_4$ is the unique subgroup of order 4 in $A_4$ so that $V_4 \cha A_4$ by \exref{4.4.7}.
-	Moreover, $A_4$ is the unique subgroup of order 12 in $S_4$, for otherwise if $H \leq S_4$ such that $\abs H = 12$, then it would contain only odd permutations, which is impossible since the product of two odd permutations is an even permutation.
-	Therefore, $A_4 \cha S_4$ by \exref{4.4.7}.
-	By the above result, $V_4 \cha S_4$.
+    	Consider $V_4$.
+    	By \exref{3.5.8}, $V_4$ is the unique subgroup of order 4 in $A_4$ so that $V_4 \cha A_4$ by \exref{4.4.7}.
+    	Moreover, $A_4$ is the unique subgroup of order 12 in $S_4$, for otherwise if $H \leq S_4$ such that $\abs H = 12$, then it would contain only odd permutations, which is impossible since the product of two odd permutations is an even permutation.
+    	Therefore, $A_4 \cha S_4$ by \exref{4.4.7}.
+    	By the above result, $V_4 \cha S_4$.
 
-	\item Consider $A_4$.
-	Then $V_4 \cha A_4$ as shown previously.
-	Consider $H = \gen{\cyc{1 2}\cyc{3 4}} \leq V_4$.
-	Since $V_4$ is abelian, $H \nsub V_4$.
-	However, taking $\cyc{1 2 3} \in A_4$, we have
-	\[
-		\cyc{1 2 3}\cyc{1 2}\cyc{3 4}\cyc{3 2 1} = \cyc{1 4}\cyc{2 3} \notin H
-	\]
-	so that $H$ is not normal in $A_4$.
-\end{solenum}
+    	\item Consider $A_4$.
+    	Then $V_4 \cha A_4$ as shown previously.
+    	Consider $H = \gen{\cyc{1 2}\cyc{3 4}} \leq V_4$.
+    	Since $V_4$ is abelian, $H \nsub V_4$.
+    	However, taking $\cyc{1 2 3} \in A_4$, we have
+    	\[
+    		\cyc{1 2 3}\cyc{1 2}\cyc{3 4}\cyc{3 2 1} = \cyc{1 4}\cyc{2 3} \notin H
+    	\]
+    	so that $H$ is not normal in $A_4$. \qedhere
+    \end{subsolutions}
+\end{sol}
 
 \begin{sol}{4.4.9}
 	By \exref{3.1.34}, we know $\gen r$ is normal in $D_{2n}$.
@@ -240,204 +242,212 @@
 	Therefore, every element of $\units[24]$ has order dividing 2, so that $\units[24]$ is an elementary abelian group.
 \end{sol}
 
-\begin{solitem}{4.4.17}
-	\item $n = 2$: $\units[2] = \set{\bar 1}$.
-	Then $\psi_1 \colon x^k \mapsto x^{1 \cdot k} = x^k$ for $k = 0, 1$.
-	Therefore, $\aut(G) = \set{\id}$.
+\begin{sol}{4.4.17}
+    \begin{itemize}
+    	\item $n = 2$: $\units[2] = \set{\bar 1}$.
+    	Then $\psi_1 \colon x^k \mapsto x^{1 \cdot k} = x^k$ for $k = 0, 1$.
+    	Therefore, $\aut(G) = \set{\id}$.
 
-	\item $n = 3$: $\units[3] = \set{\bar 1, \bar 2}$.
-	Then
-	\[
-		\psi_1 \colon x^k \mapsto x^{1 \cdot k} = x^k, \quad \psi_2 \colon x^k \mapsto x^{2 \cdot k}
-	\]
-	for $k = 0, 1, 2$.
-	Therefore, $\aut(G) = \set{\psi_1, \psi_2}$.
+    	\item $n = 3$: $\units[3] = \set{\bar 1, \bar 2}$.
+    	Then
+    	\[
+    		\psi_1 \colon x^k \mapsto x^{1 \cdot k} = x^k, \quad \psi_2 \colon x^k \mapsto x^{2 \cdot k}
+    	\]
+    	for $k = 0, 1, 2$.
+    	Therefore, $\aut(G) = \set{\psi_1, \psi_2}$.
 
-	\item $n = 4$: $\units[4] = \set{\bar 1, \bar 3}$.
-	Then
-	\[
-		\psi_1 \colon x^k \mapsto x^{1 \cdot k} = x^k, \quad \psi_3 \colon x^k \mapsto x^{3 \cdot k}
-	\]
-	for $k = 0, 1, 2, 3$.
-	Therefore, $\aut(G) = \set{\psi_1, \psi_3}$.
+    	\item $n = 4$: $\units[4] = \set{\bar 1, \bar 3}$.
+    	Then
+    	\[
+    		\psi_1 \colon x^k \mapsto x^{1 \cdot k} = x^k, \quad \psi_3 \colon x^k \mapsto x^{3 \cdot k}
+    	\]
+    	for $k = 0, 1, 2, 3$.
+    	Therefore, $\aut(G) = \set{\psi_1, \psi_3}$.
 
-	\item $n = 5$: $\units[5] = \set{\bar 1, \bar 2, \bar 3, \bar 4}$.
-	Then
-	\[
-		\psi_1 \colon x^k \mapsto x^{1 \cdot k}, \quad \psi_2 \colon x^k \mapsto x^{2 \cdot k}, \quad \psi_3 \colon x^k \mapsto x^{3 \cdot k}, \quad \psi_4 \colon x^k \mapsto x^{4 \cdot k}
-	\]
-	for $k = 0, 1, 2, 3, 4$.
-	Therefore, $\aut(G) = \set{\psi_1, \psi_2, \psi_3, \psi_4}$.
+    	\item $n = 5$: $\units[5] = \set{\bar 1, \bar 2, \bar 3, \bar 4}$.
+    	Then
+    	\[
+    		\psi_1 \colon x^k \mapsto x^{1 \cdot k}, \quad \psi_2 \colon x^k \mapsto x^{2 \cdot k}, \quad \psi_3 \colon x^k \mapsto x^{3 \cdot k}, \quad \psi_4 \colon x^k \mapsto x^{4 \cdot k}
+    	\]
+    	for $k = 0, 1, 2, 3, 4$.
+    	Therefore, $\aut(G) = \set{\psi_1, \psi_2, \psi_3, \psi_4}$.
 
-	\item $n = 6$: $\units[6] = \set{\bar 1, \bar 5}$.
-	Then
-	\[
-		\psi_1 \colon x^k \mapsto x^{1 \cdot k} = x^k, \quad \psi_5 \colon x^k \mapsto x^{5 \cdot k}
-	\]
-	for $k = 0, 1, 2, 3, 4, 5$.
-	Therefore, $\aut(G) = \set{\psi_1, \psi_5}$.
-\end{solitem}
+    	\item $n = 6$: $\units[6] = \set{\bar 1, \bar 5}$.
+    	Then
+    	\[
+    		\psi_1 \colon x^k \mapsto x^{1 \cdot k} = x^k, \quad \psi_5 \colon x^k \mapsto x^{5 \cdot k}
+    	\]
+    	for $k = 0, 1, 2, 3, 4, 5$.
+    	Therefore, $\aut(G) = \set{\psi_1, \psi_5}$. \qedhere
+    \end{itemize}
+\end{sol}
 
-\begin{solenum}!{4.4.18}
-	\item Let $\KKK$ be a conjugacy class of $G$ and let $\sigma \in \aut(G)$.
-	For any $x \in \KKK$, we have $\sigma(x) \in G$.
-	Consider the conjugacy class $\KKK'$ of $\sigma(x)$ in $G$.
-	For any $y \in \KKK$, there exists some $g \in G$ such that $y = gxg\inv$.
-	Then
-	\[
-	    \sigma(y)
-	    = \sigma(gxg\inv)
-	    = \sigma(g)\sigma(x)\sigma(g)\inv \in \KKK'.
-	\]
-	Therefore, $\sigma(\KKK) \subseteq \KKK'$.
+\begin{sol}!{4.4.18}
+    \begin{subsolutions}
+    	\item Let $\KKK$ be a conjugacy class of $G$ and let $\sigma \in \aut(G)$.
+    	For any $x \in \KKK$, we have $\sigma(x) \in G$.
+    	Consider the conjugacy class $\KKK'$ of $\sigma(x)$ in $G$.
+    	For any $y \in \KKK$, there exists some $g \in G$ such that $y = gxg\inv$.
+    	Then
+    	\[
+    	    \sigma(y)
+    	    = \sigma(gxg\inv)
+    	    = \sigma(g)\sigma(x)\sigma(g)\inv \in \KKK'.
+    	\]
+    	Therefore, $\sigma(\KKK) \subseteq \KKK'$.
 
-	Now let $z \in \KKK'$.
-	Then there exists some $h \in G$ such that $z = h\sigma(x)h\inv$.
-	Since $\sigma$ is an automorphism, there exists some $g \in G$ such that $\sigma(g) = h$.
-	Then
-	\[
-	    z
-	    = h\sigma(x)h\inv
-	    = \sigma(g)\sigma(x)\sigma(g)\inv
-	    = \sigma(gxg\inv) \in \sigma(\KKK).
-	\]
-	Therefore, $\KKK' \subseteq \sigma(\KKK)$.
-	Hence, $\sigma(\KKK) = \KKK'$, so that $\aut(G)$ permutes the conjugacy classes of $G$.
+    	Now let $z \in \KKK'$.
+    	Then there exists some $h \in G$ such that $z = h\sigma(x)h\inv$.
+    	Since $\sigma$ is an automorphism, there exists some $g \in G$ such that $\sigma(g) = h$.
+    	Then
+    	\[
+    	    z
+    	    = h\sigma(x)h\inv
+    	    = \sigma(g)\sigma(x)\sigma(g)\inv
+    	    = \sigma(gxg\inv) \in \sigma(\KKK).
+    	\]
+    	Therefore, $\KKK' \subseteq \sigma(\KKK)$.
+    	Hence, $\sigma(\KKK) = \KKK'$, so that $\aut(G)$ permutes the conjugacy classes of $G$.
 
-	\item By \exref{4.3.33}, the formulas for each conjugacy class is given by
-	\[
-	    \abs{\KKK}
-	    = \binom n2
-	    = fr{n(n - 1)}{2}, \quad \text{and} \quad \abs{\KKK'}
-	    = fr{n!}{2^k k! (n - 2k)!}
-	\]
-	for some $k \geq 2$.
-	Assume, by way of contradiction, that $\abs{\KKK} = \abs{\KKK'}$.
-	Equating the two expressions and cancellation, we obtain
-	\[
-		(n - 2)(n - 3) \cdots (n - 2k + 1) = 2^k k!.
-	\]
-	Observe that the left-hand side contains $2k - 2$ consecutive integers, which has at most $k - 1$ powers of 2.
-	The right-hand side has at least $k$ powers of 2, so that the two sides cannot be equal.
-	Therefore, $\abs{\KKK} \neq \abs{\KKK'}$.
-	Hence, by (a), any automorphism of $S_n$ sends transpositions to transpositions.
+    	\item By \exref{4.3.33}, the formulas for each conjugacy class is given by
+    	\[
+    	    \abs{\KKK}
+    	    = \binom n2
+    	    = fr{n(n - 1)}{2}, \quad \text{and} \quad \abs{\KKK'}
+    	    = fr{n!}{2^k k! (n - 2k)!}
+    	\]
+    	for some $k \geq 2$.
+    	Assume, by way of contradiction, that $\abs{\KKK} = \abs{\KKK'}$.
+    	Equating the two expressions and cancellation, we obtain
+    	\[
+    		(n - 2)(n - 3) \cdots (n - 2k + 1) = 2^k k!.
+    	\]
+    	Observe that the left-hand side contains $2k - 2$ consecutive integers, which has at most $k - 1$ powers of 2.
+    	The right-hand side has at least $k$ powers of 2, so that the two sides cannot be equal.
+    	Therefore, $\abs{\KKK} \neq \abs{\KKK'}$.
+    	Hence, by (a), any automorphism of $S_n$ sends transpositions to transpositions.
 
-	\item Let $\sigma \in \aut(S_n)$.
-	By (b), we know that $\sigma$ sends transpositions to transpositions.
-	In particular,
-	\[
-	    \sigma(\cyc{1 2})
-	    = \cyc{a b_2}, \quad \sigma(\cyc{1 3})
-	    = \cyc{c d_3}
-	\]
-	for distinct integers.
-	Note that if $\set{a, b_2} \cap \set{c, d_3} = \varnothing$, then
-	\[
-	    \sigma(\cyc{1 2}\cyc{1 3})
-	    = \sigma(\cyc{1 2})\sigma(\cyc{1 3})
-	    = \cyc{a b_2}\cyc{c d_3}
-	\]
-	is a product of two disjoint transpositions.
-	However, $\cyc{1 2}\cyc{1 3} = \cyc{1 3 2}$ is a 3-cycle, so this is impossible.
-	Therefore, $\set{a, b_2} \cap \set{c, d_3} \neq \varnothing$.
-	Without loss of generality, assume that $a = c$ since we may interchange the order within the transposition.
-	Repeating this argument for all transpositions $\cyc{1 k}$ for $k = 4, \ldots, n$, we obtain the desired result.
-	Moreover, these integers must be distinct since $\sigma$ is injective.
+    	\item Let $\sigma \in \aut(S_n)$.
+    	By (b), we know that $\sigma$ sends transpositions to transpositions.
+    	In particular,
+    	\[
+    	    \sigma(\cyc{1 2})
+    	    = \cyc{a b_2}, \quad \sigma(\cyc{1 3})
+    	    = \cyc{c d_3}
+    	\]
+    	for distinct integers.
+    	Note that if $\set{a, b_2} \cap \set{c, d_3} = \varnothing$, then
+    	\[
+    	    \sigma(\cyc{1 2}\cyc{1 3})
+    	    = \sigma(\cyc{1 2})\sigma(\cyc{1 3})
+    	    = \cyc{a b_2}\cyc{c d_3}
+    	\]
+    	is a product of two disjoint transpositions.
+    	However, $\cyc{1 2}\cyc{1 3} = \cyc{1 3 2}$ is a 3-cycle, so this is impossible.
+    	Therefore, $\set{a, b_2} \cap \set{c, d_3} \neq \varnothing$.
+    	Without loss of generality, assume that $a = c$ since we may interchange the order within the transposition.
+    	Repeating this argument for all transpositions $\cyc{1 k}$ for $k = 4, \ldots, n$, we obtain the desired result.
+    	Moreover, these integers must be distinct since $\sigma$ is injective.
 
-	\item Note that $\cyc{1 2}, \cyc{1 3}, \ldots, \cyc{1 n}$ generate $S_n$ since any transposition $\cyc{i j}$ can be written as
-	\[
-		\cyc{i j} = \cyc{1 i}\cyc{1 j}\cyc{1 i}.
-	\]
-	Therefore, any automorphism of $S_n$ is uniquely determined by its action on these elements.
-	By (c), there are at most $n!$ ways to assign images to these transpositions since there are $n$ choices for the image of $\cyc{1 2}$, $n - 1$ choices for the image of $\cyc{1 3}$, and so on.
-	Therefore, $\abs{\aut(S_n)} \leq n!$.
-	However, $\abs{\inn(S_n)} = \abs{S_n/Z(S_n)} = n!$ since $Z(S_n)$ is trivial for $n \geq 3$.
-	Since $\inn(S_n) \leq \aut(S_n)$, we must have $\aut(S_n) = \inn(S_n)$ for $n \neq 6$.
-\end{solenum}
+    	\item Note that $\cyc{1 2}, \cyc{1 3}, \ldots, \cyc{1 n}$ generate $S_n$ since any transposition $\cyc{i j}$ can be written as
+    	\[
+    		\cyc{i j} = \cyc{1 i}\cyc{1 j}\cyc{1 i}.
+    	\]
+    	Therefore, any automorphism of $S_n$ is uniquely determined by its action on these elements.
+    	By (c), there are at most $n!$ ways to assign images to these transpositions since there are $n$ choices for the image of $\cyc{1 2}$, $n - 1$ choices for the image of $\cyc{1 3}$, and so on.
+    	Therefore, $\abs{\aut(S_n)} \leq n!$.
+    	However, $\abs{\inn(S_n)} = \abs{S_n/Z(S_n)} = n!$ since $Z(S_n)$ is trivial for $n \geq 3$.
+    	Since $\inn(S_n) \leq \aut(S_n)$, we must have $\aut(S_n) = \inn(S_n)$ for $n \neq 6$. \qedhere
+    \end{subsolutions}
+\end{sol}
 
-\begin{solenum}!{4.4.19}
-	\item This is similar to (b) in the previous exercise.
-	By \exref{4.3.33}, the formulas for each conjugacy class is given by
-	\[
-	    \abs{\KKK}
-	    = \binom 62
-	    = 15, \quad \text{and} \quad \abs{\KKK'}
-	    = fr{6!}{2^k k! (6 - 2k)!}
-	\]
-	for some $k \geq 2$.
-	Since we are working in $S_6$, we only need to check $k = 2$ and $k = 3$.
-	For $k = 2$, we have
-	\[
-	    \abs{\KKK'}
-	    = fr{6!}{2^2 \cdot 2! \cdot 2!}
-	    = 45
-	    \neq 15
-	    = \abs{\KKK}.
-	\]
-	For $k = 3$, we have
-	\[
-	    \abs{\KKK'}
-	    = fr{6!}{2^3 \cdot 3! \cdot 0!}
-	    = 15
-	    = \abs{\KKK}.
-	\]
-	Therefore, $\abs{\KKK} \neq \abs{\KKK'}$ unless $\KKK'$ is the conjugacy class of products of three disjoint transpositions.
-	Hence, by (a) in the previous exercise, $\aut(S_6)$ has a subgroup of index at most 2 which sends transpositions to transpositions.
+\begin{sol}!{4.4.19}
+    \begin{subsolutions}
+    	\item This is similar to (b) in the previous exercise.
+    	By \exref{4.3.33}, the formulas for each conjugacy class is given by
+    	\[
+    	    \abs{\KKK}
+    	    = \binom 62
+    	    = 15, \quad \text{and} \quad \abs{\KKK'}
+    	    = fr{6!}{2^k k! (6 - 2k)!}
+    	\]
+    	for some $k \geq 2$.
+    	Since we are working in $S_6$, we only need to check $k = 2$ and $k = 3$.
+    	For $k = 2$, we have
+    	\[
+    	    \abs{\KKK'}
+    	    = fr{6!}{2^2 \cdot 2! \cdot 2!}
+    	    = 45
+    	    \neq 15
+    	    = \abs{\KKK}.
+    	\]
+    	For $k = 3$, we have
+    	\[
+    	    \abs{\KKK'}
+    	    = fr{6!}{2^3 \cdot 3! \cdot 0!}
+    	    = 15
+    	    = \abs{\KKK}.
+    	\]
+    	Therefore, $\abs{\KKK} \neq \abs{\KKK'}$ unless $\KKK'$ is the conjugacy class of products of three disjoint transpositions.
+    	Hence, by (a) in the previous exercise, $\aut(S_6)$ has a subgroup of index at most 2 which sends transpositions to transpositions.
 
-	\item Following the same steps as in (c) and (d) of the previous exercise, we can show that any automorphism that sends transpositions to transpositions is inner.
-	Therefore, by (a), we have $\abs{\aut(S_6) : \inn(S_6)} \leq 2$.
-\end{solenum}
+    	\item Following the same steps as in (c) and (d) of the previous exercise, we can show that any automorphism that sends transpositions to transpositions is inner.
+    	Therefore, by (a), we have $\abs{\aut(S_6) : \inn(S_6)} \leq 2$. \qedhere
+    \end{subsolutions}
+\end{sol}
 
-\begin{solenum}!{4.4.20}
-	\item Let $\sigma \in \aut(P)$.
-	Let $A$ be an abelian subgroup of $P$ such that $d(A) = m(P)$.
-	Then $\sigma(A)$ is also an abelian subgroup of $P$.
-	Moreover, it is clear that $d(\sigma(A)) = d(A) = m(P)$.
-	Therefore, $\sigma(J(P)) = J(P)$, so that $J(P)$ is characteristic in $P$.
+\begin{sol}!{4.4.20}
+    \begin{subsolutions}
+    	\item Let $\sigma \in \aut(P)$.
+    	Let $A$ be an abelian subgroup of $P$ such that $d(A) = m(P)$.
+    	Then $\sigma(A)$ is also an abelian subgroup of $P$.
+    	Moreover, it is clear that $d(\sigma(A)) = d(A) = m(P)$.
+    	Therefore, $\sigma(J(P)) = J(P)$, so that $J(P)$ is characteristic in $P$.
 
-	\item 
-	\begin{itemize}
-		\item $Q_8$: From the lattice, we see that every abelian subgroup is cyclic so that $m(Q_8) = 1$.
-	The abelian subgroups $A$ with $d(A) = 1$ are $\gen{i}$, $\gen{j}$, and $\gen{k}$.
+    	\item 
+    	\begin{itemize}
+    		\item $Q_8$: From the lattice, we see that every abelian subgroup is cyclic so that $m(Q_8) = 1$.
+    	The abelian subgroups $A$ with $d(A) = 1$ are $\gen{i}$, $\gen{j}$, and $\gen{k}$.
 
-		\item $D_8$: From the lattice, we see that the abelian subgroups with maximum number of generators are those isomorphic to $V_4$, hence $m(D_8) = 2$.
-	The abelian subgroups $A$ with $d(A) = 2$ are $\gen{r^2, s}$ and $\gen{r^2, rs}$.
+    		\item $D_8$: From the lattice, we see that the abelian subgroups with maximum number of generators are those isomorphic to $V_4$, hence $m(D_8) = 2$.
+    	The abelian subgroups $A$ with $d(A) = 2$ are $\gen{r^2, s}$ and $\gen{r^2, rs}$.
 
-		\item $D_{16}$: From the lattice, we see that the abelian subgroups with maximum number of generators are those isomorphic to $V_4$, hence $m(D_{16}) = 2$.
-	The abelian subgroups $A$ with $d(A) = 2$ are $\gen{r^4, s}$, $\gen{r^4, r^5s}$, $\gen{r^4, r^2s}$, and $\gen{r^4, r^3s}$.
+    		\item $D_{16}$: From the lattice, we see that the abelian subgroups with maximum number of generators are those isomorphic to $V_4$, hence $m(D_{16}) = 2$.
+    	The abelian subgroups $A$ with $d(A) = 2$ are $\gen{r^4, s}$, $\gen{r^4, r^5s}$, $\gen{r^4, r^2s}$, and $\gen{r^4, r^3s}$.
 
-		\item $QD_{16}$: From the lattice, we see that the abelian subgroups with maximum number of generators are those isomorphic to $V_4$, hence $m(QD_{16}) = 2$.
-	The abelian subgroups $A$ with $d(A) = 2$ are $\gen{\tau\sigma^2, \sigma^4}$ and $\gen{\tau, \sigma^4}$.
-	\end{itemize}
+    		\item $QD_{16}$: From the lattice, we see that the abelian subgroups with maximum number of generators are those isomorphic to $V_4$, hence $m(QD_{16}) = 2$.
+    	The abelian subgroups $A$ with $d(A) = 2$ are $\gen{\tau\sigma^2, \sigma^4}$ and $\gen{\tau, \sigma^4}$.
+    	\end{itemize}
 
-	\item 
-	\begin{itemize}
-		\item Any pair of the abelian subgroups in (b) generate $Q_8$, so that $J(Q_8) = Q_8$.
+    	\item 
+    	\begin{itemize}
+    		\item Any pair of the abelian subgroups in (b) generate $Q_8$, so that $J(Q_8) = Q_8$.
 
-		\item Note that $r, s \in \gen{r^2, s} \cup \gen{r^2, rs}$, so that $J(D_8) = D_8$.
+    		\item Note that $r, s \in \gen{r^2, s} \cup \gen{r^2, rs}$, so that $J(D_8) = D_8$.
 
-		\item Note that $r^3 = r^3s \cdot s$ and $r = r^4 \cdot r^{-3}$ so that the join of all abelian subgroups in (b) generates $D_{16}$.
-	Therefore, $J(D_{16}) = D_{16}$.
+    		\item Note that $r^3 = r^3s \cdot s$ and $r = r^4 \cdot r^{-3}$ so that the join of all abelian subgroups in (b) generates $D_{16}$.
+    	Therefore, $J(D_{16}) = D_{16}$.
 
-		\item Observe that
-		\[
-		    \gen{\tau\sigma^2, \sigma^4}
-		    = \set{1, \sigma^4, \tau\sigma^2, \tau\sigma^6} \quad \text{and} \quad \gen{\tau, \sigma^4}
-		    = \set{1, \sigma^4, \tau, \tau\sigma^4}.
-		\]
-		The join of these two subgroups is the subgroup $\gen{\sigma^2, \tau}$, which has order 8.
-	Since $\tau^2 = (\sigma^2)^4 = 1$, and $\sigma^2\tau = \tau\sigma^6$, the mapping $\phi \colon D_8 \to \gen{\sigma^2, \tau}$ defined by $\phi(r) = \sigma^2$ and $\phi(s) = \tau$ is an isomorphism.
-	Therefore, $J(QD_{16})$ is a dihedral subgroup of order 8 in $QD_{16}$.
-	\end{itemize}
+    		\item Observe that
+    		\[
+    		    \gen{\tau\sigma^2, \sigma^4}
+    		    = \set{1, \sigma^4, \tau\sigma^2, \tau\sigma^6} \quad \text{and} \quad \gen{\tau, \sigma^4}
+    		    = \set{1, \sigma^4, \tau, \tau\sigma^4}.
+    		\]
+    		The join of these two subgroups is the subgroup $\gen{\sigma^2, \tau}$, which has order 8.
+    	Since $\tau^2 = (\sigma^2)^4 = 1$, and $\sigma^2\tau = \tau\sigma^6$, the mapping $\phi \colon D_8 \to \gen{\sigma^2, \tau}$ defined by $\phi(r) = \sigma^2$ and $\phi(s) = \tau$ is an isomorphism.
+    	Therefore, $J(QD_{16})$ is a dihedral subgroup of order 8 in $QD_{16}$.
+    	\end{itemize}
 
-	\item Note that any abelian subgroup of $Q$ is also an abelian subgroup of $P$.
-	Therefore, $m(Q) \leq m(P)$.
-	Since $J(P) \leq Q$, every abelian subgroup $A$ of $P$ with $d(A) = m(P)$ is also an abelian subgroup of $Q$.
-	Therefore, $m(P) \leq m(Q)$.
-	Hence, $m(P) = m(Q)$.
-	Moreover, any abelian subgroup $B$ of $Q$ with $d(B) = m(Q) = m(P)$ is also an abelian subgroup of $P$.
-	Therefore, $J(P) = J(Q)$.
+    	\item Note that any abelian subgroup of $Q$ is also an abelian subgroup of $P$.
+    	Therefore, $m(Q) \leq m(P)$.
+    	Since $J(P) \leq Q$, every abelian subgroup $A$ of $P$ with $d(A) = m(P)$ is also an abelian subgroup of $Q$.
+    	Therefore, $m(P) \leq m(Q)$.
+    	Hence, $m(P) = m(Q)$.
+    	Moreover, any abelian subgroup $B$ of $Q$ with $d(B) = m(Q) = m(P)$ is also an abelian subgroup of $P$.
+    	Therefore, $J(P) = J(Q)$.
 	
-	Using that $J(P) = J(Q)$, then part (a) implies that $J(P) \cha Q$.
-	Since $Q \nsub G$, $J(P) \nsub G$.
-\end{solenum}
+    	Using that $J(P) = J(Q)$, then part (a) implies that $J(P) \cha Q$.
+    	Since $Q \nsub G$, $J(P) \nsub G$. \qedhere
+    \end{subsolutions}
+\end{sol}
