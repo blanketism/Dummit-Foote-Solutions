@@ -47,9 +47,10 @@ Thank you to those who offer their time and resources for further development of
 
 ## License, Attribution and Disclaimer
 
-The solutions and exercise statements in this repository are licensed under the [Creative Commons Attribution 4.0 International License](LICENSE.txt) (CC BY 4.0).
+The solutions in this repository are licensed under the [Creative Commons Attribution 4.0 International License](LICENSE.txt) (CC BY 4.0).
 
-The exercise statements are paraphrased and numbered to match David S. Dummit and Richard M. Foote's _Abstract Algebra_, Third Edition (John Wiley & Sons, Inc., 2004).
+This manual does not reproduce the exercises.
+Solutions are numbered to match David S. Dummit and Richard M. Foote's _Abstract Algebra_, Third Edition (John Wiley & Sons, Inc., 2004), and are meant to be read alongside the book.
 All trademarks, book titles, and references to the original work remain the property of their respective owners.
 
 This is an independent educational project intended solely as a study aid.
