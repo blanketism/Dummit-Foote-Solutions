@@ -28,6 +28,24 @@ def _has_text(content):
     return bool(s) and not s.startswith("%")
 
 
+def _drop_noop_pairs(lines):
+    # A missing newline at end of file makes git show the last line as
+    # removed and re-added unchanged; treat such pairs as context.
+    lines = [l for l in lines if not l.startswith("\\ No newline")]
+    out, i = [], 0
+    while i < len(lines):
+        if (lines[i].startswith("-") and not lines[i].startswith("---")
+                and i + 1 < len(lines) and lines[i + 1].startswith("+")
+                and not lines[i + 1].startswith("+++")
+                and lines[i][1:] == lines[i + 1][1:]):
+            out.append(" " + lines[i][1:])
+            i += 2
+        else:
+            out.append(lines[i])
+            i += 1
+    return out
+
+
 def collect_edits(diff_text):
     # per label: did it exist before, was it touched, old/new body non-empty
     sols = defaultdict(lambda: {"existed": False, "changed": False,
@@ -35,7 +53,7 @@ def collect_edits(diff_text):
     current_file = current = None
     warned = set()
 
-    for line in diff_text.splitlines():
+    for line in _drop_noop_pairs(diff_text.splitlines()):
         if line.startswith("+++ b/"):
             current_file = line[6:]
             current = None
