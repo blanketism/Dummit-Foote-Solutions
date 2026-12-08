@@ -1,404 +1,408 @@
 \subsection{Cyclic Groups and Cyclic Subgroups}
 
 \begin{sol}{2.3.1}
-    Recall that $\gen{\bar a} \leq \gen{\bar b}$ if and only if $(b, 45) \mid (a, 45)$ for $1 \leq a, b \leq 45$ in $\intmod[45]$.
-    By Theorem 2.4(1), $Z_{45} \cong \intmod[45]$, so subgroups and inclusions correspond to those in $\intmod[45]$.
-    The divisors of $45$ are $1$, $3$, $5$, $9$, $15$, and $45$, and Theorem 2.7(3) gives $\gen{x^m} = \gen{x^{(m, 45)}}$, so the full list of subgroups and their inclusions is
-    \begin{align*}
-        Z_{45} = \gen x & > \gen{x^3}, \gen{x^5}, \gen {x^9}, \gen{x^{15}}, 1 = \gen{x^{45}} \\
-        \gen{x^3} & > \gen{x^9}, \gen{x^{15}}, 1 \\
-        \gen{x^5} & > \gen{x^{15}}, 1 \\
-        \gen{x^9} & > 1 \\
-        \gen{x^{15}} & > 1 \qedhere
-    \end{align*}
+  Recall that $\gen{\bar a} \leq \gen{\bar b}$ if and only if $(b, 45) \mid (a, 45)$ for $1 \leq a, b \leq 45$ in $\intmod[45]$.
+  By Theorem 2.4(1), $Z_{45} \cong \intmod[45]$, so subgroups and inclusions correspond to those in $\intmod[45]$.
+  The divisors of $45$ are $1$, $3$, $5$, $9$, $15$, and $45$, and Theorem 2.7(3) gives $\gen{x^m} = \gen{x^{(m, 45)}}$, so the full list of subgroups and their inclusions is
+  \begin{align*}
+    Z_{45} = \gen x &> \gen{x^3}, \gen{x^5}, \gen {x^9}, \gen{x^{15}}, 1 = \gen{x^{45}} \\
+    \gen{x^3} &> \gen{x^9}, \gen{x^{15}}, 1 \\
+    \gen{x^5} &> \gen{x^{15}}, 1 \\
+    \gen{x^9} &> 1 \\
+    \gen{x^{15}} &> 1 \qedhere
+  \end{align*}
 \end{sol}
 
 \begin{sol}{2.3.2}
-    By Proposition 2.2, $\abs{\gen x} = \abs{x} = \abs{G}$, so $\gen x = G$.
-	Moreover, this is not true if $G$ is infinite, since $\abs{\ZZ} = \abs 2 = \infty$, but $\gen 2$ is a proper subgroup of $\ZZ$.
+  By Proposition 2.2, $\abs{\gen x} = \abs{x} = \abs{G}$, so $\gen x = G$.
+  Moreover, this is not true if $G$ is infinite, since $\abs{\ZZ} = \abs 2 = \infty$, but $\gen 2$ is a proper subgroup of $\ZZ$.
 \end{sol}
 
 \begin{sol}{2.3.3}
-    Proposition 2.6(2) gives $\intmod[48] = \gen{\bar a}$ if and only if $(a, 48) = 1$.
-    The integers $a$ with $0 \leq a < 48$ and $(a, 48) = 1$ are precisely $1$, $5$, $7$, $11$, $13$, $17$, $19$, $23$, $25$, $29$, $31$, $35$, $37$, $41$, $43$, and $47$.
+  Proposition 2.6(2) gives $\intmod[48] = \gen{\bar a}$ if and only if $(a, 48) = 1$.
+  The integers $a$ with $0 \leq a < 48$ and $(a, 48) = 1$ are precisely $1$, $5$, $7$, $11$, $13$, $17$, $19$, $23$, $25$, $29$, $31$, $35$, $37$, $41$, $43$, and $47$.
 \end{sol}
 
 \begin{sol}{2.3.4}
-    By Proposition 2.6(2), $\intmod[202] = \gen{\bar a}$ if and only if $(a, 202) = 1$.
-    Since $202 = 2 \cdot 101$, the integers $a$ with $0 \leq a < 202$ and $(a, 202) = 1$ are precisely the odd integers not divisible by 101.
+  By Proposition 2.6(2), $\intmod[202] = \gen{\bar a}$ if and only if $(a, 202) = 1$.
+  Since $202 = 2 \cdot 101$, the integers $a$ with $0 \leq a < 202$ and $(a, 202) = 1$ are precisely the odd integers not divisible by 101.
 \end{sol}
 
 \begin{sol}{2.3.5}
-    By Proposition 2.6(2), the number of generators of $\intmod[49000]$ is $\phi(49000)$, so
-    \begin{align*}
-        \phi(49000) & = \phi(2^3)\phi(5^3)\phi(7^2) \\
-        & = 2^2(2 - 1)5^2(5 - 1)7(7 - 1) \\
-        & = 16800. \qedhere
-    \end{align*}
+  By Proposition 2.6(2), the number of generators of $\intmod[49000]$ is $\phi(49000)$, so
+  \begin{align*}
+    \phi(49000) &= \phi(2^3)\phi(5^3)\phi(7^2) \\
+    &= 2^2(2 - 1)5^2(5 - 1)7(7 - 1) \\
+    &= 16800. \qedhere
+  \end{align*}
 \end{sol}
 
 \begin{sol}{2.3.6}
-    We proceed similarly to \exref{2.3.1}, where $\gen{\bar a} \leq \gen{\bar b}$ if and only if $(b, 48) \mid (a, 48)$ for $1 \leq a, b \leq 48$.
-    We have $\intmod[48] = \set{\bar 0, \bar 1, \ldots, \bar{46}, \bar{47}}$.
-    The divisors of 48 are $1$, $2$, $3$, $4$, $6$, $8$, $12$, $16$, $24$, and $48$, and Theorem 2.7(3) gives $\gen{\bar a} = \gen{\bar{(a, 48)}}$.
-    Therefore, the list of proper subgroups of $\intmod[48]$ is
-    \begin{align*}
-        \gen{\bar 2} &= \set{\bar 0, \bar 2, \ldots, \bar{44}, \bar{46}}, & 
-        \gen{\bar 6} &= \set{\bar 0, \bar 6, \ldots, \bar{36}, \bar{42}}, & 
-        \gen{\bar{16}} &= \set{\bar 0, \bar{16}, \bar{32}}, \\
-        \gen{\bar 3} &= \set{\bar 0, \bar 3, \ldots, \bar{42}, \bar{45}}, & 
-        \gen{\bar 8} &= \set{\bar 0, \bar 8, \bar{16}, \bar{24}, \bar{32}, \bar{40}}, & 
-        \gen{\bar{24}} &= \set{\bar 0, \bar{24}}, \\
-        \gen{\bar 4} &= \set{\bar 0, \bar 4, \ldots, \bar{40}, \bar{44}}, & 
-        \gen{\bar{12}} &= \set{\bar 0, \bar{12}, \bar{24}, \bar{36}}, & 
-        \gen{\bar{0}} &= \set{\bar 0},
-    \end{align*}
-    with the following inclusions:
-    \begin{align*}
-        \intmod[48] = \gen{\bar 1} &> \gen{\bar 2}, \gen{\bar 3}, \gen{\bar 4}, \gen{\bar 6}, \gen{\bar 8}, \gen{\bar{12}}, \gen{\bar{16}}, \gen{\bar{24}}, \gen{\bar{48}} = \gen{\bar 0} \\
-        \gen{\bar 2} &> \gen{\bar 4}, \gen{\bar 6}, \gen{\bar 8}, \gen{\bar{12}}, \gen{\bar{16}}, \gen{\bar{24}}, \gen{\bar 0} \\
-        \gen{\bar 3} &> \gen{\bar 6}, \gen{\bar{12}}, \gen{\bar{24}}, \gen{\bar 0} \\
-        \gen{\bar 4} &> \gen{\bar 8}, \gen{\bar{12}}, \gen{\bar{16}}, \gen{\bar{24}}, \gen{\bar 0} \\
-        \gen{\bar 6} &> \gen{\bar{12}}, \gen{\bar{24}}, \gen{\bar 0} \\
-        \gen{\bar 8} &> \gen{\bar{16}}, \gen{\bar{24}}, \gen{\bar 0} \\
-        \gen{\bar{12}} &> \gen{\bar{24}}, \gen{\bar 0} \\
-        \gen{\bar{16}} &> \gen{\bar 0} \\
-        \gen{\bar{24}} &> \gen{\bar 0}. \qedhere
-    \end{align*}
+  We proceed similarly to \exref{2.3.1}, where $\gen{\bar a} \leq \gen{\bar b}$ if and only if $(b, 48) \mid (a, 48)$ for $1 \leq a, b \leq 48$.
+  We have $\intmod[48] = \set{\bar 0, \bar 1, \ldots, \bar{46}, \bar{47}}$.
+  The divisors of 48 are $1$, $2$, $3$, $4$, $6$, $8$, $12$, $16$, $24$, and $48$, and Theorem 2.7(3) gives $\gen{\bar a} = \gen{\bar{(a, 48)}}$.
+  Therefore, the list of proper subgroups of $\intmod[48]$ is
+  \begin{align*}
+    \gen{\bar 2} &= \set{\bar 0, \bar 2, \ldots, \bar{44}, \bar{46}}, &
+    \gen{\bar 6} &= \set{\bar 0, \bar 6, \ldots, \bar{36}, \bar{42}}, &
+    \gen{\bar{16}} &= \set{\bar 0, \bar{16}, \bar{32}}, \\
+    \gen{\bar 3} &= \set{\bar 0, \bar 3, \ldots, \bar{42}, \bar{45}}, &
+    \gen{\bar 8} &= \set{\bar 0, \bar 8, \bar{16}, \bar{24}, \bar{32}, \bar{40}}, &
+    \gen{\bar{24}} &= \set{\bar 0, \bar{24}}, \\
+    \gen{\bar 4} &= \set{\bar 0, \bar 4, \ldots, \bar{40}, \bar{44}}, &
+    \gen{\bar{12}} &= \set{\bar 0, \bar{12}, \bar{24}, \bar{36}}, &
+    \gen{\bar{0}} &= \set{\bar 0},
+  \end{align*}
+  with the following inclusions:
+  \begin{align*}
+    \intmod[48] = \gen{\bar 1} &> \gen{\bar 2}, \gen{\bar 3}, \gen{\bar 4}, \gen{\bar 6}, \gen{\bar 8}, \gen{\bar{12}}, \gen{\bar{16}}, \gen{\bar{24}}, \gen{\bar{48}} = \gen{\bar 0} \\
+    \gen{\bar 2} &> \gen{\bar 4}, \gen{\bar 6}, \gen{\bar 8}, \gen{\bar{12}}, \gen{\bar{16}}, \gen{\bar{24}}, \gen{\bar 0} \\
+    \gen{\bar 3} &> \gen{\bar 6}, \gen{\bar{12}}, \gen{\bar{24}}, \gen{\bar 0} \\
+    \gen{\bar 4} &> \gen{\bar 8}, \gen{\bar{12}}, \gen{\bar{16}}, \gen{\bar{24}}, \gen{\bar 0} \\
+    \gen{\bar 6} &> \gen{\bar{12}}, \gen{\bar{24}}, \gen{\bar 0} \\
+    \gen{\bar 8} &> \gen{\bar{16}}, \gen{\bar{24}}, \gen{\bar 0} \\
+    \gen{\bar{12}} &> \gen{\bar{24}}, \gen{\bar 0} \\
+    \gen{\bar{16}} &> \gen{\bar 0} \\
+    \gen{\bar{24}} &> \gen{\bar 0}. \qedhere
+  \end{align*}
 \end{sol}
 
 \begin{sol}{2.3.7}
-    Using the isomorphism $\bar k \mapsto x^k$ by Theorem 2.4(1), the subgroups $\gen{\bar a}$ of $\intmod[48]$ map to $\gen{x^a}$, so the subgroups of $Z_{48}$ are $\gen x$, $\gen{x^2}$, $\gen {x^3}$, $\gen{x^4}$, $\gen{x^6}$, $\gen{x^8}$, $\gen{x^{12}}$, $\gen{x^{16}}$, $\gen{x^{24}}$, and $1$.
+  Using the isomorphism $\bar k \mapsto x^k$ by Theorem 2.4(1), the subgroups $\gen{\bar a}$ of $\intmod[48]$ map to $\gen{x^a}$, so the subgroups of $Z_{48}$ are $\gen x$, $\gen{x^2}$, $\gen {x^3}$, $\gen{x^4}$, $\gen{x^6}$, $\gen{x^8}$, $\gen{x^{12}}$, $\gen{x^{16}}$, $\gen{x^{24}}$, and $1$.
 \end{sol}
 
 \begin{sol}{2.3.8}
-    If $\gen{x^a} = Z_{48}$, then $\phi_a$ extends to an isomorphism by Theorem 2.4(1).
-    Conversely, if $\phi_a$ extends to an isomorphism, then it is surjective, so $\gen{\bar 1}$ maps to the whole group, i.e., $\gen{x^a} = Z_{48}$.
-    By Proposition 2.6(2), $\gen{x^a} = Z_{48}$ if and only if $(a, 48) = 1$.
-    Therefore, the integers $a$ for which $\phi_a$ extends to an isomorphism are precisely those integers $a$ such that $(a, 48) = 1$.
+  If $\gen{x^a} = Z_{48}$, then $\phi_a$ extends to an isomorphism by Theorem 2.4(1).
+  Conversely, if $\phi_a$ extends to an isomorphism, then it is surjective, so $\gen{\bar 1}$ maps to the whole group, i.e., $\gen{x^a} = Z_{48}$.
+  By Proposition 2.6(2), $\gen{x^a} = Z_{48}$ if and only if $(a, 48) = 1$.
+  Therefore, the integers $a$ for which $\phi_a$ extends to an isomorphism are precisely those integers $a$ such that $(a, 48) = 1$.
 \end{sol}
 
 \begin{sol}{2.3.9}
-    We have
-    \[
-        \psi_a \colon \bar r \mapsto x^{ar} \text{ is a well defined homomorphism} \iff x^{48a} = 1 \iff 36 \mid 48a \iff 3 \mid a,
-    \]
-    where the second equivalence follows from $\abs{x} = 36$ by Propositions 2.2(1) and 2.3.
-    Surjectivity requires $Z_{36} = \gen{x^a}$, which occurs if and only if $(36, a) = 1$ by Proposition 2.6(2).
-    Since $3 \mid a$, we have $3 \mid (36, a)$, so $\psi_a$ is never surjective.
+  We have
+  \[
+    \psi_a \colon \bar r \mapsto x^{a r} \text{ is a well defined homomorphism} \iff x^{48a} = 1
+    \iff 36 \mid 48a
+    \iff 3 \mid a,
+  \]
+  where the second equivalence follows from $\abs{x} = 36$ by Propositions 2.2(1) and 2.3.
+  Surjectivity requires $Z_{36} = \gen{x^a}$, which occurs if and only if $(36, a) = 1$ by Proposition 2.6(2).
+  Since $3 \mid a$, we have $3 \mid (36, a)$, so $\psi_a$ is never surjective.
 \end{sol}
 
 \begin{sol}{2.3.10}
-    By Proposition 2.2 and $\intmod[54] = \gen{\bar 1}$, $\abs{\bar 1} = 54$.
-    By Proposition 2.5(2), $\abs{\bar{30}} = fr{54}{(54, 30)} = fr{54}{6} = 9$.
-    By Theorem 2.7(3), $\gen{\bar{30}} = \gen{\bar 6}$, so
-    \[
-        \gen{\bar{30}} = \set{\bar 0, \bar 6, \bar{12}, \bar{18}, \bar{24}, \bar{30}, \bar{36}, \bar{42}, \bar{48}},
-    \]
-    where $\bar 0$ has order 1, $\bar{18}$ and $\bar{36}$ have order 3, and the remaining elements have order 9.
+  By Proposition 2.2 and $\intmod[54] = \gen{\bar 1}$, $\abs{\bar 1} = 54$.
+  By Proposition 2.5(2), $\abs{\bar{30}} = \fr{54}{(54, 30)} = \fr{54}{6} = 9$.
+  By Theorem 2.7(3), $\gen{\bar{30}} = \gen{\bar 6}$, so
+  \[
+    \gen{\bar{30}} = \set{\bar 0, \bar 6, \bar{12}, \bar{18}, \bar{24}, \bar{30}, \bar{36}, \bar{42}, \bar{48}},
+  \]
+  where $\bar 0$ has order 1, $\bar{18}$ and $\bar{36}$ have order 3, and the remaining elements have order 9.
 \end{sol}
 
 \begin{sol}{2.3.11}
-    By direct computation, the cyclic subgroups of $D_8$ are
-    \begin{align*}
-        \gen{1} &= \set{1} \\
-        \gen{r} = \gen{r^3} &= \set{1, r, r^2, r^3} \\
-        \gen{r^2} &= \set{1, r^2} \\
-        \gen{sr^k} &= \set{1, sr^k} \quad \text{for } k = 0, 1, 2, 3.
-    \end{align*}
-    Consider the subset $H = \set{1, r^2, s, sr^2}$ of $D_8$.
-    Since $H$ is finite and $r^2s = sr^2 \in H$, it is closed under the group operation, so $H \leq D_8$ by the Subgroup Criterion.
-    Moreover, all elements of $H$ have order at most 2, so $H$ cannot be cyclic by Proposition 2.2.
+  By direct computation, the cyclic subgroups of $D_8$ are
+  \begin{align*}
+    \gen{1} &= \set{1} \\
+    \gen{r} = \gen{r^3} &= \set{1, r, r^2, r^3} \\
+    \gen{r^2} &= \set{1, r^2} \\
+    \gen{s r^k} &= \set{1, s r^k} \quad \text{for } k = 0, 1, 2, 3.
+  \end{align*}
+  Consider the subset $H = \set{1, r^2, s, s r^2}$ of $D_8$.
+  Since $H$ is finite and $r^2 s = s r^2 \in H$, it is closed under the group operation, so $H \leq D_8$.
+  Moreover, all elements of $H$ have order at most 2, so $H$ cannot be cyclic by Proposition 2.2.
 \end{sol}
 
 \begin{sol}{2.3.12}
-    \begin{subsolutions}
-        \item Put $Z_2 = \gen x$, so $Z_2 \times Z_2 = \set{(1, 1), (1, x), (x, 1), (x, x)}$.
-        Since all elements of $Z_2 \times Z_2$ have order at most $2$, it cannot be cyclic by Proposition 2.2.
+  \begin{subsolutions}
+    \item Put $Z_2 = \gen x$, so $Z_2 \times Z_2 = \set{(1, 1), (1, x), (x, 1), (x, x)}$.
+    Since all elements of $Z_2 \times Z_2$ have order at most $2$, it cannot be cyclic by Proposition 2.2.
 
-        \item If $(a, b)$ generated $Z_2 \times \ZZ$, then $Z_2 \times \ZZ = \set{(a^n, nb) \mid n \in \ZZ}$.
-        Since the second component must generate $\ZZ$, we must have $b = \pm 1$ by Proposition 2.6(1).
-        Then $(x, 0) = (a^n, nb)$ for some $n \in \ZZ$, which implies $nb = 0$ and hence $n = 0$.
-        But then $(a^n, nb) = (1, 0) \neq (x, 0)$, a contradiction.
-        Therefore, $Z_2 \times \ZZ$ cannot be cyclic.
+    \item If $(a, b)$ generated $Z_2 \times \ZZ$, then $Z_2 \times \ZZ = \set{(a^n, n b) \mid n \in \ZZ}$.
+    Since the second component must generate $\ZZ$, we must have $b = \pm 1$ by Proposition 2.6(1).
+    Then $(x, 0) = (a^n, n b)$ for some $n \in \ZZ$, which implies $n b = 0$ and hence $n = 0$.
+    But then $(a^n, n b) = (1, 0) \neq (x, 0)$, a contradiction.
+    Therefore, $Z_2 \times \ZZ$ cannot be cyclic.
 
-        \item A similar argument to part (b) shows that if $\gen{(a, b)} = \ZZ \times \ZZ$, then $a = \pm 1$ and $b = \pm 1$.
-        Then $\gen{(a, b)} = \set{(na, nb) \mid n \in \ZZ}$, i.e., it only contains elements where the absolute values of the components are equal.
-        Since $(1, 0) \notin \gen{(a, b)}$, we conclude that $\ZZ \times \ZZ$ cannot be cyclic. \qedhere
-    \end{subsolutions}
+    \item A similar argument to part (b) shows that if $\gen{(a, b)} = \ZZ \times \ZZ$, then $a = \pm 1$ and $b = \pm 1$.
+    Then $\gen{(a, b)} = \set{(n a, n b) \mid n \in \ZZ}$, i.e., it only contains elements where the absolute values of the components are equal.
+    Since $(1, 0) \notin \gen{(a, b)}$, we conclude that $\ZZ \times \ZZ$ cannot be cyclic. \qedhere
+  \end{subsolutions}
 \end{sol}
 
 \begin{sol}{2.3.13}
-    Put $Z_2 = \gen{x}$.
-    \begin{subsolutions}
-        \item By \exref{1.6.2}, isomorphisms preserve element orders.
-        Observe that $(0, x) \in \ZZ \times Z_2$ has order 2.
-        If $n \in \ZZ$ has order 2, then $2n = 0$, which implies $n = 0$, a contradiction.
+  Put $Z_2 = \gen{x}$.
+  \begin{subsolutions}
+    \item By \exref{1.6.2}, isomorphisms preserve element orders.
+    Observe that $(0, x) \in \ZZ \times Z_2$ has order 2.
+    If $n \in \ZZ$ has order 2, then $2n = 0$, which implies $n = 0$, a contradiction.
 
-        \item The same argument as in part (a) works with $\QQ$ in place of $\ZZ$. \qedhere
-    \end{subsolutions}
+    \item The same argument as in part (a) works with $\QQ$ in place of $\ZZ$. \qedhere
+  \end{subsolutions}
 \end{sol}
 
 \begin{sol}{2.3.14}
-    Refer to \exref{1.3.9} to see the distinct powers of $\sigma$.
-	Put $a = 12q + r$ with $0 \leq r < 12$.
-    Because $\sigma^{12} = 1$, we have $\sigma^a = \sigma^r$.
-    \begin{align*}
-        && \sigma^{13} &= \sigma^{12(1) + 1} = \sigma^1 & 
-        \sigma^{-6} &= \sigma^{12(-1) + 6} = \sigma^6 \\
-        && \sigma^{65} &= \sigma^{12(5) + 5} = \sigma^5 & 
-        \sigma^{-81} &= \sigma^{12(-7) + 3} = \sigma^3 \\
-        && \sigma^{626} &= \sigma^{12(52) + 2} = \sigma^2 & 
-        \sigma^{-570} &= \sigma^{12(-48) + 6} = \sigma^6 \\
-        && \sigma^{1195} &= \sigma^{12(99) + 7} = \sigma^7 & 
-        \sigma^{-1211} &= \sigma^{12(-101) + 1} = \sigma^1 && \qedhere
-    \end{align*}
+  Refer to \exref{1.3.9} to see the distinct powers of $\sigma$.
+  Put $a = 12q + r$ with $0 \leq r < 12$.
+  Because $\sigma^{12} = 1$, we have $\sigma^a = \sigma^r$.
+  \begin{align*}
+    && \sigma^{13} &= \sigma^{12(1) + 1} = \sigma^1 &
+    \sigma^{-6} &= \sigma^{12(-1) + 6} = \sigma^6 \\
+    && \sigma^{65} &= \sigma^{12(5) + 5} = \sigma^5 &
+    \sigma^{-81} &= \sigma^{12(-7) + 3} = \sigma^3 \\
+    && \sigma^{626} &= \sigma^{12(52) + 2} = \sigma^2 &
+    \sigma^{-570} &= \sigma^{12(-48) + 6} = \sigma^6 \\
+    && \sigma^{1195} &= \sigma^{12(99) + 7} = \sigma^7 &
+    \sigma^{-1211} &= \sigma^{12(-101) + 1} = \sigma^1 && \qedhere
+  \end{align*}
 \end{sol}
 
 \begin{sol}{2.3.15}
-    Observe that $\ZZ \times \ZZ \leq \QQ \times \QQ$.
-    By Theorem 2.7, $\ZZ \times \ZZ$ would have to be cyclic if $\QQ \times \QQ$ were cyclic, contradicting \exref{2.3.12}(c).
+  Observe that $\ZZ \times \ZZ \leq \QQ \times \QQ$.
+  By Theorem 2.7, $\ZZ \times \ZZ$ would have to be cyclic if $\QQ \times \QQ$ were cyclic, contradicting \exref{2.3.12}(c).
 \end{sol}
 
 \begin{sol}{2.3.16}
-    Put $\ell = \lcm(m, n)$ and write $\ell = am = bn$ for some $a, b \in \ZZ$.
-    Then
-    \[
-        (xy)^\ell
-        = x^\ell y^\ell
-        = x^{bn}y^{am}
-        = 1 \cdot 1
-        = 1.
-    \]
-    By Proposition 2.3, $\abs{xy}$ divides $\ell$.
-	This need not hold if $x$ and $y$ do not commute.
-    For example, consider $x = rs$ and $y = s$ in $D_8$. Then $\abs{xy} = \abs{rss} = 4$, but $\lcm(\abs{x}, \abs{y}) = \lcm(2, 2) = 2$.
-    Moreover, if $\abs{x} = 2$ and $y = x$, then $\abs{xy} = \abs{x^2} = 1$, but $\lcm(\abs{x}, \abs{y}) = \lcm(2, 2) = 2$.
+  Put $\ell = \lcm(m, n)$ and write $\ell = a m = b n$ for some $a, b \in \ZZ$.
+  Then
+  \[
+    (x y)^\ell
+    = x^\ell y^\ell
+    = x^{b n} y^{a m}
+    = 1 \cdot 1
+    = 1.
+  \]
+  By Proposition 2.3, $\abs{x y}$ divides $\ell$.
+  This need not hold if $x$ and $y$ do not commute.
+  For example, consider $x = r s$ and $y = s$ in $D_8$.
+  Then $\abs{x y} = \abs{r s s} = 4$, but $\lcm(\abs{x}, \abs{y}) = \lcm(2, 2) = 2$.
+  Moreover, if $\abs{x} = 2$ and $y = x$, then $\abs{x y} = \abs{x^2} = 1$, but $\lcm(\abs{x}, \abs{y}) = \lcm(2, 2) = 2$.
 \end{sol}
 
 \begin{sol}{2.3.17}
-    $Z_n = \gen{x \mid x^n = 1}$.
+  $Z_n = \gen{x \mid x^n = 1}$.
 \end{sol}
 
 \begin{sol}!{2.3.18}
-    Consider the map $\phi \colon Z_n \to H$ defined by $\phi(x^k) = h^k$ for all $k \in \ZZ$ so that $\phi(x) = h$.
-    Suppose $x^a = x^b$ for some $a, b \in \ZZ$, so $x^{a - b} = 1$.
-    By Propositions 2.2 and 2.3, $\abs{x} = n \mid (a - b)$, so $a - b = cn$ for some $c \in \ZZ$.
-    Therefore,
-    \[
-        \phi(x^a)
-        = h^a
-        = h^{b + cn}
-        = h^b (h^n)^c
-        = h^b \cdot 1
-        = h^b
-        = \phi(x^b),
-    \]
-    and thus $\phi$ is well defined.
-    Additionally,
-    \[
-        \phi(x^a x^b)
-        = \phi(x^{a + b})
-        = h^{a + b}
-        = h^a h^b
-        = \phi(x^a) \phi(x^b),
-    \]
-    and hence $\phi$ is a homomorphism.
-    Finally, if $\psi \colon Z_n \to H$ is another homomorphism such that $\psi(x) = h$, then by \exref{1.6.1}, $\psi(x^k) = \psi(x)^k = h^k = \phi(x^k)$ for all $k \in \ZZ$, so $\psi = \phi$.
+  Consider the map $\phi \colon Z_n \to H$ defined by $\phi(x^k) = h^k$ for all $k \in \ZZ$ so that $\phi(x) = h$.
+  Suppose $x^a = x^b$ for some $a, b \in \ZZ$, so $x^{a - b} = 1$.
+  By Propositions 2.2 and 2.3, $\abs{x} = n \mid (a - b)$, so $a - b = c n$ for some $c \in \ZZ$.
+  Therefore,
+  \[
+    \phi(x^a)
+    = h^a
+    = h^{b + c n}
+    = h^b (h^n)^c
+    = h^b \cdot 1
+    = h^b
+    = \phi(x^b),
+  \]
+  and thus $\phi$ is well defined.
+  Additionally,
+  \[
+    \phi(x^a x^b)
+    = \phi(x^{a + b})
+    = h^{a + b}
+    = h^a h^b
+    = \phi(x^a) \phi(x^b),
+  \]
+  and hence $\phi$ is a homomorphism.
+  Finally, if $\psi \colon Z_n \to H$ is another homomorphism such that $\psi(x) = h$, then by \exref{1.6.1}, $\psi(x^k) = \psi(x)^k = h^k = \phi(x^k)$ for all $k \in \ZZ$, so $\psi = \phi$.
 \end{sol}
 
 \begin{sol}!{2.3.19}
-    Consider the map $\phi \colon \ZZ \to H$ defined by $\phi(n) = h^n$ for all $n \in \ZZ$ so that $\phi(1) = h$.
-    The argument follows similarly to that of \exref{2.3.18} without the well-definedness check, since $\phi$ acts directly on the elements of $\ZZ$.
+  Consider the map $\phi \colon \ZZ \to H$ defined by $\phi(n) = h^n$ for all $n \in \ZZ$ so that $\phi(1) = h$.
+  The argument follows similarly to that of \exref{2.3.18} without the well-definedness check, since $\phi$ acts directly on the elements of $\ZZ$.
 \end{sol}
 
 \begin{sol}{2.3.20}
-    By Proposition 2.3, $\abs{x} \mid p^n$.
-    Since $p$ is prime, $\abs{x} = p^m$ for some $m \leq n$.
+  By Proposition 2.3, $\abs{x} \mid p^n$.
+  Since $p$ is prime, $\abs{x} = p^m$ for some $m \leq n$.
 \end{sol}
 
 \begin{sol}!{2.3.21}
-    For $n = 1$, $1 + p \equiv 1 \pmod{p}$, so the order is $1 = p^0$.
-    Now assume $n \geq 2$.
-    Using the notation and additivity fact of $\nu_p(\cdot)$ from \exref{0.2.8}, let $m \geq 0$ and $2 \leq k \leq p^m$.
-    We claim that $\nu_p(\binom{p^m}{k} p^k) \geq m + 2$.
-    Indeed, by \exref{0.2.8},
-    \[
-        \nu_p(k!)
-        = \sum_{i \geq 1} \floor*{fr{k}{p^i}}
-        < \sum_{i \geq 1} fr{k}{p^i}
-        = fr{k}{p - 1}
-        \leq fr{k}{2},
-    \]
-    where the last inequality uses the oddness of $p$, so $p - 1 \geq 2$.
-    In particular, $\nu_p(k!) < fr{k}{2}$ gives $\nu_p(k!) \leq \ceil*{fr{k}{2}} - 1 \leq k - 2$.
-    Thus,
-    \[
-        \nu_p\left(\binom{p^m}{k} p^k\right)
-        = \nu_p(p^m (p^m - 1) \cdots (p^m - k + 1)) - \nu_p(k!) + k
-        \geq m - (k - 2) + k
-        = m + 2.
-    \]
-    By the Binomial Theorem,
-    \[
-        (1 + p)^{p^m}
-        = \sum_{k = 0}^{p^m} \binom{p^m}{k} p^k
-        = 1 + p^{m + 1} + \sum_{k = 2}^{p^m} \binom{p^m}{k} p^k
-        \equiv 1 + p^{m + 1} \pmod{p^{m + 2}}.
-    \]
-    Taking $m = n - 1$, we get $(1 + p)^{p^{n - 1}} \equiv 1 + p^n \equiv 1 \pmod{p^n}$.
-    Taking $m = n - 2$, we get $(1 + p)^{p^{n - 2}} \equiv 1 + p^{n - 1} \not\equiv 1 \pmod{p^n}$, since $0 < p^{n - 1} < p^n$.
-    By Proposition 2.3, $|1 + p| \mid p^{n - 1}$.
-    Since $|1 + p| \nmid p^{n - 2}$, we must have $|1 + p| = p^{n - 1}$.
+  For $n = 1$, $1 + p \equiv 1 \pmod{p}$, so the order is $1 = p^0$.
+  Now assume $n \geq 2$.
+  Using the notation and additivity fact of $\nu_p(\cdot)$ from \exref{0.2.8}, let $m \geq 0$ and $2 \leq k \leq p^m$.
+  We claim that $\nu_p(\binom{p^m}{k} p^k) \geq m + 2$.
+  Indeed, by \exref{0.2.8},
+  \[
+    \nu_p(k!)
+    = \sum_{i \geq 1} \floor*{\fr{k}{p^i}}
+    < \sum_{i \geq 1} \fr{k}{p^i}
+    = \fr{k}{p - 1}
+    \leq \fr{k}{2},
+  \]
+  where the last inequality uses the oddness of $p$, so $p - 1 \geq 2$.
+  In particular, $\nu_p(k!) < \fr{k}{2}$ gives $\nu_p(k!) \leq \ceil*{\fr{k}{2}} - 1 \leq k - 2$.
+  Thus,
+  \[
+    \nu_p\left(\binom{p^m}{k} p^k\right)
+    = \nu_p(p^m (p^m - 1) \cdots (p^m - k + 1)) - \nu_p(k!) + k
+    \geq m - (k - 2) + k
+    = m + 2.
+  \]
+  By the Binomial Theorem,
+  \[
+    (1 + p)^{p^m}
+    = \sum_{k = 0}^{p^m} \binom{p^m}{k} p^k
+    = 1 + p^{m + 1} + \sum_{k = 2}^{p^m} \binom{p^m}{k} p^k
+    \equiv 1 + p^{m + 1} \pmod{p^{m + 2}}.
+  \]
+  Taking $m = n - 1$, we get $(1 + p)^{p^{n - 1}} \equiv 1 + p^n \equiv 1 \pmod{p^n}$.
+  Taking $m = n - 2$, we get $(1 + p)^{p^{n - 2}} \equiv 1 + p^{n - 1} \not\equiv 1 \pmod{p^n}$, since $0 < p^{n - 1} < p^n$.
+  By Proposition 2.3, $|1 + p| \mid p^{n - 1}$.
+  Since $|1 + p| \nmid p^{n - 2}$, we must have $|1 + p| = p^{n - 1}$.
 \end{sol}
 
 \begin{sol}!{2.3.22}
-    We claim for $m \geq 0$ and $2 \leq k \leq 2^m$ that $\nu_2(\binom{2^m}{k} 2^{2k}) \geq m + 3$, where we again use the notation and additivity fact of $\nu_2(\cdot)$ from \exref{0.2.8}.
-    Indeed, by \exref{0.2.8},
-    \[
-        \nu_2(k!)
-        = \sum_{i \geq 1} \floor*{fr{k}{2^i}}
-        < \sum_{i \geq 1} fr{k}{2^i}
-        = k,
-    \]
-    so $\nu_2(k!) \leq k - 1$.
-    Thus,
-    \[
-        \nu_2\left(\binom{2^m}{k} 2^{2k}\right)
-        = \nu_2(2^m (2^m - 1) \cdots (2^m - k + 1)) - \nu_2(k!) + 2k
-        \geq m - (k - 1) + 2k
-        = m + k + 1
-        \geq m + 3.
-    \]
-    Now, using the Binomial Theorem,
-    \[
-        (1 + 2^2)^{2^m}
-        = \sum_{k = 0}^{2^m} \binom{2^m}{k} 2^{2k}
-        = 1 + 2^{m + 2} + \sum_{k = 2}^{2^m} \binom{2^m}{k} 2^{2k}
-        \equiv 1 + 2^{m + 2} \pmod{2^{m + 3}}.
-    \]
-    Taking $m = n - 2$, we get $(1 + 2^2)^{2^{n - 2}} \equiv 1 + 2^n \equiv 1 \pmod{2^n}$.
-    Taking $m = n - 3$, we get $(1 + 2^2)^{2^{n - 3}} \equiv 1 + 2^{n - 1} \not\equiv 1 \pmod{2^n}$, since $0 < 2^{n - 1} < 2^n$.
-    By Proposition 2.3, $|5| \mid 2^{n - 2}$.
-    Since $|5| \nmid 2^{n - 3}$, we must have $|5| = 2^{n - 2}$.
+  We claim for $m \geq 0$ and $2 \leq k \leq 2^m$ that $\nu_2(\binom{2^m}{k} 2^{2k}) \geq m + 3$, where we again use the notation and additivity fact of $\nu_2(\cdot)$ from \exref{0.2.8}.
+  Indeed, by \exref{0.2.8},
+  \[
+    \nu_2(k!)
+    = \sum_{i \geq 1} \floor*{\fr{k}{2^i}}
+    < \sum_{i \geq 1} \fr{k}{2^i}
+    = k,
+  \]
+  so $\nu_2(k!) \leq k - 1$.
+  Thus,
+  \[
+    \nu_2\left(\binom{2^m}{k} 2^{2k}\right)
+    = \nu_2(2^m (2^m - 1) \cdots (2^m - k + 1)) - \nu_2(k!) + 2k
+    \geq m - (k - 1) + 2k
+    = m + k + 1
+    \geq m + 3.
+  \]
+  Now, using the Binomial Theorem,
+  \[
+    (1 + 2^2)^{2^m}
+    = \sum_{k = 0}^{2^m} \binom{2^m}{k} 2^{2k}
+    = 1 + 2^{m + 2} + \sum_{k = 2}^{2^m} \binom{2^m}{k} 2^{2k}
+    \equiv 1 + 2^{m + 2} \pmod{2^{m + 3}}.
+  \]
+  Taking $m = n - 2$, we get $(1 + 2^2)^{2^{n - 2}} \equiv 1 + 2^n \equiv 1 \pmod{2^n}$.
+  Taking $m = n - 3$, we get $(1 + 2^2)^{2^{n - 3}} \equiv 1 + 2^{n - 1} \not\equiv 1 \pmod{2^n}$, since $0 < 2^{n - 1} < 2^n$.
+  By Proposition 2.3, $|5| \mid 2^{n - 2}$.
+  Since $|5| \nmid 2^{n - 3}$, we must have $|5| = 2^{n - 2}$.
 \end{sol}
 
 \begin{sol}!{2.3.23}
-    If $\units[2^n]$ were cyclic, it would have a unique subgroup of order 2 by Theorem 2.7.
-	However,
-    \[
-        (2^n - 1)^2
-        \equiv (-1)^2
-        \equiv 1 \pmod{2^n}, \quad \text{and} \quad (2^{n - 1} + 1)^2
-        = 2^{2n - 2} + 2^n + 1
-        \equiv 1 \pmod{2^n}.
-    \]
-    Since $2 < 2^{n - 1} + 1 < 2^n - 1 < 2^n$, the elements $2^n - 1$ and $2^{n - 1} + 1$ are distinct nonidentity elements of order 2, contradicting the uniqueness of the subgroup of order 2.
-    Therefore, $\units[2^n]$ cannot be cyclic for any $n \geq 3$.
+  If $\units[2^n]$ were cyclic, it would have a unique subgroup of order 2 by Theorem 2.7.
+  However,
+  \[
+    (2^n - 1)^2
+    \equiv (-1)^2
+    \equiv 1 \pmod{2^n}, \quad \text{and} \quad (2^{n - 1} + 1)^2
+    = 2^{2n - 2} + 2^n + 1
+    \equiv 1 \pmod{2^n}.
+  \]
+  Since $2 < 2^{n - 1} + 1 < 2^n - 1 < 2^n$, the elements $2^n - 1$ and $2^{n - 1} + 1$ are distinct nonidentity elements of order 2, contradicting the uniqueness of the subgroup of order 2.
+  Therefore, $\units[2^n]$ cannot be cyclic for any $n \geq 3$.
 \end{sol}
 
 \begin{sol}{2.3.24}
-    \begin{subsolutions}
-        \item If $g \in N_G(\gen x)$, then $g \gen x g\inv = \gen x$.
-    	In particular, $gxg\inv \in \gen x$, so there exists some $a \in \ZZ$ such that $gxg\inv = x^a$.
+  \begin{subsolutions}
+    \item If $g \in N_G(\gen x)$, then $g \gen x g\inv = \gen x$.
+    In particular, $g x g\inv \in \gen x$, so there exists some $a \in \ZZ$ such that $g x g\inv = x^a$.
 
-        \item Suppose $gxg\inv = x^a$ for some $a \in \ZZ$.
-    	We show that $gx^kg\inv = x^{ak}$ for any integer $k$.
-        If $k = 0$, then $gx^0g\inv = gg\inv = 1 = x^{a \cdot 0}$.
-        Proceeding by induction on $k$, the base case $k = 1$ is immediate.
-        If it holds for some $k \geq 1$, then
-        \[
-            gx^{k + 1}g\inv
-            = gx^kg\inv gxg\inv
-            = x^{ak} x^a
-            = x^{a(k + 1)}.
-        \]
-        Moreover, for $k > 0$, we have
-        \[
-            gx^{-k}g\inv
-            = (gx^kg\inv)\inv
-            = (x^{ak})\inv
-            = x^{-ak},
-        \]
-        so $gx^kg\inv = x^{ak}$ for all integers $k$, and hence $g\gen xg\inv \subseteq \gen x$.
-        Now let $\abs{x} = n$, and suppose $gx^ig\inv = gx^jg\inv$ for some $0 \leq i < j \leq n - 1$.
-        Cancellation gives $x^i = x^j$, contradicting Proposition 2.2(1).
-        Therefore, the elements $gx^ig\inv$ for $i = 0, 1, \ldots, n - 1$ are distinct, wherefore $\abs{g \gen xg\inv} = n = \abs{\gen x}$ and $g \gen xg\inv = \gen x$.
-        Hence, $g \in N_G(\gen x)$. \qedhere
-    \end{subsolutions}
+    \item Suppose $g x g\inv = x^a$ for some $a \in \ZZ$.
+    We show that $g x^k g\inv = x^{a k}$ for any integer $k$.
+    If $k = 0$, then $g x^0 g\inv = g g\inv = 1 = x^{a \cdot 0}$.
+    Proceeding by induction on $k$, the base case $k = 1$ is immediate.
+    If it holds for some $k \geq 1$, then
+    \[
+      g x^{k + 1} g\inv
+      = g x^k g\inv g x g\inv
+      = x^{a k} x^a
+      = x^{a(k + 1)}.
+    \]
+    Moreover, for $k > 0$, we have
+    \[
+      g x^{-k} g\inv
+      = (g x^k g\inv)\inv
+      = (x^{a k})\inv
+      = x^{-a k},
+    \]
+    so $g x^k g\inv = x^{a k}$ for all integers $k$, and hence $g\gen x g\inv \subseteq \gen x$.
+    Now let $\abs{x} = n$, and suppose $g x^i g\inv = g x^j g\inv$ for some $0 \leq i < j \leq n - 1$.
+    Cancellation gives $x^i = x^j$, contradicting Proposition 2.2(1).
+    Therefore, the elements $g x^i g\inv$ for $i = 0, 1, \ldots, n - 1$ are distinct, wherefore $\abs{g \gen x g\inv} = n = \abs{\gen x}$ and $g \gen x g\inv = \gen x$.
+    Hence, $g \in N_G(\gen x)$. \qedhere
+  \end{subsolutions}
 \end{sol}
 
 \begin{sol}{2.3.25}
-    Let $G = \gen g$ for some $g \in G$.
-    By Proposition 2.6(2), $G = \gen{g^k}$, so every $y \in G$ can be written as $y = (g^k)^m = (g^m)^k$ for some integer $m$, and therefore $y$ is a $k^{\text{th}}$ power in $G$.
+  Let $G = \gen g$ for some $g \in G$.
+  By Proposition 2.6(2), $G = \gen{g^k}$, so every $y \in G$ can be written as $y = (g^k)^m = (g^m)^k$ for some integer $m$, and therefore $y$ is a $k^{\text{th}}$ power in $G$.
 
-    Let $G$ be a finite group of order $n$.
-    Let $y \in G$ where $\abs{\gen y} = \ell$.
-    By Lagrange's Theorem, $\ell \mid n$, so $(k, \ell) = 1$ as well.
-    By the previous part, there exists $z \in \gen y$ such that $z^k = y$, so $y$ is a $k^{\text{th}}$ power in $G$.
+  Let $G$ be a finite group of order $n$.
+  Let $y \in G$ where $\abs{\gen y} = \ell$.
+  By Lagrange's Theorem, $\ell \mid n$, so $(k, \ell) = 1$ as well.
+  By the previous part, there exists $z \in \gen y$ such that $z^k = y$, so $y$ is a $k^{\text{th}}$ power in $G$.
 \end{sol}
 
 \begin{sol}!{2.3.26}
-    Let $Z_n = \gen z$ for some $z \in Z_n$.
-    \begin{subsolutions}
-        \item \rightimp Suppose $\sigma_a \in \aut(Z_n)$ and let $d = (n, a)$ with $n = ds$ and $a = dt$ for some integers $s$ and $t$.
-        We have
-        \[
-            \sigma_a(z^s)
-            = (z^s)^a
-            = z^{as}
-            = z^{dts}
-            = z^{nt}
-            = 1.
-        \]
-        Injectivity of $\sigma_a$ gives $z^s = 1$, so $n \mid s$, forcing $s = n$ and $d = 1$.
+  Let $Z_n = \gen z$ for some $z \in Z_n$.
+  \begin{subsolutions}
+    \item \rightimp Suppose $\sigma_a \in \aut(Z_n)$ and let $d = (n, a)$ with $n = d s$ and $a = d t$ for some integers $s$ and $t$.
+    We have
+    \[
+      \sigma_a(z^s)
+      = (z^s)^a
+      = z^{a s}
+      = z^{d t s}
+      = z^{n t}
+      = 1.
+    \]
+    Injectivity of $\sigma_a$ gives $z^s = 1$, so $n \mid s$, forcing $s = n$ and $d = 1$.
 
-        \leftimp Suppose $(a, n) = 1$.
-        By \exref{2.3.25}, $\sigma_a$ is surjective.
-        Since $Z_n$ is finite, $\sigma_a$ is bijective.
-        Moreover, for any $x, y \in Z_n$, we have
-        \[
-            \sigma_a(xy)
-            = (xy)^a
-            = x^a y^a
-            = \sigma_a(x) \sigma_a(y),
-        \]
-        where we used the fact that $Z_n$ is abelian in the second equality.
-        Therefore, $\sigma_a$ is an automorphism of $Z_n$.
+    \leftimp Suppose $(a, n) = 1$.
+    By \exref{2.3.25}, $\sigma_a$ is surjective.
+    Since $Z_n$ is finite, $\sigma_a$ is bijective.
+    Moreover, for any $x, y \in Z_n$, we have
+    \[
+      \sigma_a(x y)
+      = (x y)^a
+      = x^a y^a
+      = \sigma_a(x) \sigma_a(y),
+    \]
+    where we used the fact that $Z_n$ is abelian in the second equality.
+    Therefore, $\sigma_a$ is an automorphism of $Z_n$.
 
-        \item Observe that every $\sigma_c$ is a homomorphism of $Z_n$ since $Z_n$ is abelian, so
-        \[
-            \sigma_a
-            = \sigma_b \iff z^a
-            = z^b \iff n \mid (a - b) \iff a
-            \equiv b \pmod n.
-        \]
+    \item Observe that every $\sigma_c$ is a homomorphism of $Z_n$ since $Z_n$ is abelian, so
+    \[
+      \sigma_a
+      = \sigma_b \iff z^a
+      = z^b \iff n \mid (a - b)
+      \iff a
+      \equiv b \pmod n.
+    \]
 
-        \item Let $\alpha \in \aut(Z_n)$.
-        Since $Z_n$ is cyclic, there exists $k \in \ZZ$ such that $\alpha(z) = z^k$.
-        Then for any integer $m$, we have $\alpha(z^m) = (z^k)^m = z^{km}$.
-        Therefore, $\alpha = \sigma_k$.
+    \item Let $\alpha \in \aut(Z_n)$.
+    Since $Z_n$ is cyclic, there exists $k \in \ZZ$ such that $\alpha(z) = z^k$.
+    Then for any integer $m$, we have $\alpha(z^m) = (z^k)^m = z^{k m}$.
+    Therefore, $\alpha = \sigma_k$.
 
-        \item For any $a, b \in \ZZ$, we have
-        \[
-            (\sigma_a \circ \sigma_b)(x)
-            = \sigma_a(\sigma_b(x))
-            = \sigma_a(x^b)
-            = (x^b)^a
-            = x^{ab}
-            = \sigma_{ab}(x)
-        \]
-        for all $x \in Z_n$, so $\sigma_a \circ \sigma_b = \sigma_{ab}$.
+    \item For any $a, b \in \ZZ$, we have
+    \[
+      (\sigma_a \circ \sigma_b)(x)
+      = \sigma_a(\sigma_b(x))
+      = \sigma_a(x^b)
+      = (x^b)^a
+      = x^{a b}
+      = \sigma_{ab}(x)
+    \]
+    for all $x \in Z_n$, so $\sigma_a \circ \sigma_b = \sigma_{ab}$.
 
-        Define the map
-        \[
-            \beta \colon \units \to \aut(Z_n) \quad \text{by} \quad \beta(\bar a) = \sigma_a.
-        \]
-        By definition, $\bar a \in \units$ gives $(a, n) = 1$, so $\sigma_a \in \aut(Z_n)$ by the backward direction of part (a).
-        If $\bar a = \bar b$ in $\units$, then $\sigma_a = \sigma_b$ by the backward direction of part (b), so $\beta$ is well defined.
-        By the forward direction of part (b), $\sigma_a = \sigma_b$ implies $\bar a = \bar b$ in $\units$, so $\beta$ is injective.
-        By part (c), every automorphism of $Z_n$ is of the form $\sigma_a$ for some $a$, and $(a, n) = 1$ by the forward direction of part (a), so $\bar a \in \units$ and $\beta$ is surjective.
-        Finally, $\beta(\bar{ab}) = \sigma_{ab} = \sigma_a \circ \sigma_b = \beta(\bar a) \circ \beta(\bar b)$, so $\beta$ is a homomorphism.
-        Since $\units$ is abelian with order $\phi(n)$ and $\units \cong \aut(Z_n)$ via $\beta$, it follows that $\aut(Z_n)$ is abelian with order $\phi(n)$. \qedhere
-    \end{subsolutions}
+    Define the map
+    \[
+      \beta \colon \units \to \aut(Z_n) \quad \text{by} \quad \beta(\bar a) = \sigma_a.
+    \]
+    By definition, $\bar a \in \units$ gives $(a, n) = 1$, so $\sigma_a \in \aut(Z_n)$ by the backward direction of part (a).
+    If $\bar a = \bar b$ in $\units$, then $\sigma_a = \sigma_b$ by the backward direction of part (b), so $\beta$ is well defined.
+    By the forward direction of part (b), $\sigma_a = \sigma_b$ implies $\bar a = \bar b$ in $\units$, so $\beta$ is injective.
+    By part (c), every automorphism of $Z_n$ is of the form $\sigma_a$ for some $a$, and $(a, n) = 1$ by the forward direction of part (a), so $\bar a \in \units$ and $\beta$ is surjective.
+    Finally, $\beta(\bar{a b}) = \sigma_{ab} = \sigma_a \circ \sigma_b = \beta(\bar a) \circ \beta(\bar b)$, so $\beta$ is a homomorphism.
+    Since $\units$ is abelian with order $\phi(n)$ and $\units \cong \aut(Z_n)$ via $\beta$, it follows that $\aut(Z_n)$ is abelian with order $\phi(n)$. \qedhere
+  \end{subsolutions}
 \end{sol}

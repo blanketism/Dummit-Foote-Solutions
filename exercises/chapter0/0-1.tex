@@ -4,57 +4,57 @@
 \subsection{Basics}
 
 \begin{sol}{0.1.1}
-    Let $X_i$ denote the $i$th matrix in the list above.
-	Then $X_1$, $X_3$, and $X_5$ are $M$, the zero matrix, and the identity matrix respectively, so $X_1, X_3, X_5 \in \BBB$.
-	Direct calculation shows $X_2, X_4, X_6 \notin \BBB$.
+  Let $X_i$ denote the $i$th matrix in the list above.
+  Then $X_1$, $X_3$, and $X_5$ are $M$, the zero matrix, and the identity matrix respectively, so $X_1, X_3, X_5 \in \BBB$.
+  Direct calculation shows $X_2, X_4, X_6 \notin \BBB$.
 \end{sol}
 
 \begin{sol}{0.1.2}
-    If $P, Q \in \BBB$, then $M(P + Q) = MP + MQ = PM + QM = (P + Q)M$, so $P + Q \in \BBB$.
+  If $P, Q \in \BBB$, then $M(P + Q) = M P + M Q = P M + Q M = (P + Q)M$, so $P + Q \in \BBB$.
 \end{sol}
 
 \begin{sol}{0.1.3}
-    If $P, Q \in \BBB$, then $M(PQ) = (MP)Q = (PM)Q = P(MQ) = P(QM) = (PQ)M$, so $PQ \in \BBB$.
+  If $P, Q \in \BBB$, then $M(P Q) = (M P)Q = (P M)Q = P(M Q) = P(Q M) = (P Q)M$, so $P Q \in \BBB$.
 \end{sol}
 
 \begin{sol}{0.1.4}
-    Let $X$ be the matrix above.
-	Computing $MX = XM$ gives the following system of equations:
-    \[
-        \begin{cases}
-            p + r = p, \\
-            q + s = p + q, \\
-            s = r + s.
-        \end{cases}
-    \]
-    Thus, $r = 0$ and $p = s$, so
-    \[
-        \BBB = 
-        \set*{
-            \begin{pmatrix}
-                p & q \\
-                0 & p
-            \end{pmatrix}
-        \setmid p, q \in \RR}. \qedhere
-    \]
+  Let $X$ be the matrix above.
+  Computing $M X = X M$ gives the following system of equations:
+  \[
+    \begin{cases}
+      p + r = p, \\
+      q + s = p + q, \\
+      s = r + s.
+    \end{cases}
+  \]
+  Thus, $r = 0$ and $p = s$, so
+  \[
+    \BBB =
+    \set*{
+    \begin{pmatrix}
+      p & q \\
+      0 & p
+    \end{pmatrix}
+    \setmid p, q \in \RR}. \qedhere
+  \]
 \end{sol}
 
 \begin{sol}{0.1.5}
-    \begin{subsolutions}
-        \item No: $1/2 = 2/4$, but $f(1/2) = 1 \neq 2 = f(2/4)$.
+  \begin{subsolutions}
+    \item No: $1/2 = 2/4$, but $f(1/2) = 1 \neq 2 = f(2/4)$.
 
-        \item Yes: $a/b = c/d$ implies $a^2/b^2 = c^2/d^2$, so $f(a/b) = f(c/d)$. \qedhere
-    \end{subsolutions}
+    \item Yes: $a/b = c/d$ implies $a^2/b^2 = c^2/d^2$, so $f(a/b) = f(c/d)$. \qedhere
+  \end{subsolutions}
 \end{sol}
 
 \begin{sol}{0.1.6}
-    No: $1=1.000\ldots = 0.999\ldots$, but $f(1.000\ldots) = 0$ and $f(0.999\ldots) = 9$.
+  No: $1=1.000\ldots = 0.999\ldots$, but $f(1.000\ldots) = 0$ and $f(0.999\ldots) = 9$.
 \end{sol}
 
 \begin{sol}{0.1.7}
-    That $\sim$ is an equivalence relation follows from $=$ being an equivalence relation.
+  That $\sim$ is an equivalence relation follows from $=$ being an equivalence relation.
 
-    The equivalence class of $a \in A$ is $\set{x \in A \mid x \sim a}$.
-	By definition, this is $\set{x \in A \mid f(x) = f(a)}$, which is precisely the fiber of $f$ over $f(a)$.
-    Conversely, given $b \in B$, surjectivity of $f$ gives $a \in A$ such that $f(a) = b$, so $f\inv(b) = f\inv(f(a))$ is the equivalence class of $a$ under $\sim$.
+  The equivalence class of $a \in A$ is $\set{x \in A \mid x \sim a}$.
+  By definition, this is $\set{x \in A \mid f(x) = f(a)}$, which is precisely the fiber of $f$ over $f(a)$.
+  Conversely, given $b \in B$, surjectivity of $f$ gives $a \in A$ such that $f(a) = b$, so $f\inv(b) = f\inv(f(a))$ is the equivalence class of $a$ under $\sim$.
 \end{sol}

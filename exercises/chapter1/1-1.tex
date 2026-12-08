@@ -3,547 +3,549 @@
 \subsection{Basic Axioms and Examples}
 
 \begin{sol}{1.1.1}
-    \begin{subsolutions}
-        \item Not associative: $(1 \star 0) \star 1 = 0 \neq 2 = 1 \star (0 \star 1)$.
+  \begin{subsolutions}
+    \item Not associative: $(1 \star 0) \star 1 = 0 \neq 2 = 1 \star (0 \star 1)$.
 
-        \item Associative.
+    \item Associative.
 
-        \item Not associative: $(1 \star 0) \star 2 = 11/25 \neq 7/25 = 1 \star (0 \star 2)$.
+    \item Not associative: $(1 \star 0) \star 2 = 11/25 \neq 7/25 = 1 \star (0 \star 2)$.
 
-        \item Associative.
+    \item Associative.
 
-        \item Not associative: $(1 \star 2) \star 3 = 1/6 \neq 3/2 = 1 \star (2 \star 3)$. \qedhere
-    \end{subsolutions}
+    \item Not associative: $(1 \star 2) \star 3 = 1/6 \neq 3/2 = 1 \star (2 \star 3)$. \qedhere
+  \end{subsolutions}
 \end{sol}
 
 \begin{sol}{1.1.2}
-    \begin{subsolutions}
-        \item Not commutative: $1 \star 0 = 1 \neq 0 = 0 \star 1$.
+  \begin{subsolutions}
+    \item Not commutative: $1 \star 0 = 1 \neq 0 = 0 \star 1$.
 
-        \item Commutative.
+    \item Commutative.
 
-        \item Commutative.
+    \item Commutative.
 
-        \item Commutative.
+    \item Commutative.
 
-        \item Not commutative: $1 \star 2 = 1/2 \neq 2 = 2 \star 1$. \qedhere
-    \end{subsolutions}
+    \item Not commutative: $1 \star 2 = 1/2 \neq 2 = 2 \star 1$. \qedhere
+  \end{subsolutions}
 \end{sol}
 
 \begin{sol}{1.1.3}
-    Let $\bar a, \bar b, \bar c \in \intmod$.
-	By associativity of addition in $\ZZ$,
-    \[
-        (\bar a + \bar b) + \bar c
-        = \bar{(a + b) + c}
-        = \bar{a + (b + c)}
-        = \bar a + (\bar b + \bar c). \qedhere
-    \]
+  Let $\bar a, \bar b, \bar c \in \intmod$.
+  By associativity of addition in $\ZZ$,
+  \[
+    (\bar a + \bar b) + \bar c
+    = \bar{(a + b) + c}
+    = \bar{a + (b + c)}
+    = \bar a + (\bar b + \bar c). \qedhere
+  \]
 \end{sol}
 
 \begin{sol}{1.1.4}
-    Use the same argument as in the previous exercise, replacing $+$ with $\cdot$.
+  Use the same argument as in the previous exercise, replacing $+$ with $\cdot$.
 \end{sol}
 
 \begin{sol}{1.1.5}
-    Since $0 \cdot a = 0$ for all $a \in \ZZ$, $\bar a \cdot \bar 0 = \bar 0$.
-	Since $n > 1$, $\bar 0 \neq \bar 1$, so $\bar 0$ does not have a multiplicative inverse in $\intmod$.
-	Hence, $\intmod$ is not a group under multiplication of residue classes.
+  Since $0 \cdot a = 0$ for all $a \in \ZZ$, $\bar a \cdot \bar 0 = \bar 0$.
+  Since $n > 1$, $\bar 0 \neq \bar 1$, so $\bar 0$ does not have a multiplicative inverse in $\intmod$.
+  Hence, $\intmod$ is not a group under multiplication of residue classes.
 \end{sol}
 
 \begin{sol}{1.1.6}
-    Let $S$ denote the set in each part.
-    \begin{subsolutions}
-        \item $S$ has identity element $0$, inverse element $-a/b$ for $a/b \in S$, and inherits associativity from $\QQ$.
-	    Moreover, let $a/b, c/d \in S$. Then $b$ and $d$ are odd, so
-        \[
-        	fr ab + fr cd = fr{ad + bc}{bd}
-        \]
-        with $bd$ odd.
-	    Since the reduced denominator divides $bd$, it must also be odd.
-	    Hence, $S$ is closed under addition, and it is a group.
+  Let $S$ denote the set in each part.
+  \begin{subsolutions}
+    \item $S$ has identity element $0$, inverse element $-a/b$ for $a/b \in S$, and inherits associativity from $\QQ$.
+    Moreover, let $a/b, c/d \in S$.
+    Then $b$ and $d$ are odd, so
+    \[
+      \fr a b + \fr c d = \fr{a d + b c}{b d}
+    \]
+    with $b d$ odd.
+    Since the reduced denominator divides $b d$, it must also be odd.
+    Hence, $S$ is closed under addition, and it is a group.
 
-        \item No: $1/2 \in S$, but $1/2 + 1/2 = 2/2 = 1/1 \notin S$.
+    \item No: $1/2 \in S$, but $1/2 + 1/2 = 2/2 = 1/1 \notin S$.
 
-        \item No: $1/2 \in S$, but $1/2 + 1/2 = 1 \notin S$.
+    \item No: $1/2 \in S$, but $1/2 + 1/2 = 1 \notin S$.
 
-        \item No: $3/2, -1 \in S$, but $3/2 + (-1) = 1/2 \notin S$.
+    \item No: $3/2, -1 \in S$, but $3/2 + (-1) = 1/2 \notin S$.
 
-        \item Note that $S = \set{x/2 \mid x \in \ZZ}$.
-        Then for $fr{a}{2}, fr{b}{2} \in S$, we have $fr{a}{2} + fr{b}{2} = fr{a + b}{2} \in S$, so $S$ is closed under addition.
-        Identity, inverses, and associativity are satisfied, so $(S, +)$ is a group.
+    \item Note that $S = \set{x/2 \mid x \in \ZZ}$.
+    Then for $\fr{a}{2}, \fr{b}{2} \in S$, we have $\fr{a}{2} + \fr{b}{2} = \fr{a + b}{2} \in S$, so $S$ is closed under addition.
+    Identity, inverses, and associativity are satisfied, so $(S, +)$ is a group.
 
-        \item No: $1/3, 1/2 \in S$, but $1/3 + 1/2 = 5/6 \notin S$. \qedhere
-    \end{subsolutions}
+    \item No: $1/3, 1/2 \in S$, but $1/3 + 1/2 = 5/6 \notin S$. \qedhere
+  \end{subsolutions}
 \end{sol}
 
 \begin{sol}{1.1.7}
-    Let $x, y, z \in G$.
-    \begin{itemize}
-        \item Note that for any $a \in \RR$, we have $[a] \leq a < [a] + 1$, so $0 \leq a - [a] < 1$.
-        Applying this to $x + y$, we have $0 \leq x + y - [x + y] < 1$, so $x \star y \in G$, and $\star$ is well defined.
+  Let $x, y, z \in G$.
+  \begin{itemize}
+    \item Note that for any $a \in \RR$, we have $[a] \leq a < [a] + 1$, so $0 \leq a - [a] < 1$.
+    Applying this to $x + y$, we have $0 \leq x + y - [x + y] < 1$, so $x \star y \in G$, and $\star$ is well defined.
 
-        \item Observe that $x \star y = x + y - [x + y] = y + x - [y + x] = y \star x$, so $G$ is abelian under $\star$.
+    \item Observe that $x \star y = x + y - [x + y] = y + x - [y + x] = y \star x$, so $G$ is abelian under $\star$.
 
-        \item Because $x \star 0 = x + 0 - [x + 0] = x - [x] = x$, it follows that $0$ is the identity element of $G$ under $\star$.
+    \item Because $x \star 0 = x + 0 - [x + 0] = x - [x] = x$, it follows that $0$ is the identity element of $G$ under $\star$.
 
-        \item Since $0 \star 0 = 0$, the inverse of $0$ under $\star$ is itself.
-	    For $x \neq 0$, note that $0 < x < 1$ gives $0 < 1 - x < 1$, so $1 - x \in G$.
-        Therefore, the inverse of $x$ is $1 - x$, since $x \star (1 - x) = x + (1 - x) - [x + (1 - x)] = 0$.
+    \item Since $0 \star 0 = 0$, the inverse of $0$ under $\star$ is itself.
+    For $x \neq 0$, note that $0 < x < 1$ gives $0 < 1 - x < 1$, so $1 - x \in G$.
+    Therefore, the inverse of $x$ is $1 - x$, since $x \star (1 - x) = x + (1 - x) - [x + (1 - x)] = 0$.
 
-        \item Note that $[\alpha + \beta] = [\alpha] + \beta$ for $\beta \in \ZZ$.
-	    Then
-        \begin{align*}
-            (x \star y) \star z & = (x + y - [x + y]) \star z \\
-            & = x + y + z - [x + y] - [x + y + z - [x + y]] \\
-            & = x + y + z - [x + y] - ([x + y + z] - [x + y]) \\
-            & = x + y + z - [x + y + z] \\
-            & = x \star (y + z - [y + z]) = x \star (y \star z). \qedhere
-        \end{align*}
-    \end{itemize}
+    \item Note that $[\alpha + \beta] = [\alpha] + \beta$ for $\beta \in \ZZ$.
+    Then
+    \begin{align*}
+      (x \star y) \star z &= (x + y - [x + y]) \star z \\
+      &= x + y + z - [x + y] - [x + y + z - [x + y]] \\
+      &= x + y + z - [x + y] - ([x + y + z] - [x + y]) \\
+      &= x + y + z - [x + y + z] \\
+      &= x \star (y + z - [y + z]) = x \star (y \star z). \qedhere
+    \end{align*}
+  \end{itemize}
 \end{sol}
 
 \begin{sol}{1.1.8}
-    \begin{subsolutions}
-        \item Since $1^1 = 1$, $1 \in G$.
-    	If $z \in G$, then $z^n = 1$ for some $n \in \zp$, so $z \neq 0$ and $z\inv$ exists.
-        Therefore, $(z\inv)^n = (z^n)\inv = 1\inv = 1$, so $z\inv \in G$.
-    	Associativity from $\CC$ is inherited by $G$.
-    	Finally, let $z, w \in G$ such that $z^n = w^m = 1$ for $n, m \in \zp$.
-    	Then
-        \[
-            (zw)^{nm}
-            = z^{nm} w^{nm}
-            = (z^n)^m (w^m)^n
-            = 1 \cdot 1
-            = 1,
-        \]
-        so that $zw \in G$.
-    	Hence, $G$ is a group under multiplication.
+  \begin{subsolutions}
+    \item Since $1^1 = 1$, $1 \in G$.
+    If $z \in G$, then $z^n = 1$ for some $n \in \zp$, so $z \neq 0$ and $z\inv$ exists.
+    Therefore, $(z\inv)^n = (z^n)\inv = 1\inv = 1$, so $z\inv \in G$.
+    Associativity from $\CC$ is inherited by $G$.
+    Finally, let $z, w \in G$ such that $z^n = w^m = 1$ for $n, m \in \zp$.
+    Then
+    \[
+      (z w)^{n m}
+      = z^{n m} w^{n m}
+      = (z^n)^m (w^m)^n
+      = 1 \cdot 1
+      = 1,
+    \]
+    so that $z w \in G$.
+    Hence, $G$ is a group under multiplication.
 
-        \item No; note $1, -1 \in G$, but $1 + (-1) = 0 \notin G$ since $0^n = 0 \neq 1$ for any $n \in \zp$. \qedhere
-    \end{subsolutions}
+    \item No; note $1, -1 \in G$, but $1 + (-1) = 0 \notin G$ since $0^n = 0 \neq 1$ for any $n \in \zp$. \qedhere
+  \end{subsolutions}
 \end{sol}
 
 \begin{sol}{1.1.9}
-    \begin{subsolutions}
-        \item For any $a + b\sqrt{2}, c + d\sqrt{2} \in G$, we have $ (a + b\sqrt{2}) + (c + d\sqrt{2}) = (a + c) + (b + d)\sqrt{2} \in G$, so $G$ is closed under addition.
-    	The identity is $0 + 0\sqrt 2 = 0$, and the inverse of $a + b\sqrt 2$ is $-a - b\sqrt 2$.
-    	Associativity is inherited from $\RR$.
-    	Hence, $G$ is a group under addition.
+  \begin{subsolutions}
+    \item For any $a + b\sqrt{2}, c + d\sqrt{2} \in G$, we have $ (a + b\sqrt{2}) + (c + d\sqrt{2}) = (a + c) + (b + d)\sqrt{2} \in G$, so $G$ is closed under addition.
+    The identity is $0 + 0\sqrt 2 = 0$, and the inverse of $a + b\sqrt 2$ is $-a - b\sqrt 2$.
+    Associativity is inherited from $\RR$.
+    Hence, $G$ is a group under addition.
 
-        \item Suppose $a + b\sqrt{2}, c + d\sqrt{2} \in G$ are nonzero.
-        Then $(a + b\sqrt 2)(c + d\sqrt 2) = (ac + 2bd) + (ad + bc)\sqrt{2}$.
-        Since a product of two nonzero reals is nonzero, $(a + b\sqrt 2)(c + d\sqrt 2)$ is nonzero.
-        Moreover, $ac + 2bd, ad + bc \in \QQ$, so $(a + b\sqrt 2)(c + d\sqrt 2) \in G$.
-    	The identity is $1 + 0\sqrt 2 = 1$, and the inverse of a nonzero element $a + b\sqrt 2$ is
-        \[
-            (a + b\sqrt 2)\inv
-            = fr{1}{a + b\sqrt 2}
-            = fr{1}{a + b\sqrt 2} \cdot fr{a - b\sqrt 2}{a - b\sqrt 2}
-            = fr{a - b\sqrt 2}{a^2 - 2b^2}
-            = fr a{a^2 - 2b^2} - fr b{a^2 - 2b^2}\sqrt 2.
-        \]
-        If $a - b\sqrt{2} = 0$ and $b = 0$, then $a = 0$, contradicting that $a + b\sqrt{2}$ is nonzero.
-        If $a - b\sqrt{2} = 0$ and $b \neq 0$, then $a = b\sqrt{2}$, contradicting that $a \in \QQ$.
-        Therefore, $a - b\sqrt{2} \neq 0$, so $a^2 - 2b^2 = (a - b\sqrt{2})(a + b\sqrt{2}) \neq 0$ since it is a product of two nonzero reals.
-        Hence, the denominator is nonzero and the inverse exists in $G$.
-        Since associativity is inherited from $\RR$, the nonzero elements of $G$ form a group under multiplication. \qedhere
-    \end{subsolutions}
+    \item Suppose $a + b\sqrt{2}, c + d\sqrt{2} \in G$ are nonzero.
+    Then $(a + b\sqrt 2)(c + d\sqrt 2) = (a c + 2b d) + (a d + b c)\sqrt{2}$.
+    Since a product of two nonzero reals is nonzero, $(a + b\sqrt 2)(c + d\sqrt 2)$ is nonzero.
+    Moreover, $a c + 2b d, a d + b c \in \QQ$, so $(a + b\sqrt 2)(c + d\sqrt 2) \in G$.
+    The identity is $1 + 0\sqrt 2 = 1$, and the inverse of a nonzero element $a + b\sqrt 2$ is
+    \[
+      (a + b\sqrt 2)\inv
+      = \fr{1}{a + b\sqrt 2}
+      = \fr{1}{a + b\sqrt 2} \cdot \fr{a - b\sqrt 2}{a - b\sqrt 2}
+      = \fr{a - b\sqrt 2}{a^2 - 2b^2}
+      = \fr a{a^2 - 2b^2} - \fr b{a^2 - 2b^2}\sqrt 2.
+    \]
+    If $a - b\sqrt{2} = 0$ and $b = 0$, then $a = 0$, contradicting that $a + b\sqrt{2}$ is nonzero.
+    If $a - b\sqrt{2} = 0$ and $b \neq 0$, then $a = b\sqrt{2}$, contradicting that $a \in \QQ$.
+    Therefore, $a - b\sqrt{2} \neq 0$, so $a^2 - 2b^2 = (a - b\sqrt{2})(a + b\sqrt{2}) \neq 0$ since it is a product of two nonzero reals.
+    Hence, the denominator is nonzero and the inverse exists in $G$.
+    Since associativity is inherited from $\RR$, the nonzero elements of $G$ form a group under multiplication. \qedhere
+  \end{subsolutions}
 \end{sol}
 
 \begin{sol}{1.1.10}
-    Let $G = \set{g_1, g_2, \ldots, g_n}$ be a finite group.
-    The $(i,j)$th and $(j,i)$th entries of the group table are $g_i g_j$ and $g_j g_i$, respectively.
-    Then
-    \[
-        \text{the group table is symmetric} \iff g_i g_j = g_j g_i \text{ for all } i, j \iff G \text{ is abelian}. \qedhere
-    \]
+  Let $G = \set{g_1, g_2, \ldots, g_n}$ be a finite group.
+  The $(i,j)$th and $(j,i)$th entries of the group table are $g_i g_j$ and $g_j g_i$, respectively.
+  Then
+  \[
+    \text{the group table is symmetric} \iff g_i g_j = g_j g_i \text{ for all } i, j
+    \iff G \text{ is abelian}. \qedhere
+  \]
 \end{sol}
 
 \begin{sol}{1.1.11}
-    \[
-        \begin{array}{*{13}{c|}}
-            \bar x & \bar 0 & \bar 1 & \bar 2 & \bar 3 & \bar 4 & \bar 5 & \bar 6 & \bar 7 & \bar 8 & \bar 9 & \bar{10} & \bar{11} \\
-            \hline
-            \abs{\bar x} & 1 & 12 & 6 & 4 & 3 & 12 & 2 & 12 & 3 & 4 & 6 & 12
-        \end{array}\,. \qedhere
-	\]
+  \[
+    \begin{array}{*{13}{c|}}
+      \bar x & \bar 0 & \bar 1 & \bar 2 & \bar 3 & \bar 4 & \bar 5 & \bar 6 & \bar 7 & \bar 8 & \bar 9 & \bar{10} & \bar{11} \\
+      \hline
+      \abs{\bar x} & 1 & 12 & 6 & 4 & 3 & 12 & 2 & 12 & 3 & 4 & 6 & 12
+    \end{array}\,. \qedhere
+  \]
 \end{sol}
 
 \begin{sol}{1.1.12}
-    \[
-    	\begin{array}{*{6}{c|}c}
-            \bar x & \bar{1} & \bar{-1} & \bar{5} & \bar{7} & \bar{-7} & \bar{13} \\
-            \hline
-            \abs{\bar x} & 1 & 2 & 2 & 2 & 2 & 1
-        \end{array}\,. \qedhere
-	\]
+  \[
+    \begin{array}{*{6}{c|}c}
+      \bar x & \bar{1} & \bar{-1} & \bar{5} & \bar{7} & \bar{-7} & \bar{13} \\
+      \hline
+      \abs{\bar x} & 1 & 2 & 2 & 2 & 2 & 1
+    \end{array}\,. \qedhere
+  \]
 \end{sol}
 
 \begin{sol}{1.1.13}
-    \[
-    	\begin{array}{*{9}{c|}c}
-            \bar x & \bar 1 & \bar 2 & \bar 6 & \bar 9 & \bar{10} & \bar{12} & \bar{-1} & \bar{-10} & \bar{-18} \\
-            \hline
-            \abs{\bar x} & 36 & 18 & 6 & 4 & 18 & 3 & 36 & 18 & 2
-        \end{array}\,. \qedhere
-	\]
+  \[
+    \begin{array}{*{9}{c|}c}
+      \bar x & \bar 1 & \bar 2 & \bar 6 & \bar 9 & \bar{10} & \bar{12} & \bar{-1} & \bar{-10} & \bar{-18} \\
+      \hline
+      \abs{\bar x} & 36 & 18 & 6 & 4 & 18 & 3 & 36 & 18 & 2
+    \end{array}\,. \qedhere
+  \]
 \end{sol}
 
 \begin{sol}{1.1.14}
-    \[
-    	\begin{array}{*{6}{c|}c}
-            \bar x & \bar 1 & \bar{-1} & \bar 5 & \bar{13} & \bar{-13} & \bar{17} \\
-            \hline
-            \abs{\bar x} & 1 & 2 & 6 & 3 & 6 & 2
-        \end{array}\,. \qedhere
-	\]
+  \[
+    \begin{array}{*{6}{c|}c}
+      \bar x & \bar 1 & \bar{-1} & \bar 5 & \bar{13} & \bar{-13} & \bar{17} \\
+      \hline
+      \abs{\bar x} & 1 & 2 & 6 & 3 & 6 & 2
+    \end{array}\,. \qedhere
+  \]
 \end{sol}
 
 \begin{sol}{1.1.15}
-    We proceed by induction on $n$.
-    The base case $n = 1$ holds trivially since $(a_1)\inv = a_1\inv$.
-	Suppose it holds for some $n \in \zp$.
-	By Proposition 1.1(4), (5), and the inductive hypothesis, we have
-    \[
-        (a_1 a_2 \cdots a_n a_{n+1})\inv
-        = a_{n+1}\inv (a_1 a_2 \cdots a_n)\inv
-        = a_{n+1}\inv a_n\inv a_{n-1}\inv \cdots a_1\inv. \qedhere
-    \]
+  We proceed by induction on $n$.
+  The base case $n = 1$ holds trivially since $(a_1)\inv = a_1\inv$.
+  Suppose it holds for some $n \in \zp$.
+  By Proposition 1.1(4), (5), and the inductive hypothesis, we have
+  \[
+    (a_1 a_2 \cdots a_n a_{n+1})\inv
+    = a_{n+1}\inv (a_1 a_2 \cdots a_n)\inv
+    = a_{n+1}\inv a_n\inv a_{n-1}\inv \cdots a_1\inv. \qedhere
+  \]
 \end{sol}
 
 \begin{sol}{1.1.16}
-    \rightimp Suppose $x^2 = 1$.
-	Then $\abs{x} \leq 2$.
-	Since $\abs{x} \in \zp$, $\abs{x}$ is either $1$ or $2$.
+  \rightimp Suppose $x^2 = 1$.
+  Then $\abs{x} \leq 2$.
+  Since $\abs{x} \in \zp$, $\abs{x}$ is either $1$ or $2$.
 
-    \leftimp If $\abs{x} = 1$, then $x = 1$ and $x^2 = 1$.
-	If $\abs{x} = 2$, then $x^2 = 1$ by definition.
+  \leftimp If $\abs{x} = 1$, then $x = 1$ and $x^2 = 1$.
+  If $\abs{x} = 2$, then $x^2 = 1$ by definition.
 \end{sol}
 
 \begin{sol}{1.1.17}
-    Note that $x^n = x^{n - 1}x = 1$, so $x^{n - 1} = x\inv$.
+  Note that $x^n = x^{n - 1} x = 1$, so $x^{n - 1} = x\inv$.
 \end{sol}
 
 \begin{sol}{1.1.18}
-    $xy = yx \iff y\inv xy = y\inv yx = x \iff x\inv y\inv xy = x\inv x = 1$.
+  $x y = y x \iff y\inv x y = y\inv y x = x \iff x\inv y\inv x y = x\inv x = 1$.
 \end{sol}
 
 \begin{sol}![Exponent Laws in Groups]{1.1.19}
-    \begin{subsolutions}
-        \item By Proposition 1.1(5), both $x^{a+b}$ and $x^a x^b$ have ${a+b}$ copies of $x$, up to bracketing, and thus $x^{a+b} = x^a x^b$.
-        Similarly, both $(x^a)^b$ and $x^{ab}$ have $ab$ copies of $x$, up to bracketing, and thus $(x^a)^b = x^{ab}$.
+  \begin{subsolutions}
+    \item By Proposition 1.1(5), both $x^{a+b}$ and $x^a x^b$ have ${a+b}$ copies of $x$, up to bracketing, and thus $x^{a+b} = x^a x^b$.
+    Similarly, both $(x^a)^b$ and $x^{a b}$ have $a b$ copies of $x$, up to bracketing, and thus $(x^a)^b = x^{a b}$.
 
-        \item By \exref{1.1.15}, $(x^a)\inv$ consists of $a$ instances of $x\inv$, and therefore $(x^a)\inv = x^{-a}$.
-        In particular, $(x^n)\inv = x^{-n}$ for all $n \in \ZZ$, where $n > 0$ is the preceding argument.
-        The case of $n = 0$ is trivial since $x^0 = 1$ and $1\inv = 1$, and if $n < 0$, then applying the preceding argument to $-n > 0$ and Proposition 1.1(3) gives $(x^n)\inv = x^{-n}$.
+    \item By \exref{1.1.15}, $(x^a)\inv$ consists of $a$ instances of $x\inv$, and therefore $(x^a)\inv = x^{-a}$.
+    In particular, $(x^n)\inv = x^{-n}$ for all $n \in \ZZ$, where $n > 0$ is the preceding argument.
+    The case of $n = 0$ is trivial since $x^0 = 1$ and $1\inv = 1$, and if $n < 0$, then applying the preceding argument to $-n > 0$ and Proposition 1.1(3) gives $(x^n)\inv = x^{-n}$.
 
-        \item Suppose one of $a$ or $b$ is $0$.
-        Then $x^{a+b} = x^a x^b$ trivially holds since $x^0 = 1$.
-        Moreover, $(x^0)^b = 1^b = 1 = x^{0 \cdot b}$ for any integer $b$, and $(x^a)^0 = 1 = x^{a \cdot 0}$ for any integer $a$.
-        Otherwise, consider the cases:
-        \begin{itemize}
-            \item If $a, b \in \zp$, then the result follows from part (a).
+    \item Suppose one of $a$ or $b$ is $0$.
+    Then $x^{a+b} = x^a x^b$ trivially holds since $x^0 = 1$.
+    Moreover, $(x^0)^b = 1^b = 1 = x^{0 \cdot b}$ for any integer $b$, and $(x^a)^0 = 1 = x^{a \cdot 0}$ for any integer $a$.
+    Otherwise, consider the cases:
+    \begin{itemize}
+      \item If $a, b \in \zp$, then the result follows from part (a).
 
-            \item If $a \in \zp$ and $b < 0$, suppose $a + b \geq 0$.
-            Then
-            \[
-                x^a
-                = x^{a+b-b}
-                = x^{a+b} x^{-b}
-                = x^{a+b} (x^b)\inv,
-            \]
-            where the last equality follows from part (b).
-            Thus, $x^{a+b} = x^a x^b$.
-            If $a + b < 0$, applying the preceding result to $-a < 0$ and $-b \in \zp$ gives $x^{-(a+b)} = x^{-b} x^{-a}$.
-            By part (b), taking inverses gives
-            \[
-                (x^{a+b})\inv
-                = x^{-(a+b)}
-                = x^{-b} x^{-a}
-                = (x^a x^b)\inv,
-            \]
-            and uniqueness of inverses gives $x^{a+b} = x^a x^b$.
-            The case of $a < 0$ and $b \in \zp$ is analogous to the previous case with roles of $a$ and $b$ swapped.
+      \item If $a \in \zp$ and $b < 0$, suppose $a + b \geq 0$.
+      Then
+      \[
+        x^a
+        = x^{a+b-b}
+        = x^{a+b} x^{-b}
+        = x^{a+b} (x^b)\inv,
+      \]
+      where the last equality follows from part (b).
+      Thus, $x^{a+b} = x^a x^b$.
+      If $a + b < 0$, applying the preceding result to $-a < 0$ and $-b \in \zp$ gives $x^{-(a+b)} = x^{-b} x^{-a}$.
+      By part (b), taking inverses gives
+      \[
+        (x^{a+b})\inv
+        = x^{-(a+b)}
+        = x^{-b} x^{-a}
+        = (x^a x^b)\inv,
+      \]
+      and uniqueness of inverses gives $x^{a+b} = x^a x^b$.
+      The case of $a < 0$ and $b \in \zp$ is analogous to the previous case with roles of $a$ and $b$ swapped.
 
-            For the multiplication law, if $a \in \zp$ and $b < 0$, then
-            \[
-                (x^a)^b
-                = ((x^a)^{-b})\inv
-                = (x^{a(-b)})\inv
-                = (x^{-ab})\inv
-                = x^{ab}.
-            \]
-            If $a < 0$ and $b \in \zp$, then
-            \[
-                (x^a)^b
-                = ((x^{-a})\inv)^b
-                = ((x^{-a})^b)\inv
-                = x^{ab}.
-            \]
+      For the multiplication law, if $a \in \zp$ and $b < 0$, then
+      \[
+        (x^a)^b
+        = ((x^a)^{-b})\inv
+        = (x^{a(-b)})\inv
+        = (x^{-a b})\inv
+        = x^{a b}.
+      \]
+      If $a < 0$ and $b \in \zp$, then
+      \[
+        (x^a)^b
+        = ((x^{-a})\inv)^b
+        = ((x^{-a})^b)\inv
+        = x^{a b}.
+      \]
 
-            \item If $a < 0$ and $b < 0$, then $a + b < 0$ and
-            \[
-                x^{a + b}
-                = x^{b + a}
-                = (x^{-b - a})\inv
-                = (x^{-b} x^{-a})\inv
-                = (x^{-a})\inv (x^{-b})\inv
-                = x^a x^b.
-            \]
-            Moreover, $((x^{-a})\inv)^b = (x^{-a})^{-b} = ((x^{-a})^b)\inv$ follows from the definition of a negative exponent, Proposition 1.1(3), and part (b).
-            Therefore,
-            \[
-                (x^a)^b
-                = ((x^{-a})\inv)^b
-                = ((x^{-a})^b)\inv
-                = (x^{(-a)b})\inv
-                = (x^{-ab})\inv
-                = x^{ab}. \qedhere
-            \]
-        \end{itemize} \qedhere
-    \end{subsolutions}
+      \item If $a < 0$ and $b < 0$, then $a + b < 0$ and
+      \[
+        x^{a + b}
+        = x^{b + a}
+        = (x^{-b - a})\inv
+        = (x^{-b} x^{-a})\inv
+        = (x^{-a})\inv (x^{-b})\inv
+        = x^a x^b.
+      \]
+      Moreover, $((x^{-a})\inv)^b = (x^{-a})^{-b} = ((x^{-a})^b)\inv$ follows from the definition of a negative exponent, Proposition 1.1(3), and part (b).
+      Therefore,
+      \[
+        (x^a)^b
+        = ((x^{-a})\inv)^b
+        = ((x^{-a})^b)\inv
+        = (x^{(-a)b})\inv
+        = (x^{-a b})\inv
+        = x^{a b}. \qedhere
+      \]
+    \end{itemize} \qedhere
+  \end{subsolutions}
 \end{sol}
 
 \begin{sol}{1.1.20}
-    Suppose $\abs{x} = n \in \zp$.
-	Then
-    \[
-        (x\inv)^n
-        = x^{-n}
-        = (x^n)\inv
-        = 1\inv
-        = 1,
-    \]
-    so $\abs{x\inv} \leq n$.
-    Since $(x\inv)\inv = x$, applying the preceding argument to $x\inv$ gives $n \leq \abs{x\inv}$, and therefore $\abs{x\inv} = n = \abs{x}$.
-	In particular, $x$ has finite order if and only if $x\inv$ has finite order, and hence $x$ has infinite order if and only if $x\inv$ has infinite order.
+  Suppose $\abs{x} = n \in \zp$.
+  Then
+  \[
+    (x\inv)^n
+    = x^{-n}
+    = (x^n)\inv
+    = 1\inv
+    = 1,
+  \]
+  so $\abs{x\inv} \leq n$.
+  Since $(x\inv)\inv = x$, applying the preceding argument to $x\inv$ gives $n \leq \abs{x\inv}$, and therefore $\abs{x\inv} = n = \abs{x}$.
+  In particular, $x$ has finite order if and only if $x\inv$ has finite order, and hence $x$ has infinite order if and only if $x\inv$ has infinite order.
 \end{sol}
 
 \begin{sol}{1.1.21}
-    Put $n = 2k - 1$ for $k \in \zp$.
-	Then $x^n = x^{2k - 1} = 1$, so that $x^{2k} = x$.
-	Hence, $x = (x^2)^k$.
+  Put $n = 2k - 1$ for $k \in \zp$.
+  Then $x^n = x^{2k - 1} = 1$, so that $x^{2k} = x$.
+  Hence, $x = (x^2)^k$.
 \end{sol}
 
 \begin{sol}!{1.1.22}
-    A simple induction on $n$ gives $(g\inv x g)^n = g\inv x^n g$ for all $n \in \zp$.
-	Let $\abs{x} = m \in \zp$.
-	Then
-    \[
-        (g\inv x g)^m
-        = g\inv x^m g
-        = g\inv 1 g
-        = 1,
-    \]
-    so that $\abs{g\inv x g} \leq m$.
-	Note that $x = (g\inv)\inv(g\inv x g) g\inv$, so applying the preceding argument with $g\inv$ in place of $g$ and $g\inv x g$ in place of $x$ gives $m \leq \abs{g\inv x g}$.
-    Therefore, $\abs{g\inv x g} = m = \abs{x}$, so $x$ has finite order if and only if $g\inv x g$ has finite order, and $x$ has infinite order if and only if $g\inv x g$ has infinite order.
+  A simple induction on $n$ gives $(g\inv x g)^n = g\inv x^n g$ for all $n \in \zp$.
+  Let $\abs{x} = m \in \zp$.
+  Then
+  \[
+    (g\inv x g)^m
+    = g\inv x^m g
+    = g\inv 1 g
+    = 1,
+  \]
+  so that $\abs{g\inv x g} \leq m$.
+  Note that $x = (g\inv)\inv(g\inv x g) g\inv$, so applying the preceding argument with $g\inv$ in place of $g$ and $g\inv x g$ in place of $x$ gives $m \leq \abs{g\inv x g}$.
+  Therefore, $\abs{g\inv x g} = m = \abs{x}$, so $x$ has finite order if and only if $g\inv x g$ has finite order, and $x$ has infinite order if and only if $g\inv x g$ has infinite order.
 
-    In particular, for any $a, b \in G$, putting $x = ab$ and $g = a$ gives $\abs{ab} = \abs{a\inv (ab) a} = \abs{ba}$.
+  In particular, for any $a, b \in G$, putting $x = a b$ and $g = a$ gives $\abs{a b} = \abs{a\inv (a b) a} = \abs{b a}$.
 \end{sol}
 
 \begin{sol}{1.1.23}
-    Since $(x^s)^t = x^{st} = x^n = 1$, we have $\abs{x^s} \leq t$.
-	Moreover, if $(x^s)^r = 1$ for some $r \in \zp$, then $x^{sr} = 1$, so $n = st \leq sr$, hence $t \leq r$.
-	Therefore, $\abs{x^s} = t$.
+  Since $(x^s)^t = x^{s t} = x^n = 1$, we have $\abs{x^s} \leq t$.
+  Moreover, if $(x^s)^r = 1$ for some $r \in \zp$, then $x^{s r} = 1$, so $n = s t \leq s r$, hence $t \leq r$.
+  Therefore, $\abs{x^s} = t$.
 \end{sol}
 
 \begin{sol}{1.1.24}
-    We prove the statement by induction on $n \in \zp$.
-    The case $n = 1$ is clear since $(ab)^1 = ab = a^1 b^1$.
-    Suppose it holds for some $n \in \zp$.
-    Noting that $b^n a = a b^n$ by another short induction, we have
-    \[
-        (ab)^{n+1}
-        = (ab)^n (ab)
-        = (a^n b^n)(ab)
-        = a^n (b^n a) b
-        = a^n (ab^n) b
-        = a^{n+1} b^{n+1}.
-    \]
-    If $n = 0$, then $(ab)^0 = 1 = a^0 b^0$.
-    For $n < 0$, note that $-n > 0$.
-    By the positive case,
-    \[
-        (ab)^n
-        = ((ab)^{-n})\inv
-        = (a^{-n} b^{-n})\inv
-        = (b^{-n})\inv (a^{-n})\inv
-        = b^n a^n
-        = a^n b^n. \qedhere
-    \]
+  We prove the statement by induction on $n \in \zp$.
+  The case $n = 1$ is clear since $(a b)^1 = a b = a^1 b^1$.
+  Suppose it holds for some $n \in \zp$.
+  Noting that $b^n a = a b^n$ by another short induction, we have
+  \[
+    (a b)^{n+1}
+    = (a b)^n (a b)
+    = (a^n b^n)(a b)
+    = a^n (b^n a) b
+    = a^n (a b^n) b
+    = a^{n+1} b^{n+1}.
+  \]
+  If $n = 0$, then $(a b)^0 = 1 = a^0 b^0$.
+  For $n < 0$, note that $-n > 0$.
+  By the positive case,
+  \[
+    (a b)^n
+    = ((a b)^{-n})\inv
+    = (a^{-n} b^{-n})\inv
+    = (b^{-n})\inv (a^{-n})\inv
+    = b^n a^n
+    = a^n b^n. \qedhere
+  \]
 \end{sol}
 
 \begin{sol}{1.1.25}
-    Since $x^2 = 1$, $x = x\inv$ for all $x \in G$.
-	Let $a, b \in G$.
-	Then
-    \[
-        ab
-        = (ab)\inv
-        = b\inv a\inv
-        = ba. \qedhere
-    \]
+  Since $x^2 = 1$, $x = x\inv$ for all $x \in G$.
+  Let $a, b \in G$.
+  Then
+  \[
+    a b
+    = (a b)\inv
+    = b\inv a\inv
+    = b a. \qedhere
+  \]
 \end{sol}
 
 \begin{sol}![Subgroups]{1.1.26}
-    Let $h \in H$.
-    By assumption, $h\inv \in H$, so $1 = h h\inv \in H$, whence $H$ contains the identity.
-    Moreover, $\star$ is a binary operation on $H$ since $H$ is closed under $\star$.
-    Associativity is inherited from $G$.
-    Finally, every element of $H$ has an inverse in $H$ by assumption.
-    Therefore, $(H, \star|_H)$ is a group.
+  Let $h \in H$.
+  By assumption, $h\inv \in H$, so $1 = h h\inv \in H$, whence $H$ contains the identity.
+  Moreover, $\star$ is a binary operation on $H$ since $H$ is closed under $\star$.
+  Associativity is inherited from $G$.
+  Finally, every element of $H$ has an inverse in $H$ by assumption.
+  Therefore, $(H, \star|_H)$ is a group.
 \end{sol}
 
 \begin{sol}![Cyclic Subgroups]{1.1.27}
-    Let $H = \set{x^n \mid n \in \ZZ}$.
-    Then $1 = x^0 \in H$, so that $H$ is nonempty.
-    Let $x^m, x^n \in H$.
-    Then $x^m x^n = x^{m+n} \in H$ and $(x^m)\inv = x^{-m} \in H$.
-    Hence, $H$ is closed under the binary operation on $G$ and inverses.
-    By \exref{1.1.26}, $H$ is a subgroup of $G$.
+  Let $H = \set{x^n \mid n \in \ZZ}$.
+  Then $1 = x^0 \in H$, so that $H$ is nonempty.
+  Let $x^m, x^n \in H$.
+  Then $x^m x^n = x^{m+n} \in H$ and $(x^m)\inv = x^{-m} \in H$.
+  Hence, $H$ is closed under the binary operation on $G$ and inverses.
+  By \exref{1.1.26}, $H$ is a subgroup of $G$.
 \end{sol}
 
 \begin{sol}{1.1.28}
-    \begin{subsolutions}
-        \item Let $(a_1, b_1), (a_2, b_2), (a_3, b_3) \in A \times B$.
-    	Then
-        \begin{align*}
-            [(a_1, b_1)(a_2, b_2)](a_3, b_3) &= (a_1 \star a_2, b_1 \diamond b_2)(a_3, b_3) \\
-            &= ((a_1 \star a_2) \star a_3, (b_1 \diamond b_2) \diamond b_3) \\
-            &= (a_1 \star (a_2 \star a_3), b_1 \diamond (b_2 \diamond b_3)) \\
-            &= (a_1, b_1)(a_2 \star a_3, b_2 \diamond b_3) \\
-            &= (a_1, b_1)[(a_2, b_2)(a_3, b_3)].
-        \end{align*}
+  \begin{subsolutions}
+    \item Let $(a_1, b_1), (a_2, b_2), (a_3, b_3) \in A \times B$.
+    Then
+    \begin{align*}
+      [(a_1, b_1)(a_2, b_2)](a_3, b_3) &= (a_1 \star a_2, b_1 \diamond b_2)(a_3, b_3) \\
+      &= ((a_1 \star a_2) \star a_3, (b_1 \diamond b_2) \diamond b_3) \\
+      &= (a_1 \star (a_2 \star a_3), b_1 \diamond (b_2 \diamond b_3)) \\
+      &= (a_1, b_1)(a_2 \star a_3, b_2 \diamond b_3) \\
+      &= (a_1, b_1)[(a_2, b_2)(a_3, b_3)].
+    \end{align*}
 
-        \item For $a \in A, b \in B$, we have $(a, b)(1, 1) = (a \star 1, b \diamond 1) = (a, b) = (1 \star a, 1 \diamond b) = (1, 1)(a, b)$.
+    \item For $a \in A, b \in B$, we have $(a, b)(1, 1) = (a \star 1, b \diamond 1) = (a, b) = (1 \star a, 1 \diamond b) = (1, 1)(a, b)$.
 
-        \item $(a, b)(a\inv, b\inv) = (a \star a\inv, b \diamond b\inv) = (1, 1) = (a\inv \star a, b\inv \diamond b) = (a\inv, b\inv)(a, b)$. \qedhere
-    \end{subsolutions}
+    \item $(a, b)(a\inv, b\inv) = (a \star a\inv, b \diamond b\inv) = (1, 1) = (a\inv \star a, b\inv \diamond b) = (a\inv, b\inv)(a, b)$. \qedhere
+  \end{subsolutions}
 \end{sol}
 
 \begin{sol}{1.1.29}
-    For all $a, a' \in A$ and $b, b' \in B$, we have
-    \[
-        (a, b)(a', b')
-        = (a', b')(a, b) \iff (aa', bb')
-        = (a'a, b'b) \iff aa'
-        = a'a \text{ and } bb'
-        = b'b.
-    \]
-    Thus, $A \times B$ is abelian if and only if $A$ and $B$ are abelian.
+  For all $a, a' \in A$ and $b, b' \in B$, we have
+  \[
+    (a, b)(a', b')
+    = (a', b')(a, b) \iff (a a', b b')
+    = (a'a, b'b) \iff a a'
+    = a'a \text{ and } b b'
+    = b'b.
+  \]
+  Thus, $A \times B$ is abelian if and only if $A$ and $B$ are abelian.
 \end{sol}
 
 \begin{sol}{1.1.30}
-    Let $a \in A$ and $b \in B$.
-	Then
-    \[
-        (a, 1)(1, b)
-        = (a \cdot 1, 1 \cdot b)
-        = (a, b)
-        = (1 \cdot a, b \cdot 1)
-        = (1, b)(a, 1)
-    \]
-    so that $(a, 1)$ and $(1, b)$ commute.
-	Note that $(a, b)^k = (a, 1)^k (1, b)^k = (a^k, b^k)$ for all $k \in \zp$ by \exref{1.1.24}.
-    If $\abs{(a, b)}$ is finite, then $(a^{\abs{(a, b)}}, b^{\abs{(a, b)}}) = (1, 1)$, whence $\abs{a}$ and $\abs{b}$ are both finite.
-    Conversely, finite $\abs{a}$ and $\abs{b}$ imply that $\abs{(a, b)}$ is finite since $(a, b)^{\abs{a}\,\abs{b}} = (a^{\abs{a}\,\abs{b}}, b^{\abs{a}\,\abs{b}}) = (1, 1)$.
-    Therefore, $\abs{(a, b)} = \infty$ if and only if $\abs{a} = \infty$ or $\abs{b} = \infty$.
-    Now suppose $\abs{(a, b)}$ is finite, and let $n = \abs{(a, b)}$ and $m = \lcm(\abs{a}, \abs{b})$.
-    Then $(a, b)^m = (a^m, b^m) = (1, 1)$, so that $n \leq m$.
-    Suppose $(a, b)^\ell = (1, 1)$ for some $\ell \in \zp$.
-    By the division algorithm, write $\ell = q_1 \abs{a} + r_1$ with $0 \leq r_1 < \abs{a}$ and $\ell = q_2 \abs{b} + r_2$ with $0 \leq r_2 < \abs{b}$.
-    Then
-    \[
-        (a, b)^\ell
-        = (a^{q_1 \abs{a} + r_1}, b^{q_2 \abs{b} + r_2})
-        = (a^{r_1}, b^{r_2}).
-    \]
-    By minimality of $\abs{a}$ and $\abs{b}$, we must have $r_1 = r_2 = 0$, and thus $\ell$ is a multiple of both $\abs{a}$ and $\abs{b}$.
-    Therefore, $m \mid \ell$, and since $\ell$ was arbitrary, setting $\ell = n$ gives $m \mid n$.
-    Combining this with $n \leq m$, we get $n = m$.
+  Let $a \in A$ and $b \in B$.
+  Then
+  \[
+    (a, 1)(1, b)
+    = (a \cdot 1, 1 \cdot b)
+    = (a, b)
+    = (1 \cdot a, b \cdot 1)
+    = (1, b)(a, 1)
+  \]
+  so that $(a, 1)$ and $(1, b)$ commute.
+  Note that $(a, b)^k = (a, 1)^k (1, b)^k = (a^k, b^k)$ for all $k \in \zp$ by \exref{1.1.24}.
+  If $\abs{(a, b)}$ is finite, then $(a^{\abs{(a, b)}}, b^{\abs{(a, b)}}) = (1, 1)$, whence $\abs{a}$ and $\abs{b}$ are both finite.
+  Conversely, finite $\abs{a}$ and $\abs{b}$ imply that $\abs{(a, b)}$ is finite since $(a, b)^{\abs{a}\,\abs{b}} = (a^{\abs{a}\,\abs{b}}, b^{\abs{a}\,\abs{b}}) = (1, 1)$.
+  Therefore, $\abs{(a, b)} = \infty$ if and only if $\abs{a} = \infty$ or $\abs{b} = \infty$.
+  Now suppose $\abs{(a, b)}$ is finite, and let $n = \abs{(a, b)}$ and $m = \lcm(\abs{a}, \abs{b})$.
+  Then $(a, b)^m = (a^m, b^m) = (1, 1)$, so that $n \leq m$.
+  Suppose $(a, b)^\ell = (1, 1)$ for some $\ell \in \zp$.
+  By the division algorithm, write $\ell = q_1 \abs{a} + r_1$ with $0 \leq r_1 < \abs{a}$ and $\ell = q_2 \abs{b} + r_2$ with $0 \leq r_2 < \abs{b}$.
+  Then
+  \[
+    (a, b)^\ell
+    = (a^{q_1 \abs{a} + r_1}, b^{q_2 \abs{b} + r_2})
+    = (a^{r_1}, b^{r_2}).
+  \]
+  By minimality of $\abs{a}$ and $\abs{b}$, we must have $r_1 = r_2 = 0$, and thus $\ell$ is a multiple of both $\abs{a}$ and $\abs{b}$.
+  Therefore, $m \mid \ell$, and since $\ell$ was arbitrary, setting $\ell = n$ gives $m \mid n$.
+  Combining this with $n \leq m$, we get $n = m$.
 \end{sol}
 
 \begin{sol}{1.1.31}
-    Let $g \in t(G)$.
-    Since $(g\inv)\inv = g$, we have $g\inv \in t(G)$.
-    We have $\abs{\set{g, g\inv}} = 2$ since $g \neq g\inv$.
-    If $g, h \in t(G)$ and $\set{g, g\inv} \cap \set{h, h\inv} \neq \emptyset$, then either $g = h$ or $g = h\inv$, in which case $\set{g, g\inv} = \set{h, h\inv}$, so the sets are either equal or disjoint.
-    Hence, $t(G)$ can be partitioned into pairs $\set{g, g\inv}$, and thus has even cardinality.
-    Since $G$ has even order, $G - t(G)$ has even cardinality.
-    Since $1 = 1\inv$, $1 \notin t(G)$, so $\abs{G - t(G)} \geq 2$, and therefore there exists some $k \in G - t(G)$ with $k \neq 1$.
-    For such a $k$, we have $k = k\inv$, and thus $k^2 = 1$, so $\abs{k} = 2$.
+  Let $g \in t(G)$.
+  Since $(g\inv)\inv = g$, we have $g\inv \in t(G)$.
+  We have $\abs{\set{g, g\inv}} = 2$ since $g \neq g\inv$.
+  If $g, h \in t(G)$ and $\set{g, g\inv} \cap \set{h, h\inv} \neq \emptyset$, then either $g = h$ or $g = h\inv$, in which case $\set{g, g\inv} = \set{h, h\inv}$, so the sets are either equal or disjoint.
+  Hence, $t(G)$ can be partitioned into pairs $\set{g, g\inv}$, and thus has even cardinality.
+  Since $G$ has even order, $G - t(G)$ has even cardinality.
+  Since $1 = 1\inv$, $1 \notin t(G)$, so $\abs{G - t(G)} \geq 2$, and therefore there exists some $k \in G - t(G)$ with $k \neq 1$.
+  For such a $k$, we have $k = k\inv$, and thus $k^2 = 1$, so $\abs{k} = 2$.
 \end{sol}
 
 \begin{sol}{1.1.32}
-	Suppose $x^a = x^b$ for some integers $0 \leq a < b < n$.
-	Then
-    \[
-        1
-        = x^b x^{-a}
-        = x^{b - a},
-    \]
-    so $\abs{x} \leq b - a < n$, which is a contradiction.
-	Hence, the elements $1, x, x^2, \dots, x^{n-1}$ are all distinct.
-	Therefore, $G$ contains $n$ distinct elements, so $\abs{x} = n \leq \abs{G}$.
+  Suppose $x^a = x^b$ for some integers $0 \leq a < b < n$.
+  Then
+  \[
+    1
+    = x^b x^{-a}
+    = x^{b - a},
+  \]
+  so $\abs{x} \leq b - a < n$, which is a contradiction.
+  Hence, the elements $1, x, x^2, \dots, x^{n-1}$ are all distinct.
+  Therefore, $G$ contains $n$ distinct elements, so $\abs{x} = n \leq \abs{G}$.
 \end{sol}
 
 \begin{sol}{1.1.33}
-    \begin{subsolutions}
-        \item Since $x^n = 1$, we have $x^{-i} = x^{n-i}$.
-        Additionally, $1 \leq n-i \leq n-1$, so odd $n$ gives $i \neq n-i$, whence $x^i \neq x^{n-i} = x^{-i}$ by \exref{1.1.32}.
+  \begin{subsolutions}
+    \item Since $x^n = 1$, we have $x^{-i} = x^{n-i}$.
+    Additionally, $1 \leq n-i \leq n-1$, so odd $n$ gives $i \neq n-i$, whence $x^i \neq x^{n-i} = x^{-i}$ by \exref{1.1.32}.
 
-        \item Since $n = 2k$, $i \neq k$ gives $i \neq n-i$, so $x^i \neq x^{-i}$ as in part (a).
-    	If $i = k$, then $x^{-k} = x^{n-k} = x^k = x^i$. \qedhere
-    \end{subsolutions}
+    \item Since $n = 2k$, $i \neq k$ gives $i \neq n-i$, so $x^i \neq x^{-i}$ as in part (a).
+    If $i = k$, then $x^{-k} = x^{n-k} = x^k = x^i$. \qedhere
+  \end{subsolutions}
 \end{sol}
 
 \begin{sol}{1.1.34}
-    If $x^a = x^b$ for some $a, b \in \ZZ$ such that $a < b$, then $x^{b - a} = 1$, contradicting that $x$ has infinite order.
-	Hence, the elements $x^n, n \in \ZZ$ are all distinct.
+  If $x^a = x^b$ for some $a, b \in \ZZ$ such that $a < b$, then $x^{b - a} = 1$, contradicting that $x$ has infinite order.
+  Hence, the elements $x^n, n \in \ZZ$ are all distinct.
 \end{sol}
 
 \begin{sol}{1.1.35}
-    Let $m \in \ZZ$.
-    By the Division Algorithm, there exist integers $q$ and $r$ such that $m = qn + r$ with $0 \leq r < n$.
-    Then
-    \[
-        x^m
-        = (x^n)^q x^r
-        = x^r. \qedhere
-    \]
+  Let $m \in \ZZ$.
+  By the Division Algorithm, there exist integers $q$ and $r$ such that $m = q n + r$ with $0 \leq r < n$.
+  Then
+  \[
+    x^m
+    = (x^n)^q x^r
+    = x^r. \qedhere
+  \]
 \end{sol}
 
 \begin{sol}!{1.1.36}
-    Since $G$ has even order, one of $a, b, c$ has order 2 by \exref{1.1.31}.
-	Without loss of generality, let $a^2 = 1$.
+  Since $G$ has even order, one of $a, b, c$ has order 2 by \exref{1.1.31}.
+  Without loss of generality, let $a^2 = 1$.
 
-    We first show that $ab = c$.
-	Indeed, if $ab = 1$, then $b = a\inv = a$, contradicting that $b \neq a$.
-	If $ab = a$, then $b = 1$, contradicting that $b \neq 1$.
-	If $ab = b$, then $a = 1$, contradicting that $a \neq 1$.
-	Hence, $ab = c$.
-	By cancellation, we have $b = a\inv c = ac$.
-	By symmetry, $ba = c$ and $b = ca$.
+  We first show that $a b = c$.
+  Indeed, if $a b = 1$, then $b = a\inv = a$, contradicting that $b \neq a$.
+  If $a b = a$, then $b = 1$, contradicting that $b \neq 1$.
+  If $a b = b$, then $a = 1$, contradicting that $a \neq 1$.
+  Hence, $a b = c$.
+  By cancellation, we have $b = a\inv c = a c$.
+  By symmetry, $b a = c$ and $b = c a$.
 
-    To see that $\abs{b} = \abs{c} = 2$, we first note that $b^2 = (ca)(ac) = c(a^2)c = c^2$.
-	If $b^2 = b$, then $b = 1$, contradicting that $b \neq 1$.
-    If $b^2 = c$, then $b^2 = ab$, yielding $b = a$, contradicting that $b \neq a$.
-    If $b^2 = a$, then $b^3 = ab = c \neq 1$, contradicting that $\abs{b} \leq 3$.
-    Hence, $b^2 = c^2 = 1$ so that $\abs{b} = \abs{c} = 2$.
-    Then $bc = (ac)c = a(c^2) = a$, and similarly, $cb = c(ca) = (c^2)a = a$.
-	Therefore, the group table is uniquely determined as follows:
-    \[
-        \begin{array}{c|cccc}
-            \star & 1 & a & b & c \\
-            \hline
-            1 & 1 & a & b & c \\
-            a & a & 1 & c & b \\
-            b & b & c & 1 & a \\
-            c & c & b & a & 1 \\
-        \end{array},
-    \]
-    from which we see that $G$ is abelian by \exref{1.1.10}.
+  To see that $\abs{b} = \abs{c} = 2$, we first note that $b^2 = (c a)(a c) = c(a^2)c = c^2$.
+  If $b^2 = b$, then $b = 1$, contradicting that $b \neq 1$.
+  If $b^2 = c$, then $b^2 = a b$, yielding $b = a$, contradicting that $b \neq a$.
+  If $b^2 = a$, then $b^3 = a b = c \neq 1$, contradicting that $\abs{b} \leq 3$.
+  Hence, $b^2 = c^2 = 1$ so that $\abs{b} = \abs{c} = 2$.
+  Then $b c = (a c)c = a(c^2) = a$, and similarly, $c b = c(c a) = (c^2)a = a$.
+  Therefore, the group table is uniquely determined as follows:
+  \[
+    \begin{array}{c|c c c c}
+      \star & 1 & a & b & c \\
+      \hline
+      1 & 1 & a & b & c \\
+      a & a & 1 & c & b \\
+      b & b & c & 1 & a \\
+      c & c & b & a & 1 \\
+    \end{array},
+  \]
+  from which we see that $G$ is abelian by \exref{1.1.10}.
 \end{sol}

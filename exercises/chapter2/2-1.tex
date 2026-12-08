@@ -3,329 +3,333 @@
 \subsection{Definitions and Examples}
 
 \begin{sol}{2.1.1}
-    Let $G$ be the group and $H$ be the subset in question.
-    Each result follows from the Subgroup Criterion.
-    \begin{subsolutions}
-        \item Since $0 + 0i \in H$, $H$ is nonempty.
-        Let $a + ai, b + bi \in H$.
-        Then
-        \[
-        	(a + ai) - (b + bi) = (a - b) + (a - b)i \in H
-        \]
-        so that $H \leq G$.
+  Let $G$ be the group and $H$ be the subset in question.
+  \begin{subsolutions}
+    \item Since $0 + 0i \in H$, $H$ is nonempty.
+    Let $a + a i, b + b i \in H$.
+    Then
+    \[
+      (a + a i) - (b + b i) = (a - b) + (a - b)i
+      \in H
+    \]
+    so that $H \leq G$.
 
-        \item Since $\abs 1 = 1$, $1 \in H$ so that it is nonempty.
-        Let $z, w \in H$.
-        Then
-        \[
-            \abs{zw\inv}
-            = fr{\abs{z}}{\abs{w}}
-            = 1
-        \]
-        so that $zw\inv \in H$, hence $H \leq G$.
+    \item Since $\abs 1 = 1$, $1 \in H$ so that it is nonempty.
+    Let $z, w \in H$.
+    Then
+    \[
+      \abs{z w\inv}
+      = \fr{\abs{z}}{\abs{w}}
+      = 1
+    \]
+    so that $z w\inv \in H$, hence $H \leq G$.
 
-        \item Fix $n \in \zp$.
-        Since $1 \mid n$, $0 = 0/1 \in H$ so that $H$ is nonempty.
-        Let $a/b, c/d \in H$, and let $\ell = \lcm(b, d)$.
-        From $b \mid n$ and $d \mid n$, we have $\ell \mid n$.
-        Then
-        \[
-            fr ab - fr cd = fr{a\ell/b - c\ell/d}{\ell},
-        \]
-        where reducing denominators still gives an integer dividing $\ell$, hence dividing $n$, so that $H \leq G$.
+    \item Fix $n \in \zp$.
+    Since $1 \mid n$, $0 = 0/1 \in H$ so that $H$ is nonempty.
+    Let $a/b, c/d \in H$, and let $\ell = \lcm(b, d)$.
+    From $b \mid n$ and $d \mid n$, we have $\ell \mid n$.
+    Then
+    \[
+      \fr a b - \fr c d = \fr{a\ell/b - c\ell/d}{\ell},
+    \]
+    where reducing denominators still gives an integer dividing $\ell$, hence dividing $n$, so that $H \leq G$.
 
-        \item Fix $n \in \zp$.
-        Since $(1, n) = 1$, $0 = 0/1 \in H$ so that $H$ is nonempty.
-        Let $a/b, c/d \in H$ so that $(b, n) = (d, n) = 1$.
-        Then
-        \[
-        	fr ab - fr cd = fr{ad - bc}{bd}.
-        \]
-        Any prime $p$ such that $p \mid bd$ gives $p \mid b$ or $p \mid d$, and thus $p \nmid n$.
-        Reducing denominators gives an integer dividing $bd$ which is still relatively prime to $n$, wherefore $H \leq G$.
+    \item Fix $n \in \zp$.
+    Since $(1, n) = 1$, $0 = 0/1 \in H$ so that $H$ is nonempty.
+    Let $a/b, c/d \in H$ so that $(b, n) = (d, n) = 1$.
+    Then
+    \[
+      \fr a b - \fr c d = \fr{a d - b c}{b d}.
+    \]
+    Any prime $p$ such that $p \mid b d$ gives $p \mid b$ or $p \mid d$, and thus $p \nmid n$.
+    Reducing denominators gives an integer dividing $b d$ which is still relatively prime to $n$, wherefore $H \leq G$.
 
-        \item Since $1 = 1^2 = 1/1$, $1 \in H$ so that $H$ is nonempty.
-        Let $x, y \in H$ so $x^2, y^2 \in \QQ$.
-        Then
-        \[
-        	\left(fr xy\right)^2 = fr{x^2}{y^2} \in \QQ
-        \]
-        so that $x/y \in H$, hence $H \leq G$. \qedhere
-    \end{subsolutions}
+    \item Since $1 = 1^2 = 1/1$, $1 \in H$ so that $H$ is nonempty.
+    Let $x, y \in H$ so $x^2, y^2 \in \QQ$.
+    Then
+    \[
+      \left(\fr x y\right)^2 = \fr{x^2}{y^2}
+      \in \QQ
+    \]
+    so that $x/y \in H$, hence $H \leq G$. \qedhere
+  \end{subsolutions}
 \end{sol}
 
 \begin{sol}{2.1.2}
-    Let $G$ be the group and $H$ be the subset in question.
-    \begin{subsolutions}
-        \item For all $S_n$ with $n \geq 3$, $\cyc{1 2}, \cyc{1 3} \in H$, but $\cyc{1 2}\cyc{1 3} = \cyc{1 3 2} \notin H$.
+  Let $G$ be the group and $H$ be the subset in question.
+  \begin{subsolutions}
+    \item For all $S_n$ with $n \geq 3$, $\cyc{1 2}, \cyc{1 3} \in H$, but $\cyc{1 2}\cyc{1 3} = \cyc{1 3 2} \notin H$.
 
-        \item For all $D_{2n}$ with $n \geq 3$, $s, sr \in H$, but $s(sr) = r \notin H$ since $\abs{r} = n \geq 3$.
+    \item For all $D_{2n}$ with $n \geq 3$, $s, s r \in H$, but $s(s r) = r \notin H$ since $\abs{r} = n \geq 3$.
 
-        \item Let $n = ab$ for some $a, b \in \zp$ with $1 < a, b < n$.
-	    Let $x \in G$ with $\abs x = n$, so $x \in H$.
-	    If $H \leq G$, then $x^a \in H$, but $(x^a)^b = x^n = 1$ implies that $\abs{x^a} \leq b < n$.
-        Because $0 < a < n$, $x^a \neq 1$, so $x^a \notin H$.
+    \item Let $n = a b$ for some $a, b \in \zp$ with $1 < a, b < n$.
+    Let $x \in G$ with $\abs x = n$, so $x \in H$.
+    If $H \leq G$, then $x^a \in H$, but $(x^a)^b = x^n = 1$ implies that $\abs{x^a} \leq b < n$.
+    Because $0 < a < n$, $x^a \neq 1$, so $x^a \notin H$.
 
-        \item Observe that $1 \in H$, but $1 + 1 = 2 \notin H$.
+    \item Observe that $1 \in H$, but $1 + 1 = 2 \notin H$.
 
-        \item Observe that $\sqrt 2, \sqrt 3 \in H$, but $(\sqrt 2 + \sqrt 3)^2 = 5 + 2\sqrt 6 \notin \QQ$. \qedhere
-    \end{subsolutions}
+    \item Observe that $\sqrt 2, \sqrt 3 \in H$, but $(\sqrt 2 + \sqrt 3)^2 = 5 + 2\sqrt 6 \notin \QQ$. \qedhere
+  \end{subsolutions}
 \end{sol}
 
 \begin{sol}{2.1.3}
-    \leavevmode
-    \begin{subsolutions}
-        \item 
-        \[
-            \begin{array}{*{4}{c|}c}
-                \circ & 1 & r^2 & s & sr^2 \\
-                \hline
-                1 & 1 & r^2 & s & sr^2 \\
-                r^2 & r^2 & 1 & sr^2 & s \\
-                s & s & sr^2 & 1 & r^2 \\
-                sr^2 & sr^2 & s & r^2 & 1
-            \end{array}
-        \]
+  \leavevmode
+  \begin{subsolutions}
+    \item
+    \[
+      \begin{array}{*{4}{c|}c}
+        \circ & 1 & r^2 & s & s r^2 \\
+        \hline
+        1 & 1 & r^2 & s & s r^2 \\
+        r^2 & r^2 & 1 & s r^2 & s \\
+        s & s & s r^2 & 1 & r^2 \\
+        s r^2 & s r^2 & s & r^2 & 1
+      \end{array}
+    \]
 
-        \item 
-        \[
-            \begin{array}{*{4}{c|}c}
-                \circ & 1 & r^2 & sr & sr^3 \\
-                \hline
-                1 & 1 & r^2 & sr & sr^3 \\
-                r^2 & r^2 & 1 & sr^3 & sr \\
-                sr & sr & sr^3 & 1 & r^2 \\
-                sr^3 & sr^3 & sr & r^2 & 1
-            \end{array}
-        \]
-    \end{subsolutions}
-    Both tables show closure, so each subset is a subgroup of $D_8$ by the finite case of the Subgroup Criterion.
+    \item
+    \[
+      \begin{array}{*{4}{c|}c}
+        \circ & 1 & r^2 & s r & s r^3 \\
+        \hline
+        1 & 1 & r^2 & s r & s r^3 \\
+        r^2 & r^2 & 1 & s r^3 & s r \\
+        s r & s r & s r^3 & 1 & r^2 \\
+        s r^3 & s r^3 & s r & r^2 & 1
+      \end{array}
+    \]
+  \end{subsolutions}
+  Both tables show closure, and both subsets are finite, so each is a subgroup of $D_8$.
 \end{sol}
 
 \begin{sol}{2.1.4}
-    Let $G = \ZZ$ and $H = \zp$.
-	Then for any $m, n \in \zp$, we have $m + n \in \zp$ but $m - n \notin \zp$ when $m < n$.
-	Hence, $H$ is not a subgroup of $G$.
+  Let $G = \ZZ$ and $H = \zp$.
+  Then for any $m, n \in \zp$, we have $m + n \in \zp$ but $m - n \notin \zp$ when $m < n$.
+  Hence, $H$ is not a subgroup of $G$.
 \end{sol}
 
 \begin{sol}{2.1.5}
-   If $H \leq G$ with $\abs{H} = n - 1$, then there exists $k \in \zp$ such that $k(n - 1) = n$ by \exref{1.7.19}.
-   But since $1 < n/(n - 1) < 2$ for all $n > 2$, no such $k$ can exist.
+  If $H \leq G$ with $\abs{H} = n - 1$, then there exists $k \in \zp$ such that $k(n - 1) = n$ by \exref{1.7.19}.
+  But since $1 < n/(n - 1) < 2$ for all $n > 2$, no such $k$ can exist.
 \end{sol}
 
 \begin{sol}![Torsion Subgroup]{2.1.6}
-    Let $\tor(G)$ denote the set of elements of finite order in $G$.
-	Since $\abs{1} = 1$, $1 \in \tor(G)$.
-	Let $g, h \in \tor(G)$ with $\abs{g} = m$ and $\abs{h} = n$.
-    Since $G$ is abelian, we have
-    \[
-        (gh\inv)^{mn}
-        = g^{mn}(h\inv)^{mn}
-        = (g^m)^n((h^n)\inv)^m
-        = 1^n(1\inv)^m
-        = 1.
-    \]
-    Thus, $\abs{gh\inv} \leq mn$, so $gh\inv \in \tor(G)$ and $\tor(G) \leq G$ by the Subgroup Criterion.
+  Let $\tor(G)$ denote the set of elements of finite order in $G$.
+  Since $\abs{1} = 1$, $1 \in \tor(G)$.
+  Let $g, h \in \tor(G)$ with $\abs{g} = m$ and $\abs{h} = n$.
+  Since $G$ is abelian, we have
+  \[
+    (g h\inv)^{m n}
+    = g^{m n}(h\inv)^{m n}
+    = (g^m)^n((h^n)\inv)^m
+    = 1^n(1\inv)^m
+    = 1.
+  \]
+  Thus, $\abs{g h\inv} \leq m n$, so $g h\inv \in \tor(G)$ and $\tor(G) \leq G$.
 
-    Consider $G = \gl_2(\RR)$ where
-    \[
-    	A = 
-        \begin{pmatrix}
-            -1 & 0 \\
-            0 & 1
-        \end{pmatrix}, \quad
-        B = 
-        \begin{pmatrix}
-            -1 & 1 \\
-            0 & 1
-        \end{pmatrix}.
-	\]
-    Note that $\abs{A} = \abs{B} = 2$ so that $A, B \in \tor(G)$.
-	However,
-    \[
-    	AB = 
-        \begin{pmatrix}
-            1 & -1 \\
-            0 & 1
-        \end{pmatrix}.
-	\]
-    By induction, we may show that
-    \[
-    	(AB)^n = 
-        \begin{pmatrix}
-            1 & -n \\
-            0 & 1
-        \end{pmatrix}
-	\]
-    for all $n \in \zp$.
-	Hence, $\abs{AB} = \infty$, so $AB \notin \tor(G)$.
+  Consider $G = \gl_2(\RR)$ where
+  \[
+    A =
+    \begin{pmatrix}
+      -1 & 0 \\
+      0 & 1
+    \end{pmatrix}, \quad
+    B =
+    \begin{pmatrix}
+      -1 & 1 \\
+      0 & 1
+    \end{pmatrix}.
+  \]
+  Note that $\abs{A} = \abs{B} = 2$ so that $A, B \in \tor(G)$.
+  However,
+  \[
+    A B =
+    \begin{pmatrix}
+      1 & -1 \\
+      0 & 1
+    \end{pmatrix}.
+  \]
+  By induction, we may show that
+  \[
+    (A B)^n =
+    \begin{pmatrix}
+      1 & -n \\
+      0 & 1
+    \end{pmatrix}
+  \]
+  for all $n \in \zp$.
+  Hence, $\abs{A B} = \infty$, so $A B \notin \tor(G)$.
 \end{sol}
 
 \begin{sol}{2.1.7}
-	If $(x, \bar y) \in \ZZ \times (\intmod)$ is such that $k(x, \bar y) = (0, \bar 0)$ for $k \geq 1$, then $kx = 0$ in $\ZZ$, so $x = 0$.
-    Conversely, $n(0, \bar y) = (0, \bar 0)$, so $(0, \bar y)$ has finite order.
-    Therefore, $(x, \bar y) \in \tor(\ZZ \times (\intmod))$ if and only if $x = 0$, so
-    \[
-    	\tor(\ZZ \times (\intmod)) = \set{(0, \bar y) \mid \bar y \in \intmod}.
-    \]
-    Consider $H = \set{(x, \bar y) \in \ZZ \times (\intmod) \mid x \neq 0} \cup \set{(0, \bar 0)}$.
-    By the first part, $(x, \bar y) \in \ZZ \times (\intmod)$ has infinite order if and only if $x \neq 0$, so $H$ is exactly the set of elements of infinite order together with the identity.
-	We have $(1, \bar 1), (-1, \bar 0) \in H$, but $(0, \bar 1) = (1, \bar 1) + (-1, \bar 0) \notin H$ since $\bar 1 \neq \bar 0$.
-	Hence, $H$ is not a subgroup of $\ZZ \times (\intmod)$.
+  If $(x, \bar y) \in \ZZ \times (\intmod)$ is such that $k(x, \bar y) = (0, \bar 0)$ for $k \geq 1$, then $k x = 0$ in $\ZZ$, so $x = 0$.
+  Conversely, $n(0, \bar y) = (0, \bar 0)$, so $(0, \bar y)$ has finite order.
+  Therefore, $(x, \bar y) \in \tor(\ZZ \times (\intmod))$ if and only if $x = 0$, so
+  \[
+    \tor(\ZZ \times (\intmod)) = \set{(0, \bar y) \mid \bar y \in \intmod}.
+  \]
+  Consider $H = \set{(x, \bar y) \in \ZZ \times (\intmod) \mid x \neq 0} \cup \set{(0, \bar 0)}$.
+  By the first part, $(x, \bar y) \in \ZZ \times (\intmod)$ has infinite order if and only if $x \neq 0$, so $H$ is exactly the set of elements of infinite order together with the identity.
+  We have $(1, \bar 1), (-1, \bar 0) \in H$, but $(0, \bar 1) = (1, \bar 1) + (-1, \bar 0) \notin H$ since $\bar 1 \neq \bar 0$.
+  Hence, $H$ is not a subgroup of $\ZZ \times (\intmod)$.
 \end{sol}
 
 \begin{sol}{2.1.8}
-    \rightimp Suppose $H \cup K \leq G$ and $H \nsubseteq K$.
-	Then there exists $h \in H$ such that $h \notin K$.
-	Since $H \cup K \leq G$, for any $k \in K$, we have $hk \in H \cup K$.
-	If $hk \in K$, then $h = (hk)k\inv \in K$, contradicting our assumption.
-	Therefore, $hk \in H$, so $k = h\inv(hk) \in H$, and hence $K \subseteq H$.
+  \rightimp Suppose $H \cup K \leq G$ and $H \nsubseteq K$.
+  Then there exists $h \in H$ such that $h \notin K$.
+  Since $H \cup K \leq G$, for any $k \in K$, we have $h k \in H \cup K$.
+  If $h k \in K$, then $h = (h k)k\inv \in K$, contradicting our assumption.
+  Therefore, $h k \in H$, so $k = h\inv(h k) \in H$, and hence $K \subseteq H$.
 
-    \leftimp If $H \subseteq K$ or $K \subseteq H$, then $H \cup K$ equals $K$ or $H$, respectively, so $H \cup K \leq G$.
+  \leftimp If $H \subseteq K$ or $K \subseteq H$, then $H \cup K$ equals $K$ or $H$, respectively, so $H \cup K \leq G$.
 \end{sol}
 
 \begin{sol}![Special Linear Group]{2.1.9}
-    Since $\det(I_n) = 1$, $I_n \in \SL_n(F)$.
-	Suppose $A, B \in \SL_n(F)$.
-	Then
-    \[
-        \det(AB\inv)
-        = \det(A)\det(B\inv)
-        = fr{\det(A)}{\det(B)}
-        = 1,
-    \]
-    wherefore $AB\inv \in \SL_n(F)$, and hence $\SL_n(F) \leq \gl_n(F)$ by the Subgroup Criterion.
+  Since $\det(I_n) = 1$, $I_n \in \SL_n(F)$.
+  Suppose $A, B \in \SL_n(F)$.
+  Then
+  \[
+    \det(A B\inv)
+    = \det(A)\det(B\inv)
+    = \fr{\det(A)}{\det(B)}
+    = 1,
+  \]
+  wherefore $A B\inv \in \SL_n(F)$, and hence $\SL_n(F) \leq \gl_n(F)$.
 \end{sol}
 
 \begin{sol}!{2.1.10}
-    We prove (b) and note that (a) is a special case with $I = \set{1, 2}$ and $H_1 = H$, $H_2 = K$.
-	Let $I$ be a nonempty indexing set, and consider the collection of subgroups $\set{ H_i }_{i \in I}$ of $G$.
-	Let
-    \[
-    	L = \bigcap_{i \in I} H_i.
-    \]
-    Since $1 \in H_i$ for all $i \in I$, $1 \in L$.
-	Suppose $a, b \in L$.
-	Then $a, b \in H_i$ for all $i \in I$.
-	Since each $H_i$ is a subgroup of $G$, $ab\inv \in H_i$ for all $i \in I$.
-	Hence, $ab\inv \in L$, so $L \leq G$ by the Subgroup Criterion.
+  We prove (b) and note that (a) is a special case with $I = \set{1, 2}$ and $H_1 = H$, $H_2 = K$.
+  Let $I$ be a nonempty indexing set, and consider the collection of subgroups $\set{ H_i }_{i \in I}$ of $G$.
+  Let
+  \[
+    L = \bigcap_{i \in I} H_i.
+  \]
+  Since $1 \in H_i$ for all $i \in I$, $1 \in L$.
+  Suppose $a, b \in L$.
+  Then $a, b \in H_i$ for all $i \in I$.
+  Since each $H_i$ is a subgroup of $G$, $a b\inv \in H_i$ for all $i \in I$.
+  Hence, $a b\inv \in L$, so $L \leq G$.
 \end{sol}
 
 \begin{sol}{2.1.11}
-    Let $C$ be the set in each part.
-    \begin{subsolutions}
-        \item Since $1 \in A$, $(1, 1) \in C$ so that $C$ is nonempty.
-        Suppose $(a_1, 1), (a_2, 1) \in C$.
-        Then
-        \[
-            (a_1, 1)(a_2, 1)\inv
-            = (a_1, 1)(a_2\inv, 1)
-            = (a_1a_2\inv, 1) \in C
-        \]
-        since $a_1a_2\inv \in A$.
-        Hence, $C \leq A \times B$ by the Subgroup Criterion.
+  Let $C$ be the set in each part.
+  \begin{subsolutions}
+    \item Since $1 \in A$, $(1, 1) \in C$ so that $C$ is nonempty.
+    Suppose $(a_1, 1), (a_2, 1) \in C$.
+    Then
+    \[
+      (a_1, 1)(a_2, 1)\inv
+      = (a_1, 1)(a_2\inv, 1)
+      = (a_1 a_2\inv, 1)
+      \in C
+    \]
+    since $a_1 a_2\inv \in A$.
+    Hence, $C \leq A \times B$.
 
-        \item This is part (a) with the roles of $A$ and $B$ reversed.
+    \item This is part (a) with the roles of $A$ and $B$ reversed.
 
-        \item Since $1 \in A$, $(1, 1) \in C$ so that $C$ is nonempty.
-        Suppose $(a_1, a_1), (a_2, a_2) \in C$.
-        Then
-        \[
-            (a_1, a_1)(a_2, a_2)\inv
-            = (a_1, a_1)(a_2\inv, a_2\inv)
-            = (a_1a_2\inv, a_1a_2\inv) \in C
-        \]
-        since $a_1a_2\inv \in A$.
-	    Hence, $C \leq A \times B$ by the Subgroup Criterion. \qedhere
-    \end{subsolutions}
+    \item Since $1 \in A$, $(1, 1) \in C$ so that $C$ is nonempty.
+    Suppose $(a_1, a_1), (a_2, a_2) \in C$.
+    Then
+    \[
+      (a_1, a_1)(a_2, a_2)\inv
+      = (a_1, a_1)(a_2\inv, a_2\inv)
+      = (a_1 a_2\inv, a_1 a_2\inv)
+      \in C
+    \]
+    since $a_1 a_2\inv \in A$.
+    Hence, $C \leq A \times B$. \qedhere
+  \end{subsolutions}
 \end{sol}
 
 \begin{sol}{2.1.12}
-    Let $B$ be the set in each part.
-    \begin{subsolutions}
-        \item Since $1 = 1^n$, $1 \in B$ so that $B$ is nonempty.
-        Suppose $a^n, b^n \in B$.
-        Since $A$ is abelian, we have
-        \[
-            (a^n)(b^n)\inv
-            = a^n b^{-n}
-            = (ab\inv)^n \in B,
-        \]
-	    and thus $B \leq A$ by the Subgroup Criterion.
+  Let $B$ be the set in each part.
+  \begin{subsolutions}
+    \item Since $1 = 1^n$, $1 \in B$ so that $B$ is nonempty.
+    Suppose $a^n, b^n \in B$.
+    Since $A$ is abelian, we have
+    \[
+      (a^n)(b^n)\inv
+      = a^n b^{-n}
+      = (a b\inv)^n
+      \in B,
+    \]
+    and thus $B \leq A$.
 
-        \item Since $1^n = 1$, $1 \in B$ so that $B$ is nonempty.
-        Suppose $a, b \in B$.
-        Since $A$ is abelian, we have
-        \[
-            (ab\inv)^n
-            = a^n (b\inv)^n
-            = a^n (b^n)\inv
-            = 1,
-        \]
-        so $ab\inv \in B$, and thus $B \leq A$ by the Subgroup Criterion. \qedhere
-    \end{subsolutions}
+    \item Since $1^n = 1$, $1 \in B$ so that $B$ is nonempty.
+    Suppose $a, b \in B$.
+    Since $A$ is abelian, we have
+    \[
+      (a b\inv)^n
+      = a^n (b\inv)^n
+      = a^n (b^n)\inv
+      = 1,
+    \]
+    so $a b\inv \in B$, and thus $B \leq A$. \qedhere
+  \end{subsolutions}
 \end{sol}
 
 \begin{sol}{2.1.13}
-    If $H$ has no nonzero element, then $H = 0$.
-    Otherwise, let $a/b \in H$ be nonzero with $a, b \in \ZZ$, where $b \neq 0$ and $a \neq 0$ since $a/b \neq 0$.
-    Then $b(a/b) = a \in H$ so that $1/a \in H$, whence $1 \in H$.
-	Now let $c/d \in \QQ$ for some $c, d \in \ZZ$ with $d \neq 0$.
-	Then $d(1) = d \in H$ so that $1/d \in H$, and $c(1/d) = c/d \in H$.
-	Since $c/d$ was arbitrary, $H = \QQ$.
+  If $H$ has no nonzero element, then $H = 0$.
+  Otherwise, let $a/b \in H$ be nonzero with $a, b \in \ZZ$, where $b \neq 0$ and $a \neq 0$ since $a/b \neq 0$.
+  Then $b(a/b) = a \in H$ so that $1/a \in H$, whence $1 \in H$.
+  Now let $c/d \in \QQ$ for some $c, d \in \ZZ$ with $d \neq 0$.
+  Then $d(1) = d \in H$ so that $1/d \in H$, and $c(1/d) = c/d \in H$.
+  Since $c/d$ was arbitrary, $H = \QQ$.
 \end{sol}
 
 \begin{sol}{2.1.14}
-    Let $H$ be the set in question.
-	All reflections are in $H$.
-	In particular, $s$ and $sr$ are in $H$, but $r = s(sr) \notin H$ since $\abs r = n > 2$.
+  Let $H$ be the set in question.
+  All reflections are in $H$.
+  In particular, $s$ and $s r$ are in $H$, but $r = s(s r) \notin H$ since $\abs r = n > 2$.
 \end{sol}
 
 \begin{sol}{2.1.15}
-    Let $H$ be the union in question.
-	Then $1 \in H_1 \subseteq H$.
-	Let $a, b \in H$ so that there exist $m, n \in \zp$ where $a \in H_m$ and $b \in H_n$.
-    With $k = \max(m, n)$, we have $H_m \subseteq H_k$ and $H_n \subseteq H_k$, and thus $a, b \in H_k$.
-    Since $H_k \leq G$, $ab\inv \in H_k$, and hence $ab\inv \in H$.
-	Therefore, $H \leq G$ by the Subgroup Criterion.
+  Let $H$ be the union in question.
+  Then $1 \in H_1 \subseteq H$.
+  Let $a, b \in H$ so that there exist $m, n \in \zp$ where $a \in H_m$ and $b \in H_n$.
+  With $k = \max(m, n)$, we have $H_m \subseteq H_k$ and $H_n \subseteq H_k$, and thus $a, b \in H_k$.
+  Since $H_k \leq G$, $a b\inv \in H_k$, and hence $a b\inv \in H$.
+  Therefore, $H \leq G$.
 \end{sol}
 
 \begin{sol}{2.1.16}
-    Let $\ut_n(F)$ denote the set in question.
-	Observe that $I_n \in \ut_n(F)$ so that $\ut_n(F)$ is nonempty.
-	Suppose $A, B \in \ut_n(F)$, and consider $C = AB$.
-    Since $\gl_n(F)$ is a group, $C \in \gl_n(F)$.
-	Moreover, the $(i, j)$th entry of $C$ is given by
-    \[
-    	c_{ij} = \sum_{k = 1}^n a_{ik}b_{kj}.
-    \]
-    If $i > j$, then for each $k$, either $i > k$ or $k \geq i > j$, and thus $a_{ik}b_{kj} = 0$.
-    Therefore, $c_{ij} = 0$ for all $i > j$, and $C \in \ut_n(F)$.
+  Let $\ut_n(F)$ denote the set in question.
+  Observe that $I_n \in \ut_n(F)$ so that $\ut_n(F)$ is nonempty.
+  Suppose $A, B \in \ut_n(F)$, and consider $C = A B$.
+  Since $\gl_n(F)$ is a group, $C \in \gl_n(F)$.
+  Moreover, the $(i, j)$th entry of $C$ is given by
+  \[
+    c_{ij} = \sum_{k = 1}^n a_{ik} b_{kj}.
+  \]
+  If $i > j$, then for each $k$, either $i > k$ or $k \geq i > j$, and thus $a_{ik} b_{kj} = 0$.
+  Therefore, $c_{ij} = 0$ for all $i > j$, and $C \in \ut_n(F)$.
 
-    Now let $A \in \ut_n(F)$ and $X = A\inv$.
-    Since $A \in \gl_n(F)$, $\det A = \prod_i a_{ii} \neq 0$, so $a_{ii} \neq 0$ for all $i$.
-    Fix column $j$ and consider $i > j$.
-    Because $a_{ik} = 0$ for $k < i$ and $i \neq j$, the $i$th row of $AX = I_n$ gives
-    \[
-        a_{ii}x_{ij} + \sum_{k > i} a_{ik}x_{kj} = 0.
-    \]
-    By induction on $i$ from $n$ down to $j+1$, we have $x_{kj} = 0$ for all $k > i$, so $a_{ii}x_{ij} = 0$, and hence $x_{ij} = 0$.
-    Therefore, $X$ is upper triangular, and $X \in \ut_n(F)$.
+  Now let $A \in \ut_n(F)$ and $X = A\inv$.
+  Since $A \in \gl_n(F)$, $\det A = \prod_i a_{ii} \neq 0$, so $a_{ii} \neq 0$ for all $i$.
+  Fix column $j$ and consider $i > j$.
+  Because $a_{ik} = 0$ for $k < i$ and $i \neq j$, the $i$th row of $A X = I_n$ gives
+  \[
+    a_{ii} x_{ij} + \sum_{k > i} a_{ik} x_{kj} = 0.
+  \]
+  By induction on $i$ from $n$ down to $j+1$, we have $x_{kj} = 0$ for all $k > i$, so $a_{ii} x_{ij} = 0$, and hence $x_{ij} = 0$.
+  Therefore, $X$ is upper triangular, and $X \in \ut_n(F)$.
 \end{sol}
 
 \begin{sol}{2.1.17}
-    Let $H$ be the set in question.
-    We have $I_n \in H$ so that $H$ is nonempty.
-	Suppose $A, B \in H$.
-	By \exref{2.1.16}, $AB \in \ut_n(F)$, so it remains to check that $(AB)_{ii} = 1$ for all $i$.
-	We have
-    \[
-    	(AB)_{ii} = \sum_{k = 1}^n a_{ik}b_{ki}.
-    \]
-    Since $a_{ik} = 0$ for $k < i$ and $b_{ki} = 0$ for $k > i$, the sum evaluates to $a_{ii}b_{ii} = 1$ for all $i$, so $H$ is closed under multiplication.
-	
-    Now let $A \in H$ and $X = A\inv$.
-    By \exref{2.1.16}, $X \in \ut_n(F)$, so it remains to check that $x_{ii} = 1$ for all $i$.
-    Since both $A$ and $X$ are upper triangular, the diagonal computation above gives $(AX)_{ii} = a_{ii}x_{ii} = 1$ for all $i$.
-    Since $a_{ii} = 1$, we have $x_{ii} = 1$ for all $i$, and hence $X \in H$.
+  Let $H$ be the set in question.
+  We have $I_n \in H$ so that $H$ is nonempty.
+  Suppose $A, B \in H$.
+  By \exref{2.1.16}, $A B \in \ut_n(F)$, so it remains to check that $(A B)_{ii} = 1$ for all $i$.
+  We have
+  \[
+    (A B)_{ii} = \sum_{k = 1}^n a_{ik} b_{ki}.
+  \]
+  Since $a_{ik} = 0$ for $k < i$ and $b_{ki} = 0$ for $k > i$, the sum evaluates to $a_{ii} b_{ii} = 1$ for all $i$, so $H$ is closed under multiplication.
+
+  Now let $A \in H$ and $X = A\inv$.
+  By \exref{2.1.16}, $X \in \ut_n(F)$, so it remains to check that $x_{ii} = 1$ for all $i$.
+  Since both $A$ and $X$ are upper triangular, the diagonal computation above gives $(A X)_{ii} = a_{ii} x_{ii} = 1$ for all $i$.
+  Since $a_{ii} = 1$, we have $x_{ii} = 1$ for all $i$, and hence $X \in H$.
 \end{sol}

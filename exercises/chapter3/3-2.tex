@@ -1,324 +1,327 @@
 \subsection{More on Cosets and Lagrange's Theorem}
 
 \begin{sol}{3.2.1}
-    By Lagrange's Theorem, the order of a subgroup must divide $120$, so the permissible orders out of the given list are $1$, $2$, $5$, $15$, and $60$.
-	The corresponding indices are $120$, $60$, $24$, $8$, and $2$, respectively.
+  By Lagrange's Theorem, the order of a subgroup must divide $120$, so the permissible orders out of the given list are $1$, $2$, $5$, $15$, and $60$.
+  The corresponding indices are $120$, $60$, $24$, $8$, and $2$, respectively.
 \end{sol}
 
 \begin{sol}{3.2.2}
-    Recall that $\abs{S_3} = 6$.
-	The subgroups $1$ and $S_3$ are a given part of the lattice.
-	By Lagrange's Theorem, the possible orders of proper, nontrivial subgroups are $2$ and $3$.
-	By Corollary 3.10, these groups are isomorphic to $Z_2$ and $Z_3$, respectively, and thus are cyclic.
-	Therefore, the subgroups of order $2$ are precisely $gen{cyc{1 2}}$, $gen{cyc{1 3}}$, and $gen{cyc{2 3}}$.
-	Since $\gen{\cyc{1 2 3}}$ contains both elements of order $3$ in $S_3$, it is the only subgroup of order $3$.
+  Recall that $\abs{S_3} = 6$.
+  The subgroups $1$ and $S_3$ are a given part of the lattice.
+  By Lagrange's Theorem, the possible orders of proper, nontrivial subgroups are $2$ and $3$.
+  By Corollary 3.10, these groups are isomorphic to $Z_2$ and $Z_3$, respectively, and thus are cyclic.
+  Therefore, the subgroups of order $2$ are precisely $\gen{\cyc{1 2}}$, $\gen{\cyc{1 3}}$, and $\gen{\cyc{2 3}}$.
+  Since $\gen{\cyc{1 2 3}}$ contains both elements of order $3$ in $S_3$, it is the only subgroup of order $3$.
 
-    We now consider the joins and intersections of the subgroups.
-	By \exref{2.4.5}, the join of any two distinct subgroups of order $2$ is $S_3$.
-	By Lagrange's Theorem, the order of the join of a subgroup of order $2$ with a subgroup of order $3$ is divisible by $lcm(2, 3) = 6$, and therefore the join must be $S_3$.
-	Observe that any two distinct subgroups of order $2$ intersect trivially, and the intersection of any subgroup of order $2$ with the subgroup of order $3$ is also trivial since none of the elements of order $2$ are contained in the subgroup of order $3$.
-	Hence, the lattice is correct.
+  We now consider the joins and intersections of the subgroups.
+  By \exref{2.4.5}, the join of any two distinct subgroups of order $2$ is $S_3$.
+  By Lagrange's Theorem, the order of the join of a subgroup of order $2$ with a subgroup of order $3$ is divisible by $\lcm(2, 3) = 6$, and therefore the join must be $S_3$.
+  Observe that any two distinct subgroups of order $2$ intersect trivially, and the intersection of any subgroup of order $2$ with the subgroup of order $3$ is also trivial since none of the elements of order $2$ are contained in the subgroup of order $3$.
+  Hence, the lattice is correct.
 \end{sol}
 
 \begin{sol}{3.2.3}
-    We have $abs{Q_8} = 8$.
-	Moreover, the subgroups $1$ and $Q_8$ are part of the lattice.
-	By Lagrange's Theorem, the possible orders of proper, nontrivial subgroups are $2$ and $4$.
-	By Corollary 3.10, any subgroup of order $2$ is cyclic, and the only element of order $2$ in $Q_8$ is $-1$, hence $gen{-1}$ is the only subgroup of order $2$.
-	Because $Q_8$ only has one element of order $2$, and a noncyclic group of order $4$ must have three elements of order $2$, each subgroup of order $4$ must be cyclic.
-	Therefore, the subgroups of order $4$ are precisely $gen i$, $gen j$, and $gen k$.
+  We have $\abs{Q_8} = 8$.
+  Moreover, the subgroups $1$ and $Q_8$ are part of the lattice.
+  By Lagrange's Theorem, the possible orders of proper, nontrivial subgroups are $2$ and $4$.
+  By Corollary 3.10, any subgroup of order $2$ is cyclic, and the only element of order $2$ in $Q_8$ is $-1$, hence $\gen{-1}$ is the only subgroup of order $2$.
+  Because $Q_8$ only has one element of order $2$, and a noncyclic group of order $4$ must have three elements of order $2$, each subgroup of order $4$ must be cyclic.
+  Therefore, the subgroups of order $4$ are precisely $\gen i$, $\gen j$, and $\gen k$.
 
-	We now consider the joins and intersections of the subgroups.
-	By Lagrange's Theorem, the order of the join of any two distinct subgroups of order $4$ must divide $8$.
-	Since the join must properly contain a subgroup of order $4$, it must have order $8$, and therefore the join is $Q_8$.
-	Moreover, the join of the subgroup of order $2$ with any subgroup of order $4$ is the subgroup of order $4$, since $gen{-1}$ is contained in each subgroup of order $4$.
-	The intersections of any two distinct subgroups of order $4$ and the intersection of the subgroup of order $2$ with any subgroup of order $4$ are all $\gen{-1}$.
-	Hence, the lattice is correct.
+  We now consider the joins and intersections of the subgroups.
+  By Lagrange's Theorem, the order of the join of any two distinct subgroups of order $4$ must divide $8$.
+  Since the join must properly contain a subgroup of order $4$, it must have order $8$, and therefore the join is $Q_8$.
+  Moreover, the join of the subgroup of order $2$ with any subgroup of order $4$ is the subgroup of order $4$, since $\gen{-1}$ is contained in each subgroup of order $4$.
+  The intersections of any two distinct subgroups of order $4$ and the intersection of the subgroup of order $2$ with any subgroup of order $4$ are all $\gen{-1}$.
+  Hence, the lattice is correct.
 \end{sol}
 
 \begin{sol}{3.2.4}
-	Suppose $Z(G) \neq 1$.
-	By Lagrange's Theorem, $Z(G)$ has order $p$, $q$, or $pq$.
-	If $abs{Z(G)} = pq$, then $Z(G) = G$, so $G$ is abelian.
-	If $abs{Z(G)} = p$ or $q$, then $\abs{G/Z(G)} = pq/p = q$ or $pq/q = p$, which is prime.
-	By Corollary 3.10, $G/Z(G)$ is cyclic, and by \exref{3.1.36}, $G$ is abelian.
+  Suppose $Z(G) \neq 1$.
+  By Lagrange's Theorem, $Z(G)$ has order $p$, $q$, or $p q$.
+  If $\abs{Z(G)} = p q$, then $Z(G) = G$, so $G$ is abelian.
+  If $\abs{Z(G)} = p$ or $q$, then $\abs{G/Z(G)} = p q/p = q$ or $p q/q = p$, which is prime.
+  By Corollary 3.10, $G/Z(G)$ is cyclic, and by \exref{3.1.36}, $G$ is abelian.
 \end{sol}
 
 \begin{sol}!{3.2.5}
-    \begin{subsolutions}
-        \item Since $1 in H$, we have $g1g inv = 1 in gHg inv$.
-    	Let $gh_1g inv, gh_2g inv in gHg inv$ for some $h_1, h_2 in H$.
-    	Then $h_1h_2 inv in H$, so
-    	\[
-    		(gh_1g inv)(gh_2g inv)inv = (gh_1g inv)(g h_2 inv g inv) = g(h_1h_2 inv)g inv in gHg inv.
-    	\]
-    	Therefore, $gHg inv leq G$, and by \exref{1.7.17}, $abs{gHg inv} = abs{H}$.
+  \begin{subsolutions}
+    \item Since $1 \in H$, we have $g 1 g\inv = 1 \in g H g\inv$.
+    Let $g h_1 g\inv, g h_2 g\inv \in g H g\inv$ for some $h_1, h_2 \in H$.
+    Then $h_1 h_2\inv \in H$, so
+    \[
+      (g h_1 g\inv)(g h_2 g\inv)\inv = (g h_1 g\inv)(g h_2\inv g\inv)
+      = g(h_1 h_2\inv)g\inv
+      \in g H g\inv.
+    \]
+    Therefore, $g H g\inv \leq G$, and by \exref{1.7.17}, $\abs{g H g\inv} = \abs{H}$.
 
-        \item By part (a), $gHg inv leq G$ and $abs{gHg inv} = abs{H} = n$.
-    	Uniqueness of $H$ gives $gHg inv = H$ for all $g in G$, and thus $H nsub G$. \qedhere
-    \end{subsolutions}
+    \item By part (a), $g H g\inv \leq G$ and $\abs{g H g\inv} = \abs{H} = n$.
+    Uniqueness of $H$ gives $g H g\inv = H$ for all $g \in G$, and thus $H \nsub G$. \qedhere
+  \end{subsolutions}
 \end{sol}
 
 \begin{sol}{3.2.6}
-    Suppose $Hg = g'H$ for some $g' \in G$.
-	Note that $g \in Hg$ so that $g \in g'H$.
-	Then $Hg = g'H = gH$, so $gHg inv = H$ and $g \in N_G(H)$.
+  Suppose $H g = g'H$ for some $g' \in G$.
+  Note that $g \in H g$ so that $g \in g'H$.
+  Then $H g = g'H = g H$, so $g H g\inv = H$ and $g \in N_G(H)$.
 \end{sol}
 
 \begin{sol}!{3.2.7}
-    Let $a, b, c \in G$.
-	To show that $\sim$ is an equivalence relation, we check the three properties:
-    \begin{itemize}
-        \item Reflexive: $a \sim a$ since $a\inv a = 1 \in H$.
+  Let $a, b, c \in G$.
+  To show that $\sim$ is an equivalence relation, we check the three properties:
+  \begin{itemize}
+    \item Reflexive: $a \sim a$ since $a\inv a = 1 \in H$.
 
-        \item Symmetric: If $a \sim b$, then $b\inv a \in H$.
-	Then $(b\inv a)\inv = a\inv b \in H$, hence $b \sim a$.
+    \item Symmetric: If $a \sim b$, then $b\inv a \in H$.
+    Then $(b\inv a)\inv = a\inv b \in H$, hence $b \sim a$.
 
-        \item Transitive: If $a \sim b$ and $b \sim c$, then $b\inv a, c\inv b \in H$.
-	Then $(c\inv b)(b\inv a) = c\inv a \in H$, hence $a \sim c$.
-    \end{itemize}
+    \item Transitive: If $a \sim b$ and $b \sim c$, then $b\inv a, c\inv b \in H$.
+    Then $(c\inv b)(b\inv a) = c\inv a \in H$, hence $a \sim c$.
+  \end{itemize}
 
-    The equivalence class of some $a \in G$ is given by $\set{b \in G \mid b\inv a \in H}$.
-	Note that $b$ is in the equivalence class of $a$ when $b\inv a = h$ for some $h \in H$, hence $b = ah\inv$.
-	The set becomes $\set{ah\inv \mid h \in H}$, which is the left coset of $H$ containing $a$.
-	By Proposition 0.2, the equivalence classes partition $G$.
-	Since the equivalence classes are precisely the left cosets of $H$ in $G$, the left cosets of $H$ partition $G$.
+  The equivalence class of some $a \in G$ is given by $\set{b \in G \mid b\inv a \in H}$.
+  Note that $b$ is in the equivalence class of $a$ when $b\inv a = h$ for some $h \in H$, hence $b = a h\inv$.
+  The set becomes $\set{a h\inv \mid h \in H}$, which is the left coset of $H$ containing $a$.
+  By Proposition 0.2, the equivalence classes partition $G$.
+  Since the equivalence classes are precisely the left cosets of $H$ in $G$, the left cosets of $H$ partition $G$.
 \end{sol}
 
 \begin{sol}{3.2.8}
-    Let $\abs H = m$ and $\abs K = n$ such that $(m, n) = 1$.
-	Let $\ell = \abs{H \cap K}$.
-	Since $H \cap K \leq H$ and $H \cap K \leq K$, by Lagrange's Theorem, $\ell \mid m$ and $\ell \mid n$.
-	It follows that $\ell \mid (m, n) = 1$, hence $\ell = 1$.
+  Let $\abs H = m$ and $\abs K = n$ such that $(m, n) = 1$.
+  Let $\ell = \abs{H \cap K}$.
+  Since $H \cap K \leq H$ and $H \cap K \leq K$, by Lagrange's Theorem, $\ell \mid m$ and $\ell \mid n$.
+  It follows that $\ell \mid (m, n) = 1$, hence $\ell = 1$.
 \end{sol}
 
 \begin{sol}!{3.2.9}
-    \begin{subsolutions}
-        \item Let $\SSS'$ denote the set of $(p - 1)$-tuples of elements of $G$.
-    	Observe that $\abs{\SSS'} = \abs{G}^{p-1}$.
-    	Define the mapping
-        \[
-        	\phi \colon \SSS' \to \SSS \quad \text{by} \quad \phi(x_1, x_2, \dots, x_{p-1}) = (x_1, x_2, \dots, x_{p-1}, (x_1x_2 \cdots x_{p-1})\inv)
-        \]
-        To show that $\phi$ is injective, suppose $\phi(x_1, \dots, x_{p-1}) = \phi(y_1, \dots, y_{p-1})$.
-    	Then $x_i = y_i$ for all $1 \leq i \leq p - 1$, and the last inverse term must imply $x_1x_2 \cdots x_{p - 1} = y_1y_2 \cdots y_{p - 1}$ since inverses are unique in a group.
-    	Hence, $\phi$ is injective.
-    	Moreover, this mapping is clearly surjective.
-    	It follows that $\abs\SSS = \abs{\SSS'} = \abs{G}^{p-1}$.
+  \begin{subsolutions}
+    \item Let $\SSS'$ denote the set of $(p - 1)$-tuples of elements of $G$.
+    Observe that $\abs{\SSS'} = \abs{G}^{p-1}$.
+    Define the mapping
+    \[
+      \phi \colon \SSS' \to \SSS \quad \text{by} \quad \phi(x_1, x_2, \dots, x_{p-1}) = (x_1, x_2, \dots, x_{p-1}, (x_1 x_2 \cdots x_{p-1})\inv)
+    \]
+    To show that $\phi$ is injective, suppose $\phi(x_1, \dots, x_{p-1}) = \phi(y_1, \dots, y_{p-1})$.
+    Then $x_i = y_i$ for all $1 \leq i \leq p - 1$, and the last inverse term must imply $x_1 x_2 \cdots x_{p - 1} = y_1 y_2 \cdots y_{p - 1}$ since inverses are unique in a group.
+    Hence, $\phi$ is injective.
+    Moreover, this mapping is clearly surjective.
+    It follows that $\abs\SSS = \abs{\SSS'} = \abs{G}^{p-1}$.
 
-        \item Let $\alpha = (x_1, x_2, \dots, x_p) \in \SSS$.
-    	A cyclic permutation of $\alpha$ shifts the $i$-th coordinate of $\alpha$ to the $(i + k)$-th coordinate of $\beta$ for some fixed $k$, where the indices are taken modulo $p$ when $i + k > p$.
-    	Explicitly, $\beta = (x_k, x_{k+1}, \dots, x_p, x_1, x_2, \dots, x_{k-1})$ for some $1 \leq k \leq p$.
-    	Observe that these consist of the same elements as $\alpha$, just in a different order.
-    	Moreover, observe that if $x_1x_2 \cdots x_p = 1$, then $x_1x_2 \cdots x_{k - 1} = (x_k x_{k + 1} \cdots x_p)\inv$.
-    	It follows that
-        \[
-            x_k x_{k+1} \cdots x_p x_1 x_2 \cdots x_{k-1}
-            = x_k x_{k + 1} \cdots x_p (x_k x_{k + 1} \cdots x_p)\inv
-            = 1
-        \]
-        so that $\beta \in \SSS$.
+    \item Let $\alpha = (x_1, x_2, \dots, x_p) \in \SSS$.
+    A cyclic permutation of $\alpha$ shifts the $i$-th coordinate of $\alpha$ to the $(i + k)$-th coordinate of $\beta$ for some fixed $k$, where the indices are taken modulo $p$ when $i + k > p$.
+    Explicitly, $\beta = (x_k, x_{k+1}, \dots, x_p, x_1, x_2, \dots, x_{k-1})$ for some $1 \leq k \leq p$.
+    Observe that these consist of the same elements as $\alpha$, just in a different order.
+    Moreover, observe that if $x_1 x_2 \cdots x_p = 1$, then $x_1 x_2 \cdots x_{k - 1} = (x_k x_{k + 1} \cdots x_p)\inv$.
+    It follows that
+    \[
+      x_k x_{k+1} \cdots x_p x_1 x_2 \cdots x_{k-1}
+      = x_k x_{k + 1} \cdots x_p (x_k x_{k + 1} \cdots x_p)\inv
+      = 1
+    \]
+    so that $\beta \in \SSS$.
 
-        \item Let $\alpha, \beta, \gamma \in \SSS$.
-    	We check the three properties of an equivalence relation:
-        \begin{itemize}
-            \item Reflexive: Since $\alpha$ shifted by 0 is itself, $\alpha \sim \alpha$.
+    \item Let $\alpha, \beta, \gamma \in \SSS$.
+    We check the three properties of an equivalence relation:
+    \begin{itemize}
+      \item Reflexive: Since $\alpha$ shifted by 0 is itself, $\alpha \sim \alpha$.
 
-            \item Symmetric: If $\alpha \sim \beta$, then $\beta$ is a shift of $\alpha$ by some $k$.
-    	Then shifting $\beta$ by $p - k$ returns $\alpha$, hence $\beta \sim \alpha$.
+      \item Symmetric: If $\alpha \sim \beta$, then $\beta$ is a shift of $\alpha$ by some $k$.
+      Then shifting $\beta$ by $p - k$ returns $\alpha$, hence $\beta \sim \alpha$.
 
-            \item Transitive: If $\alpha \sim \beta$ and $\beta \sim \gamma$, then $\beta$ is a shift of $\alpha$ by some $k_1$, and $\gamma$ is a shift of $\beta$ by some $k_2$.
-    	Then shifting $\alpha$ by $(k_1 + k_2) \pmod p$ returns $\gamma$, hence $\alpha \sim \gamma$.
-        \end{itemize}
-        \rightimp Let $[\alpha]$ denote the equivalence class of $\sim$ that contains $\alpha$, and let $\alpha = (x_1, x_2, \dots, x_p)$.
-    	If $[\alpha]$ contains a single element, then every cyclic permutation of $\alpha$ is equal to $\alpha$.
-    	In particular, the cyclic permutation that shifts each coordinate by 1 must be equal to $\alpha$, hence $x_2 = x_1, x_3 = x_2, \dots, x_p = x_{p-1}, x_1 = x_p$.
-    	It follows that $\alpha = (x, x, \dots, x)$ for some $x \in G$.
-    	Since $\alpha \in \SSS$, $x^p = 1$.
-    
-    	\leftimp Suppose $\alpha = (x, x, \dots, x)$ for some $x \in G$ such that $x^p = 1$.
-    	Then any cyclic permutation of $\alpha$ is equal to $\alpha$, hence $[\alpha]$ contains a single element.
+      \item Transitive: If $\alpha \sim \beta$ and $\beta \sim \gamma$, then $\beta$ is a shift of $\alpha$ by some $k_1$, and $\gamma$ is a shift of $\beta$ by some $k_2$.
+      Then shifting $\alpha$ by $(k_1 + k_2) \pmod p$ returns $\gamma$, hence $\alpha \sim \gamma$.
+    \end{itemize}
+    \rightimp Let $[\alpha]$ denote the equivalence class of $\sim$ that contains $\alpha$, and let $\alpha = (x_1, x_2, \dots, x_p)$.
+    If $[\alpha]$ contains a single element, then every cyclic permutation of $\alpha$ is equal to $\alpha$.
+    In particular, the cyclic permutation that shifts each coordinate by 1 must be equal to $\alpha$, hence $x_2 = x_1, x_3 = x_2, \dots, x_p = x_{p-1}, x_1 = x_p$.
+    It follows that $\alpha = (x, x, \dots, x)$ for some $x \in G$.
+    Since $\alpha \in \SSS$, $x^p = 1$.
 
-        \item Let $\alpha = (x_1, x_2, \dots, x_p) \in \SSS$ where the $x_i$ need not be distinct, and let $[\alpha]$ be the equivalence class containing $\alpha$.
-    	Let $[\alpha]$ have $n$ elements.
-    	Note that for any two coordinates $x_i$ and $x_j$, if there exists some $k \in \ZZ$ such that $i + kn \equiv j \pmod p$, then $x_i = x_j$ since shifting $\alpha$ by $kn$ returns $\alpha$ as there are only $n$ distinct cyclic permutations in $[\alpha]$.
-    
-        There are two cases to discuss, either $n = p$ or $1 \leq n < p$.
-    	If $n = p$, then all cyclic permutations of $\alpha$ are distinct, and we are done.
-    	Suppose $1 \leq n < p$.
-    	Since $p$ is prime, $(n, p) = 1$, hence there exists some $k \in \ZZ$ such that $kn \equiv 1 \pmod p$.
-    	In particular, $i + kn \equiv i + 1 \equiv j \pmod p$ implies $x_{i + 1} = x_j$.
-    	It follows that $x_i = x_j$ for all $1 \leq i, j \leq p$, hence $\alpha = (x, x, \dots, x)$ for some $x \in G$.
-    	By part (c), $[\alpha]$ contains a single element.
+    \leftimp Suppose $\alpha = (x, x, \dots, x)$ for some $x \in G$ such that $x^p = 1$.
+    Then any cyclic permutation of $\alpha$ is equal to $\alpha$, hence $[\alpha]$ contains a single element.
 
-        Since the equivalence classes partition $\SSS$, let $k$ be the number of classes of size 1 and $d$ be the number of classes of size $p$.
-    	Then $\abs\SSS = k + pd$, as desired.
+    \item Let $\alpha = (x_1, x_2, \dots, x_p) \in \SSS$ where the $x_i$ need not be distinct, and let $[\alpha]$ be the equivalence class containing $\alpha$.
+    Let $[\alpha]$ have $n$ elements.
+    Note that for any two coordinates $x_i$ and $x_j$, if there exists some $k \in \ZZ$ such that $i + k n \equiv j \pmod p$, then $x_i = x_j$ since shifting $\alpha$ by $k n$ returns $\alpha$ as there are only $n$ distinct cyclic permutations in $[\alpha]$.
 
-        \item Note that $\set{(1, 1, \dots, 1)}$ is an equivalence class of size 1, hence $k \geq 1$.
-    	From part (d), we have $\abs\SSS = \abs{G}^{p-1} = k + pd$.
-    	Since $p$ divides $\abs{G}$, it divides $\abs{G}^{p-1}$, hence it divides $k + pd$.
-    	It follows that $p$ divides $k$.
-    	Since $k \geq 1$, $k \geq p > 1$.
-    	In particular, there exists some equivalence class of size 1 that is not $\set{(1, 1, \dots, 1)}$, hence by part (c), there exists some $x \in G$ with $x^p = 1$ and $x \neq 1$.
-    	Thus, $G$ contains an element of order $p$. \qedhere
-    \end{subsolutions}
+    There are two cases to discuss, either $n = p$ or $1 \leq n < p$.
+    If $n = p$, then all cyclic permutations of $\alpha$ are distinct, and we are done.
+    Suppose $1 \leq n < p$.
+    Since $p$ is prime, $(n, p) = 1$, hence there exists some $k \in \ZZ$ such that $k n \equiv 1 \pmod p$.
+    In particular, $i + k n \equiv i + 1 \equiv j \pmod p$ implies $x_{i + 1} = x_j$.
+    It follows that $x_i = x_j$ for all $1 \leq i, j \leq p$, hence $\alpha = (x, x, \dots, x)$ for some $x \in G$.
+    By part (c), $[\alpha]$ contains a single element.
+
+    Since the equivalence classes partition $\SSS$, let $k$ be the number of classes of size 1 and $d$ be the number of classes of size $p$.
+    Then $\abs\SSS = k + p d$, as desired.
+
+    \item Note that $\set{(1, 1, \dots, 1)}$ is an equivalence class of size 1, hence $k \geq 1$.
+    From part (d), we have $\abs\SSS = \abs{G}^{p-1} = k + p d$.
+    Since $p$ divides $\abs{G}$, it divides $\abs{G}^{p-1}$, hence it divides $k + p d$.
+    It follows that $p$ divides $k$.
+    Since $k \geq 1$, $k \geq p > 1$.
+    In particular, there exists some equivalence class of size 1 that is not $\set{(1, 1, \dots, 1)}$, hence by part (c), there exists some $x \in G$ with $x^p = 1$ and $x \neq 1$.
+    Thus, $G$ contains an element of order $p$. \qedhere
+  \end{subsolutions}
 \end{sol}
 
-\begin{sol}!{3.2.10} 
-    Let $\abs{G : H \cap K} = \ell$.
-	Consider the cosets $gH, gK$, and $g(H \cap K)$ for some $g \in G$.
-	We wish to identify $g(H \cap K)$ in terms of $gH$ and $gK$.
-	Note that $x \in g(H \cap K)$ implies that $g\inv x \in H \cap K$, hence $g\inv x \in H$ and $g\inv x \in K$, so that $x \in gH$ and $x \in gK$.
-	It follows that $g(H \cap K) \subseteq gH \cap gK$.
-	Now suppose $x \in gH \cap gK$.
-	Then $x \in gH$ and $x \in gK$, hence $g\inv x \in H$ and $g\inv x \in K$, so that $g\inv x \in H \cap K$.
-	It follows that $x \in g(H \cap K)$, hence $gH \cap gK \subseteq g(H \cap K)$.
-	We conclude that $g(H \cap K) = gH \cap gK$.
+\begin{sol}!{3.2.10}
+  Let $\abs{G : H \cap K} = \ell$.
+  Consider the cosets $g H, g K$, and $g(H \cap K)$ for some $g \in G$.
+  We wish to identify $g(H \cap K)$ in terms of $g H$ and $g K$.
+  Note that $x \in g(H \cap K)$ implies that $g\inv x \in H \cap K$, hence $g\inv x \in H$ and $g\inv x \in K$, so that $x \in g H$ and $x \in g K$.
+  It follows that $g(H \cap K) \subseteq g H \cap g K$.
+  Now suppose $x \in g H \cap g K$.
+  Then $x \in g H$ and $x \in g K$, hence $g\inv x \in H$ and $g\inv x \in K$, so that $g\inv x \in H \cap K$.
+  It follows that $x \in g(H \cap K)$, hence $g H \cap g K \subseteq g(H \cap K)$.
+  We conclude that $g(H \cap K) = g H \cap g K$.
 
-    Note that the set of cosets of $H \cap K$ in $G$ partitions $G$ into $\ell$ parts, and each coset is the intersection of a coset of $H$ with a coset of $K$.
-	Since there are $m$ cosets of $H$ and $n$ cosets of $K$, there are at most $mn$ distinct intersections, hence $\ell \leq mn$. 
+  Note that the set of cosets of $H \cap K$ in $G$ partitions $G$ into $\ell$ parts, and each coset is the intersection of a coset of $H$ with a coset of $K$.
+  Since there are $m$ cosets of $H$ and $n$ cosets of $K$, there are at most $m n$ distinct intersections, hence $\ell \leq m n$.
 
-    We now show that $\ell$ is a multiple of $m$ (a similar argument can be done to show that it is a multiple of $n$).
-	Let $x \in G$.
-	Since the cosets of $H$ in $G$ partition $G$, there exists a unique $g \in G$ such that $x \in gH$.
-	Moreover, because $H \cap K \leq H$, then the cosets of $H \cap K$ in $H$ partition $H$ so that there exists a unique $h \in H$ such that $x \in gh(H \cap K)$.
-	Pick another coset $h' \neq h$ of $H \cap K$ in $H$.
-	Then $gh(H \cap K) \neq gh'(H \cap K)$ since if they were equal, $(gh)\inv(gh') = h\inv h' \in H \cap K$, contradicting that $h$ and $h'$ are distinct cosets.
-	It follows that for each coset of $H$ in $G$, there are $\abs{H : H \cap K}$ distinct cosets of $H \cap K$ in $G$.
-	Since there are $m$ cosets of $H$ in $G$, $\ell = m \abs{H : H \cap K}$, hence $m \mid \ell$.
-	Similarly, $n \mid \ell$.
-	Since $\ell$ is a multiple of both $m$ and $n$, $\lcm(m, n) \mid \ell$, hence $\lcm(m, n) \leq \ell$, and we have the desired inequality $\lcm(m, n) \leq \ell \leq mn$.
+  We now show that $\ell$ is a multiple of $m$ (a similar argument can be done to show that it is a multiple of $n$).
+  Let $x \in G$.
+  Since the cosets of $H$ in $G$ partition $G$, there exists a unique $g \in G$ such that $x \in g H$.
+  Moreover, because $H \cap K \leq H$, then the cosets of $H \cap K$ in $H$ partition $H$ so that there exists a unique $h \in H$ such that $x \in g h(H \cap K)$.
+  Pick another coset $h' \neq h$ of $H \cap K$ in $H$.
+  Then $g h(H \cap K) \neq g h'(H \cap K)$ since if they were equal, $(g h)\inv(g h') = h\inv h' \in H \cap K$, contradicting that $h$ and $h'$ are distinct cosets.
+  It follows that for each coset of $H$ in $G$, there are $\abs{H : H \cap K}$ distinct cosets of $H \cap K$ in $G$.
+  Since there are $m$ cosets of $H$ in $G$, $\ell = m \abs{H : H \cap K}$, hence $m \mid \ell$.
+  Similarly, $n \mid \ell$.
+  Since $\ell$ is a multiple of both $m$ and $n$, $\lcm(m, n) \mid \ell$, hence $\lcm(m, n) \leq \ell$, and we have the desired inequality $\lcm(m, n) \leq \ell \leq m n$.
 
-    Lastly, if $(m, n) = 1$, then $\lcm(m, n) = mn$ so that $\ell = mn$.
+  Lastly, if $(m, n) = 1$, then $\lcm(m, n) = m n$ so that $\ell = m n$.
 \end{sol}
 
 \begin{sol}!{3.2.11}
-    Note that cosets of $H$ are contained in cosets of $K$.
-	If $H$ has infinite index in $K$ or if $K$ has infinite index in $G$, then $H$ has infinite index in $G$.
-	The finite case follows in the proof of \exref{3.2.10}, where we showed that each coset of $K$ contains $\abs{K : H}$ distinct cosets of $H$.
-	Since there are $\abs{G : K}$ distinct cosets of $K$ in $G$, there are $\abs{G : K} \cdot \abs{K : H}$ distinct cosets of $H$ in $G$, hence $\abs{G : H} = \abs{G : K} \cdot \abs{K : H}$.
+  Note that cosets of $H$ are contained in cosets of $K$.
+  If $H$ has infinite index in $K$ or if $K$ has infinite index in $G$, then $H$ has infinite index in $G$.
+  The finite case follows in the proof of \exref{3.2.10}, where we showed that each coset of $K$ contains $\abs{K : H}$ distinct cosets of $H$.
+  Since there are $\abs{G : K}$ distinct cosets of $K$ in $G$, there are $\abs{G : K} \cdot \abs{K : H}$ distinct cosets of $H$ in $G$, hence $\abs{G : H} = \abs{G : K} \cdot \abs{K : H}$.
 \end{sol}
 
 \begin{sol}{3.2.12}
-    Let $L$ be the set of left cosets of $H$ in $G$ and $R$ be the set of right cosets of $H$ in $G$.
-	Define the map $\phi \colon L \to R$ be given by $\phi(xH) = Hx\inv$.
-	We claim that this map is well defined. Suppose $xH = yH$.
-	Then
-	\[
-	    y\inv x \in H \implies (y\inv x)\inv
-	    = x\inv y \in H \implies Hx\inv
-	    = Hy\inv.
-	\]
-	Note that the map $\psi \colon R \to L$ given by $\psi(Hx) = x\inv H$ is well defined by a similar argument.
-	It is clear that $\phi \circ \psi = 1$ and $\psi \circ \phi = 1$, hence $\psi = \phi\inv$ so that $\phi$ is a bijection.
-	It follows that $\abs L = \abs R$.
+  Let $L$ be the set of left cosets of $H$ in $G$ and $R$ be the set of right cosets of $H$ in $G$.
+  Define the map $\phi \colon L \to R$ be given by $\phi(x H) = H x\inv$.
+  We claim that this map is well defined.
+  Suppose $x H = y H$.
+  Then
+  \[
+    y\inv x \in H \implies (y\inv x)\inv
+    = x\inv y \in H \implies H x\inv
+    = H y\inv.
+  \]
+  Note that the map $\psi \colon R \to L$ given by $\psi(H x) = x\inv H$ is well defined by a similar argument.
+  It is clear that $\phi \circ \psi = 1$ and $\psi \circ \phi = 1$, hence $\psi = \phi\inv$ so that $\phi$ is a bijection.
+  It follows that $\abs L = \abs R$.
 \end{sol}
 
 \begin{sol}{3.2.13}
-    Let 
-    \[
-    	D_8 = \set{1, \cyc{1 2 3 4}, \cyc{1 3}\cyc{2 4}, \cyc{1 4 3 2}, \cyc{2 4}, \cyc{1 2}\cyc{3 4}, \cyc{1 3}, \cyc{1 4}\cyc{2 3}}
-    \]
-    be the subgroup of $S_4$, where a square is labelled clockwise from 1 to 4.
-	Note that $D_8$ is generated by $r = \cyc{1 2 3 4}$ and $s = \cyc{2 4}$.
-	Then $\cyc{1 2 3}\cyc{1 2 3 4} = \cyc{1 3 4 2} \neq \cyc{1 3 2 4} = \cyc{1 2 3 4}\cyc{1 2 3}$.
-	Since $\cyc{1 2 3 4} \in D_8$ and $\cyc{1 2 3} \in \gen{\cyc{1 2 3}}$, it follows that there exists elements of $D_8$ and $\gen{\cyc{1 2 3}}$ that do not commute in $S_4$.
+  Let
+  \[
+    D_8 = \set{1, \cyc{1 2 3 4}, \cyc{1 3}\cyc{2 4}, \cyc{1 4 3 2}, \cyc{2 4}, \cyc{1 2}\cyc{3 4}, \cyc{1 3}, \cyc{1 4}\cyc{2 3}}
+  \]
+  be the subgroup of $S_4$, where a square is labelled clockwise from 1 to 4.
+  Note that $D_8$ is generated by $r = \cyc{1 2 3 4}$ and $s = \cyc{2 4}$.
+  Then $\cyc{1 2 3}\cyc{1 2 3 4} = \cyc{1 3 4 2} \neq \cyc{1 3 2 4} = \cyc{1 2 3 4}\cyc{1 2 3}$.
+  Since $\cyc{1 2 3 4} \in D_8$ and $\cyc{1 2 3} \in \gen{\cyc{1 2 3}}$, it follows that there exists elements of $D_8$ and $\gen{\cyc{1 2 3}}$ that do not commute in $S_4$.
 \end{sol}
 
 \begin{sol}{3.2.14}
-    Suppose $S_4$ has a normal subgroup $N$ of order 8.
-	By Lagrange's then $N$ cannot contain any 3-cycle.
-	Then elements of $N$ are comprised of at least the identity, 2-cycles, a product of 2 disjoint 2-cycles, or 4-cycles.
-	Observe that $N$ cannot contain all 6 2-cycles of $S_4$ for otherwise $\cyc{1 2}\cyc{1 3} = \cyc{1 3 2} \in N$, a contradiction.
-	It must be that there is some 2-cycle $\sigma \in S_4$ that is not in $N$.
-	Since $N \nsub S_4$, $N \gen\sigma \leq S_4$.
-	Since $\sigma \notin S_4$, $N \cap \gen\sigma = 1$, hence $\abs{N \gen\sigma} = 16$.
-	This contradicts Lagrange's Theorem, hence $N$ cannot exist.
+  Suppose $S_4$ has a normal subgroup $N$ of order 8.
+  By Lagrange's then $N$ cannot contain any 3-cycle.
+  Then elements of $N$ are comprised of at least the identity, 2-cycles, a product of 2 disjoint 2-cycles, or 4-cycles.
+  Observe that $N$ cannot contain all 6 2-cycles of $S_4$ for otherwise $\cyc{1 2}\cyc{1 3} = \cyc{1 3 2} \in N$, a contradiction.
+  It must be that there is some 2-cycle $\sigma \in S_4$ that is not in $N$.
+  Since $N \nsub S_4$, $N \gen\sigma \leq S_4$.
+  Since $\sigma \notin S_4$, $N \cap \gen\sigma = 1$, hence $\abs{N \gen\sigma} = 16$.
+  This contradicts Lagrange's Theorem, hence $N$ cannot exist.
 
-    If $S_4$ has a normal subgroup $M$ of order 3, then $M \cong Z_3$ which is cyclic.
-	Since $S_4$ contains 4 distinct 3-cycles, we may pick another $\tau \in S_4$ such that $\tau \notin M$, hence $M \cap \gen\tau = 1$.
-	Because $M \nsub S_4$, we have $\abs{M \gen\tau} = 9$, contradicting Lagrange's Theorem, hence $M$ cannot exist.
+  If $S_4$ has a normal subgroup $M$ of order 3, then $M \cong Z_3$ which is cyclic.
+  Since $S_4$ contains 4 distinct 3-cycles, we may pick another $\tau \in S_4$ such that $\tau \notin M$, hence $M \cap \gen\tau = 1$.
+  Because $M \nsub S_4$, we have $\abs{M \gen\tau} = 9$, contradicting Lagrange's Theorem, hence $M$ cannot exist.
 \end{sol}
 
 \begin{sol}{3.2.15}
-    Observe that the elements of $G_i$ consists of permutations on the $\set{1, 2, \ldots, n} - \set i$ which has $n - 1$ elements.
-	Then $G_i \cong S_{n - 1}$.
+  Observe that the elements of $G_i$ consists of permutations on the $\set{1, 2, \ldots, n} - \set i$ which has $n - 1$ elements.
+  Then $G_i \cong S_{n - 1}$.
 \end{sol}
 
 \begin{sol}{3.2.16}
-    Let $p$ be a prime.
-	For any $a \in \ZZ$, then we either have $p \mid a$ or $p \nmid a$.
-	If $p \mid a$, then $a \equiv 0 \pmod p$, hence $a^p \equiv 0 \equiv a \pmod p$.
-	If $p \nmid a$, then $\bar a \in \units[p]$.
-	By Lagrange's Theorem and Corollary 3.9, $\abs{\bar a}$ divides $\abs{\units[p]} = p - 1$, hence $\bar a^{p - 1} = \bar 1$.
-	Then $a^{p - 1} \equiv 1 \pmod p$, so $a^p \equiv a \pmod p$.
+  Let $p$ be a prime.
+  For any $a \in \ZZ$, then we either have $p \mid a$ or $p \nmid a$.
+  If $p \mid a$, then $a \equiv 0 \pmod p$, hence $a^p \equiv 0 \equiv a \pmod p$.
+  If $p \nmid a$, then $\bar a \in \units[p]$.
+  By Lagrange's Theorem and Corollary 3.9, $\abs{\bar a}$ divides $\abs{\units[p]} = p - 1$, hence $\bar a^{p - 1} = \bar 1$.
+  Then $a^{p - 1} \equiv 1 \pmod p$, so $a^p \equiv a \pmod p$.
 \end{sol}
 
 \begin{sol}{3.2.17}
-    Since $p^n \equiv 1 \pmod (p^n - 1)$, $\abs{\bar p} \leq n$.
-	Suppose $d < n$ such that $p^d \equiv 1 \pmod (p^n - 1)$.
-	Then $p^n - 1 \mid p^d - 1$ so that $p^n - 1 \leq p^d - 1$, a contradiction.
-	It follows that $\abs{\bar p} = n$.
-	By Lagrange's Theorem, $\abs{\bar p} = n$ divides $\abs{\units[(p^n - 1)]} = \phi(p^n - 1)$.
+  Since $p^n \equiv 1 \pmod (p^n - 1)$, $\abs{\bar p} \leq n$.
+  Suppose $d < n$ such that $p^d \equiv 1 \pmod (p^n - 1)$.
+  Then $p^n - 1 \mid p^d - 1$ so that $p^n - 1 \leq p^d - 1$, a contradiction.
+  It follows that $\abs{\bar p} = n$.
+  By Lagrange's Theorem, $\abs{\bar p} = n$ divides $\abs{\units[(p^n - 1)]} = \phi(p^n - 1)$.
 \end{sol}
 
 \begin{sol}{3.2.18}
-    Since $N \nsub G$, $HN \leq G$.
-	Moreover, $H \cap N \leq H$ so that $\abs{H \cap N}$ divides $\abs H$.
-	Then we have that $\abs{G} = m\abs{HN}$ and $\abs{H} = n\abs{H \cap N}$ for some $m, n \in \ZZ$.
-	By Corollary 13, we have that
-    \[
-        \abs{HN}
-        = fr{\abs H \abs N}{\abs{H \cap N}} \implies m\abs{HN}
-        = m fr{n\abs{H \cap N}\abs{N}}{\abs{H \cap N}} \implies fr{\abs{G}}{\abs{N}}
-        = \abs{G : N}
-        = mn
-    \]
-    Since $(\abs H, \abs{G : N}) = 1$, $n = 1$ so that $\abs H = \abs{H \cap N}$.
-	It follows that $H = H \cap N$, hence $H \leq N$.
+  Since $N \nsub G$, $H N \leq G$.
+  Moreover, $H \cap N \leq H$ so that $\abs{H \cap N}$ divides $\abs H$.
+  Then we have that $\abs{G} = m\abs{H N}$ and $\abs{H} = n\abs{H \cap N}$ for some $m, n \in \ZZ$.
+  By Corollary 13, we have that
+  \[
+    \abs{H N}
+    = \fr{\abs H \abs N}{\abs{H \cap N}} \implies m\abs{H N}
+    = m \fr{n\abs{H \cap N}\abs{N}}{\abs{H \cap N}} \implies \fr{\abs{G}}{\abs{N}}
+    = \abs{G : N}
+    = m n
+  \]
+  Since $(\abs H, \abs{G : N}) = 1$, $n = 1$ so that $\abs H = \abs{H \cap N}$.
+  It follows that $H = H \cap N$, hence $H \leq N$.
 \end{sol}
 
 \begin{sol}{3.2.19}
-    Let $M$ be a subgroup of $G$ with order $\abs N$.
-	By the previous exercise, we have $M \leq N$, and since they have the same order, $M = N$.
+  Let $M$ be a subgroup of $G$ with order $\abs N$.
+  By the previous exercise, we have $M \leq N$, and since they have the same order, $M = N$.
 \end{sol}
 
 \begin{sol}!{3.2.20}
-    Let $x \in A \cap B$ and $ab \in AB$ where $a \in A$ and $b \in B$.
-	Note that
-    \[
-    	(ab)(x)(ab)\inv = a(bxb\inv)a\inv
-    \]
-    Since $A \nsub G$, $bxb\inv \in A$.
-	Moreover, since $A$ is abelian, $a(bxb\inv)a\inv = bxb\inv \in A$.
-	Also, since $x, b \in B$ and $B \leq G$, $bxb\inv \in B$.
-	It follows that $(ab)x(ab)\inv \in A \cap B$, hence $A \cap B \nsub AB$.
+  Let $x \in A \cap B$ and $a b \in A B$ where $a \in A$ and $b \in B$.
+  Note that
+  \[
+    (a b)(x)(a b)\inv = a(b x b\inv)a\inv
+  \]
+  Since $A \nsub G$, $b x b\inv \in A$.
+  Moreover, since $A$ is abelian, $a(b x b\inv)a\inv = b x b\inv \in A$.
+  Also, since $x, b \in B$ and $B \leq G$, $b x b\inv \in B$.
+  It follows that $(a b)x(a b)\inv \in A \cap B$, hence $A \cap B \nsub A B$.
 \end{sol}
 
 \begin{sol}{3.2.21}
-    Suppose $\QQ$ has a proper subgroup $H$ such that $\abs{\QQ : H}$ is some finite $n$.
-	Recalling that $\QQ$ is divisible by \exref{2.4.19}, then $\QQ/H$ is also divisible by \exref{3.1.15}.
-	However, $\QQ/H$ is a finite group of order $n$, hence it cannot be divisible unless it is trivial.
-	It follows that $H = \QQ$, a contradiction.
-	Therefore, $\QQ$ has no proper subgroups of finite index.
-	Moreover, $\QQ/\ZZ$ has no proper subgroup of finite index for the same reasoning.
+  Suppose $\QQ$ has a proper subgroup $H$ such that $\abs{\QQ : H}$ is some finite $n$.
+  Recalling that $\QQ$ is divisible by \exref{2.4.19}, then $\QQ/H$ is also divisible by \exref{3.1.15}.
+  However, $\QQ/H$ is a finite group of order $n$, hence it cannot be divisible unless it is trivial.
+  It follows that $H = \QQ$, a contradiction.
+  Therefore, $\QQ$ has no proper subgroups of finite index.
+  Moreover, $\QQ/\ZZ$ has no proper subgroup of finite index for the same reasoning.
 \end{sol}
 
 \begin{sol}{3.2.22}
-    Recall $\abs{\units} = \phi(n)$.
-	Since $\bar a \in \units$, $\abs{\bar a}$ divides $\phi(n)$, hence $a^{\phi(n)} \equiv 1 \pmod n$.
+  Recall $\abs{\units} = \phi(n)$.
+  Since $\bar a \in \units$, $\abs{\bar a}$ divides $\phi(n)$, hence $a^{\phi(n)} \equiv 1 \pmod n$.
 \end{sol}
 
 \begin{sol}{3.2.23}
-    Note that $100 = 2^2 \cdot 5^2$, then $\phi(100) = 2^1(2 - 1)5^1(5 - 1) = 40$.
-	Since $3^4 \pmod 40 = 81 \pmod 40 \equiv 1 \pmod 40$, $3^{100} \pmod 40 \equiv 1 \pmod 40$.
-	It follows that $3^{100} = 1 + 40k = 1 + \phi(100)k$ for some $k \in \ZZ$, hence
-    \[
-        3^{3^{100}}
-        = 3^{1 + \phi(100)k}
-        = 3 \cdot 3^{{\phi(100)}^k}
-        \equiv 3 \cdot 1^k \pmod 100
-        = 3 \pmod 100
-    \]
-    so that the last two digits of $3^{3^{100}}$ are 03.
+  Note that $100 = 2^2 \cdot 5^2$, then $\phi(100) = 2^1(2 - 1)5^1(5 - 1) = 40$.
+  Since $3^4 \pmod 40 = 81 \pmod 40 \equiv 1 \pmod 40$, $3^{100} \pmod 40 \equiv 1 \pmod 40$.
+  It follows that $3^{100} = 1 + 40k = 1 + \phi(100)k$ for some $k \in \ZZ$, hence
+  \[
+    3^{3^{100}}
+    = 3^{1 + \phi(100)k}
+    = 3 \cdot 3^{{\phi(100)}^k}
+    \equiv 3 \cdot 1^k \pmod 100
+    = 3 \pmod 100
+  \]
+  so that the last two digits of $3^{3^{100}}$ are 03.
 \end{sol}

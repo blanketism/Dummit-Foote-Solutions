@@ -1,310 +1,310 @@
 \subsection{Matrix Groups}
 
 \begin{sol}{1.4.1}
-    The first column of a matrix in $\gl_2(\FF_2)$ cannot be the zero vector, so there are $2^2 - 1 = 3$ choices for the first column.
-    The second column cannot lie in the span of the first column, so there are $2^2 - 2 = 2$ choices for the second column, and therefore $\abs{\gl_2(\FF_2)} = 3 \cdot 2 = 6$.
+  The first column of a matrix in $\gl_2(\FF_2)$ cannot be the zero vector, so there are $2^2 - 1 = 3$ choices for the first column.
+  The second column cannot lie in the span of the first column, so there are $2^2 - 2 = 2$ choices for the second column, and therefore $\abs{\gl_2(\FF_2)} = 3 \cdot 2 = 6$.
 \end{sol}
 
 \begin{sol}{1.4.2}
-    By direct calculation, we obtain the following:
-    \[
-        \begin{array}{*{6}{c|}c}
-            A & 
-            \begin{pmatrix}
-                1 & 0 \\
-                0 & 1
-            \end{pmatrix} & 
-            \begin{pmatrix}
-                1 & 1 \\
-                0 & 1
-            \end{pmatrix} &
-            \begin{pmatrix}
-                1 & 0 \\
-                1 & 1
-            \end{pmatrix} &
-            \begin{pmatrix}
-                0 & 1 \\
-                1 & 0
-            \end{pmatrix} &
-            \begin{pmatrix}
-                1 & 1 \\
-                1 & 0
-            \end{pmatrix} &
-            \begin{pmatrix}
-                0 & 1 \\
-                1 & 1
-            \end{pmatrix} \\
-            \hline
-            \abs{A} & 1 & 2 & 2 & 2 & 3 & 3
-        \end{array} \qedhere
-    \]
+  By direct calculation, we obtain the following:
+  \[
+    \begin{array}{*{6}{c|}c}
+      A &
+      \begin{pmatrix}
+        1 & 0 \\
+        0 & 1
+      \end{pmatrix} &
+      \begin{pmatrix}
+        1 & 1 \\
+        0 & 1
+      \end{pmatrix} &
+      \begin{pmatrix}
+        1 & 0 \\
+        1 & 1
+      \end{pmatrix} &
+      \begin{pmatrix}
+        0 & 1 \\
+        1 & 0
+      \end{pmatrix} &
+      \begin{pmatrix}
+        1 & 1 \\
+        1 & 0
+      \end{pmatrix} &
+      \begin{pmatrix}
+        0 & 1 \\
+        1 & 1
+      \end{pmatrix} \\
+      \hline
+      \abs{A} & 1 & 2 & 2 & 2 & 3 & 3
+    \end{array} \qedhere
+  \]
 \end{sol}
 
 \begin{sol}{1.4.3}
-    The following two matrices do not commute:
-    \[
-        \begin{pmatrix}
-            1 & 1 \\
-            0 & 1
-        \end{pmatrix}
-        \begin{pmatrix}
-            1 & 1 \\
-            1 & 0
-        \end{pmatrix} = 
-        \begin{pmatrix}
-            0 & 1 \\
-            1 & 0
-        \end{pmatrix} \neq
-        \begin{pmatrix}
-            1 & 0 \\
-            1 & 1
-        \end{pmatrix} =
-        \begin{pmatrix}
-            1 & 1 \\
-            1 & 0
-        \end{pmatrix}
-        \begin{pmatrix}
-            1 & 1 \\
-            0 & 1
-        \end{pmatrix}.
-    \]
-    Therefore, $\gl_2(\FF_2)$ is non-abelian.
+  The following two matrices do not commute:
+  \[
+    \begin{pmatrix}
+      1 & 1 \\
+      0 & 1
+    \end{pmatrix}
+    \begin{pmatrix}
+      1 & 1 \\
+      1 & 0
+    \end{pmatrix} =
+    \begin{pmatrix}
+      0 & 1 \\
+      1 & 0
+    \end{pmatrix} \neq
+    \begin{pmatrix}
+      1 & 0 \\
+      1 & 1
+    \end{pmatrix} =
+    \begin{pmatrix}
+      1 & 1 \\
+      1 & 0
+    \end{pmatrix}
+    \begin{pmatrix}
+      1 & 1 \\
+      0 & 1
+    \end{pmatrix}.
+  \]
+  Therefore, $\gl_2(\FF_2)$ is non-abelian.
 \end{sol}
 
 \begin{sol}{1.4.4}
-    If $n = 1$, then $\intmod[1] = \set{\bar 0}$ is not a field, since $\intmod[1] - \set{\bar 0} = \varnothing$ is not a group under multiplication.
-	Otherwise, suppose $n$ is composite.
-    Then there exists $a \in \zp$ such that $1 < a < n$ and $a \mid n$, so $\bar a \neq \bar 0$.
-    In particular, $(a, n) \neq 1$, so Proposition 0.4 gives $\bar a \notin \units$, and hence $\intmod$ is not a field.
+  If $n = 1$, then $\intmod[1] = \set{\bar 0}$ is not a field, since $\intmod[1] - \set{\bar 0} = \varnothing$ is not a group under multiplication.
+  Otherwise, suppose $n$ is composite.
+  Then there exists $a \in \zp$ such that $1 < a < n$ and $a \mid n$, so $\bar a \neq \bar 0$.
+  In particular, $(a, n) \neq 1$, so Proposition 0.4 gives $\bar a \notin \units$, and hence $\intmod$ is not a field.
 \end{sol}
 
 \begin{sol}{1.4.5}
-    \rightimp If $\gl_n(F)$ is finite, the subset $\set{\alpha I \mid \alpha\in F\unt}$ must also be finite, which implies that $F$ has a finite number of elements.
+  \rightimp If $\gl_n(F)$ is finite, the subset $\set{\alpha I \mid \alpha\in F\unt}$ must also be finite, which implies that $F$ has a finite number of elements.
 
-    \leftimp Suppose $\abs{F} = q$.
-    Each $n \times n$ matrix over $F$ has $n^2$ entries, and each entry has $q$ possible values, so there are $q^{n^2}$ total $n \times n$ matrices over $F$.
-    Since $\gl_n(F)$ is a subset of the set of all $n \times n$ matrices over $F$, it follows that $\gl_n(F)$ is finite.
+  \leftimp Suppose $\abs{F} = q$.
+  Each $n \times n$ matrix over $F$ has $n^2$ entries, and each entry has $q$ possible values, so there are $q^{n^2}$ total $n \times n$ matrices over $F$.
+  Since $\gl_n(F)$ is a subset of the set of all $n \times n$ matrices over $F$, it follows that $\gl_n(F)$ is finite.
 \end{sol}
 
 \begin{sol}{1.4.6}
-    See \leftimp in \exref{1.4.5}, and note that the zero matrix is not invertible, so the inequality is strict.
+  See \leftimp in \exref{1.4.5}, and note that the zero matrix is not invertible, so the inequality is strict.
 \end{sol}
 
 \begin{sol}{1.4.7}
-    There are $p^4$ total $2 \times 2$ matrices over $\FF_p$.
-    Consider the cases for the first row of a noninvertible matrix:
-    \begin{itemize}
-        \item If the first row is $(0, 0)$, then there are $p^2$ choices for the second row.
+  There are $p^4$ total $2 \times 2$ matrices over $\FF_p$.
+  Consider the cases for the first row of a noninvertible matrix:
+  \begin{itemize}
+    \item If the first row is $(0, 0)$, then there are $p^2$ choices for the second row.
 
-        \item There are $p^2 - 1$ nonzero choices for the first row $(a, b)$.
-        The second row must be some $c(a, b)$ for $c \in \FF_p$, giving $p$ choices.
-    \end{itemize}
-    Then the number of noninvertible matrices is $p^2 + p(p^2 - 1) = p^3 + p^2 - p$.
-	Subtracting from the total number of matrices, we get $p^4 - (p^3 + p^2 - p) = p^4 - p^3 - p^2 + p$.
+    \item There are $p^2 - 1$ nonzero choices for the first row $(a, b)$.
+    The second row must be some $c(a, b)$ for $c \in \FF_p$, giving $p$ choices.
+  \end{itemize}
+  Then the number of noninvertible matrices is $p^2 + p(p^2 - 1) = p^3 + p^2 - p$.
+  Subtracting from the total number of matrices, we get $p^4 - (p^3 + p^2 - p) = p^4 - p^3 - p^2 + p$.
 \end{sol}
 
 \begin{sol}{1.4.8}
-    Consider the matrices
-    \[
-        A = 
-        \begin{pmatrix}
-            1 & 1 \\
-            0 & 1
-        \end{pmatrix}, \quad
-        B = 
-        \begin{pmatrix}
-            1 & 0 \\
-            1 & 1
-        \end{pmatrix}, \quad
-        A' = 
-        \begin{pmatrix}
-            A & 0 \\
-            0 & I_{n-2}
-        \end{pmatrix}, \quad
-        B' = 
-        \begin{pmatrix}
-            B & 0 \\
-            0 & I_{n-2}
-        \end{pmatrix}.
-    \]
-    Note that $\det A = \det A' = \det B = \det B' = 1$, so $A', B' \in \gl_n(F)$.
-    Moreover, $(AB)_{11} = 2 \neq 1 = (BA)_{11}$, so $AB \neq BA$, whence $A'B' \neq B'A'$ and $\gl_n(F)$ is non-abelian.
+  Consider the matrices
+  \[
+    A =
+    \begin{pmatrix}
+      1 & 1 \\
+      0 & 1
+    \end{pmatrix}, \quad
+    B =
+    \begin{pmatrix}
+      1 & 0 \\
+      1 & 1
+    \end{pmatrix}, \quad
+    A' =
+    \begin{pmatrix}
+      A & 0 \\
+      0 & I_{n-2}
+    \end{pmatrix}, \quad
+    B' =
+    \begin{pmatrix}
+      B & 0 \\
+      0 & I_{n-2}
+    \end{pmatrix}.
+  \]
+  Note that $\det A = \det A' = \det B = \det B' = 1$, so $A', B' \in \gl_n(F)$.
+  Moreover, $(A B)_{11} = 2 \neq 1 = (B A)_{11}$, so $A B \neq B A$, whence $A'B' \neq B'A'$ and $\gl_n(F)$ is non-abelian.
 \end{sol}
 
 \begin{sol}{1.4.9}
-    \begin{align*}
-        \left(
-        \begin{pmatrix}
-            a & b \\
-            c & d
-        \end{pmatrix}
-        \begin{pmatrix}
-            e & f \\
-            g & h
-        \end{pmatrix}
-        \right)
-        \begin{pmatrix}
-            i & j \\
-            k & \ell
-        \end{pmatrix}
-        &=
-        \begin{pmatrix}
-            ae + bg & af + bh \\
-            ce + dg & cf + dh
-        \end{pmatrix}
-        \begin{pmatrix}
-            i & j \\
-            k & \ell
-        \end{pmatrix} \\
-        &= 
-        \begin{pmatrix}
-            (ae + bg)i + (af + bh)k & (ae + bg)j + (af + bh)\ell \\
-            (ce + dg)i + (cf + dh)k & (ce + dg)j + (cf + dh)\ell
-        \end{pmatrix} \\
-        &= 
-        \begin{pmatrix}
-            a(ei + fk) + b(gi + hk) & a(ej + f\ell) + b(gi + hk) \\
-            c(ei + fk) + d(gi + hk) & c(ej + f\ell) + d(gi + hk)
-        \end{pmatrix} \\
-        &=
-        \begin{pmatrix}
-            a & b \\
-            c & d
-        \end{pmatrix}
-        \begin{pmatrix}
-            ei + fk & ej + f\ell \\
-            gi + hk & gj + h\ell
-        \end{pmatrix} \\
-        &=
-        \begin{pmatrix}
-            a & b \\
-            c & d
-        \end{pmatrix}
-        \left(
-        \begin{pmatrix}
-            e & f \\
-            g & h
-        \end{pmatrix}
-        \begin{pmatrix}
-            i & j \\
-            k & \ell
-        \end{pmatrix}
-        \right). \qedhere
-    \end{align*}
+  \begin{align*}
+    \left(
+    \begin{pmatrix}
+      a & b \\
+      c & d
+    \end{pmatrix}
+    \begin{pmatrix}
+      e & f \\
+      g & h
+    \end{pmatrix}
+    \right)
+    \begin{pmatrix}
+      i & j \\
+      k & \ell
+    \end{pmatrix}
+    &=
+    \begin{pmatrix}
+      a e + b g & a f + b h \\
+      c e + d g & c f + d h
+    \end{pmatrix}
+    \begin{pmatrix}
+      i & j \\
+      k & \ell
+    \end{pmatrix} \\
+    &=
+    \begin{pmatrix}
+      (a e + b g)i + (a f + b h)k & (a e + b g)j + (a f + b h)\ell \\
+      (c e + d g)i + (c f + d h)k & (c e + d g)j + (c f + d h)\ell
+    \end{pmatrix} \\
+    &=
+    \begin{pmatrix}
+      a(e i + f k) + b(g i + h k) & a(e j + f\ell) + b(g i + h k) \\
+      c(e i + f k) + d(g i + h k) & c(e j + f\ell) + d(g i + h k)
+    \end{pmatrix} \\
+    &=
+    \begin{pmatrix}
+      a & b \\
+      c & d
+    \end{pmatrix}
+    \begin{pmatrix}
+      e i + f k & e j + f\ell \\
+      g i + h k & g j + h\ell
+    \end{pmatrix} \\
+    &=
+    \begin{pmatrix}
+      a & b \\
+      c & d
+    \end{pmatrix}
+    \left(
+    \begin{pmatrix}
+      e & f \\
+      g & h
+    \end{pmatrix}
+    \begin{pmatrix}
+      i & j \\
+      k & \ell
+    \end{pmatrix}
+    \right). \qedhere
+  \end{align*}
 \end{sol}
 
 \begin{sol}{1.4.10}
-    \begin{subsolutions}
-        \item 
-        \[
-            \begin{pmatrix}
-                a_1 & b_1 \\
-                0 & c_1
-            \end{pmatrix}
-            \begin{pmatrix}
-                a_2 & b_2 \\
-                0 & c_2
-            \end{pmatrix} = 
-            \begin{pmatrix}
-                a_1a_2 & a_1b_2 + b_1c_2 \\
-                0 & c_1c_2
-            \end{pmatrix}
-    	\]
-        Since $a_i \neq 0$ and $c_i \neq 0$, $a_1a_2 \neq 0$ and $c_1c_2 \neq 0$ so that $G$ is closed under matrix multiplication.
+  \begin{subsolutions}
+    \item
+    \[
+      \begin{pmatrix}
+        a_1 & b_1 \\
+        0 & c_1
+      \end{pmatrix}
+      \begin{pmatrix}
+        a_2 & b_2 \\
+        0 & c_2
+      \end{pmatrix} =
+      \begin{pmatrix}
+        a_1 a_2 & a_1 b_2 + b_1 c_2 \\
+        0 & c_1 c_2
+      \end{pmatrix}
+    \]
+    Since $a_i \neq 0$ and $c_i \neq 0$, $a_1 a_2 \neq 0$ and $c_1 c_2 \neq 0$ so that $G$ is closed under matrix multiplication.
 
-        \item The determinant is $ac$.
-    	We then have the inverse
-        \[
-            \begin{pmatrix}
-                a & b \\
-                0 & c
-            \end{pmatrix}\inv = 
-            fr{1}{ac}
-            \begin{pmatrix}
-                c & -b \\
-                0 & a
-            \end{pmatrix} = 
-            \begin{pmatrix}
-                fr{1}{a} & -fr{b}{ac} \\
-                0 & fr{1}{c}
-            \end{pmatrix}.
-        \]
-        Because $a \neq 0$ and $c \neq 0$, $1/a$ and $1/c$ exist and are nonzero, so the inverse matrix is also in $G$.
+    \item The determinant is $a c$.
+    We then have the inverse
+    \[
+      \begin{pmatrix}
+        a & b \\
+        0 & c
+      \end{pmatrix}\inv =
+      \fr{1}{a c}
+      \begin{pmatrix}
+        c & -b \\
+        0 & a
+      \end{pmatrix} =
+      \begin{pmatrix}
+        \fr{1}{a} & -\fr{b}{a c} \\
+        0 & \fr{1}{c}
+      \end{pmatrix}.
+    \]
+    Because $a \neq 0$ and $c \neq 0$, $1/a$ and $1/c$ exist and are nonzero, so the inverse matrix is also in $G$.
 
-        \item For any $A \in G$, $\det A = A_{11}A_{22} \neq 0$ by assumption, so $A \in \gl_2(\RR)$.
-        Since $I_2 \in G$ and $G$ is closed under matrix multiplication and inverses, it follows that $G$ is a subgroup of $\gl_2(\RR)$.
+    \item For any $A \in G$, $\det A = A_{11} A_{22} \neq 0$ by assumption, so $A \in \gl_2(\RR)$.
+    Since $I_2 \in G$ and $G$ is closed under matrix multiplication and inverses, it follows that $G$ is a subgroup of $\gl_2(\RR)$.
 
-        \item Let $H = \set{X \in G \mid X_{11} = X_{22}}$.
-        Setting $a_i = c_i$ for $i = 1, 2$ in part (a) gives diagonal entries $a_1a_2$ and $a_1a_2$, showing that the product of two elements of $H$ is again in $H$.
-        Similarly, setting $a = c$ in part (b) yields diagonal entries $1/a$ and $1/a$, showing that the inverse of an element of $H$ is again in $H$.
-        Since $I_2 \in H$, it follows that $H$ is a subgroup of $\gl_2(\RR)$. \qedhere
-    \end{subsolutions}
+    \item Let $H = \set{X \in G \mid X_{11} = X_{22}}$.
+    Setting $a_i = c_i$ for $i = 1, 2$ in part (a) gives diagonal entries $a_1 a_2$ and $a_1 a_2$, showing that the product of two elements of $H$ is again in $H$.
+    Similarly, setting $a = c$ in part (b) yields diagonal entries $1/a$ and $1/a$, showing that the inverse of an element of $H$ is again in $H$.
+    Since $I_2 \in H$, it follows that $H$ is a subgroup of $\gl_2(\RR)$. \qedhere
+  \end{subsolutions}
 \end{sol}
 
 \begin{sol}{1.4.11}
-    \begin{subsolutions}
-        \item Calculating the product, we have
-        \[
-            XY = 
-            \begin{pmatrix}
-                1 & d + a & e + af + b \\
-                0 & 1 & f + c \\
-                0 & 0 & 1
-            \end{pmatrix} \in H(F)
-        \]
-        For ease of notation, we may start representing matrices as $3$-tuples, so $X = (a, b, c)$, $Y = (d, e, f)$, and $XY = (a + d, af + b + e, c + f)$.
+  \begin{subsolutions}
+    \item Calculating the product, we have
+    \[
+      X Y =
+      \begin{pmatrix}
+        1 & d + a & e + a f + b \\
+        0 & 1 & f + c \\
+        0 & 0 & 1
+      \end{pmatrix} \in H(F)
+    \]
+    For ease of notation, we may start representing matrices as $3$-tuples, so $X = (a, b, c)$, $Y = (d, e, f)$, and $X Y = (a + d, a f + b + e, c + f)$.
 
-        Consider $A = (1, 0, 0)$ and $B = (0, 0, 1)$.
-        Then $AB = (1, 1, 1) \neq (1, 0, 1) = BA$, so $H(F)$ is non-abelian.
+    Consider $A = (1, 0, 0)$ and $B = (0, 0, 1)$.
+    Then $A B = (1, 1, 1) \neq (1, 0, 1) = B A$, so $H(F)$ is non-abelian.
 
-        \item Suppose $(a, b, c)(x, y, z) = (0, 0, 0) = I_3$.
-    	Then $(a + x, az + b + y, c + z) = (0, 0, 0)$ implies $x = -a$, $y = -b + ac$, and $z = -c$.
-        Moreover, $(x, y, z)(a, b, c) = (0, 0, 0)$, so
-        \[
-            X\inv = 
-            \begin{pmatrix}
-                1 & -a & -b + ac \\
-                0 & 1 & -c \\
-                0 & 0 & 1
-            \end{pmatrix} = (-a, -b + ac, -c),
-        \]
-        and thus $H(F)$ is closed under inverses.
+    \item Suppose $(a, b, c)(x, y, z) = (0, 0, 0) = I_3$.
+    Then $(a + x, a z + b + y, c + z) = (0, 0, 0)$ implies $x = -a$, $y = -b + a c$, and $z = -c$.
+    Moreover, $(x, y, z)(a, b, c) = (0, 0, 0)$, so
+    \[
+      X\inv =
+      \begin{pmatrix}
+        1 & -a & -b + a c \\
+        0 & 1 & -c \\
+        0 & 0 & 1
+      \end{pmatrix} = (-a, -b + a c, -c),
+    \]
+    and thus $H(F)$ is closed under inverses.
 
-        \item For each $(s, t, u) \in H(F)$, there are $\abs{F}$ choices for each of $s$, $t$, and $u$, so $\abs{H(F)} = \abs{F}^3$.
-    	Now let $(g, h, i) \in H(F)$.
-    	Then we have
-        \begin{align*}
-            ((a, b, c)(d, e, f))(g, h, i) & = (a + d, af + b + e, c + f)(g, h, i) \\
-            & = (a + d + g, (a + d)i + af + b + e + h, c + f + i) \\
-            & = (a + d + g, ai + di + af + b + e + h, c + f + i) \\
-            & = (a, b, c)(d + g, di + e + h, f + i) \\
-            & = (a, b, c)((d, e, f)(g, h, i)),
-        \end{align*}
-        so matrix multiplication in $H(F)$ is associative.
-        Since closure under matrix multiplication holds by part (a), $H(F)$ contains the identity $(0, 0, 0) = I_3$, and is closed under inverses by part (b), it follows that $H(F)$ is a group under matrix multiplication.
+    \item For each $(s, t, u) \in H(F)$, there are $\abs{F}$ choices for each of $s$, $t$, and $u$, so $\abs{H(F)} = \abs{F}^3$.
+    Now let $(g, h, i) \in H(F)$.
+    Then we have
+    \begin{align*}
+      ((a, b, c)(d, e, f))(g, h, i) &= (a + d, a f + b + e, c + f)(g, h, i) \\
+      &= (a + d + g, (a + d)i + a f + b + e + h, c + f + i) \\
+      &= (a + d + g, a i + d i + a f + b + e + h, c + f + i) \\
+      &= (a, b, c)(d + g, d i + e + h, f + i) \\
+      &= (a, b, c)((d, e, f)(g, h, i)),
+    \end{align*}
+    so matrix multiplication in $H(F)$ is associative.
+    Since closure under matrix multiplication holds by part (a), $H(F)$ contains the identity $(0, 0, 0) = I_3$, and is closed under inverses by part (b), it follows that $H(F)$ is a group under matrix multiplication.
 
-        \item The elements of $H(\intmod[2])$ are
-        \[
-        	 (0, 0, 0), (1, 0, 0), (0, 1, 0), (0, 0, 1), (1, 1, 0), (1, 0, 1), (0, 1, 1), (1, 1, 1).
-        \]
-        Since $(a, b, c)^2 = (2a, 2b + ac, 2c) = (0, ac, 0)$ in $\intmod[2]$, we have two cases:
-        \begin{itemize}
-            \item If $ac = 0$, then $(a, b, c)^2 = (0, 0, 0)$, so these elements have order 1 or 2.
+    \item The elements of $H(\intmod[2])$ are
+    \[
+      (0, 0, 0), (1, 0, 0), (0, 1, 0), (0, 0, 1), (1, 1, 0), (1, 0, 1), (0, 1, 1), (1, 1, 1).
+    \]
+    Since $(a, b, c)^2 = (2a, 2b + a c, 2c) = (0, a c, 0)$ in $\intmod[2]$, we have two cases:
+    \begin{itemize}
+      \item If $a c = 0$, then $(a, b, c)^2 = (0, 0, 0)$, so these elements have order 1 or 2.
 
-            \item If $ac = 1$, then $(a, b, c)^2 = (0, 1, 0)$, so $(a, b, c)^4 = (0, 0, 0)$, and these elements have order 4.
-        \end{itemize}
+      \item If $a c = 1$, then $(a, b, c)^2 = (0, 1, 0)$, so $(a, b, c)^4 = (0, 0, 0)$, and these elements have order 4.
+    \end{itemize}
 
-        \item Let $X \in H(\RR)$ be nonidentity.
-    	It is easy to see by induction that
-        \[
-        	X^n = (na, n(n - 1)ac/2 + nb, nc).
-        \]
-        Since $X \neq I_3$, at least one of $a, b, c$ is nonzero.
-    	It is clear that $a \neq 0$ or $c \neq 0$ implies $X^n \neq I_3$.
-    	Now suppose $a = c = 0$ and $b \neq 0$.
-    	Then $X^n = (0, nb, 0)$.
-    	Since $b \neq 0$, $nb \neq 0$ for all $n \in \zp$.
-    	Hence, $X^n \neq I_3$ for all $n \in \zp$.
-    	Therefore, every nonidentity element of $H(\RR)$ has infinite order. \qedhere
-    \end{subsolutions}
+    \item Let $X \in H(\RR)$ be nonidentity.
+    It is easy to see by induction that
+    \[
+      X^n = (n a, n(n - 1)a c/2 + n b, n c).
+    \]
+    Since $X \neq I_3$, at least one of $a, b, c$ is nonzero.
+    It is clear that $a \neq 0$ or $c \neq 0$ implies $X^n \neq I_3$.
+    Now suppose $a = c = 0$ and $b \neq 0$.
+    Then $X^n = (0, n b, 0)$.
+    Since $b \neq 0$, $n b \neq 0$ for all $n \in \zp$.
+    Hence, $X^n \neq I_3$ for all $n \in \zp$.
+    Therefore, every nonidentity element of $H(\RR)$ has infinite order. \qedhere
+  \end{subsolutions}
 \end{sol}

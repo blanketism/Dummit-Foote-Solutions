@@ -1,471 +1,473 @@
 \subsection{Homomorphisms and Isomorphisms}
 
 \begin{sol}!{1.6.1}
-    \begin{subsolutions}
-        \item Fix $x \in G$.
-        We proceed by induction on $n$, where the base case $n = 1$ is trivial.
-    	Suppose the result holds for some $n \in \zp$, so $\phi(x^n) = \phi(x)^n$.
-        We then have
-        \[
-            \phi(x^{n + 1})
-            = \phi(x^nx)
-            = \phi(x^n)\phi(x)
-            = \phi(x)^n\phi(x)
-            = \phi(x)^{n + 1}.
-        \]
+  \begin{subsolutions}
+    \item Fix $x \in G$.
+    We proceed by induction on $n$, where the base case $n = 1$ is trivial.
+    Suppose the result holds for some $n \in \zp$, so $\phi(x^n) = \phi(x)^n$.
+    We then have
+    \[
+      \phi(x^{n + 1})
+      = \phi(x^n x)
+      = \phi(x^n)\phi(x)
+      = \phi(x)^n\phi(x)
+      = \phi(x)^{n + 1}.
+    \]
 
-        \item Let $1_G$ and $1_H$ denote the identity elements of $G$ and $H$, respectively.
-        We have $\phi(1_G) = \phi(1_G1_G) = \phi(1_G)^2$, so Proposition 1.2 gives $\phi(1_G) = 1_H$.
-        Thus, for any $x \in G$, we have
-        \[
-            1_H
-            = \phi(xx\inv)
-            = \phi(x)\phi(x\inv),
-        \]
-        and left multiplying by $\phi(x)\inv$ gives $\phi(x)\inv = \phi(x\inv)$.
-        For $n = 0$, we have $\phi(x^0) = \phi(1_G) = 1_H = \phi(x)^0$.
-        Then for any $n < 0$, we use part (a) with $-n$ to yield
-        \[
-            \phi(x^n)
-            = \phi((x\inv)^{-n})
-            = \phi(x\inv)^{-n}
-            = \phi(x)^n. \qedhere
-        \] \qedhere
-    \end{subsolutions}
+    \item Let $1_G$ and $1_H$ denote the identity elements of $G$ and $H$, respectively.
+    We have $\phi(1_G) = \phi(1_G1_G) = \phi(1_G)^2$, so Proposition 1.2 gives $\phi(1_G) = 1_H$.
+    Thus, for any $x \in G$, we have
+    \[
+      1_H
+      = \phi(x x\inv)
+      = \phi(x)\phi(x\inv),
+    \]
+    and left multiplying by $\phi(x)\inv$ gives $\phi(x)\inv = \phi(x\inv)$.
+    For $n = 0$, we have $\phi(x^0) = \phi(1_G) = 1_H = \phi(x)^0$.
+    Then for any $n < 0$, we use part (a) with $-n$ to yield
+    \[
+      \phi(x^n)
+      = \phi((x\inv)^{-n})
+      = \phi(x\inv)^{-n}
+      = \phi(x)^n. \qedhere \qedhere
+    \]
+  \end{subsolutions}
 \end{sol}
 
 \begin{sol}!{1.6.2}
-    Let $x \in G$ and $k \in \zp$.
-    By \exref{1.6.1} and injectivity of $\phi$,
-    \[
-        x^k
-        = 1_G \iff \phi(x)^k
-        = \phi(x^k)
-        = 1_H.
-    \]
-    Then $x$ and $\phi(x)$ have the same set of positive integers $k$ such that $x^k = 1_G$ and $\phi(x)^k = 1_H$, respectively, and thus $\abs{x} = \abs{\phi(x)}$.
-    Consequently, the restriction $\phi|_S$, where $S = \set{g \in G \mid \abs{g} = n}$, is a bijection onto $\set{h \in H \mid \abs{h} = n}$, so the number of elements of order $n$ in $G$ and $H$ is the same.
+  Let $x \in G$ and $k \in \zp$.
+  By \exref{1.6.1} and injectivity of $\phi$,
+  \[
+    x^k
+    = 1_G \iff \phi(x)^k
+    = \phi(x^k)
+    = 1_H.
+  \]
+  Then $x$ and $\phi(x)$ have the same set of positive integers $k$ such that $x^k = 1_G$ and $\phi(x)^k = 1_H$, respectively, and thus $\abs{x} = \abs{\phi(x)}$.
+  Consequently, the restriction $\phi|_S$, where $S = \set{g \in G \mid \abs{g} = n}$, is a bijection onto $\set{h \in H \mid \abs{h} = n}$, so the number of elements of order $n$ in $G$ and $H$ is the same.
 
-    The result is not true if $\phi$ is only assumed to be a homomorphism.
-    Consider $\phi \colon G \to 1$ for some nontrivial group $G$.
-    Then any nonidentity $x \in G$ has order greater than 1, but $\phi(x) = 1$ has order 1.
+  The result is not true if $\phi$ is only assumed to be a homomorphism.
+  Consider $\phi \colon G \to 1$ for some nontrivial group $G$.
+  Then any nonidentity $x \in G$ has order greater than 1, but $\phi(x) = 1$ has order 1.
 \end{sol}
 
 \begin{sol}{1.6.3}
-    \leavevmode
+  \leavevmode
 
-    \rightimp Suppose that $G$ is abelian.
-    Given $h_1, h_2 \in H$, there exist $g_1, g_2 \in G$ such that $\phi(g_1) = h_1$ and $\phi(g_2) = h_2$.
-    Then
-    \[
-        h_1h_2
-        = \phi(g_1)\phi(g_2)
-        = \phi(g_1g_2)
-        = \phi(g_2g_1)
-        = \phi(g_2)\phi(g_1)
-        = h_2h_1,
-    \]
-    so that $H$ is abelian.
+  \rightimp Suppose that $G$ is abelian.
+  Given $h_1, h_2 \in H$, there exist $g_1, g_2 \in G$ such that $\phi(g_1) = h_1$ and $\phi(g_2) = h_2$.
+  Then
+  \[
+    h_1 h_2
+    = \phi(g_1)\phi(g_2)
+    = \phi(g_1 g_2)
+    = \phi(g_2 g_1)
+    = \phi(g_2)\phi(g_1)
+    = h_2 h_1,
+  \]
+  so that $H$ is abelian.
 
-    \leftimp Suppose that $H$ is abelian.
-    Then for any $g_1, g_2 \in G$, we have
-    \[
-        \phi(g_1g_2)
-        = \phi(g_1)\phi(g_2)
-        = \phi(g_2)\phi(g_1)
-        = \phi(g_2g_1),
-    \]
-    and injectivity of $\phi$ implies $g_1g_2 = g_2g_1$, so $G$ is abelian.
-    
-    Let $\phi \colon G \to H$ be a homomorphism.
-	In the \rightimp direction, observe that the only additional property of $\phi$ used was its surjectivity, so it is sufficient for $\phi$ to be surjective.
+  \leftimp Suppose that $H$ is abelian.
+  Then for any $g_1, g_2 \in G$, we have
+  \[
+    \phi(g_1 g_2)
+    = \phi(g_1)\phi(g_2)
+    = \phi(g_2)\phi(g_1)
+    = \phi(g_2 g_1),
+  \]
+  and injectivity of $\phi$ implies $g_1 g_2 = g_2 g_1$, so $G$ is abelian.
+
+  Let $\phi \colon G \to H$ be a homomorphism.
+  In the \rightimp direction, observe that the only additional property of $\phi$ used was its surjectivity, so it is sufficient for $\phi$ to be surjective.
 \end{sol}
 
 \begin{sol}{1.6.4}
-    By \exref{1.6.2}, isomorphisms preserve the number of elements of each order.
-    The element $i \in \CC - \set{0}$ has order 4, and if $x \in \RR - \set{0}$ is such that $x^4 = 1$, then $x = \pm 1$, which has order 1 or 2.
+  By \exref{1.6.2}, isomorphisms preserve the number of elements of each order.
+  The element $i \in \CC - \set{0}$ has order 4, and if $x \in \RR - \set{0}$ is such that $x^4 = 1$, then $x = \pm 1$, which has order 1 or 2.
 \end{sol}
 
 \begin{sol}{1.6.5}
-    $\RR$ is uncountable, while $\QQ$ is countable, so no such isomorphism can exist.
+  $\RR$ is uncountable, while $\QQ$ is countable, so no such isomorphism can exist.
 \end{sol}
 
 \begin{sol}{1.6.6}
-    Suppose that $\phi \colon \QQ \to \ZZ$ is an isomorphism.
-    Because $\phi(0) = 0$ by \exref{1.6.1}, injectivity of $\phi$ gives $r = \phi(1) \neq 0$.
-    Fix $n > \abs{r}$.
-    By \exref{1.6.1}(a) in additive notation, we have
-    \[
-        r
-        = \phi(1)
-        = \phi\left(n \cdot fr{1}{n}\right)
-        = n \phi\left(fr{1}{n}\right),
-    \]
-    and thus $\phi(1/n) = r/n \in \ZZ$, contradicting the choice of $n$.
+  Suppose that $\phi \colon \QQ \to \ZZ$ is an isomorphism.
+  Because $\phi(0) = 0$ by \exref{1.6.1}, injectivity of $\phi$ gives $r = \phi(1) \neq 0$.
+  Fix $n > \abs{r}$.
+  By \exref{1.6.1}(a) in additive notation, we have
+  \[
+    r
+    = \phi(1)
+    = \phi\left(n \cdot \fr{1}{n}\right)
+    = n \phi\left(\fr{1}{n}\right),
+  \]
+  and thus $\phi(1/n) = r/n \in \ZZ$, contradicting the choice of $n$.
 \end{sol}
 
 \begin{sol}{1.6.7}
-    The tables in \exref{1.2.1} and \exref{1.5.1} give 2 elements of order 4 in $D_8$ and 6 elements of order 4 in $Q_8$, so they cannot be isomorphic by \exref{1.6.2}.
+  The tables in \exref{1.2.1} and \exref{1.5.1} give 2 elements of order 4 in $D_8$ and 6 elements of order 4 in $Q_8$, so they cannot be isomorphic by \exref{1.6.2}.
 \end{sol}
 
 \begin{sol}{1.6.8}
-    If $n \neq m$, then $n! \neq m!$ so that $\abs{S_n} \neq \abs{S_m}$.
+  If $n \neq m$, then $n! \neq m!$ so that $\abs{S_n} \neq \abs{S_m}$.
 \end{sol}
 
 \begin{sol}{1.6.9}
-    By \exref{1.3.15}, $S_4$ has no elements of order 12, while $r \in D_{24}$ has order 12, and thus they cannot be isomorphic by \exref{1.6.2}.
+  By \exref{1.3.15}, $S_4$ has no elements of order 12, while $r \in D_{24}$ has order 12, and thus they cannot be isomorphic by \exref{1.6.2}.
 \end{sol}
 
 \begin{sol}{1.6.10}
-    \begin{subsolutions}
-        \item The map $\theta \circ \sigma \circ \theta\inv$ is a composition of bijections that takes $\Omega \to \Delta \to \Delta \to \Omega$, and hence is a permutation of $\Omega$, so $\phi$ is well defined.
+  \begin{subsolutions}
+    \item The map $\theta \circ \sigma \circ \theta\inv$ is a composition of bijections that takes $\Omega \to \Delta \to \Delta \to \Omega$, and hence is a permutation of $\Omega$, so $\phi$ is well defined.
 
-        \item Define the mapping 
-        \[
-        	\psi \colon S_\Omega \to S_\Delta\quad \text{by} \quad \psi(\tau) = \theta\inv \circ \tau \circ \theta \quad \text{for all } \tau \in S_\Omega.
-        \]
-        The map $\theta\inv \circ \tau \circ \theta$ is a composition of bijections that takes $\Delta \to \Omega \to \Omega \to \Delta$, and hence is a permutation of $\Delta$, so $\psi$ is well defined.
-    	For any $\sigma \in S_\Delta$, we have
-        \[
-            \psi(\phi(\sigma))
-            = \theta\inv \circ (\theta \circ \sigma \circ \theta\inv) \circ \theta
-            = 1_\Delta \circ \sigma \circ 1_\Delta
-            = \sigma,
-        \]
-        and for any $\tau \in S_\Omega$, we have
-        \[
-            \phi(\psi(\tau))
-            = \theta \circ (\theta\inv \circ \tau \circ \theta) \circ \theta\inv
-            = 1_\Omega \circ \tau \circ 1_\Omega
-            = \tau,
-        \]
-        wherefore $\psi$ is a two-sided inverse for $\phi$.
-    	Hence, $\phi$ is a bijection from $S_\Delta$ onto $S_\Omega$.
+    \item Define the mapping
+    \[
+      \psi \colon S_\Omega \to S_\Delta\quad \text{by} \quad \psi(\tau) = \theta\inv \circ \tau \circ \theta \quad \text{for all } \tau \in S_\Omega.
+    \]
+    The map $\theta\inv \circ \tau \circ \theta$ is a composition of bijections that takes $\Delta \to \Omega \to \Omega \to \Delta$, and hence is a permutation of $\Delta$, so $\psi$ is well defined.
+    For any $\sigma \in S_\Delta$, we have
+    \[
+      \psi(\phi(\sigma))
+      = \theta\inv \circ (\theta \circ \sigma \circ \theta\inv) \circ \theta
+      = 1_\Delta \circ \sigma \circ 1_\Delta
+      = \sigma,
+    \]
+    and for any $\tau \in S_\Omega$, we have
+    \[
+      \phi(\psi(\tau))
+      = \theta \circ (\theta\inv \circ \tau \circ \theta) \circ \theta\inv
+      = 1_\Omega \circ \tau \circ 1_\Omega
+      = \tau,
+    \]
+    wherefore $\psi$ is a two-sided inverse for $\phi$.
+    Hence, $\phi$ is a bijection from $S_\Delta$ onto $S_\Omega$.
 
-        \item Let $\sigma, \tau \in S_\Delta$.
-    	Then
-        \[
-            \phi(\sigma \circ \tau)
-            = \theta \circ (\sigma \circ \tau) \circ \theta\inv
-            = (\theta \circ \sigma \circ \theta\inv) \circ (\theta \circ \tau \circ \theta\inv)
-            = \phi(\sigma) \circ \phi(\tau).
-        \]
-        Therefore, $\phi$ is a homomorphism, whence it is an isomorphism, so $S_\Delta \cong S_\Omega$. \qedhere
-    \end{subsolutions}
+    \item Let $\sigma, \tau \in S_\Delta$.
+    Then
+    \[
+      \phi(\sigma \circ \tau)
+      = \theta \circ (\sigma \circ \tau) \circ \theta\inv
+      = (\theta \circ \sigma \circ \theta\inv) \circ (\theta \circ \tau \circ \theta\inv)
+      = \phi(\sigma) \circ \phi(\tau).
+    \]
+    Therefore, $\phi$ is a homomorphism, whence it is an isomorphism, so $S_\Delta \cong S_\Omega$. \qedhere
+  \end{subsolutions}
 \end{sol}
 
 \begin{sol}{1.6.11}
-    Consider the map $\phi \colon A \times B \to B \times A$ given by
-    \[
-    	\phi((a, b)) = (b, a) \quad \text{for all } a \in A, b \in B.
-    \]
-    The map $(b, a) \mapsto (a, b)$ is the two-sided inverse of $\phi$, so $\phi$ is bijective.
-	Moreover, for all $(a_1, b_1), (a_2, b_2) \in A \times B$, we have
-    \[
-        \phi((a_1, b_1)(a_2, b_2))
-        = \phi((a_1a_2, b_1b_2))
-        = (b_1b_2, a_1a_2)
-        = (b_1, a_1)(b_2, a_2)
-        = \phi((a_1, b_1))\phi((a_2, b_2)).
-    \]
-    Therefore, $\phi$ is a homomorphism, and hence an isomorphism, so $A \times B \cong B \times A$.
+  Consider the map $\phi \colon A \times B \to B \times A$ given by
+  \[
+    \phi((a, b)) = (b, a) \quad \text{for all } a \in A, b \in B.
+  \]
+  The map $(b, a) \mapsto (a, b)$ is the two-sided inverse of $\phi$, so $\phi$ is bijective.
+  Moreover, for all $(a_1, b_1), (a_2, b_2) \in A \times B$, we have
+  \[
+    \phi((a_1, b_1)(a_2, b_2))
+    = \phi((a_1 a_2, b_1 b_2))
+    = (b_1 b_2, a_1 a_2)
+    = (b_1, a_1)(b_2, a_2)
+    = \phi((a_1, b_1))\phi((a_2, b_2)).
+  \]
+  Therefore, $\phi$ is a homomorphism, and hence an isomorphism, so $A \times B \cong B \times A$.
 \end{sol}
 
 \begin{sol}{1.6.12}
-    Consider the map $\phi \colon G \times C \to A \times H$ given by
-    \[
-    	\phi(((a, b), c)) = (a, (b, c)) \quad \text{for all } a \in A, b \in B, c \in C.
-    \]
-    The map $(a, (b, c)) \mapsto ((a, b), c)$ is the two-sided inverse of $\phi$, so $\phi$ is bijective.
-	As in \exref{1.6.11}, $\phi$ is a homomorphism, and hence an isomorphism, so $G \times C \cong A \times H$.
+  Consider the map $\phi \colon G \times C \to A \times H$ given by
+  \[
+    \phi(((a, b), c)) = (a, (b, c)) \quad \text{for all } a \in A, b \in B, c \in C.
+  \]
+  The map $(a, (b, c)) \mapsto ((a, b), c)$ is the two-sided inverse of $\phi$, so $\phi$ is bijective.
+  As in \exref{1.6.11}, $\phi$ is a homomorphism, and hence an isomorphism, so $G \times C \cong A \times H$.
 \end{sol}
 
 \begin{sol}![Image]{1.6.13}
-    Let $g_1, g_2 \in G$.
-    By \exref{1.6.1}(b), $\phi(1_G) = 1_H$, so $1_H \in \phi(G)$, and
-    \[
-        \phi(g_1g_2)
-        = \phi(g_1)\phi(g_2) \in \phi(G), \quad \phi(g_1\inv)
-        = \phi(g_1)\inv \in \phi(G),
-    \]
-    showing that $\phi(G)$ is a subgroup of $H$.
+  Let $g_1, g_2 \in G$.
+  By \exref{1.6.1}(b), $\phi(1_G) = 1_H$, so $1_H \in \phi(G)$, and
+  \[
+    \phi(g_1 g_2)
+    = \phi(g_1)\phi(g_2)
+    \in \phi(G), \quad \phi(g_1\inv)
+    = \phi(g_1)\inv
+    \in \phi(G),
+  \]
+  showing that $\phi(G)$ is a subgroup of $H$.
 
-    Now suppose $\phi$ is injective.
-    The map $\psi \colon G \to \phi(G)$ defined by $g \mapsto \phi(g)$ is injective since $\phi$ is injective, surjective by definition of $\phi(G)$, and a homomorphism since $\phi$ is a homomorphism, so $G \cong \phi(G)$.
+  Now suppose $\phi$ is injective.
+  The map $\psi \colon G \to \phi(G)$ defined by $g \mapsto \phi(g)$ is injective since $\phi$ is injective, surjective by definition of $\phi(G)$, and a homomorphism since $\phi$ is a homomorphism, so $G \cong \phi(G)$.
 \end{sol}
 
 \begin{sol}![Kernel]{1.6.14}
-    Denote the kernel of $\phi$ by $\ker\phi$.
-	By \exref{1.6.1}(b), $\phi(1_G) = 1_H$, so $1_G \in \ker\phi$, and for $g_1, g_2 \in \ker\phi$, we have
-    \[
-        \phi(g_1g_2)
-        = \phi(g_1)\phi(g_2)
-        = 1_H \cdot 1_H
-        = 1_H, \quad \phi(g_1\inv)
-        = \phi(g_1)\inv
-        = 1_H\inv
-        = 1_H,
-    \]
-    so $g_1g_2, g_1\inv \in \ker\phi$, and thus $\ker\phi$ is a subgroup of $G$.
+  Denote the kernel of $\phi$ by $\ker\phi$.
+  By \exref{1.6.1}(b), $\phi(1_G) = 1_H$, so $1_G \in \ker\phi$, and for $g_1, g_2 \in \ker\phi$, we have
+  \[
+    \phi(g_1 g_2)
+    = \phi(g_1)\phi(g_2)
+    = 1_H \cdot 1_H
+    = 1_H, \quad \phi(g_1\inv)
+    = \phi(g_1)\inv
+    = 1_H\inv
+    = 1_H,
+  \]
+  so $g_1 g_2, g_1\inv \in \ker\phi$, and thus $\ker\phi$ is a subgroup of $G$.
 
-    \rightimp Suppose $\phi$ is injective, and let $g \in \ker\phi$.
-    By definition, $\phi(g) = 1_H = \phi(1_G)$, and injectivity of $\phi$ gives $g = 1_G$, so $\ker\phi = 1$.
+  \rightimp Suppose $\phi$ is injective, and let $g \in \ker\phi$.
+  By definition, $\phi(g) = 1_H = \phi(1_G)$, and injectivity of $\phi$ gives $g = 1_G$, so $\ker\phi = 1$.
 
-    \leftimp Suppose $\ker\phi = 1$, and let $g_1, g_2 \in G$ such that $\phi(g_1) = \phi(g_2)$.
-    By \exref{1.6.1}(b), we have
-    \[
-        \phi(g_1g_2\inv)
-        = \phi(g_1)\phi(g_2\inv)
-        = \phi(g_1)\phi(g_2)\inv
-        = 1_H,
-    \]
-    so $g_1g_2\inv \in \ker\phi$.
-    Then $g_1g_2\inv = 1_G$, so $g_1 = g_2$, and hence $\phi$ is injective.
+  \leftimp Suppose $\ker\phi = 1$, and let $g_1, g_2 \in G$ such that $\phi(g_1) = \phi(g_2)$.
+  By \exref{1.6.1}(b), we have
+  \[
+    \phi(g_1 g_2\inv)
+    = \phi(g_1)\phi(g_2\inv)
+    = \phi(g_1)\phi(g_2)\inv
+    = 1_H,
+  \]
+  so $g_1 g_2\inv \in \ker\phi$.
+  Then $g_1 g_2\inv = 1_G$, so $g_1 = g_2$, and hence $\phi$ is injective.
 \end{sol}
 
 \begin{sol}{1.6.15}
-    Let $(x_1, y_1), (x_2, y_2) \in \RR^2$.
-	Then
-    \[
-        \pi((x_1, y_1) + (x_2, y_2))
-        = \pi((x_1 + x_2, y_1 + y_2))
-        = x_1 + x_2
-        = \pi((x_1, y_1)) + \pi((x_2, y_2)),
-    \]
-    so $\pi$ is a homomorphism.
-    Moreover, $(x, y) \in \ker\pi$ if and only if $\pi((x, y)) = x = 0$, so
-    \[
-        \ker\pi = \set{(0, y) \mid y \in \RR}. \qedhere
-    \]
+  Let $(x_1, y_1), (x_2, y_2) \in \RR^2$.
+  Then
+  \[
+    \pi((x_1, y_1) + (x_2, y_2))
+    = \pi((x_1 + x_2, y_1 + y_2))
+    = x_1 + x_2
+    = \pi((x_1, y_1)) + \pi((x_2, y_2)),
+  \]
+  so $\pi$ is a homomorphism.
+  Moreover, $(x, y) \in \ker\pi$ if and only if $\pi((x, y)) = x = 0$, so
+  \[
+    \ker\pi = \set{(0, y) \mid y \in \RR}. \qedhere
+  \]
 \end{sol}
 
 \begin{sol}{1.6.16}
-    As in \exref{1.6.15}, $\pi_1$ and $\pi_2$ are homomorphisms.
-	Moreover, $(a, b) \in \ker\pi_1$ if and only if $\pi_1((a, b)) = a = 1_A$, and $(a, b) \in \ker\pi_2$ if and only if $\pi_2((a, b)) = b = 1_B$.
-    Therefore,
-    \[
-        \ker\pi_1
-        = \set{(1_A, b) \mid b \in B}, \quad \ker\pi_2
-        = \set{(a, 1_B) \mid a \in A}. \qedhere
-    \]
+  As in \exref{1.6.15}, $\pi_1$ and $\pi_2$ are homomorphisms.
+  Moreover, $(a, b) \in \ker\pi_1$ if and only if $\pi_1((a, b)) = a = 1_A$, and $(a, b) \in \ker\pi_2$ if and only if $\pi_2((a, b)) = b = 1_B$.
+  Therefore,
+  \[
+    \ker\pi_1
+    = \set{(1_A, b) \mid b \in B}, \quad \ker\pi_2
+    = \set{(a, 1_B) \mid a \in A}. \qedhere
+  \]
 \end{sol}
 
 \begin{sol}{1.6.17}
-    Let $\phi \colon G \to G$ be defined by $\phi(g) = g\inv$.
+  Let $\phi \colon G \to G$ be defined by $\phi(g) = g\inv$.
 
-    \rightimp Suppose $\phi$ is a homomorphism.
-	Then for $g, h \in G$, we have
-    \[
-        gh
-        = (h\inv g\inv)\inv
-        = \phi(h\inv g\inv)
-        = \phi(h\inv)\phi(g\inv)
-        = hg,
-    \]
-    so $G$ is abelian.
-    
-    \leftimp Suppose $G$ is abelian.
-	Then for $g, h \in G$, we have
-    \[
-        \phi(gh)
-        = (gh)\inv
-        = h\inv g\inv
-        = g\inv h\inv
-        = \phi(g)\phi(h),
-    \]
-    so that $\phi$ is a homomorphism.
+  \rightimp Suppose $\phi$ is a homomorphism.
+  Then for $g, h \in G$, we have
+  \[
+    g h
+    = (h\inv g\inv)\inv
+    = \phi(h\inv g\inv)
+    = \phi(h\inv)\phi(g\inv)
+    = h g,
+  \]
+  so $G$ is abelian.
+
+  \leftimp Suppose $G$ is abelian.
+  Then for $g, h \in G$, we have
+  \[
+    \phi(g h)
+    = (g h)\inv
+    = h\inv g\inv
+    = g\inv h\inv
+    = \phi(g)\phi(h),
+  \]
+  so that $\phi$ is a homomorphism.
 \end{sol}
 
 \begin{sol}{1.6.18}
-    Let $\phi \colon G \to G$ be defined by $\phi(g) = g^2$.
-    Then for all $g, h \in G$, we have
-    \[
-        \phi(gh)
-        = \phi(g)\phi(h) \iff (gh)^2
-        = g^2 h^2 \iff hg
-        = gh. \qedhere
-    \]
+  Let $\phi \colon G \to G$ be defined by $\phi(g) = g^2$.
+  Then for all $g, h \in G$, we have
+  \[
+    \phi(g h)
+    = \phi(g)\phi(h) \iff (g h)^2
+    = g^2 h^2 \iff h g
+    = g h. \qedhere
+  \]
 \end{sol}
 
 \begin{sol}{1.6.19}
-    Define the map $\phi \colon G \to G$ by $\phi(z) = z^k$.
-    Since $G \subseteq \CC$, $G$ is abelian, so for any $z, w \in G$,
-    \[
-        \phi(zw)
-        = (zw)^k
-        = z^kw^k
-        = \phi(z)\phi(w),
-    \]
-    and hence $\phi$ is a homomorphism.
-	To show surjectivity, let $w \in G$ with $w^n = 1$ for some $n \in \zp$.
-    Then there exists $z \in \CC$ such that $z^k = w$, so $z^{nk} = (z^k)^n = w^n = 1$ and hence $z \in G$.
-    Moreover, $\phi(z) = z^k = w$, so $\phi$ is surjective.
-    Finally, $u = e^{2\pi i/k} \in G$ is such that $\phi(u) = u^k = 1$ with $u \neq 1$ since $k > 1$, so $\phi$ is not injective, and therefore not an isomorphism.
+  Define the map $\phi \colon G \to G$ by $\phi(z) = z^k$.
+  Since $G \subseteq \CC$, $G$ is abelian, so for any $z, w \in G$,
+  \[
+    \phi(z w)
+    = (z w)^k
+    = z^k w^k
+    = \phi(z)\phi(w),
+  \]
+  and hence $\phi$ is a homomorphism.
+  To show surjectivity, let $w \in G$ with $w^n = 1$ for some $n \in \zp$.
+  Then there exists $z \in \CC$ such that $z^k = w$, so $z^{n k} = (z^k)^n = w^n = 1$ and hence $z \in G$.
+  Moreover, $\phi(z) = z^k = w$, so $\phi$ is surjective.
+  Finally, $u = e^{2\pi i/k} \in G$ is such that $\phi(u) = u^k = 1$ with $u \neq 1$ since $k > 1$, so $\phi$ is not injective, and therefore not an isomorphism.
 \end{sol}
 
 \begin{sol}![The Automorphism Group]{1.6.20}
-    Recall that function composition is associative.
-    Observe that $\aut(G)$ contains the identity map $1 \colon G \to G$ defined by $1(g) = g$ for all $g \in G$.
-    For any $\phi, \psi \in \aut(G)$ and $g, h \in G$, we have
-    \[
-        (\phi \circ \psi)(gh)
-        = \phi(\psi(gh))
-        = \phi(\psi(g)\psi(h))
-        = \phi(\psi(g))\phi(\psi(h))
-        = (\phi \circ \psi)(g)(\phi \circ \psi)(h),
-    \]
-    so $\phi \circ \psi$ is a bijective homomorphism, and hence $\aut(G)$ is closed under composition.
-    Finally, for any $\phi \in \aut(G)$, $\phi\inv$ exists and is also a bijection. 
-    Then for any $g, h \in G$, we have
-    \[
-        \phi\inv(gh)
-        = \phi\inv(\phi(\phi\inv(g))\phi(\phi\inv(h)))
-        = \phi\inv(\phi(\phi\inv(g)\phi\inv(h)))
-        = \phi\inv(g)\phi\inv(h),
-    \]
-    so $\phi\inv$ is a homomorphism, and $\phi\inv \in \aut(G)$.
-    Therefore, $(\aut(G), \circ)$ is a group.
+  Recall that function composition is associative.
+  Observe that $\aut(G)$ contains the identity map $1 \colon G \to G$ defined by $1(g) = g$ for all $g \in G$.
+  For any $\phi, \psi \in \aut(G)$ and $g, h \in G$, we have
+  \[
+    (\phi \circ \psi)(g h)
+    = \phi(\psi(g h))
+    = \phi(\psi(g)\psi(h))
+    = \phi(\psi(g))\phi(\psi(h))
+    = (\phi \circ \psi)(g)(\phi \circ \psi)(h),
+  \]
+  so $\phi \circ \psi$ is a bijective homomorphism, and hence $\aut(G)$ is closed under composition.
+  Finally, for any $\phi \in \aut(G)$, $\phi\inv$ exists and is also a bijection.
+  Then for any $g, h \in G$, we have
+  \[
+    \phi\inv(g h)
+    = \phi\inv(\phi(\phi\inv(g))\phi(\phi\inv(h)))
+    = \phi\inv(\phi(\phi\inv(g)\phi\inv(h)))
+    = \phi\inv(g)\phi\inv(h),
+  \]
+  so $\phi\inv$ is a homomorphism, and $\phi\inv \in \aut(G)$.
+  Therefore, $(\aut(G), \circ)$ is a group.
 \end{sol}
 
 \begin{sol}{1.6.21}
-    Let $\phi \colon \QQ \to \QQ$ be defined by $\phi(q) = kq$ for all $q \in \QQ$.
-	For any $p, q \in \QQ$, we have
-    \[
-        \phi(p + q)
-        = k(p + q)
-        = kp + kq
-        = \phi(p) + \phi(q),
-    \]
-    so that $\phi$ is a homomorphism.
-	The map $q \mapsto q/k$ is the two-sided inverse of $\phi$, so $\phi \in \aut(\QQ)$.
+  Let $\phi \colon \QQ \to \QQ$ be defined by $\phi(q) = k q$ for all $q \in \QQ$.
+  For any $p, q \in \QQ$, we have
+  \[
+    \phi(p + q)
+    = k(p + q)
+    = k p + k q
+    = \phi(p) + \phi(q),
+  \]
+  so that $\phi$ is a homomorphism.
+  The map $q \mapsto q/k$ is the two-sided inverse of $\phi$, so $\phi \in \aut(\QQ)$.
 \end{sol}
 
 \begin{sol}{1.6.22}
-    Let $\phi \colon A \to A$ be defined by $\phi(a) = a^k$ for all $a \in A$.
-	For any $a_1, a_2 \in A$, we have
-    \[
-        \phi(a_1a_2)
-        = (a_1a_2)^k
-        = a_1^k a_2^k
-        = \phi(a_1)\phi(a_2),
-    \]
-    and thus $\phi$ is a homomorphism.
-    If $k = -1$, then $\phi \circ \phi = 1$, so $\phi = \phi\inv$, and hence $\phi \in \aut(A)$.
+  Let $\phi \colon A \to A$ be defined by $\phi(a) = a^k$ for all $a \in A$.
+  For any $a_1, a_2 \in A$, we have
+  \[
+    \phi(a_1 a_2)
+    = (a_1 a_2)^k
+    = a_1^k a_2^k
+    = \phi(a_1)\phi(a_2),
+  \]
+  and thus $\phi$ is a homomorphism.
+  If $k = -1$, then $\phi \circ \phi = 1$, so $\phi = \phi\inv$, and hence $\phi \in \aut(A)$.
 \end{sol}
 
 \begin{sol}!{1.6.23}
-    Define the map $\phi \colon G \to G$ by
-    \[
-        \phi(x) = x\inv \sigma(x) \quad \text{for all } x \in G.
-    \]
-	If $\phi(x) = \phi(y)$ for $x, y \in G$, then $x\inv \sigma(x) = y\inv \sigma(y)$, and hence $yx\inv = \sigma(yx\inv)$.
-	Since $\sigma$ is fixed point free, $yx\inv = 1$, so $y = x$, and thus $\phi$ is injective.
-	Since $G$ is finite, $\phi$ is also surjective, and every element of $G$ may be written in the form $x\inv \sigma(x)$ for some $x \in G$.
+  Define the map $\phi \colon G \to G$ by
+  \[
+    \phi(x) = x\inv \sigma(x) \quad \text{for all } x \in G.
+  \]
+  If $\phi(x) = \phi(y)$ for $x, y \in G$, then $x\inv \sigma(x) = y\inv \sigma(y)$, and hence $y x\inv = \sigma(y x\inv)$.
+  Since $\sigma$ is fixed point free, $y x\inv = 1$, so $y = x$, and thus $\phi$ is injective.
+  Since $G$ is finite, $\phi$ is also surjective, and every element of $G$ may be written in the form $x\inv \sigma(x)$ for some $x \in G$.
 
-    For any $g \in G$, there exists $x \in G$ such that $g = x\inv \sigma(x)$.
-	Applying $\sigma$ to both sides, we have
-    \[
-        \sigma(g)
-        = \sigma(x\inv \sigma(x))
-        = \sigma(x\inv) \sigma^2(x)
-        = \sigma(x)\inv x
-        = (x\inv \sigma(x))\inv
-        = g\inv.
-    \]
-    By \exref{1.6.17}, $G$ is abelian.
+  For any $g \in G$, there exists $x \in G$ such that $g = x\inv \sigma(x)$.
+  Applying $\sigma$ to both sides, we have
+  \[
+    \sigma(g)
+    = \sigma(x\inv \sigma(x))
+    = \sigma(x\inv) \sigma^2(x)
+    = \sigma(x)\inv x
+    = (x\inv \sigma(x))\inv
+    = g\inv.
+  \]
+  By \exref{1.6.17}, $G$ is abelian.
 \end{sol}
 
 \begin{sol}!{1.6.24}
-    Observe that $G$ must contain the distinct elements $1$, $x$, and $y$.
-    Put $t = xy$, and note that $x \neq y$ gives $t \neq 1$, so $n \geq 2$.
-    Note that $t^n = (xy)^n = 1$, $x^2 = 1$, and $txt = (xy)x(xy) = xyy = x$, so $tx = xt\inv$.
-    Moreover, $y = xt$, so $G = \gen{x, t}$.
-    Then the map $r \mapsto t$ and $s \mapsto x$ extends to a surjective homomorphism $\phi \colon D_{2n} \to G$.
+  Observe that $G$ must contain the distinct elements $1$, $x$, and $y$.
+  Put $t = x y$, and note that $x \neq y$ gives $t \neq 1$, so $n \geq 2$.
+  Note that $t^n = (x y)^n = 1$, $x^2 = 1$, and $t x t = (x y)x(x y) = x y y = x$, so $t x = x t\inv$.
+  Moreover, $y = x t$, so $G = \gen{x, t}$.
+  Then the map $r \mapsto t$ and $s \mapsto x$ extends to a surjective homomorphism $\phi \colon D_{2n} \to G$.
 
-    Now, \exref{1.1.32} gives that $1, t, \ldots, t^{n-1}$ are all distinct elements of $G$.
-    If $xt^j = xt^k$ for some $0 \leq j, k \leq n-1$ such that $j \neq k$, then left cancelling by $x$ gives $t^j = t^k$, contradicting the distinctness of $1, t, \ldots, t^{n-1}$, so the elements $x, xt, \ldots, xt^{n-1}$ are also distinct.
-    If $x \in \gen{t}$, then $x$ must commute with $t$, so $xt = tx = xt\inv$.
-    This yields $t^2 = 1$, so $y = xt \in \gen{t}$ as well, and therefore $G = \gen{t}$.
-    But then $G$ would have at most 2 elements, contradicting the fact that $1$, $x$, and $y$ are distinct elements of $G$.
-    Therefore, no $xt^j \in \gen{t}$, for otherwise $x \in \gen{t}$, so all the elements $1, t, \ldots, t^{n-1}, x, xt, \ldots, xt^{n-1}$ are distinct.
-    Thus, $\abs{G} = 2n$ and $G \cong D_{2n}$.
+  Now, \exref{1.1.32} gives that $1, t, \ldots, t^{n-1}$ are all distinct elements of $G$.
+  If $x t^j = x t^k$ for some $0 \leq j, k \leq n-1$ such that $j \neq k$, then left cancelling by $x$ gives $t^j = t^k$, contradicting the distinctness of $1, t, \ldots, t^{n-1}$, so the elements $x, x t, \ldots, x t^{n-1}$ are also distinct.
+  If $x \in \gen{t}$, then $x$ must commute with $t$, so $x t = t x = x t\inv$.
+  This yields $t^2 = 1$, so $y = x t \in \gen{t}$ as well, and therefore $G = \gen{t}$.
+  But then $G$ would have at most 2 elements, contradicting the fact that $1$, $x$, and $y$ are distinct elements of $G$.
+  Therefore, no $x t^j \in \gen{t}$, for otherwise $x \in \gen{t}$, so all the elements $1, t, \ldots, t^{n-1}, x, x t, \ldots, x t^{n-1}$ are distinct.
+  Thus, $\abs{G} = 2n$ and $G \cong D_{2n}$.
 \end{sol}
 
 \begin{sol}{1.6.25}
-    \begin{subsolutions}
-        \item Let $\RR^2$ be spanned by the standard basis vectors $\mb e_1 = (1 \quad 0)^t$ and $\mb e_2 = (0 \quad 1)^t$ and let $T$ denote the linear transformation which rotates the $x,y$ plane about the origin in a counterclockwise direction by $\theta$ radians.
-    	Then
-        \[
-            T(\mb e_1) = 
-            \begin{pmatrix}
-                \cos \theta \\
-                \sin \theta
-            \end{pmatrix} \quad \text{and} \quad
-            T(\mb e_2) = 
-            \begin{pmatrix}
-                -\sin \theta \\
-                \cos \theta
-            \end{pmatrix},
-        \]
-        so the matrix of $T$ with respect to $\mb e_1$ and $\mb e_2$ is exactly the desired rotation matrix.
+  \begin{subsolutions}
+    \item Let $\RR^2$ be spanned by the standard basis vectors $\mb e_1 = (1 \quad 0)^t$ and $\mb e_2 = (0 \quad 1)^t$ and let $T$ denote the linear transformation which rotates the $x,y$ plane about the origin in a counterclockwise direction by $\theta$ radians.
+    Then
+    \[
+      T(\mb e_1) =
+      \begin{pmatrix}
+        \cos \theta \\
+        \sin \theta
+      \end{pmatrix} \quad \text{and} \quad
+      T(\mb e_2) =
+      \begin{pmatrix}
+        -\sin \theta \\
+        \cos \theta
+      \end{pmatrix},
+    \]
+    so the matrix of $T$ with respect to $\mb e_1$ and $\mb e_2$ is exactly the desired rotation matrix.
 
-        \item By induction on $k$, $\phi(r)^k$ is given by
-        \[
-            \phi(r)^k = 
-            \begin{pmatrix}
-                \cos (k\theta) & -\sin (k\theta) \\
-                \sin (k\theta) & \cos (k\theta)
-            \end{pmatrix},
-        \]
-        and thus $\phi(r)^n = I_2$.
-        Since $\det\phi(r) = 1$, we have
-        \[
-            \phi(r)\inv = 
-            \begin{pmatrix}
-                \cos \theta & \sin \theta \\
-                -\sin \theta & \cos \theta
-            \end{pmatrix}.
-        \]
-    	Direct computation gives $\phi(s)^2 = I_2$, and
-        \[
-            \phi(r)\phi(s) = 
-            \begin{pmatrix}
-                \cos \theta & -\sin \theta \\
-                \sin \theta & \cos \theta
-            \end{pmatrix}
-            \begin{pmatrix}
-                0 & 1 \\
-                1 & 0
-            \end{pmatrix} =
-            \begin{pmatrix}
-                -\sin\theta & \cos\theta \\
-                \cos\theta & \sin\theta
-            \end{pmatrix} = 
-            \begin{pmatrix}
-                0 & 1 \\
-                1 & 0
-            \end{pmatrix}
-            \begin{pmatrix}
-                \cos\theta & \sin\theta \\
-                -\sin\theta & \cos\theta
-            \end{pmatrix} = 
-            \phi(s)\phi(r)\inv.
-        \]
-    	Since these relations match those of $D_{2n}$, $\phi$ extends to a homomorphism from $D_{2n}$ to $\gl_2(\RR)$.
+    \item By induction on $k$, $\phi(r)^k$ is given by
+    \[
+      \phi(r)^k =
+      \begin{pmatrix}
+        \cos (k\theta) & -\sin (k\theta) \\
+        \sin (k\theta) & \cos (k\theta)
+      \end{pmatrix},
+    \]
+    and thus $\phi(r)^n = I_2$.
+    Since $\det\phi(r) = 1$, we have
+    \[
+      \phi(r)\inv =
+      \begin{pmatrix}
+        \cos \theta & \sin \theta \\
+        -\sin \theta & \cos \theta
+      \end{pmatrix}.
+    \]
+    Direct computation gives $\phi(s)^2 = I_2$, and
+    \[
+      \phi(r)\phi(s) =
+      \begin{pmatrix}
+        \cos \theta & -\sin \theta \\
+        \sin \theta & \cos \theta
+      \end{pmatrix}
+      \begin{pmatrix}
+        0 & 1 \\
+        1 & 0
+      \end{pmatrix} =
+      \begin{pmatrix}
+        -\sin\theta & \cos\theta \\
+        \cos\theta & \sin\theta
+      \end{pmatrix} =
+      \begin{pmatrix}
+        0 & 1 \\
+        1 & 0
+      \end{pmatrix}
+      \begin{pmatrix}
+        \cos\theta & \sin\theta \\
+        -\sin\theta & \cos\theta
+      \end{pmatrix} =
+      \phi(s)\phi(r)\inv.
+    \]
+    Since these relations match those of $D_{2n}$, $\phi$ extends to a homomorphism from $D_{2n}$ to $\gl_2(\RR)$.
 
-        \item By \exref{1.6.14}, it suffices to show $\ker\phi = 1$.
-        Let $g \in \ker\phi$, so $\phi(g) = I_2$.
-        If $g = r^k$ for some $1 \leq k < n$, then $\phi(g)_{11} = \cos(k\theta) = \cos(fr{2\pi k}{n}) \neq 1$, so $\phi(g) \neq I_2$.
-        If $g = sr^k$ for some $0 \leq k < n$, then $\phi(g) = \phi(s)\phi(r)^k$.
-        Since $\det\phi(s) = -1$ and $\det\phi(r)^k = 1$, it follows that $\det\phi(g) = - 1 \neq 1 = \det I_2$.
-        Hence, $g = 1$, and $\ker\phi = 1$, so $\phi$ is injective. \qedhere
-    \end{subsolutions}
+    \item By \exref{1.6.14}, it suffices to show $\ker\phi = 1$.
+    Let $g \in \ker\phi$, so $\phi(g) = I_2$.
+    If $g = r^k$ for some $1 \leq k < n$, then $\phi(g)_{11} = \cos(k\theta) = \cos(\fr{2\pi k}{n}) \neq 1$, so $\phi(g) \neq I_2$.
+    If $g = s r^k$ for some $0 \leq k < n$, then $\phi(g) = \phi(s)\phi(r)^k$.
+    Since $\det\phi(s) = -1$ and $\det\phi(r)^k = 1$, it follows that $\det\phi(g) = - 1 \neq 1 = \det I_2$.
+    Hence, $g = 1$, and $\ker\phi = 1$, so $\phi$ is injective. \qedhere
+  \end{subsolutions}
 \end{sol}
 
 \begin{sol}{1.6.26}
-    Matrix multiplication shows that the relations described in \exref{1.5.3} are satisfied, so that $\phi$ extends to a homomorphism from $Q_8$ to $\gl_2(\CC)$.
-	By \exref{1.6.14}, it suffices to show that $\ker\phi = 1$.
-    By \exref{1.5.1}, every element of $Q_8 - \set{\pm 1}$ squares to $-1$, so a nontrivial kernel must contain $-1$.
-    However, $\phi(-1) = -I_2 \neq I_2$, so $-1 \notin \ker\phi$.
-    Therefore, $\ker\phi = 1$, and $\phi$ is injective.
+  Matrix multiplication shows that the relations described in \exref{1.5.3} are satisfied, so that $\phi$ extends to a homomorphism from $Q_8$ to $\gl_2(\CC)$.
+  By \exref{1.6.14}, it suffices to show that $\ker\phi = 1$.
+  By \exref{1.5.1}, every element of $Q_8 - \set{\pm 1}$ squares to $-1$, so a nontrivial kernel must contain $-1$.
+  However, $\phi(-1) = -I_2 \neq I_2$, so $-1 \notin \ker\phi$.
+  Therefore, $\ker\phi = 1$, and $\phi$ is injective.
 \end{sol}

@@ -1,437 +1,438 @@
 \subsection{The Lattice of Subgroups of a Group}
 
 \begin{sol}{2.5.1}
-    These are the generic lattice diagrams of $G$, $1$, $H$, and $K$.
-    The left diagram corresponds to the case where neither $H$ nor $K$ contains the other, and the right diagram corresponds to (without loss of generality) $K \leq H$.
-    \begin{center}
-        \begin{tikzpicture}
-            \node (G) at (0, 0) {$G$};
-            \node (HK) at (0, -1) {$\gen{H, K}$};
-            \node (H) at (-1, -2) {$H$};
-            \node (K) at (1, -2) {$K$};
-            \node (HnK) at (0, -3) {$H \cap K$};
-            \node (1) at (0, -4) {$1$};
+  These are the generic lattice diagrams of $G$, $1$, $H$, and $K$.
+  The left diagram corresponds to the case where neither $H$ nor $K$ contains the other, and the right diagram corresponds to (without loss of generality) $K \leq H$.
+  \begin{center}
+    \begin{tikzpicture}
+      \node (G) at (0, 0) {$G$};
+      \node (HK) at (0, -1) {$\gen{H, K}$};
+      \node (H) at (-1, -2) {$H$};
+      \node (K) at (1, -2) {$K$};
+      \node (HnK) at (0, -3) {$H \cap K$};
+      \node (1) at (0, -4) {$1$};
 
-            \draw (G) -- (HK) -- (H) -- (HnK) -- (1);
-            \draw (HK) -- (K) -- (HnK);
+      \draw (G) -- (HK) -- (H) -- (HnK) -- (1);
+      \draw (HK) -- (K) -- (HnK);
 
-            \node (G2) at (4, 0) {$G$};
-            \node (H2) at (4, -4/3) {$H$};
-            \node (K2) at (4, -8/3) {$K$};
-            \node (12) at (4, -4) {$1$};
+      \node (G2) at (4, 0) {$G$};
+      \node (H2) at (4, -4/3) {$H$};
+      \node (K2) at (4, -8/3) {$K$};
+      \node (12) at (4, -4) {$1$};
 
-            \draw (G2) -- (H2) -- (K2) -- (12);
-        \end{tikzpicture}
-    \end{center}
-    In the first case, the vertices $\gen{H, K}$ and $G$ merge when $\gen{H, K} = G$, and the vertices $H \cap K$ and $1$ merge when $H \cap K = 1$.
-    In the second case, $G$ and $H$ merge when $H = G$, $H$ and $K$ merge when $H = K$, and $K$ and $1$ merge when $K = 1$.
+      \draw (G2) -- (H2) -- (K2) -- (12);
+    \end{tikzpicture}
+  \end{center}
+  In the first case, the vertices $\gen{H, K}$ and $G$ merge when $\gen{H, K} = G$, and the vertices $H \cap K$ and $1$ merge when $H \cap K = 1$.
+  In the second case, $G$ and $H$ merge when $H = G$, $H$ and $K$ merge when $H = K$, and $K$ and $1$ merge when $K = 1$.
 \end{sol}
 
 \begin{sol}{2.5.2}
-    Using the subgroup lattice of $D_{16}$, we find:
-    \begin{subsolutions}
-        \item $\gen{sr^2, r^4}$, $\gen {sr^6}$, $\gen{sr^2}$, $\gen{r^4}$, $1$.
+  Using the subgroup lattice of $D_{16}$, we find:
+  \begin{subsolutions}
+    \item $\gen{s r^2, r^4}$, $\gen {s r^6}$, $\gen{s r^2}$, $\gen{r^4}$, $1$.
 
-        \item Note that $sr^7 = (sr^3)r^4$, so $\gen{sr^7, r^4} = \gen{sr^3, r^4}$: $\gen{sr^3, r^4}, \gen{r^4}, \gen{sr^3}, \gen{sr^7}, 1$.
+    \item Note that $s r^7 = (s r^3)r^4$, so $\gen{s r^7, r^4} = \gen{s r^3, r^4}$: $\gen{s r^3, r^4}, \gen{r^4}, \gen{s r^3}, \gen{s r^7}, 1$.
 
-        \item $\gen{r^4}, \gen{sr^2, r^4}, \gen{s, r^4}, \gen{r^2}, \gen{sr^3, r^4}, \gen{sr^5, r^4}, \gen{s, r^2}, \gen r, \gen{sr, r^2}, D_{16}$.
+    \item $\gen{r^4}, \gen{s r^2, r^4}, \gen{s, r^4}, \gen{r^2}, \gen{s r^3, r^4}, \gen{s r^5, r^4}, \gen{s, r^2}, \gen r, \gen{s r, r^2}, D_{16}$.
 
-        \item $\gen s, \gen{s, r^4}, \gen{s, r^2}, D_{16}$. \qedhere
-    \end{subsolutions}
+    \item $\gen s, \gen{s, r^4}, \gen{s, r^2}, D_{16}$. \qedhere
+  \end{subsolutions}
 \end{sol}
 
 \begin{sol}{2.5.3}
-    We have $r^2s = sr^{-2} = sr^2$, so $\gen{s, r^2} = \set{1, s, r^2, sr^2}$.
-    Every nonidentity element has order 2, so $\gen{s, r^2} \cong V_4$.
+  We have $r^2 s = s r^{-2} = s r^2$, so $\gen{s, r^2} = \set{1, s, r^2, s r^2}$.
+  Every nonidentity element has order 2, so $\gen{s, r^2} \cong V_4$.
 \end{sol}
 
 \begin{sol}{2.5.4}
-    From the lattice, $D_8 = \gen{a, b}$ exactly when $a$ and $b$ are not both contained in a common subgroup of order $4$.
-    Aside from $1$ and $r^2$, which are contained in every subgroup of order $4$, the remaining six elements split into three sets of two elements: $\set{r, r^3}$, $\set{s, r^2s}$, and $\set{rs, r^3s}$, one in each subgroup of order $4$.
-    A generating pair takes its two elements from two different sets, and there are $3 \cdot 2 \cdot 2 = 12$ such pairs:
-    \[
-        \set{r, s}, \set{r, r^2s}, \set{r, rs}, \set{r, r^3s}, \set{r^3, s}, \set{r^3, r^2s}, \set{r^3, rs}, \set{r^3, r^3s}, \set{s, rs}, \set{s, r^3s}, \set{r^2s, rs}, \set{r^2s, r^3s}. \qedhere
-    \]
+  From the lattice, $D_8 = \gen{a, b}$ exactly when $a$ and $b$ are not both contained in a common subgroup of order $4$.
+  Aside from $1$ and $r^2$, which are contained in every subgroup of order $4$, the remaining six elements split into three sets of two elements: $\set{r, r^3}$, $\set{s, r^2 s}$, and $\set{r s, r^3 s}$, one in each subgroup of order $4$.
+  A generating pair takes its two elements from two different sets, and there are $3 \cdot 2 \cdot 2 = 12$ such pairs:
+  \[
+    \set{r, s}, \set{r, r^2 s}, \set{r, r s}, \set{r, r^3 s}, \set{r^3, s}, \set{r^3, r^2 s}, \set{r^3, r s}, \set{r^3, r^3 s}, \set{s, r s}, \set{s, r^3 s}, \set{r^2 s, r s}, \set{r^2 s, r^3 s}. \qedhere
+  \]
 \end{sol}
 
 \begin{sol}{2.5.5}
-    From the lattice, the only subgroup of order $8$ containing $s$ is $\gen{s, r^2}$.
-    Then $\gen{x, s} = D_{16}$ exactly when $x \notin \gen{s, r^2} = \set{1, s, r^2, r^4, r^6, sr^2, sr^4, sr^6}$.
-    Therefore, $x = r$, $r^3$, $r^5$, $r^7$, $sr$, $sr^3$, $sr^5$, or $sr^7$.
+  From the lattice, the only subgroup of order $8$ containing $s$ is $\gen{s, r^2}$.
+  Then $\gen{x, s} = D_{16}$ exactly when $x \notin \gen{s, r^2} = \set{1, s, r^2, r^4, r^6, s r^2, s r^4, s r^6}$.
+  Therefore, $x = r$, $r^3$, $r^5$, $r^7$, $s r$, $s r^3$, $s r^5$, or $s r^7$.
 \end{sol}
 
 \begin{sol}{2.5.6}
-    To find $C_G(a)$ for some $a \in G$, note that $\gen{a, g} \leq C_G(a)$ for any $g \in C_G(a)$.
-    Moreover, $\gen{a, g} < G$ if $a \notin Z(G)$, so maximality of $\gen{a, g}$ in the subgroup lattice for $G$ gives $C_G(a) = \gen{a, g}$.
-    \begin{subsolutions}
-        \item
-        \begin{align*}
-            C_{D_8}(1) & = D_8 & C_{D_8}(s) & = \gen{s, r^2} \\
-            C_{D_8}(r) & = \gen r & C_{D_8}(rs) & = \gen{rs, r^2} \\
-            C_{D_8}(r^2) & = D_8 & C_{D_8}(r^2s) & = \gen{s, r^2} \\
-            C_{D_8}(r^3) & = \gen r & C_{D_8}(r^3s) & = \gen{rs, r^2}.
-        \end{align*}
+  To find $C_G(a)$ for some $a \in G$, note that $\gen{a, g} \leq C_G(a)$ for any $g \in C_G(a)$.
+  Moreover, $\gen{a, g} < G$ if $a \notin Z(G)$, so maximality of $\gen{a, g}$ in the subgroup lattice for $G$ gives $C_G(a) = \gen{a, g}$.
+  \begin{subsolutions}
+    \item
+    \begin{align*}
+      C_{D_8}(1) &= D_8 & C_{D_8}(s) &= \gen{s, r^2} \\
+      C_{D_8}(r) &= \gen r & C_{D_8}(r s) &= \gen{r s, r^2} \\
+      C_{D_8}(r^2) &= D_8 & C_{D_8}(r^2 s) &= \gen{s, r^2} \\
+      C_{D_8}(r^3) &= \gen r & C_{D_8}(r^3 s) &= \gen{r s, r^2}.
+    \end{align*}
 
-        \item Note that $\pm 1 \in Z(Q_8)$, while none of $i$, $j$, and $k$ commute with each other, so
-        \begin{align*}
-            C_{Q_8}(\pm 1) & = Q_8 \\
-            C_{Q_8}(\pm i) & = \gen i \\
-            C_{Q_8}(\pm j) & = \gen j \\
-            C_{Q_8}(\pm k) & = \gen k.
-        \end{align*}
+    \item Note that $\pm 1 \in Z(Q_8)$, while none of $i$, $j$, and $k$ commute with each other, so
+    \begin{align*}
+      C_{Q_8}(\pm 1) &= Q_8 \\
+      C_{Q_8}(\pm i) &= \gen i \\
+      C_{Q_8}(\pm j) &= \gen j \\
+      C_{Q_8}(\pm k) &= \gen k.
+    \end{align*}
 
-        \item Inspection gives $Z(S_3) = 1$, so $C_{S_3}(a) = \gen a$ for all $a \in S_3 - \set{1}$, while $C_{S_3}(1) = S_3$.
+    \item Inspection gives $Z(S_3) = 1$, so $C_{S_3}(a) = \gen a$ for all $a \in S_3 - \set{1}$, while $C_{S_3}(1) = S_3$.
 
-        \item Note that $r^2(sr^k) = sr^{k-2} \neq sr^{k+2} = (sr^k)r^2$, so $r^2 \notin C_{D_{16}}(sr^k)$ for any $k$.
-        Moreover, any subgroup properly containing $\gen{sr^k, r^4}$ must contain $r^2$, which does not commute with $sr^k$, so $C_{D_{16}}(sr^k) = \gen{sr^k, r^4}$.
-        \begin{align*}
-            C_{D_{16}}(1) = C_{D_{16}}(r^4) & = D_{16} \\
-            C_{D_{16}}(r^k) & = \gen r~\text{for all}~k = 1, 2, 3, 5, 6, 7 \\
-            C_{D_{16}}(s) = C_{D_{16}}(sr^4) & = \gen{s, r^4} \\
-            C_{D_{16}}(sr) = C_{D_{16}}(sr^5) & = \gen{sr, r^4} \\
-            C_{D_{16}}(sr^2) = C_{D_{16}}(sr^6) & = \gen{sr^2, r^4} \\
-            C_{D_{16}}(sr^3) = C_{D_{16}}(sr^7) & = \gen{sr^3, r^4}. \qedhere
-        \end{align*}
-    \end{subsolutions}
+    \item Note that $r^2(s r^k) = s r^{k-2} \neq s r^{k+2} = (s r^k)r^2$, so $r^2 \notin C_{D_{16}}(s r^k)$ for any $k$.
+    Moreover, any subgroup properly containing $\gen{s r^k, r^4}$ must contain $r^2$, which does not commute with $s r^k$, so $C_{D_{16}}(s r^k) = \gen{s r^k, r^4}$.
+    \begin{align*}
+      C_{D_{16}}(1) = C_{D_{16}}(r^4) &= D_{16} \\
+      C_{D_{16}}(r^k) &= \gen r~\text{for all}~k = 1, 2, 3, 5, 6, 7 \\
+      C_{D_{16}}(s) = C_{D_{16}}(s r^4) &= \gen{s, r^4} \\
+      C_{D_{16}}(s r) = C_{D_{16}}(s r^5) &= \gen{s r, r^4} \\
+      C_{D_{16}}(s r^2) = C_{D_{16}}(s r^6) &= \gen{s r^2, r^4} \\
+      C_{D_{16}}(s r^3) = C_{D_{16}}(s r^7) &= \gen{s r^3, r^4}. \qedhere
+    \end{align*}
+  \end{subsolutions}
 \end{sol}
 
 \begin{sol}{2.5.7}
-    $Z(D_{16}) = \set{1, r^4}$ by \exref{2.2.7}.
+  $Z(D_{16}) = \set{1, r^4}$ by \exref{2.2.7}.
 \end{sol}
 
 \begin{sol}{2.5.8}
-    Observe that $N_G(1) = N_G(G) = G$ for any group $G$.
-    For $x \in G$, if $\gen{x}$ is maximal, then $N_G(\gen{x}) = \gen{x}$ or $G$, so it suffices to check if some $g \in G$ with $g \notin \gen{x}$ is such that $g\gen{x}g\inv = \gen{x}$.
-    \begin{subsolutions}
-        \item The subgroup lattice of $S_3$ gives that every nontrivial proper subgroup is cyclic and maximal.
-        For any $2$-cycle $\sigma$, note that $\gen{\sigma} = \set{1, \sigma}$.
-        For any $\tau \in S_3$, we have $\tau\sigma\tau\inv \neq 1$, so $\tau\gen{\sigma}\tau\inv = \gen{\sigma}$ if and only if $\tau\sigma\tau\inv = \sigma$.
-        This does not hold for any $\tau \notin \gen{\sigma}$, so $N_{S_3}(\gen{\sigma}) = \gen{\sigma}$.
-        For $\sigma = \cyc{1 2 3}$, any $2$-cycle $\tau$ satisfies $\tau\sigma\tau\inv \in \gen{\sigma}$, so $N_{S_3}(\gen{\sigma}) = S_3$.
-        
-        \item Since $-1 \in Z(Q_8)$, $N_{Q_8}(\gen{-1}) = Q_8$.
-        All subgroups of order $4$ of $Q_8$ are maximal, and $ji(-j) = -i$, so $j \in N_{Q_8}(\gen{i})$.
-        A similar argument applies to $\gen{j}$ and $\gen{k}$, so $N_{Q_8}(\gen{i}) = N_{Q_8}(\gen{j}) = N_{Q_8}(\gen{k}) = Q_8$. \qedhere
-    \end{subsolutions}
+  Observe that $N_G(1) = N_G(G) = G$ for any group $G$.
+  For $x \in G$, if $\gen{x}$ is maximal, then $N_G(\gen{x}) = \gen{x}$ or $G$, so it suffices to check if some $g \in G$ with $g \notin \gen{x}$ is such that $g\gen{x}g\inv = \gen{x}$.
+  \begin{subsolutions}
+    \item The subgroup lattice of $S_3$ gives that every nontrivial proper subgroup is cyclic and maximal.
+    For any $2$-cycle $\sigma$, note that $\gen{\sigma} = \set{1, \sigma}$.
+    For any $\tau \in S_3$, we have $\tau\sigma\tau\inv \neq 1$, so $\tau\gen{\sigma}\tau\inv = \gen{\sigma}$ if and only if $\tau\sigma\tau\inv = \sigma$.
+    This does not hold for any $\tau \notin \gen{\sigma}$, so $N_{S_3}(\gen{\sigma}) = \gen{\sigma}$.
+    For $\sigma = \cyc{1 2 3}$, any $2$-cycle $\tau$ satisfies $\tau\sigma\tau\inv \in \gen{\sigma}$, so $N_{S_3}(\gen{\sigma}) = S_3$.
+
+    \item Since $-1 \in Z(Q_8)$, $N_{Q_8}(\gen{-1}) = Q_8$.
+    All subgroups of order $4$ of $Q_8$ are maximal, and $j i(-j) = -i$, so $j \in N_{Q_8}(\gen{i})$.
+    A similar argument applies to $\gen{j}$ and $\gen{k}$, so $N_{Q_8}(\gen{i}) = N_{Q_8}(\gen{j}) = N_{Q_8}(\gen{k}) = Q_8$. \qedhere
+  \end{subsolutions}
 \end{sol}
 
 \begin{sol}{2.5.9}
-    \phantom{x}
-    \begin{center}
-        \begin{tikzpicture}
-            \node (g16) at (0, 6) {$\intmod[16]$};
-            \node (2_16) at (0, 4.8) {$\gen 2$};
-            \node (4_16) at (0, 3.6) {$\gen 4$};
-            \node (8_16) at (0, 2.4) {$\gen 8$};
-            \node (16_16) at (0, 1.2) {$0$};
+  \phantom{x}
+  \begin{center}
+    \begin{tikzpicture}
+      \node (g16) at (0, 6) {$\intmod[16]$};
+      \node (2_16) at (0, 4.8) {$\gen 2$};
+      \node (4_16) at (0, 3.6) {$\gen 4$};
+      \node (8_16) at (0, 2.4) {$\gen 8$};
+      \node (16_16) at (0, 1.2) {$0$};
 
-            \draw (g16) -- (2_16) -- (4_16) -- (8_16) -- (16_16);
+      \draw (g16) -- (2_16) -- (4_16) -- (8_16) -- (16_16);
 
-            \node (g24) at (3, 6) {$\intmod[24]$};
-            \node (3_24) at (2, 4.8) {$\gen 3$};
-            \node (2_24) at (4, 4.8) {$\gen 2$};
-            \node (6_24) at (3, 3.6) {$\gen 6$};
-            \node (4_24) at (5, 3.6) {$\gen 4$};
-            \node (12_24) at (4, 2.4) {$\gen{12}$};
-            \node (8_24) at (6, 2.4) {$\gen 8$};
-            \node (24_24) at (5, 1.2) {$0$};
+      \node (g24) at (3, 6) {$\intmod[24]$};
+      \node (3_24) at (2, 4.8) {$\gen 3$};
+      \node (2_24) at (4, 4.8) {$\gen 2$};
+      \node (6_24) at (3, 3.6) {$\gen 6$};
+      \node (4_24) at (5, 3.6) {$\gen 4$};
+      \node (12_24) at (4, 2.4) {$\gen{12}$};
+      \node (8_24) at (6, 2.4) {$\gen 8$};
+      \node (24_24) at (5, 1.2) {$0$};
 
-            \draw (g24) -- (3_24) -- (6_24) -- (12_24) -- (24_24);
-            \draw (g24) -- (2_24) -- (4_24) -- (8_24) -- (24_24);
-            \draw (6_24) -- (2_24);
-            \draw (12_24) -- (4_24);
+      \draw (g24) -- (3_24) -- (6_24) -- (12_24) -- (24_24);
+      \draw (g24) -- (2_24) -- (4_24) -- (8_24) -- (24_24);
+      \draw (6_24) -- (2_24);
+      \draw (12_24) -- (4_24);
 
-            \node (g48) at (8, 6) {$\intmod[48]$};
-            \node (3_48) at (7, 4.8) {$\gen 3$};
-            \node (2_48) at (9, 4.8) {$\gen 2$};
-            \node (6_48) at (8, 3.6) {$\gen 6$};
-            \node (4_48) at (10, 3.6) {$\gen 4$};
-            \node (12_48) at (9, 2.4) {$\gen{12}$};
-            \node (8_48) at (11, 2.4) {$\gen 8$};
-            \node (24_48) at (10, 1.2) {$\gen{24}$};
-            \node (16_48) at (12, 1.2) {$\gen{16}$};
-            \node (48_48) at (11, 0) {$0$};
+      \node (g48) at (8, 6) {$\intmod[48]$};
+      \node (3_48) at (7, 4.8) {$\gen 3$};
+      \node (2_48) at (9, 4.8) {$\gen 2$};
+      \node (6_48) at (8, 3.6) {$\gen 6$};
+      \node (4_48) at (10, 3.6) {$\gen 4$};
+      \node (12_48) at (9, 2.4) {$\gen{12}$};
+      \node (8_48) at (11, 2.4) {$\gen 8$};
+      \node (24_48) at (10, 1.2) {$\gen{24}$};
+      \node (16_48) at (12, 1.2) {$\gen{16}$};
+      \node (48_48) at (11, 0) {$0$};
 
-            \draw (g48) -- (3_48) -- (6_48) -- (12_48) -- (24_48) -- (48_48);
-            \draw (g48) -- (2_48) -- (4_48) -- (8_48) -- (16_48) -- (48_48);
-            \draw (6_48) -- (2_48);
-            \draw (12_48) -- (4_48);
-            \draw (24_48) -- (8_48);
-        \end{tikzpicture}
-    \end{center}\vspace{-3ex}
+      \draw (g48) -- (3_48) -- (6_48) -- (12_48) -- (24_48) -- (48_48);
+      \draw (g48) -- (2_48) -- (4_48) -- (8_48) -- (16_48) -- (48_48);
+      \draw (6_48) -- (2_48);
+      \draw (12_48) -- (4_48);
+      \draw (24_48) -- (8_48);
+    \end{tikzpicture}
+  \end{center}\vspace{-3ex}
 \end{sol}
 
 \begin{sol}!{2.5.10}
-    Put $G = \set{1, a, b, c}$.
-    If $G$ has an element of order $4$, then $G \cong Z_4$ by Theorem 2.4.
-    Otherwise, $G$ has no element of order $4$, so $G \cong V_4$ by \exref{1.1.36}.
+  Put $G = \set{1, a, b, c}$.
+  If $G$ has an element of order $4$, then $G \cong Z_4$ by Theorem 2.4.
+  Otherwise, $G$ has no element of order $4$, so $G \cong V_4$ by \exref{1.1.36}.
 \end{sol}
 
 \begin{sol}![Quasidihedral Group]{2.5.11}
-	Since $\gen{**}_2$ is strictly contained in the cyclic subgroup $\gen{\sigma}$ and strictly contains the cyclic subgroup $\gen{\sigma^4}$, $\gen{**}_2 = \gen{\sigma^2}$.
-	From the relation $\sigma\tau = \tau\sigma^3$, we have $\sigma^k\tau = \tau\sigma^{3k}$ for any integer $k$.
-    In particular,
-    \[
-        (\tau\sigma^k)^2
-        = \tau\sigma^k\tau\sigma^k
-        = \tau\tau\sigma^{3k}\sigma^k
-        = \sigma^{4k}.
-    \]
-    Thus, $\tau\sigma^k$ has order $2$ if and only if $k$ is even, and otherwise it has order $4$.
-    Therefore, the order $2$ subgroups are $\gen{\sigma^4}$, $\gen{\tau}$, $\gen{\tau\sigma^2}$, $\gen{\tau\sigma^4}$, and $\gen{\tau\sigma^6}$.
-    Note that $\gen{\tau\sigma^5} = \gen{\tau\sigma}$ and $\gen{\tau\sigma^7} = \gen{\tau\sigma^3}$.
-    
-    It becomes clear that $\gen{**}_6$ must be $\gen{\tau\sigma^4}$, since $\gen{\sigma^4, \tau}$ contains both $\tau$ and $\sigma^4$. The elements of order $4$ in the subgroup $\gen{\sigma^2, \tau\sigma}$ generate $\gen{\sigma^2}$, $\gen{\tau\sigma}$, and $\gen{\tau\sigma^3}$.
-    Since $\gen{**}_2$ is already identified as $\gen{\sigma^2}$, $\gen{**}_3$ and $\gen{**}_4$ must be $\gen{\tau\sigma}$ and $\gen{\tau\sigma^3}$ respectively.
-    The remaining order $2$ subgroup $\gen{\tau\sigma^6}$ must then be $\gen{**}_5$.
-    Since $\gen{**}_1$ contains both $\gen{\tau\sigma^2}$ and $\gen{\sigma^4}$, it must be $\gen{\tau\sigma^2, \sigma^4}$, and thus the completed diagram is
-    \begin{center}
-        \begin{tikzpicture}[xscale=1.15, yscale=1.4]
-            \node (G) at (0, 0) {$QD_{16}$};
+  Since $\gen{**}_2$ is strictly contained in the cyclic subgroup $\gen{\sigma}$ and strictly contains the cyclic subgroup $\gen{\sigma^4}$, $\gen{**}_2 = \gen{\sigma^2}$.
+  From the relation $\sigma\tau = \tau\sigma^3$, we have $\sigma^k\tau = \tau\sigma^{3k}$ for any integer $k$.
+  In particular,
+  \[
+    (\tau\sigma^k)^2
+    = \tau\sigma^k\tau\sigma^k
+    = \tau\tau\sigma^{3k}\sigma^k
+    = \sigma^{4k}.
+  \]
+  Thus, $\tau\sigma^k$ has order $2$ if and only if $k$ is even, and otherwise it has order $4$.
+  Therefore, the order $2$ subgroups are $\gen{\sigma^4}$, $\gen{\tau}$, $\gen{\tau\sigma^2}$, $\gen{\tau\sigma^4}$, and $\gen{\tau\sigma^6}$.
+  Note that $\gen{\tau\sigma^5} = \gen{\tau\sigma}$ and $\gen{\tau\sigma^7} = \gen{\tau\sigma^3}$.
 
-            \node (s2t) at (-1.8, -1) {$\gen{\sigma^2, \tau}$};
-            \node (s) at (0, -1) {$\gen \sigma$};
-            \node (s2ts) at (1.8, -1) {$\gen{\sigma^2, \tau\sigma}$};
+  It becomes clear that $\gen{**}_6$ must be $\gen{\tau\sigma^4}$, since $\gen{\sigma^4, \tau}$ contains both $\tau$ and $\sigma^4$.
+  The elements of order $4$ in the subgroup $\gen{\sigma^2, \tau\sigma}$ generate $\gen{\sigma^2}$, $\gen{\tau\sigma}$, and $\gen{\tau\sigma^3}$.
+  Since $\gen{**}_2$ is already identified as $\gen{\sigma^2}$, $\gen{**}_3$ and $\gen{**}_4$ must be $\gen{\tau\sigma}$ and $\gen{\tau\sigma^3}$ respectively.
+  The remaining order $2$ subgroup $\gen{\tau\sigma^6}$ must then be $\gen{**}_5$.
+  Since $\gen{**}_1$ contains both $\gen{\tau\sigma^2}$ and $\gen{\sigma^4}$, it must be $\gen{\tau\sigma^2, \sigma^4}$, and thus the completed diagram is
+  \begin{center}
+    \begin{tikzpicture}[xscale=1.15, yscale=1.4]
+      \node (G) at (0, 0) {$QD_{16}$};
 
-            \node (u1) at (-3.6, -2) {$\gen{\tau\sigma^2, \sigma^4}$};
-            \node (s4t) at (-1.8, -2) {$\gen{\sigma^4, \tau}$};
-            \node (u2) at (0, -2) {$\gen{\sigma^2}$};
-            \node (u3) at (1.8, -2) {$\gen{\tau\sigma}$};
-            \node (u4) at (3.6, -2){$\gen{\tau\sigma^3}$};
+      \node (s2t) at (-1.8, -1) {$\gen{\sigma^2, \tau}$};
+      \node (s) at (0, -1) {$\gen \sigma$};
+      \node (s2ts) at (1.8, -1) {$\gen{\sigma^2, \tau\sigma}$};
 
-            \node (ts2) at (-4.1, -3) {$\gen{\tau\sigma^2}$};
-            \node (u5) at (-3.1, -3) {$\gen{\tau\sigma^6}$};
-            \node (u6) at (-2.2, -3) {$\gen{\tau\sigma^4}$};
-            \node (t) at (-1.4, -3){$\gen \tau$};
-            \node (s4) at (0, -3) {$\gen{\sigma^4}$};
+      \node (u1) at (-3.6, -2) {$\gen{\tau\sigma^2, \sigma^4}$};
+      \node (s4t) at (-1.8, -2) {$\gen{\sigma^4, \tau}$};
+      \node (u2) at (0, -2) {$\gen{\sigma^2}$};
+      \node (u3) at (1.8, -2) {$\gen{\tau\sigma}$};
+      \node (u4) at (3.6, -2){$\gen{\tau\sigma^3}$};
 
-            \node (1) at (0, -4) {1};
+      \node (ts2) at (-4.1, -3) {$\gen{\tau\sigma^2}$};
+      \node (u5) at (-3.1, -3) {$\gen{\tau\sigma^6}$};
+      \node (u6) at (-2.2, -3) {$\gen{\tau\sigma^4}$};
+      \node (t) at (-1.4, -3){$\gen \tau$};
+      \node (s4) at (0, -3) {$\gen{\sigma^4}$};
 
-            \draw (1) -- (ts2.south);
-            \draw (ts2.north) -- (u1) -- (s2t) -- (G);
-            \draw (1) -- (u5.south);
-            \draw (u5.north) -- (u1);
-            \draw (1) -- (u6.south);
-            \draw (u6.north) -- (s4t) -- (s2t);
-            \draw (1) -- (t.south);
-            \draw (t.north) -- (s4t);
-            \draw (1) -- (s4) -- (u2) -- (s) -- (G);
-            \draw [preaction={draw, line width=2mm, pagecolor}] (s4) -- (u1);
-            \draw (s4) -- (s4t);
-            \draw (s4) -- (u3) -- (s2ts) -- (G);
-            \draw (s4) -- (u4) -- (s2ts);
-            \draw (u2) -- (s2t);
-            \draw (u2) -- (s2ts);
-        \end{tikzpicture}
-    \end{center}
+      \node (1) at (0, -4) {1};
+
+      \draw (1) -- (ts2.south);
+      \draw (ts2.north) -- (u1) -- (s2t) -- (G);
+      \draw (1) -- (u5.south);
+      \draw (u5.north) -- (u1);
+      \draw (1) -- (u6.south);
+      \draw (u6.north) -- (s4t) -- (s2t);
+      \draw (1) -- (t.south);
+      \draw (t.north) -- (s4t);
+      \draw (1) -- (s4) -- (u2) -- (s) -- (G);
+      \draw [preaction={draw, line width=2mm, pagecolor}] (s4) -- (u1);
+      \draw (s4) -- (s4t);
+      \draw (s4) -- (u3) -- (s2ts) -- (G);
+      \draw (s4) -- (u4) -- (s2ts);
+      \draw (u2) -- (s2t);
+      \draw (u2) -- (s2ts);
+    \end{tikzpicture}
+  \end{center}
 \end{sol}
 
 \begin{sol}{2.5.12}
-    Note that $(ab)^2 = a^2b^2 = b^2$, so $\gen{b^2}$ is the unique order $2$ subgroup contained in each of the cyclic subgroups $\gen{b}$ and $\gen{ab}$.
-    Moreover, the three order $2$ subgroups of $\gen{a, b^2}$ are $\gen{a}$, $\gen{b^2}$, and $\gen{ab^2}$.
-    Thus, the lattice is
-    \begin{center}
-        \begin{tikzpicture}[scale=1.4]
-            \node (A) at (0, 0) {$Z_2 \times Z_4$};
-            
-            \node (b) at (-1, -1) {$\gen b$};
-            \node (ab) at (0, -1) {$\gen{ab}$};
-            \node (a b2) at (1, -1) {$\gen{a, b^2}$};
+  Note that $(a b)^2 = a^2 b^2 = b^2$, so $\gen{b^2}$ is the unique order $2$ subgroup contained in each of the cyclic subgroups $\gen{b}$ and $\gen{a b}$.
+  Moreover, the three order $2$ subgroups of $\gen{a, b^2}$ are $\gen{a}$, $\gen{b^2}$, and $\gen{a b^2}$.
+  Thus, the lattice is
+  \begin{center}
+    \begin{tikzpicture}[scale=1.4]
+      \node (A) at (0, 0) {$Z_2 \times Z_4$};
 
-            \node (b2) at (0, -2) {$\gen{b^2}$};
-            \node (a) at (1, -2) {$\gen a$};
-            \node (ab2) at (2, -2) {$\gen{ab^2}$};
+      \node (b) at (-1, -1) {$\gen b$};
+      \node (ab) at (0, -1) {$\gen{a b}$};
+      \node (a b2) at (1, -1) {$\gen{a, b^2}$};
 
-            \node (1) at (1, -3) {1};
+      \node (b2) at (0, -2) {$\gen{b^2}$};
+      \node (a) at (1, -2) {$\gen a$};
+      \node (ab2) at (2, -2) {$\gen{a b^2}$};
 
-            \draw (1) -- (b2) -- (b) -- (A);
-            \draw (1) -- (a) -- (a b2) -- (A);
-            \draw (b2) -- (ab) -- (A);
-            \draw (b2) -- (a b2);
-            \draw (1) -- (ab2) -- (a b2);
-        \end{tikzpicture}
-    \end{center}
+      \node (1) at (1, -3) {1};
+
+      \draw (1) -- (b2) -- (b) -- (A);
+      \draw (1) -- (a) -- (a b2) -- (A);
+      \draw (b2) -- (ab) -- (A);
+      \draw (b2) -- (a b2);
+      \draw (1) -- (ab2) -- (a b2);
+    \end{tikzpicture}
+  \end{center}
 \end{sol}
 
 \begin{sol}{2.5.13}
-    Let $x$ and $y^2$ correspond to $a$ and $b$ in \exref{2.5.12}, respectively.
-    Observe that $x^2 = (y^2)^4 = 1$ and $xy^2 = y^2x$, so the subgroup $\gen{x, y^2}$ has the same structure as $\gen{a, b}$ in \exref{2.5.12}.
-    Moreover, $\gen{y}$ is cyclic of order $8$ with subgroups $1 \subset \gen{y^4} \subset \gen{y^2} \subset \gen{y}$.
-    Since $\gen{xy}$ is cyclic of order $8$ and $(xy)^2 = y^2$, it has subgroups $1 \subset \gen{y^4} \subset \gen{y^2} \subset \gen{xy}$.
-    Therefore, the lattice of subgroups of $G$ is
-    \begin{center}
-        \begin{tikzpicture}[scale=1.3]
-            \node (G) at (0, 0) {$G$};
+  Let $x$ and $y^2$ correspond to $a$ and $b$ in \exref{2.5.12}, respectively.
+  Observe that $x^2 = (y^2)^4 = 1$ and $x y^2 = y^2 x$, so the subgroup $\gen{x, y^2}$ has the same structure as $\gen{a, b}$ in \exref{2.5.12}.
+  Moreover, $\gen{y}$ is cyclic of order $8$ with subgroups $1 \subset \gen{y^4} \subset \gen{y^2} \subset \gen{y}$.
+  Since $\gen{x y}$ is cyclic of order $8$ and $(x y)^2 = y^2$, it has subgroups $1 \subset \gen{y^4} \subset \gen{y^2} \subset \gen{x y}$.
+  Therefore, the lattice of subgroups of $G$ is
+  \begin{center}
+    \begin{tikzpicture}[scale=1.3]
+      \node (G) at (0, 0) {$G$};
 
-            \node (y) at (-1, -1) {$\gen y$};
-            \node (xy) at (0, -1) {$\gen{xy}$};
-            \node (x y2) at (1, -1) {$\gen{x, y^2}$};
+      \node (y) at (-1, -1) {$\gen y$};
+      \node (xy) at (0, -1) {$\gen{x y}$};
+      \node (x y2) at (1, -1) {$\gen{x, y^2}$};
 
-            \node (y2) at (0, -2) {$\gen{y^2}$};
-            \node (xy2) at (1, -2) {$\gen{xy^2}$};
-            \node (x y4) at (2, -2) {$\gen{x, y^4}$};
+      \node (y2) at (0, -2) {$\gen{y^2}$};
+      \node (xy2) at (1, -2) {$\gen{x y^2}$};
+      \node (x y4) at (2, -2) {$\gen{x, y^4}$};
 
-            \node (y4) at (1, -3) {$\gen{y^4}$};
-            \node (x) at (2, -3) {$\gen x$};
-            \node (xy4) at (3, -3) {$\gen{xy^4}$};
+      \node (y4) at (1, -3) {$\gen{y^4}$};
+      \node (x) at (2, -3) {$\gen x$};
+      \node (xy4) at (3, -3) {$\gen{x y^4}$};
 
-            \node (1) at (2, -4) {1};
+      \node (1) at (2, -4) {1};
 
-            \draw (1) -- (y4) -- (y2) -- (y) -- (G);
-            \draw (1) -- (xy4) -- (x y4) -- (x y2) -- (G);
-            \draw (1) -- (x) -- (x y4);
-            \draw (y4) -- (xy2) -- (x y2);
-            \draw (y2) -- (xy) -- (G);
-            \draw (y4) -- (x y4);
-            \draw (y2) -- (x y2);
-        \end{tikzpicture}
-    \end{center}\vspace{-3ex}
+      \draw (1) -- (y4) -- (y2) -- (y) -- (G);
+      \draw (1) -- (xy4) -- (x y4) -- (x y2) -- (G);
+      \draw (1) -- (x) -- (x y4);
+      \draw (y4) -- (xy2) -- (x y2);
+      \draw (y2) -- (xy) -- (G);
+      \draw (y4) -- (x y4);
+      \draw (y2) -- (x y2);
+    \end{tikzpicture}
+  \end{center}\vspace{-3ex}
 \end{sol}
 
 \begin{sol}![Modular Group]{2.5.14}
-    Since $\gen{v}$ is assumed to be of order $8$ in $M$, $\abs{v} = 8$, so $\gen{v} \cong Z_8$.
-    Moreover,
-    \[
-        (uv)^2
-        = u(vu)v
-        = u^2v^6
-        = v^6,
-    \]
-    so $\abs{uv} = 8$, and hence $\gen{uv} \cong Z_8$.
-    Direct computation yields $v^2u = uv^{10} = uv^2$, so $u$ and $v^2$ commute.
-    Along with $u^2 = (v^2)^4 = 1$, the elements $u$ and $v^2$ satisfy the relations of $Z_2 \times Z_4$.
-    Taking $a$ and $b$ to be the generators of $Z_2 \times Z_4$ as in \exref{2.5.12}, there exists a surjective homomorphism from $Z_2 \times Z_4$ to $\gen{u, v^2}$ defined by $a \mapsto u$ and $b \mapsto v^2$.
-    Because $\abs{\gen{u, v^2}} = \abs{Z_2 \times Z_4} = 8$, we have $\gen{u, v^2} \cong Z_2 \times Z_4$.
-    This isomorphism identifies the lattice of subgroups of $\gen{u, v^2}$ with the lattice of subgroups of $Z_2 \times Z_4$ in \exref{2.5.12}.
+  Since $\gen{v}$ is assumed to be of order $8$ in $M$, $\abs{v} = 8$, so $\gen{v} \cong Z_8$.
+  Moreover,
+  \[
+    (u v)^2
+    = u(v u)v
+    = u^2 v^6
+    = v^6,
+  \]
+  so $\abs{u v} = 8$, and hence $\gen{u v} \cong Z_8$.
+  Direct computation yields $v^2 u = u v^{10} = u v^2$, so $u$ and $v^2$ commute.
+  Along with $u^2 = (v^2)^4 = 1$, the elements $u$ and $v^2$ satisfy the relations of $Z_2 \times Z_4$.
+  Taking $a$ and $b$ to be the generators of $Z_2 \times Z_4$ as in \exref{2.5.12}, there exists a surjective homomorphism from $Z_2 \times Z_4$ to $\gen{u, v^2}$ defined by $a \mapsto u$ and $b \mapsto v^2$.
+  Because $\abs{\gen{u, v^2}} = \abs{Z_2 \times Z_4} = 8$, we have $\gen{u, v^2} \cong Z_2 \times Z_4$.
+  This isomorphism identifies the lattice of subgroups of $\gen{u, v^2}$ with the lattice of subgroups of $Z_2 \times Z_4$ in \exref{2.5.12}.
 
-    The cyclic subgroup $\gen{v}$ of $M$ has order $8$, and thus has subgroups $1 \subset \gen{v^4} \subset \gen{v^2} \subset \gen{v}$.
-    Similarly, the cyclic subgroup $\gen{uv}$ of $M$ has order $8$ with $(uv)^2 = v^6$, so it has subgroups $1 \subset \gen{v^4} \subset \gen{v^6} \subset \gen{uv}$, where $\gen{v^6} = \gen{v^2}$.
-    Then matching $x$ to $u$ and $y$ to $v$ matches all subgroups and inclusions as in the lattice of \exref{2.5.13}, so the lattice of subgroups of $M$ is
-    \begin{center}
-        \begin{tikzpicture}[scale = 1.3]
-            \node (G) at (0, 0) {$M$};
+  The cyclic subgroup $\gen{v}$ of $M$ has order $8$, and thus has subgroups $1 \subset \gen{v^4} \subset \gen{v^2} \subset \gen{v}$.
+  Similarly, the cyclic subgroup $\gen{u v}$ of $M$ has order $8$ with $(u v)^2 = v^6$, so it has subgroups $1 \subset \gen{v^4} \subset \gen{v^6} \subset \gen{u v}$, where $\gen{v^6} = \gen{v^2}$.
+  Then matching $x$ to $u$ and $y$ to $v$ matches all subgroups and inclusions as in the lattice of \exref{2.5.13}, so the lattice of subgroups of $M$ is
+  \begin{center}
+    \begin{tikzpicture}[scale = 1.3]
+      \node (G) at (0, 0) {$M$};
 
-            \node (y) at (-1, -1) {$\gen v$};
-            \node (xy) at (0, -1) {$\gen{uv}$};
-            \node (x y2) at (1, -1) {$\gen{u, v^2}$};
+      \node (y) at (-1, -1) {$\gen v$};
+      \node (xy) at (0, -1) {$\gen{u v}$};
+      \node (x y2) at (1, -1) {$\gen{u, v^2}$};
 
-            \node (y2) at (0, -2) {$\gen{v^2}$};
-            \node (xy2) at (1, -2) {$\gen{uv^2}$};
-            \node (x y4) at (2, -2) {$\gen{u, v^4}$};
+      \node (y2) at (0, -2) {$\gen{v^2}$};
+      \node (xy2) at (1, -2) {$\gen{u v^2}$};
+      \node (x y4) at (2, -2) {$\gen{u, v^4}$};
 
-            \node (y4) at (1, -3) {$\gen{v^4}$};
-            \node (x) at (2, -3) {$\gen u$};
-            \node (xy4) at (3, -3) {$\gen{uv^4}$};
+      \node (y4) at (1, -3) {$\gen{v^4}$};
+      \node (x) at (2, -3) {$\gen u$};
+      \node (xy4) at (3, -3) {$\gen{u v^4}$};
 
-            \node (1) at (2, -4) {1};
+      \node (1) at (2, -4) {1};
 
-            \draw (1) -- (y4) -- (y2) -- (y) -- (G);
-            \draw (1) -- (xy4) -- (x y4) -- (x y2) -- (G);
-            \draw (1) -- (x) -- (x y4);
-            \draw (y4) -- (xy2) -- (x y2);
-            \draw (y2) -- (xy) -- (G);
-            \draw (y4) -- (x y4);
-            \draw (y2) -- (x y2);
-        \end{tikzpicture}
-    \end{center}
-    Since $vu = uv^5 \neq uv$, $M$ is not abelian, and therefore cannot be isomorphic to $Z_2 \times Z_8$.
+      \draw (1) -- (y4) -- (y2) -- (y) -- (G);
+      \draw (1) -- (xy4) -- (x y4) -- (x y2) -- (G);
+      \draw (1) -- (x) -- (x y4);
+      \draw (y4) -- (xy2) -- (x y2);
+      \draw (y2) -- (xy) -- (G);
+      \draw (y4) -- (x y4);
+      \draw (y2) -- (x y2);
+    \end{tikzpicture}
+  \end{center}
+  Since $v u = u v^5 \neq u v$, $M$ is not abelian, and therefore cannot be isomorphic to $Z_2 \times Z_8$.
 \end{sol}
 
 \begin{sol}{2.5.15}
-    From $\abs r = 8$, we deduce $\gen r \cong Z_8$.
-	For $\gen{s, r^2}$, we have
-    \[
-        (r^2)^4
-        = s^2
-        = 1, \quad sr^2
-        = r^6s
-        = (r^2)\inv s,
-    \]
-    so there exists a surjective homomorphism from $D_8$ to $\gen{s, r^2}$ sending $r \mapsto r^2$ and $s \mapsto s$.
-    Similarly, for $\gen{sr, r^2}$, we have
-    \[
-        (r^2)^4
-        = (sr)^2
-        = 1, \quad (sr)r^2
-        = sr^3
-        = r^5s
-        = r^6r^7s
-        = (r^2)\inv(sr),
-    \]
-    so there exists a surjective homomorphism from $D_8$ to $\gen{sr, r^2}$ sending $r \mapsto r^2$ and $s \mapsto sr$.
-    Since both $\gen{s, r^2}$ and $\gen{sr, r^2}$ have order $8$, $\gen{s, r^2} \cong D_8 \cong \gen{sr, r^2}$.
+  From $\abs r = 8$, we deduce $\gen r \cong Z_8$.
+  For $\gen{s, r^2}$, we have
+  \[
+    (r^2)^4
+    = s^2
+    = 1, \quad s r^2
+    = r^6 s
+    = (r^2)\inv s,
+  \]
+  so there exists a surjective homomorphism from $D_8$ to $\gen{s, r^2}$ sending $r \mapsto r^2$ and $s \mapsto s$.
+  Similarly, for $\gen{s r, r^2}$, we have
+  \[
+    (r^2)^4
+    = (s r)^2
+    = 1, \quad (s r)r^2
+    = s r^3
+    = r^5 s
+    = r^6 r^7 s
+    = (r^2)\inv(s r),
+  \]
+  so there exists a surjective homomorphism from $D_8$ to $\gen{s r, r^2}$ sending $r \mapsto r^2$ and $s \mapsto s r$.
+  Since both $\gen{s, r^2}$ and $\gen{s r, r^2}$ have order $8$, $\gen{s, r^2} \cong D_8 \cong \gen{s r, r^2}$.
 \end{sol}
 
 \begin{sol}{2.5.16}
-    Every element $x$ of order $2$ lies in $\gen{x}$, which is a subgroup of order $2$.
-    In \exref{2.5.11}, all five subgroups of order $2$, namely $\gen{\sigma^4}$, $\gen{\tau}$, $\gen{\tau\sigma^2}$, $\gen{\tau\sigma^4}$, and $\gen{\tau\sigma^6}$, are contained in $\gen{\tau, \sigma^2}$ through $\gen{\tau\sigma^2, \sigma^4}$ or $\gen{\sigma^4, \tau}$.
+  Every element $x$ of order $2$ lies in $\gen{x}$, which is a subgroup of order $2$.
+  In \exref{2.5.11}, all five subgroups of order $2$, namely $\gen{\sigma^4}$, $\gen{\tau}$, $\gen{\tau\sigma^2}$, $\gen{\tau\sigma^4}$, and $\gen{\tau\sigma^6}$, are contained in $\gen{\tau, \sigma^2}$ through $\gen{\tau\sigma^2, \sigma^4}$ or $\gen{\sigma^4, \tau}$.
 \end{sol}
 
 \begin{sol}{2.5.17}
-    From the lattice in \exref{2.5.14}, there are exactly three subgroups of order $2$, namely $\gen{u}$, $\gen{v^4}$, and $\gen{uv^4}$.
-    Therefore, $u$, $v^4$, $uv^4$, and $1$ are the only elements $x \in M$ such that $x^2 = 1$.
-    Moreover, the lattice gives $\abs{\gen{u, v^4}} = 4$.
-    Because $\set{x \in M \mid x^2 = 1}$ has four elements and lies inside $\gen{u, v^4}$, it must be equal to $\gen{u, v^4}$.
-    By \exref{1.1.36}, $\gen{u, v^4} \cong V_4$.
+  From the lattice in \exref{2.5.14}, there are exactly three subgroups of order $2$, namely $\gen{u}$, $\gen{v^4}$, and $\gen{u v^4}$.
+  Therefore, $u$, $v^4$, $u v^4$, and $1$ are the only elements $x \in M$ such that $x^2 = 1$.
+  Moreover, the lattice gives $\abs{\gen{u, v^4}} = 4$.
+  Because $\set{x \in M \mid x^2 = 1}$ has four elements and lies inside $\gen{u, v^4}$, it must be equal to $\gen{u, v^4}$.
+  By \exref{1.1.36}, $\gen{u, v^4} \cong V_4$.
 \end{sol}
 
 \begin{sol}!{2.5.18}
-    We have $C_{QD_{16}}(1) = QD_{16}$.
-    Observe that $\sigma^4\tau = \tau\sigma^{12} = \tau\sigma^4$, so $\sigma^4 \in Z(QD_{16})$, whence $C_{QD_{16}}(\sigma^4) = QD_{16}$.
-    Therefore, $\gen{x, \sigma^4}$ is abelian and $\gen{x, \sigma^4} \leq C_{QD_{16}}(x)$ for any $x \in QD_{16}$.
-    Moreover, for $\tau\sigma^k$ where $k$ is any integer,
-    \[
-        \sigma^2(\tau\sigma^k)
-        = \tau\sigma^{k + 6}
-        \neq \tau\sigma^{k + 2}
-        = (\tau\sigma^k)\sigma^2,
-    \]
-    so $\sigma^2$ commutes with no such $\tau\sigma^k$.
-    Put $x = \tau\sigma^k$ for some $k$.
-    In the lattice of \exref{2.5.11}, observe that any subgroup that properly contains $\gen{x, \sigma^4}$ must also contain $\sigma^2$, which does not commute with $x$.
-    Thus, $C_{QD_{16}}(x) = \gen{x, \sigma^4}$.
-    Additionally, odd $k$ gives $C_{QD_{16}}(x) = \gen{x}$, since $(\tau\sigma^k)^2 = \sigma^4$, so $\sigma^4 \in \gen{x}$.
-    
-    If $x = \sigma^k$ for $k \neq 0, 4$, then $\gen{\sigma} \leq C_{QD_{16}}(x)$.
-    Since $\sigma^2$ and $\sigma^6 = \sigma^{-2}$ are both not central, neither is $\sigma$, so no odd power of $\sigma$ is central.
-    Since $\gen{\sigma}$ is maximal in the lattice, $C_{QD_{16}}(\sigma^k) = \gen{\sigma}$ for $k \neq 0, 4$.
+  We have $C_{QD_{16}}(1) = QD_{16}$.
+  Observe that $\sigma^4\tau = \tau\sigma^{12} = \tau\sigma^4$, so $\sigma^4 \in Z(QD_{16})$, whence $C_{QD_{16}}(\sigma^4) = QD_{16}$.
+  Therefore, $\gen{x, \sigma^4}$ is abelian and $\gen{x, \sigma^4} \leq C_{QD_{16}}(x)$ for any $x \in QD_{16}$.
+  Moreover, for $\tau\sigma^k$ where $k$ is any integer,
+  \[
+    \sigma^2(\tau\sigma^k)
+    = \tau\sigma^{k + 6}
+    \neq \tau\sigma^{k + 2}
+    = (\tau\sigma^k)\sigma^2,
+  \]
+  so $\sigma^2$ commutes with no such $\tau\sigma^k$.
+  Put $x = \tau\sigma^k$ for some $k$.
+  In the lattice of \exref{2.5.11}, observe that any subgroup that properly contains $\gen{x, \sigma^4}$ must also contain $\sigma^2$, which does not commute with $x$.
+  Thus, $C_{QD_{16}}(x) = \gen{x, \sigma^4}$.
+  Additionally, odd $k$ gives $C_{QD_{16}}(x) = \gen{x}$, since $(\tau\sigma^k)^2 = \sigma^4$, so $\sigma^4 \in \gen{x}$.
+
+  If $x = \sigma^k$ for $k \neq 0, 4$, then $\gen{\sigma} \leq C_{QD_{16}}(x)$.
+  Since $\sigma^2$ and $\sigma^6 = \sigma^{-2}$ are both not central, neither is $\sigma$, so no odd power of $\sigma$ is central.
+  Since $\gen{\sigma}$ is maximal in the lattice, $C_{QD_{16}}(\sigma^k) = \gen{\sigma}$ for $k \neq 0, 4$.
 \end{sol}
 
 \begin{sol}{2.5.19}
-    Recall that $\gen{s, r^4} \leq N_{D_{16}}(\gen{s, r^4})$, where $\gen{s, r^4} = \set{1, s, r^4, sr^4}$.
-    Direct computation yields
-    \[
-        r^2\gen{s, r^4}r^{-2}
-        = \set{1, sr^4, r^4, s}
-        = \gen{s, r^4},
-    \]
-    so $r^2 \in N_{D_{16}}(\gen{s, r^4})$, and thus $\gen{s, r^2} \leq N_{D_{16}}(\gen{s, r^4})$.
-    The remaining subgroup above $\gen{s, r^2}$ in the lattice is $D_{16}$ itself, but $rsr\inv = r^2 s \notin \gen{s, r^4}$, so $r \notin N_{D_{16}}(\gen{s, r^4})$.
-    Therefore, $N_{D_{16}}(\gen{s, r^4}) = \gen{s, r^2}$.
+  Recall that $\gen{s, r^4} \leq N_{D_{16}}(\gen{s, r^4})$, where $\gen{s, r^4} = \set{1, s, r^4, s r^4}$.
+  Direct computation yields
+  \[
+    r^2\gen{s, r^4}r^{-2}
+    = \set{1, s r^4, r^4, s}
+    = \gen{s, r^4},
+  \]
+  so $r^2 \in N_{D_{16}}(\gen{s, r^4})$, and thus $\gen{s, r^2} \leq N_{D_{16}}(\gen{s, r^4})$.
+  The remaining subgroup above $\gen{s, r^2}$ in the lattice is $D_{16}$ itself, but $r s r\inv = r^2 s \notin \gen{s, r^4}$, so $r \notin N_{D_{16}}(\gen{s, r^4})$.
+  Therefore, $N_{D_{16}}(\gen{s, r^4}) = \gen{s, r^2}$.
 \end{sol}
 
 \begin{sol}{2.5.20}
-    \begin{subsolutions}
-        \item We have $\gen{\tau\sigma} \leq N_{QD_{16}}(\gen{\tau\sigma})$, where $\gen{\tau\sigma} = \set{1, \tau\sigma, \sigma^4, \tau\sigma^5}$.
-        Direct computation gives
-        \[
-            \sigma^2\gen{\tau\sigma}\sigma^6
-            = \set{1, \tau\sigma^5, \sigma^4, \tau\sigma}
-            = \gen{\tau\sigma},
-        \]
-        so $\sigma^2 \in N_{QD_{16}}(\gen{\tau\sigma})$, and thus $\gen{\tau\sigma, \sigma^2} \leq N_{QD_{16}}(\gen{\tau\sigma})$.
-        The remaining subgroup above $\gen{\tau\sigma, \sigma^2}$ in the lattice is $QD_{16}$ itself, but $\sigma(\tau\sigma)\sigma^7 = \tau\sigma^3 \notin \gen{\tau\sigma}$, so $\sigma \notin N_{QD_{16}}(\gen{\tau\sigma})$.
-        Therefore, $N_{QD_{16}}(\gen{\tau\sigma}) = \gen{\tau\sigma, \sigma^2}$.
+  \begin{subsolutions}
+    \item We have $\gen{\tau\sigma} \leq N_{QD_{16}}(\gen{\tau\sigma})$, where $\gen{\tau\sigma} = \set{1, \tau\sigma, \sigma^4, \tau\sigma^5}$.
+    Direct computation gives
+    \[
+      \sigma^2\gen{\tau\sigma}\sigma^6
+      = \set{1, \tau\sigma^5, \sigma^4, \tau\sigma}
+      = \gen{\tau\sigma},
+    \]
+    so $\sigma^2 \in N_{QD_{16}}(\gen{\tau\sigma})$, and thus $\gen{\tau\sigma, \sigma^2} \leq N_{QD_{16}}(\gen{\tau\sigma})$.
+    The remaining subgroup above $\gen{\tau\sigma, \sigma^2}$ in the lattice is $QD_{16}$ itself, but $\sigma(\tau\sigma)\sigma^7 = \tau\sigma^3 \notin \gen{\tau\sigma}$, so $\sigma \notin N_{QD_{16}}(\gen{\tau\sigma})$.
+    Therefore, $N_{QD_{16}}(\gen{\tau\sigma}) = \gen{\tau\sigma, \sigma^2}$.
 
-        \item Again, $\gen{\tau, \sigma^4} \leq N_{QD_{16}}(\gen{\tau, \sigma^4})$, where $\gen{\tau, \sigma^4} = \set{1, \tau, \sigma^4, \tau\sigma^4}$.
-        By direct computation,
-        \[
-            \sigma^2\gen{\tau, \sigma^4}\sigma^6
-            = \set{1, \tau\sigma^4, \sigma^4, \tau}
-            = \gen{\tau, \sigma^4},
-        \]
-        so $\sigma^2 \in N_{QD_{16}}(\gen{\tau, \sigma^4})$, and hence $\gen{\tau, \sigma^2} \leq N_{QD_{16}}(\gen{\tau, \sigma^4})$.
-        The remaining subgroup above $\gen{\tau, \sigma^2}$ in the lattice is $QD_{16}$ itself, but $\sigma\tau\sigma^7 = \tau\sigma^2 \notin \gen{\tau, \sigma^4}$, so $\sigma \notin N_{QD_{16}}(\gen{\tau, \sigma^4})$.
-        Therefore, $N_{QD_{16}}(\gen{\tau, \sigma^4}) = \gen{\tau, \sigma^2}$. \qedhere
-    \end{subsolutions}
+    \item Again, $\gen{\tau, \sigma^4} \leq N_{QD_{16}}(\gen{\tau, \sigma^4})$, where $\gen{\tau, \sigma^4} = \set{1, \tau, \sigma^4, \tau\sigma^4}$.
+    By direct computation,
+    \[
+      \sigma^2\gen{\tau, \sigma^4}\sigma^6
+      = \set{1, \tau\sigma^4, \sigma^4, \tau}
+      = \gen{\tau, \sigma^4},
+    \]
+    so $\sigma^2 \in N_{QD_{16}}(\gen{\tau, \sigma^4})$, and hence $\gen{\tau, \sigma^2} \leq N_{QD_{16}}(\gen{\tau, \sigma^4})$.
+    The remaining subgroup above $\gen{\tau, \sigma^2}$ in the lattice is $QD_{16}$ itself, but $\sigma\tau\sigma^7 = \tau\sigma^2 \notin \gen{\tau, \sigma^4}$, so $\sigma \notin N_{QD_{16}}(\gen{\tau, \sigma^4})$.
+    Therefore, $N_{QD_{16}}(\gen{\tau, \sigma^4}) = \gen{\tau, \sigma^2}$. \qedhere
+  \end{subsolutions}
 \end{sol}
