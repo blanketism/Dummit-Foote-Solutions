@@ -15,9 +15,16 @@ concurrency:
   group: pages-${{ github.ref }}
   cancel-in-progress: true
 
+env:
+  ROOT: dummit-foote-aa-exercises
+
 jobs:
   build:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        palette: [orchid, ocean, forest, ember, charcoal]
     steps:
       - name: Checkout Dummit-Foote-Solutions
         uses: actions/checkout@v5
@@ -28,18 +35,24 @@ jobs:
           repository: blanketism/base-tex-files
           path: mytexmf
 
+      # A one-line wrapper picks the palette; its name becomes the job name.
+      - name: Write the ${{ matrix.palette }} wrapper
+        run: |
+          printf '\\PassOptionsToClass{palette=%s}{blanketmanual}\\input{%s}\n' \
+            "${{ matrix.palette }}" "$ROOT" > "$ROOT-${{ matrix.palette }}.tex"
+
       - name: Compile with latexmk
         uses: xu-cheng/latex-action@v3
         env:
           TEXINPUTS: ".:./mytexmf//:"
           max_print_line: 10000
         with:
-          root_file: dummit-foote-aa-exercises.tex
+          root_file: ${{ env.ROOT }}-${{ matrix.palette }}.tex
           args: -pdf -file-line-error -halt-on-error -interaction=nonstopmode
 
       - name: Check log for warnings
         run: |
-          log=dummit-foote-aa-exercises.log
+          log="$ROOT-${{ matrix.palette }}.log"
           problems=$(grep -E "undefined on input line|There were undefined references|multiply defined|multiply-defined labels|Label\(s\) may have changed|Package blanket-[a-z]+ Warning" "$log" | grep -v "exercise .01. has no" || true)
           grep -E "^Overfull \\\\hbox" "$log" | while read -r line; do echo "::warning::$line"; done || true
           if [ -n "$problems" ]; then
@@ -47,10 +60,26 @@ jobs:
             exit 1
           fi
 
+      - name: Upload the ${{ matrix.palette }} PDF
+        uses: actions/upload-artifact@v4
+        with:
+          name: pdf-${{ matrix.palette }}
+          path: ${{ env.ROOT }}-${{ matrix.palette }}.pdf
+
+  site:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Collect the PDFs
+        uses: actions/download-artifact@v4
+        with:
+          pattern: pdf-*
+          path: site
+          merge-multiple: true
+
+      # The unsuffixed name stays orchid, so existing links keep working.
       - name: Stage site files
-        run: |
-          mkdir -p site
-          cp dummit-foote-aa-exercises.pdf site/
+        run: cp "site/$ROOT-orchid.pdf" "site/$ROOT.pdf"
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5
@@ -59,7 +88,7 @@ jobs:
 
   deploy:
     if: github.event_name != 'pull_request'
-    needs: build
+    needs: site
     runs-on: ubuntu-latest
     environment:
       name: github-pages
