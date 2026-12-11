@@ -1,10 +1,12 @@
 *.aux
 *.fdb_latexmk
 *.fls
+*.lof
 *.log
+*.lot
 *.out
 *.pdf
 *.synctex.gz
 *.toc
 .vscode/
-*\__pycache__/
+__pycache__/
