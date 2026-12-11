@@ -37,13 +37,7 @@ To build the project locally, you will need to grab the `.cls` and `.sty` files 
 
 ## Contributing
 
-Corrections, suggestions, and improvements are more than welcome.
-The main channels of communication are [Discord](https://discord.gg/qecQk37vfm), [Reddit](https://www.reddit.com/user/ansv9a8fdh3/), and opening an [issue](https://github.com/blanketism/Dummit-Foote-Solutions/issues) or [pull request](https://github.com/blanketism/Dummit-Foote-Solutions/pulls). If you are going through GitHub, please do the following:
-
-- for issues, please title the issue with the relevant exercise number; in the body, please describe the incorrect argument, and include a corrected one should have it, or
-- for pull requests, please rewrite the incorrect solution in the relevant `.tex` file, and I will update it to use my macros.
-
-Thank you to those who offer their time and resources for further development of the manual.
+See [CONTRIBUTING.md](https://github.com/blanketism/Guide-Manuals/blob/main/CONTRIBUTING.md) for guidelines on how to contribute to this project.
 
 ## License, Attribution and Disclaimer
 
