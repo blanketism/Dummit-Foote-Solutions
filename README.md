@@ -1,6 +1,6 @@
 # Dummit & Foote _Abstract Algebra_ Unofficial Solutions Manual
 
-[📄 Latest Build](https://blanketism.github.io/Dummit-Foote-Solutions/dummit-foote-aa-exercises.pdf)
+[📄 Latest Build](https://blanketism.github.io/Dummit-Foote-Solutions/dummit-foote-aa-solutions.pdf)
 
 An unofficial, community-driven LaTeX project for Dummit & Foote's _Abstract Algebra_, Third Edition.
 
@@ -28,7 +28,7 @@ It is critical you verify each step before referencing the material presented to
 - `coding-questions/`: contains solutions to coding/programming questions from the text.
 - `exercises/`: solution files, organized by chapter and section.
 - `extra-text/`: contains `preface.tex` as an introduction to the manual.
-- `dummit-foote-aa-exercises.tex`: main `.tex` file to be compiled.
+- `dummit-foote-aa-solutions.tex`: main `.tex` file to be compiled.
 
 ## Building
 

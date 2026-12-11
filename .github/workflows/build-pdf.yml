@@ -16,7 +16,7 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  ROOT: dummit-foote-aa-exercises
+  ROOT: dummit-foote-aa-solutions
 
 jobs:
   build:
