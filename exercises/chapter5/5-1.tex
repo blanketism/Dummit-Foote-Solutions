@@ -435,7 +435,7 @@
     Then there are only finitely many $i$ such that $b_i \neq 1_i$, so there are only finitely many $i$ such that $a_i b_i a_i\inv \neq 1_i$, so $\prod a_i \prod b_i \prod a_i\inv$ is an element of $H$.
     Thus, $H \nsub G$.
 
-    \item Let $G = \prod_{i \in \ZZ^+} G_i$ where $G_i = \ZZ/p_i\ZZ$ for all $i$.
+    \item Let $G = \prod_{i \in \zp} G_i$ where $G_i = \intmod[p_i]$ for all $i$.
     Let $H$ be the restricted direct product of the $G_i$'s.
     If $\prod a_i$ is an element of $H$, then there are only finitely many $i$ such that $a_i \neq 1_i$, so there are only finitely many $i$ such that $a_i$ has order greater than 1, so $\prod a_i$ has finite order.
     On the other hand, if $\prod a_i$ is an element of $G$ such that $a_i$ is a generator of $G_i$ for all $i$, then $\prod a_i$ has infinite order since for any positive integer $n$, we have $(\prod a_i)^n = \prod a_i^n$, and there are infinitely many $i$ such that $a_i^n \neq 1_i$.

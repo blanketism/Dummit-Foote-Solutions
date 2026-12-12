@@ -307,15 +307,15 @@
       \item $\gen a \cap \gen b = 1$.
     \end{itemize}
     Let $a = x^s y^t$ and $b = x^u y^v$ for some integers $s, t, u, v$.
-    Then $\abs{a} = \lcm(8/\gcd(8, s), 4/\gcd(4, t))$ and $\abs{b} = \lcm(8/\gcd(8, u), 4/\gcd(4, v))$.
-    For $\abs{a}$ to be 8, we must have $\gcd(8, s) = 1$, implying that $s$ must be odd, while $t$ may range freely.
-    For $\abs{b}$ to be 4, then $8/\gcd(8, u) \mid 4$ and $\max(8/\gcd(8, u), 4/\gcd(4, v)) = 4$, so we have the following cases:
+    Then $\abs{a} = \lcm(8/(8, s), 4/(4, t))$ and $\abs{b} = \lcm(8/(8, u), 4/(4, v))$.
+    For $\abs{a}$ to be 8, we must have $(8, s) = 1$, implying that $s$ must be odd, while $t$ may range freely.
+    For $\abs{b}$ to be 4, then $8/(8, u) \mid 4$ and $\max(8/(8, u), 4/(4, v)) = 4$, so we have the following cases:
     \begin{enumerate}[label=(\arabic*)]
-      \item If $\gcd(8, u) = 8$, then $u = 0$ and $v$ must be odd.
+      \item If $(8, u) = 8$, then $u = 0$ and $v$ must be odd.
 
-      \item If $\gcd(8, u) = 4$, then $u = 4$ and $v$ must be odd.
+      \item If $(8, u) = 4$, then $u = 4$ and $v$ must be odd.
 
-      \item If $\gcd(8, u) = 2$, then $u = 2, 6$ and $v$ can be free.
+      \item If $(8, u) = 2$, then $u = 2, 6$ and $v$ can be free.
     \end{enumerate}
     To have trivial intersection, we must have that $x^{k s} y^{k t} = x^{\ell u} y^{\ell v} = 1$, or $k s \equiv \ell u \pmod 8$ and $k t \equiv \ell v \pmod 4$ implies that $k \equiv 0 \pmod 8$ and $\ell \equiv 0 \pmod 4$, which is seen from $a^k = 1$ and $b^\ell = 1$ iff $8 \mid k$ and $4 \mid \ell$.
     Thus, we check the cases for $\abs{b}$:

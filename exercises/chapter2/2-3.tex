@@ -14,7 +14,7 @@
 \end{sol}
 
 \begin{sol}{2.3.2}
-  By Proposition 2.2, $\abs{\gen x} = \abs{x} = \abs{G}$, so $\gen x = G$.
+  We have $\abs{\gen x} = \abs{x} = \abs{G}$, so $\gen x = G$.
   Moreover, this is not true if $G$ is infinite, since $\abs{\ZZ} = \abs 2 = \infty$, but $\gen 2$ is a proper subgroup of $\ZZ$.
 \end{sol}
 
@@ -91,7 +91,7 @@
 \end{sol}
 
 \begin{sol}{2.3.10}
-  By Proposition 2.2 and $\intmod[54] = \gen{\bar 1}$, $\abs{\bar 1} = 54$.
+  Since $\intmod[54] = \gen{\bar 1}$, $\abs{\bar 1} = 54$.
   By Proposition 2.5(2), $\abs{\bar{30}} = \fr{54}{(54, 30)} = \fr{54}{6} = 9$.
   By Theorem 2.7(3), $\gen{\bar{30}} = \gen{\bar 6}$, so
   \[
@@ -110,13 +110,13 @@
   \end{align*}
   Consider the subset $H = \set{1, r^2, s, s r^2}$ of $D_8$.
   Since $H$ is finite and $r^2 s = s r^2 \in H$, it is closed under the group operation, so $H \leq D_8$.
-  Moreover, all elements of $H$ have order at most 2, so $H$ cannot be cyclic by Proposition 2.2.
+  Moreover, all elements of $H$ have order at most 2, so $H$ cannot be cyclic.
 \end{sol}
 
 \begin{sol}{2.3.12}
   \begin{subsolutions}
     \item Put $Z_2 = \gen x$, so $Z_2 \times Z_2 = \set{(1, 1), (1, x), (x, 1), (x, x)}$.
-    Since all elements of $Z_2 \times Z_2$ have order at most $2$, it cannot be cyclic by Proposition 2.2.
+    Since all elements of $Z_2 \times Z_2$ have order at most $2$, it cannot be cyclic.
 
     \item If $(a, b)$ generated $Z_2 \times \ZZ$, then $Z_2 \times \ZZ = \set{(a^n, n b) \mid n \in \ZZ}$.
     Since the second component must generate $\ZZ$, we must have $b = \pm 1$ by Proposition 2.6(1).
@@ -172,7 +172,7 @@
     = 1 \cdot 1
     = 1.
   \]
-  By Proposition 2.3, $\abs{x y}$ divides $\ell$.
+  Hence $\abs{x y}$ divides $\ell$.
   This need not hold if $x$ and $y$ do not commute.
   For example, consider $x = r s$ and $y = s$ in $D_8$.
   Then $\abs{x y} = \abs{r s s} = 4$, but $\lcm(\abs{x}, \abs{y}) = \lcm(2, 2) = 2$.
@@ -216,7 +216,7 @@
 \end{sol}
 
 \begin{sol}{2.3.20}
-  By Proposition 2.3, $\abs{x} \mid p^n$.
+  Since $x^{p^n} = 1$, $\abs{x} \mid p^n$.
   Since $p$ is prime, $\abs{x} = p^m$ for some $m \leq n$.
 \end{sol}
 
@@ -251,8 +251,8 @@
   \]
   Taking $m = n - 1$, we get $(1 + p)^{p^{n - 1}} \equiv 1 + p^n \equiv 1 \pmod{p^n}$.
   Taking $m = n - 2$, we get $(1 + p)^{p^{n - 2}} \equiv 1 + p^{n - 1} \not\equiv 1 \pmod{p^n}$, since $0 < p^{n - 1} < p^n$.
-  By Proposition 2.3, $|1 + p| \mid p^{n - 1}$.
-  Since $|1 + p| \nmid p^{n - 2}$, we must have $|1 + p| = p^{n - 1}$.
+  Hence $\abs{1 + p} \mid p^{n - 1}$.
+  Since $\abs{1 + p} \nmid p^{n - 2}$, we must have $\abs{1 + p} = p^{n - 1}$.
 \end{sol}
 
 \begin{sol}!{2.3.22}
@@ -282,8 +282,8 @@
   \]
   Taking $m = n - 2$, we get $(1 + 2^2)^{2^{n - 2}} \equiv 1 + 2^n \equiv 1 \pmod{2^n}$.
   Taking $m = n - 3$, we get $(1 + 2^2)^{2^{n - 3}} \equiv 1 + 2^{n - 1} \not\equiv 1 \pmod{2^n}$, since $0 < 2^{n - 1} < 2^n$.
-  By Proposition 2.3, $|5| \mid 2^{n - 2}$.
-  Since $|5| \nmid 2^{n - 3}$, we must have $|5| = 2^{n - 2}$.
+  Hence $\abs{5} \mid 2^{n - 2}$.
+  Since $\abs{5} \nmid 2^{n - 3}$, we must have $\abs{5} = 2^{n - 2}$.
 \end{sol}
 
 \begin{sol}!{2.3.23}
@@ -325,7 +325,7 @@
     \]
     so $g x^k g\inv = x^{a k}$ for all integers $k$, and hence $g\gen x g\inv \subseteq \gen x$.
     Now let $\abs{x} = n$, and suppose $g x^i g\inv = g x^j g\inv$ for some $0 \leq i < j \leq n - 1$.
-    Cancellation gives $x^i = x^j$, contradicting Proposition 2.2(1).
+    Cancellation gives $x^i = x^j$, contradicting $\abs{x} = n$.
     Therefore, the elements $g x^i g\inv$ for $i = 0, 1, \ldots, n - 1$ are distinct, wherefore $\abs{g \gen x g\inv} = n = \abs{\gen x}$ and $g \gen x g\inv = \gen x$.
     Hence, $g \in N_G(\gen x)$. \qedhere
   \end{subsolutions}

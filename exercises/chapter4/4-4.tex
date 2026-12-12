@@ -227,7 +227,7 @@
 
   Let $x \in \units[24]$.
   Note that $x$ is always odd.
-  Then $\gcd(x, 24) = 1$, hence $(x, 3) = (x, 8) = 1$.
+  Then $(x, 24) = 1$, hence $(x, 3) = (x, 8) = 1$.
   Since $(x, 3) = 1$, $x \equiv 1$ or $2 \pmod 3$.
   Then $x^2 \equiv 1 \pmod 3$.
   Since $(x, 8) = 1$, let $x = 2k + 1$ for some $k \in \ZZ$.
@@ -339,7 +339,7 @@
       = \cyc{c d_3}
     \]
     for distinct integers.
-    Note that if $\set{a, b_2} \cap \set{c, d_3} = \varnothing$, then
+    Note that if $\set{a, b_2} \cap \set{c, d_3} = \emptyset$, then
     \[
       \sigma(\cyc{1 2}\cyc{1 3})
       = \sigma(\cyc{1 2})\sigma(\cyc{1 3})
@@ -347,7 +347,7 @@
     \]
     is a product of two disjoint transpositions.
     However, $\cyc{1 2}\cyc{1 3} = \cyc{1 3 2}$ is a 3-cycle, so this is impossible.
-    Therefore, $\set{a, b_2} \cap \set{c, d_3} \neq \varnothing$.
+    Therefore, $\set{a, b_2} \cap \set{c, d_3} \neq \emptyset$.
     Without loss of generality, assume that $a = c$ since we may interchange the order within the transposition.
     Repeating this argument for all transpositions $\cyc{1 k}$ for $k = 4, \ldots, n$, we obtain the desired result.
     Moreover, these integers must be distinct since $\sigma$ is injective.
